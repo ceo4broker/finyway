@@ -85,3 +85,9 @@ globalThis.fetch = of;
 sql.prepare("INSERT OR REPLACE INTO items (kind, id, data) VALUES ('detail', '2', ?)").run(JSON.stringify({ website: 'https://revolut.com' }));
 await GO.onRequestGet({ request: new Request('https://x/go/bank/2?src=sticky'), env, params: { kind: 'bank', id: '2' } });
 ok(sql.prepare("SELECT place FROM clicks ORDER BY id DESC").get().place === 'sticky', 'click placement stored');
+{ /* senders: Brevo sends from MAIL_FROM, Resend from RESEND_FROM (another domain) */
+  const { sendMail } = await import('../functions/_auth.js'); const seen = []; const f0 = globalThis.fetch;
+  globalThis.fetch = async (u, o = {}) => { const j = JSON.parse(o.body); seen.push(String(u).includes('brevo') ? ['brevo', j.sender.email] : ['resend', j.from]); return new Response('down', { status: String(u).includes('brevo') ? 500 : 200 }); };
+  await sendMail({ BREVO_KEY: 'b', RESEND_KEY: 'r', MAIL_FROM: 'Finyway <no-reply@mail.finyway.com>', RESEND_FROM: 'Finyway <no-reply@contact.finyway.com>' }, { to: 'a@x.com', subject: 's', html: 'h' });
+  ok(seen[0][1] === 'no-reply@mail.finyway.com' && seen[1][1] === 'Finyway <no-reply@contact.finyway.com>', 'Brevo sends from MAIL_FROM, Resend falls back from RESEND_FROM');
+  globalThis.fetch = f0; }

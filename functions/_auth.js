@@ -8,7 +8,7 @@ export async function turnstileOk(env, token, ip){
   const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: token || '', remoteip: ip || '' }) });
   return !!(await r.json()).success;
 }
-/* transactional email: Brevo first; "Resend the code" goes through Resend */
+/* transactional email: Brevo first; "Resend the code" goes through Resend. Sender: MAIL_FROM (Brevo domain); RESEND_FROM if Resend uses another domain */
 export async function sendMail(env, { to, subject, html }, via){
   const from = env.MAIL_FROM || 'Finyway <no-reply@finyway.com>', [, name = 'Finyway', email = from] = from.match(/^(.*?)\s*<(.+)>$/) || [];
   if (via !== 'resend' && env.BREVO_KEY){
@@ -16,7 +16,7 @@ export async function sendMail(env, { to, subject, html }, via){
     if (r.ok) return 'brevo';
   }
   if (env.RESEND_KEY){
-    const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { authorization: `Bearer ${env.RESEND_KEY}`, 'content-type': 'application/json' }, body: JSON.stringify({ from, to: [to], subject, html }) });
+    const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { authorization: `Bearer ${env.RESEND_KEY}`, 'content-type': 'application/json' }, body: JSON.stringify({ from: env.RESEND_FROM || from, to: [to], subject, html }) });
     if (r.ok) return 'resend';
   }
   return null;
