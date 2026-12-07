@@ -188,6 +188,8 @@ section{padding:64px 0}
 .live i{width:7px;height:7px;border-radius:50%;background:var(--aqua-text);animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.25}}
 #tv{height:min(640px,calc(100vh - 170px));min-height:480px;position:relative}
+/* the TradingView script writes height:100% onto #tv, which collapses its chart to 150px: keep our height */
+#tv{height:min(640px,calc(100vh - 170px))!important}
 .tv-off{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;color:var(--muted);font-size:14px;margin:0}
 #tv.on .tv-off{display:none}
 .tv-credit{display:block;text-align:center;font-size:12px;color:var(--muted);text-decoration:none;margin-top:6px}
@@ -206,7 +208,7 @@ section{padding:64px 0}
 .nsm:hover .img svg{transform:scale(1.04)}
 .nsm h4{font-size:15px;line-height:1.35;font-weight:600}
 .nsm:hover h4{text-decoration:underline}
-@media (max-width:1180px){.split{grid-template-columns:1fr}.market{position:static}#tv{height:560px}}
+@media (max-width:1180px){.split{grid-template-columns:1fr}.market{position:static}#tv{height:560px!important}}
 @media (max-width:640px){.newsgrid{grid-template-columns:1fr}.nbig{aspect-ratio:4/3}}
 
 /* home sliding panel */
@@ -2549,7 +2551,7 @@ function art2(kind, id){
     <polyline points="30,40 110,30 170,48 240,36 300,70 370,82" fill="none" stroke="#B42318" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 }
 
-/* TradingView market overview (same widget family as on finyway.com) */
+/* TradingView market overview (same widget family as on finyway.com). CME/CBOT/NYMEX/COMEX futures show "No data" in free embeds, so those rows use OANDA quotes */
 function mountTV(){
   const box = document.getElementById('tv'); if (!box) return;
   const dark = document.documentElement.dataset.theme === 'dark';
@@ -2566,8 +2568,8 @@ function mountTV(){
     tabs:[
       {title:'Indices', symbols:[{s:'FOREXCOM:SPXUSD',d:'S&P 500 Index'},{s:'FOREXCOM:NSXUSD',d:'US 100 Cash CFD'},{s:'FOREXCOM:DJI',d:'Dow Jones Industrial Average Index'},{s:'INDEX:NKY',d:'Japan 225'},{s:'INDEX:DEU40',d:'DAX Index'},{s:'FOREXCOM:UKXGBP',d:'FTSE 100 Index'}]},
       {title:'Crypto', symbols:[{s:'BITSTAMP:BTCUSD',d:'Bitcoin'},{s:'BITSTAMP:ETHUSD',d:'Ethereum'},{s:'BINANCE:SOLUSDT',d:'Solana'},{s:'BINANCE:XRPUSDT',d:'XRP'},{s:'COINBASE:USDTUSD',d:'Tether'}]},
-      {title:'Futures', symbols:[{s:'CME_MINI:ES1!',d:'S&P 500'},{s:'CME:6E1!',d:'Euro'},{s:'COMEX:GC1!',d:'Gold'},{s:'NYMEX:CL1!',d:'WTI Crude Oil'},{s:'NYMEX:NG1!',d:'Gas'}]},
-      {title:'Bonds', symbols:[{s:'CBOT:ZB1!',d:'T-Bond'},{s:'CBOT:UB1!',d:'Ultra T-Bond'},{s:'EUREX:FGBL1!',d:'Euro Bund'},{s:'EUREX:FBTP1!',d:'Euro BTP'},{s:'EUREX:FGBM1!',d:'Euro BOBL'}]},
+      {title:'Futures', symbols:[{s:'OANDA:SPX500USD',d:'S&P 500'},{s:'OANDA:EURUSD',d:'Euro'},{s:'OANDA:XAUUSD',d:'Gold'},{s:'OANDA:WTICOUSD',d:'WTI Crude Oil'},{s:'OANDA:NATGASUSD',d:'Gas'}]},
+      {title:'Bonds', symbols:[{s:'OANDA:USB30YUSD',d:'T-Bond'},{s:'OANDA:USB10YUSD',d:'10-Year T-Note'},{s:'EUREX:FGBL1!',d:'Euro Bund'},{s:'EUREX:FBTP1!',d:'Euro BTP'},{s:'EUREX:FGBM1!',d:'Euro BOBL'}]},
       {title:'Forex', symbols:[{s:'FX:EURUSD',d:'EUR to USD'},{s:'FX:GBPUSD',d:'GBP to USD'},{s:'FX:USDJPY',d:'USD to JPY'},{s:'FX:USDCHF',d:'USD to CHF'},{s:'FX:AUDUSD',d:'AUD to USD'},{s:'FX:USDCAD',d:'USD to CAD'}]}
     ]
   });
@@ -4904,7 +4906,7 @@ const CHART_GROUPS = [
   ['indices','Indices',[['FOREXCOM:SPXUSD','S&P 500'],['FOREXCOM:DJI','Dow Jones Industrial Average'],['FOREXCOM:NSXUSD','Nasdaq 100'],['INDEX:NKY','Nikkei 225'],['XETR:DAX','DAX'],['HSI:HSI','Hang Seng'],['FOREXCOM:UKXGBP','FTSE 100']]],
   ['stocks','World stocks',[['NASDAQ:AAPL','Apple'],['NASDAQ:MSFT','Microsoft'],['NASDAQ:NVDA','NVIDIA'],['NASDAQ:AMZN','Amazon'],['NASDAQ:GOOGL','Alphabet'],['NASDAQ:META','Meta'],['NASDAQ:TSLA','Tesla'],['NYSE:JPM','JPMorgan Chase'],['NASDAQ:INTC','Intel']]],
   ['crypto','Crypto currency',[['BINANCE:BTCUSDT','Bitcoin'],['BINANCE:ETHUSDT','Ethereum'],['BINANCE:SOLUSDT','Solana'],['BINANCE:BNBUSDT','BNB'],['BINANCE:XRPUSDT','XRP'],['BINANCE:ADAUSDT','Cardano'],['BINANCE:DOGEUSDT','Dogecoin']]],
-  ['commodities','Commodities',[['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],['TVC:USOIL','Crude oil WTI'],['TVC:UKOIL','Brent oil'],['NYMEX:NG1!','Natural gas'],['COMEX:HG1!','Copper']]]
+  ['commodities','Commodities',[['TVC:GOLD','Gold'],['TVC:SILVER','Silver'],['TVC:USOIL','Crude oil WTI'],['TVC:UKOIL','Brent oil'],['OANDA:NATGASUSD','Natural gas'],['OANDA:XCUUSD','Copper']]]
 ];
 function chartsPage(){
   return `<div class="r-head"><div class="wrap" style="padding-bottom:22px"><nav class="crumbs"><a href="${U.home}">Home</a><span>/</span><span>Charts</span></nav>
@@ -4921,7 +4923,7 @@ function mountCharts(){
     const box = document.querySelector(`[data-tvq="${id}"]`); if (!box) return;
     const wrap = document.createElement('div'); wrap.className = 'tradingview-widget-container'; wrap.innerHTML = '<div class="tradingview-widget-container__widget"></div>';
     const sc = document.createElement('script'); sc.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js'; sc.async = true;
-    sc.text = JSON.stringify({width:'100%', height: 64 * syms.length + 60, symbolsGroups:[{name:t, symbols:syms.map(([n, d]) => ({name:n, displayName:d}))}], showSymbolLogo:true, isTransparent:true, colorTheme: dark ? 'dark' : 'light', locale:'en'});
+    sc.text = JSON.stringify({width:'100%', height: 36 * syms.length + 64, symbolsGroups:[{name:t, symbols:syms.map(([n, d]) => ({name:n, displayName:d}))}], showSymbolLogo:true, isTransparent:true, colorTheme: dark ? 'dark' : 'light', locale:'en'});
     wrap.appendChild(sc); sc.onload = () => { const o = box.querySelector('.tv-off'); if (o) o.remove(); }; box.appendChild(wrap);
   });
   document.querySelectorAll('[data-chjump]').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById('ch-' + a.dataset.chjump).scrollIntoView({behavior:'smooth', block:'start'}); document.querySelectorAll('[data-chjump]').forEach(x => x.classList.toggle('on', x === a)); });
