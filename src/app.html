@@ -145,9 +145,11 @@ section{padding:64px 0}
 .boards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .board{background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:20px}
 .board h3{font-size:17px;margin-bottom:4px}
-.blog{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:repeat(2,auto);gap:14px 20px}
+/* big post on the left, three newer ones stacked at the top on the right (no gaps between them) */
+.blog{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:auto auto auto 1fr;gap:14px 20px}
+.blog .post:not(.big){align-self:start}
 .blog .post{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;text-decoration:none}
-.blog .post.big{grid-row:1/3;grid-template-columns:1fr;align-items:start;gap:14px}
+.blog .post.big{grid-row:1/5;grid-template-columns:1fr;align-items:start;gap:14px}
 .blog .post .img{aspect-ratio:3/2;border-radius:16px;overflow:hidden;display:block;position:relative;background:var(--soft2)}
 .blog .post.big .img{aspect-ratio:16/10;border-radius:22px}
 .blog .post .img svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .4s}
@@ -162,6 +164,8 @@ section{padding:64px 0}
 @media (min-width:1181px) and (max-width:1440px){.alist{grid-template-columns:1fr;grid-auto-flow:row;grid-template-rows:none}.alist li:nth-child(6){border-top:1px solid var(--line)}}
 .alist li{display:grid;grid-template-columns:22px 40px minmax(0,1fr) 64px 64px 104px;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
 .alist li:nth-child(1),.alist li:nth-child(6){border-top:0}
+/* two columns: room for the name and the figure of the chosen tab (all three fit only in one column) */
+@media (min-width:1441px), (min-width:1001px) and (max-width:1180px){.alist li{grid-template-columns:22px 40px minmax(0,1fr) 104px}.alist .st:not(.on){display:none}}
 .ar{font-weight:600;color:var(--muted);text-align:center}
 .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:600;font-size:14px}
 .an{min-width:0}.an b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.an small{color:var(--muted);font-size:12.5px}
@@ -2584,14 +2588,16 @@ const MARKETS = {
   exchangers:{label:'Exchangers', sub:'Crypto ↔ fiat ↔ cash', more:'#home', rows:[['USDT → EUR','Cash pickup'],['BTC → SEPA','Online'],['Cash → USDT','Office']].map((t,i) => ({ph:`[Exchanger ${i+1}]`, tags:t}))}
 };
 const AUTHORS = [].map(([name,role,posts,views,rating,votes,color]) => ({name,role,posts,views,rating,votes,color}));
-let authorSort = 'views';
+let authorSort = null; /* first view: by views once the authors have any, by articles until then */
+const authorSortDefault = () => authorSort || (authorSort = AUTHORS.some(a => a.views) ? 'views' : 'posts');
 document.addEventListener('click', e => { const li = e.target.closest('.alist li[data-href]'); if (li) nav(li.dataset.href); });
 const fmtK = n => n >= 1e6 ? (n/1e6).toFixed(n >= 1e7 ? 0 : 2).replace(/\.?0+$/,'') + 'M' : n >= 1e3 ? Math.round(n/1e3) + 'K' : String(n);
 function authorsList(){
+  authorSortDefault();
   /* real authors have no stored counters: articles are counted from what is published; views and ratings show only when they exist */
   const st = a => ({posts: a.posts != null ? a.posts : ARTICLES.filter(x => x.author === a.name && !['draft','author'].includes(x.status) && !isScheduled(x)).length, views: a.views || 0, rating: a.rating || 0, votes: a.votes || 0});
   const list = [...AUTHORS].map(a => [a, st(a)]).sort(([,x],[,y]) => authorSort === 'rating' ? y.rating - x.rating || y.votes - x.votes : y[authorSort] - x[authorSort]);
-  return list.map(([a, n],i) => `<li data-href="${UA.author(a.name)}" tabindex="0" role="link"><span class="ar">${i+1}</span><span class="av" style="background:${a.color || '#64748B'}">${a.name.split(' ').map(w => w[0]).join('').slice(0,2)}</span>
+  return list.slice(0, 10).map(([a, n],i) => `<li data-href="${UA.author(a.name)}" tabindex="0" role="link"><span class="ar">${i+1}</span><span class="av" style="background:${a.color || '#64748B'}">${a.name.split(' ').map(w => w[0]).join('').slice(0,2)}</span>
     <span class="an"><b>${esc(a.name)}</b><small>${esc(a.role || '')}</small></span>
     <span class="st ${authorSort === 'posts' ? 'on' : ''}"><b>${n.posts}</b><small>articles</small></span>
     <span class="st ${authorSort === 'views' ? 'on' : ''}"><b>${n.views ? fmtK(n.views) : '—'}</b><small>views</small></span>
@@ -2602,13 +2608,14 @@ const marketRows = m => `<ol class="top3">${MARKETS[m].rows.map((r,i) => r.b
   : `<li><a href="${MARKETS[m].more}"><span class="n">${i+1}</span><span class="lg" style="--s:38px" aria-hidden="true">${m === 'exchanges' ? '₿' : '⇄'}</span><span><b>${r.ph}</b><br><span class="chips">${r.tags.map(t => `<span class="chip">${t}</span>`).join('')}</span></span><span class="r"><span class="rb none">Not rated</span></span></a></li>`).join('')}</ol>`;
 
 function home(){
+  authorSortDefault();
   const keys = Object.keys(TOP);
   const cats = [
     ['biz','Business accounts','For companies','rating-business'], ['user','Personal accounts','For individuals','rating-personal'],
     ['coin','Crypto-friendly','Crypto and P2P','rating-crypto'], ['low','Low commissions','Cheapest to run','rating-low'],
     ['card','E-money (EMI)','Licensed EMIs','rating-emi'], ['mountain','Swiss banks','Registered in CH','rating-swiss']
   ];
-  const posts = ARTICLES.filter(x => x.kind === 'blog').slice(0, 3);
+  const posts = blogNewest(ARTICLES.filter(x => x.kind === 'blog')).slice(0, 4);
   const news = ARTICLES.filter(x => x.kind === 'news' && !(x.imported && !x.comment)).slice(0, 4);
   return `
   <div class="hero"><div class="wrap">
@@ -5562,11 +5569,14 @@ const AUTHOR_INFO = new Proxy({}, {get:(t, n) => authorOf(n) || {}});
 const authorOf = n => AUTHORS.find(x => x.name === n);
 /* scheduled article: publishAt still in the future (the build leaves it out until then) */
 const isScheduled = a => !!(a && a.publishAt && Date.parse(a.publishAt) > Date.now());
+/* blog posts newest first by their publication time (several go out on the same day); posts without a time keep their order */
+const blogTs = a => Date.parse(a.publishAt || '') || Date.parse(String(a.date || '').replace(/,\s*/, ' ')) || 0;
+const blogNewest = l => [...l].sort((x, y) => blogTs(y) - blogTs(x));
 const avatar = (n, cls = 'sm') => { const a = authorOf(n); return `<span class="av ${cls}" style="background:${a ? a.color : 'var(--aqua-text)'}">${esc(String(n).split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase())}</span>`; };
 const sinceStr = a => { const t = Date.parse(String(a.updated || a.date || '').replace(/,\s*/, ' ')); if (isNaN(t)) return a.date || ''; const m = Math.round((Date.now() - t) / 60e3); return m < 60 ? `Updated ${Math.max(1, m)} min ago` : m < 1440 ? `Updated ${Math.round(m / 60)} h ago` : m < 43200 ? `Updated ${Math.round(m / 1440)} d ago` : a.date; };
 function postMeta(a){ return `<span class="pm-meta"><span class="pm-au">${avatar(a.author)}${esc(a.author)}</span><span>${esc(sinceStr(a))}</span><span>💬 ${commentsCount(a)}</span><span>${esc(a.read || '')}</span></span>`; }
 function articleList(kind){
-  const all = ARTICLES.filter(a => a.kind === kind && !(a.imported && !a.comment)), tags = [...new Set(all.map(a => a.tag).filter(Boolean))], t = (ADMIN.blogTag || {})[kind] || '';
+  const all = (kind === 'blog' ? blogNewest : l => l)(ARTICLES.filter(a => a.kind === kind && !(a.imported && !a.comment))), tags = [...new Set(all.map(a => a.tag).filter(Boolean))], t = (ADMIN.blogTag || {})[kind] || '';
   const list = all.filter(a => !t || a.tag === t), [top, ...rest] = list;
   const authors = Object.entries(all.reduce((m, a) => (m[a.author] = (m[a.author] || 0) + 1, m), {})).sort((a, b) => b[1] - a[1]).slice(0, 5);
   const discussed = all.map(a => [a, commentsCount(a)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 4);
