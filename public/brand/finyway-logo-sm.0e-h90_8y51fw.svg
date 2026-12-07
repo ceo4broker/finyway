@@ -1,0 +1,21 @@
+<svg viewBox="0 0 32.3457 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none">
+	<defs>
+		<linearGradient id="finyway_mark_sm_54" x1="2.38972211" x2="31.8245296" y1="19.1126862" y2="19.1126862" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(66,143,210)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(66,143,210)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="finyway_mark_sm_55" x1="2.3901577" x2="31.8249664" y1="20.400486" y2="20.400486" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(66,143,210)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(66,143,210)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="finyway_mark_sm_56" x1="2.38972211" x2="31.8245296" y1="19.1126728" y2="19.1126728" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(66,143,210)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(66,143,210)" offset="1" stop-opacity="1" />
+		</linearGradient>
+	</defs>
+	<g id="logo">
+		<path id="Path" d="M8.33035 6.59858L1.70233 0L0 1.69477L7.33314 8.99535L17.7037 8.99535L17.7037 6.59858L8.33035 6.59858Z" fill="url(#finyway_mark_sm_54)" fill-rule="nonzero" />
+		<path id="Path" d="M25.8771 5.31275L32.3405 11.7476L32.3245 11.7635L32.3457 11.7847L25.8771 18.2247L21.9486 18.2247L26.8121 13.3828L10.667 13.3828L10.667 10.6173L27.2768 10.6173L21.9486 5.31275L25.8771 5.31275Z" fill="url(#finyway_mark_sm_55)" fill-rule="nonzero" />
+		<path id="Path" d="M1.70233 24L8.33035 17.4014L17.7037 17.4014L17.7037 15.0047L7.33314 15.0047L0 22.3053L1.70233 24Z" fill="url(#finyway_mark_sm_56)" fill-rule="nonzero" />
+	</g>
+</svg>

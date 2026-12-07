@@ -1,0 +1,10 @@
+name = "finyway-cron"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+SITE = "https://www.finyway.com"
+# secret: CRON_TOKEN (same value as in the Pages project) → npx wrangler secret put CRON_TOKEN
+
+[triggers]
+crons = ["0 * * * *"]

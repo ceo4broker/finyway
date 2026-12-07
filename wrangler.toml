@@ -1,0 +1,15 @@
+name = "finyway"
+# Cloudflare Pages is configured in the dashboard (build settings, D1 binding, variables), so this file has no
+# pages_build_output_dir and Pages ignores it. It is used only by wrangler on the command line (D1 commands, local dev).
+compatibility_date = "2025-06-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "finyway"
+database_id = "PASTE_YOUR_D1_DATABASE_ID"
+
+# Uploaded images from the admin (logos, article pictures). Optional: without it, images up to 1 MB are kept in D1.
+# Create once: npx wrangler r2 bucket create finyway-images — then uncomment:
+# [[r2_buckets]]
+# binding = "IMAGES"
+# bucket_name = "finyway-images"

@@ -1,0 +1,18 @@
+# Finyway
+
+> Finyway is an independent comparison site for banks, neobanks and e-money institutions, crypto exchanges and crypto converters, plus a directory of financial regulators. Profiles list licences, regulators, supported currencies, commissions, AML tolerance, countries served, pros and cons.
+
+## Ratings
+- [Fintech rating](https://www.finyway.com/en/bank-rating): banks, neobanks, EMIs and payment companies compared by commissions, currencies, licences and countries served
+- [Crypto exchanges](https://www.finyway.com/en/crypto-exchanges): CEX, DEX and hybrid exchanges by licences, products, coins and trading pairs
+- [Converters](https://www.finyway.com/en/converters-rating): crypto converters by country of registration and supported fiat currencies
+
+## Regulators
+- [Financial regulators](https://www.finyway.com/en/regulators): regulators by country and type of regulation, with licensing guides and FAQ
+
+## Markets and news
+- [Charts](https://www.finyway.com/en/charts)
+- [News](https://www.finyway.com/en/news)
+
+## Contact
+- support@finyway.com

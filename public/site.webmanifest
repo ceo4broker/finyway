@@ -1,0 +1,10 @@
+{
+  "name": "Finyway",
+  "short_name": "Finyway",
+  "description": "Compare banks, crypto exchanges and converters worldwide.",
+  "start_url": "/en",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#62CFC8",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

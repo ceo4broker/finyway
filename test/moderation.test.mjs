@@ -1,0 +1,55 @@
+// Moderation: list, hide / publish / edit / delete reviews and comments, ban users (banned users cannot post)
+import fs from 'node:fs'; import { DatabaseSync } from 'node:sqlite';
+const sql = new DatabaseSync(':memory:'); sql.exec(fs.readFileSync('schema.sql', 'utf8'));
+const stmt = (q, args = []) => ({ bind: (...a) => stmt(q, a), all: async () => ({ results: sql.prepare(q).all(...args) }), first: async () => sql.prepare(q).get(...args) ?? null, run: async () => sql.prepare(q).run(...args), _exec: () => sql.prepare(q).run(...args) });
+const DB = { prepare: q => stmt(q), batch: async list => { sql.exec('BEGIN'); try { list.forEach(s => s._exec()); sql.exec('COMMIT'); } catch (e) { sql.exec('ROLLBACK'); throw e; } return []; } };
+const env = { DB, ALLOW_NO_ACCESS: '0', ADMIN_EMAILS: 'boss@finyway.com' };
+const req = (url, opts = {}) => new Request('https://www.finyway.com' + url, opts);
+const admin = { 'cf-access-authenticated-user-email': 'boss@finyway.com', 'content-type': 'application/json' };
+const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process.exitCode = 1; };
+const M = await import('../functions/api/admin/moderation.js'), C = await import('../functions/api/comments.js');
+const { sha } = await import('../functions/_auth.js');
+sql.prepare("INSERT INTO site_users (email, name) VALUES ('troll@x.com', 'Troll')").run();
+sql.prepare('INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, 1, ?)').run(await sha('b'.repeat(64)), Date.now() + 864e5);
+sql.prepare("INSERT INTO comments (slug, data) VALUES ('ecb-news', ?)").run(JSON.stringify({ user_id: 1, name: 'Troll', text: 'scam scam scam' }));
+sql.prepare("INSERT INTO reviews (target, data, status) VALUES ('bank-2', ?, 'published')").run(JSON.stringify({ user_id: 1, author: 'Troll', review: 'bad', stars: 1 }));
+let r = await M.onRequestGet({ request: req('/api/admin/moderation'), env }); ok(r.status === 401, 'needs admin login');
+let d = await (await M.onRequestGet({ request: req('/api/admin/moderation', { headers: admin }), env })).json();
+ok(d.comments.length === 1 && d.reviews.length === 1 && d.users[0].comments === 1 && d.users[0].reviews === 1, 'lists comments, reviews and users with their counts');
+const post = body => M.onRequestPost({ request: req('/api/admin/moderation', { method: 'POST', headers: admin, body: JSON.stringify(body) }), env });
+await post({ type: 'comment', id: 1, action: 'hide' });
+ok(sql.prepare('SELECT status FROM comments WHERE id = 1').get().status === 'hidden', 'hide a comment');
+await post({ type: 'comment', id: 1, action: 'edit', text: 'Edited by the moderator' });
+const c = JSON.parse(sql.prepare('SELECT data FROM comments WHERE id = 1').get().data); ok(c.text === 'Edited by the moderator' && c.moderator === 'boss@finyway.com' && c.edited, 'edit keeps who moderated');
+await post({ type: 'comment', id: 1, action: 'publish' }); ok(sql.prepare('SELECT status FROM comments WHERE id = 1').get().status === 'published', 'publish again');
+await post({ type: 'user', id: 1, action: 'ban', hideContent: true });
+ok(sql.prepare('SELECT banned FROM site_users WHERE id = 1').get().banned === 1 && sql.prepare('SELECT status FROM reviews WHERE id = 1').get().status === 'hidden', 'ban a user and hide their posts');
+r = await C.onRequestPost({ request: req('/api/comments', { method: 'POST', headers: { cookie: 'fw_session=' + 'b'.repeat(64), 'content-type': 'application/json' }, body: JSON.stringify({ slug: 'ecb-news', text: 'again' }) }), env });
+ok(r.status === 403, 'a banned user cannot comment');
+await post({ type: 'review', id: 1, action: 'delete' }); ok(sql.prepare('SELECT status FROM reviews WHERE id = 1').get().status === 'deleted', 'delete a review (kept as deleted)');
+ok(sql.prepare("SELECT COUNT(*) n FROM audit_log").get().n >= 5, 'every action is in the audit log');
+
+/* official replies */
+sql.prepare("INSERT INTO reviews (target, data, status) VALUES ('bank-7', ?, 'published')").run(JSON.stringify({ author: 'Kate', review: 'Card arrived late', stars: 3 }));
+sql.prepare("INSERT INTO items (kind, id, data) VALUES ('bank', '7', ?)").run(JSON.stringify({ name: 'Test Bank' }));
+sql.prepare("INSERT INTO users (email, name, role, companies) VALUES ('pr@testbank.com', 'PR', 'Company', ?)").run(JSON.stringify(['bank:7']));
+const company = { 'cf-access-authenticated-user-email': 'pr@testbank.com', 'content-type': 'application/json' };
+const rid = sql.prepare("SELECT id FROM reviews WHERE target = 'bank-7'").get().id;
+let rr = await M.onRequestPost({ request: req('/api/admin/moderation', { method: 'POST', headers: company, body: JSON.stringify({ type: 'review', id: rid, action: 'reply', text: 'Sorry, we now ship in 3 days.' }) }), env });
+let rep = JSON.parse(sql.prepare('SELECT data FROM reviews WHERE id = ?').get(rid).data).reply;
+ok(rr.status === 200 && rep && rep.by === 'company' && rep.name === 'Test Bank', 'a company replies to a review of its own profile');
+const other = sql.prepare("SELECT id FROM reviews WHERE target = 'bank-2'").get().id;
+rr = await M.onRequestPost({ request: req('/api/admin/moderation', { method: 'POST', headers: company, body: JSON.stringify({ type: 'review', id: other, action: 'reply', text: 'Hi' }) }), env });
+ok(rr.status === 403, 'but not to reviews of other companies');
+rr = await M.onRequestPost({ request: req('/api/admin/moderation', { method: 'POST', headers: company, body: JSON.stringify({ type: 'review', id: rid, action: 'hide' }) }), env });
+ok(rr.status === 403, 'a company cannot hide reviews');
+const cl = await (await M.onRequestGet({ request: req('/api/admin/moderation', { headers: company }), env })).json();
+ok(cl.reviews.length === 1 && cl.reviews[0].target === 'bank-7' && !cl.comments.length && !cl.users.length, 'a company sees only reviews of its own profiles');
+await post({ type: 'review', id: rid, action: 'reply', text: 'Finyway checked: delivery times improved.' });
+ok(JSON.parse(sql.prepare('SELECT data FROM reviews WHERE id = ?').get(rid).data).reply.by === 'finyway', 'moderators reply as Finyway');
+/* dictionaries */
+const { updateDictionaries } = await import('../functions/_dicts.js');
+sql.prepare("INSERT INTO sections (name, data) VALUES ('adm', ?)").run(JSON.stringify({ exchange: { fields: [{ n: 'Supported Fiat', t: 'currency', o: ['EUR', 'USD'] }, { n: 'Supported Crypto', t: 'currency', o: ['BTC'] }] } }));
+const du = await updateDictionaries({ DB });
+const adm = JSON.parse(sql.prepare("SELECT data FROM sections WHERE name = 'adm'").get().data);
+ok(du.total > 100 && adm.exchange.fields[0].o.includes('JPY') && adm.exchange.fields[0].o.slice(0, 2).join() === 'EUR,USD', 'currency dictionary gets missing ISO codes, existing values kept in place');

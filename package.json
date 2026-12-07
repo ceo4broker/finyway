@@ -1,0 +1,21 @@
+{
+  "name": "finyway-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "export-state": "node build/export-state.mjs",
+    "seed": "node build/seed-sql.mjs",
+    "logos": "node build/fetch-logos.mjs",
+    "assets": "node build/pack-assets.mjs",
+    "build": "node build/gen-schema.mjs && node build/fetch-defi.mjs && node build/build.mjs",
+    "test": "node --no-warnings test/functions.test.mjs && node --no-warnings test/agent.test.mjs && node --no-warnings test/news.test.mjs && node --no-warnings test/auth.test.mjs && node --no-warnings test/oauth.test.mjs && node --no-warnings test/app-api.test.mjs && node --no-warnings test/changes.test.mjs && node --no-warnings test/upload.test.mjs && node --no-warnings test/subid.test.mjs && node --no-warnings test/bestchange.test.mjs && node --no-warnings test/app-content.test.mjs && node --no-warnings test/social.test.mjs && node --no-warnings test/markets.test.mjs && node --no-warnings test/defi.test.mjs && node --no-warnings test/health.test.mjs && node --no-warnings test/moderation.test.mjs",
+    "dev": "npx wrangler pages dev dist"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "jsdom": "24.1.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,15 @@
+# robots.txt for www.finyway.com
+User-agent: *
+Allow: /
+
+# Duplicate views of the same pages (filters, presets, comparison links)
+Disallow: /*?to_compare=
+Disallow: /*?preset=
+Disallow: /*?f=
+Disallow: /*?q=
+# Technical endpoints
+Disallow: /api/
+Disallow: /_next/data/
+
+Sitemap: https://www.finyway.com/sitemap.xml
+Sitemap: https://www.finyway.com/sitemap-news.xml
