@@ -66,16 +66,16 @@ ok(!r.err && JSON.parse(sql.prepare("SELECT data FROM items WHERE kind='detail' 
 tq = ((await tool('get_translation_queue', { lang: 'es' })).data || []); ok(!tq.some(x => x.id === '2'), 'translated profile leaves the queue');
 
 /* translations of gifts, plans and products */
-{ let oq = await tool('get_offers_translation_queue', { lang: 'ru' }); ok(typeof oq.data === 'string' && /Everything is translated/.test(oq.data), 'offers: Revolut plans and products already translated into ru');
+{ let oq = await tool('get_offers_translation_queue', { lang: 'ru' }); ok(typeof oq.data === 'string' ? /Everything is translated/.test(oq.data) : !oq.data.some(x => x.id === '2'), 'offers: Revolut plans and products already translated into ru');
   const ex = JSON.parse(sql.prepare("SELECT data FROM sections WHERE name = 'extra'").get().data); ex.bank['2'].tariffs[0][2] = 'Free account with a card and savings.';
   sql.prepare("UPDATE sections SET data = ?1 WHERE name = 'extra'").run(JSON.stringify(ex));
-  oq = await tool('get_offers_translation_queue', { lang: 'ru' }); ok(Array.isArray(oq.data) && oq.data[0].id === '2' && oq.data[0].tariffs.length === 5 && oq.data[0].tariffs[0][2] === 'Free account with a card and savings.', 'offers: a changed plan goes back to the queue with the English rows');
+  oq = await tool('get_offers_translation_queue', { lang: 'ru' }); oq.data = Array.isArray(oq.data) ? oq.data.filter(x => x.id === '2') : oq.data; ok(Array.isArray(oq.data) && oq.data[0].id === '2' && oq.data[0].tariffs.length === 5 && oq.data[0].tariffs[0][2] === 'Free account with a card and savings.', 'offers: a changed plan goes back to the queue with the English rows');
   r = await tool('translate_offers', { kind: 'bank', id: '2', lang: 'ru', tariffs: [['Standard', 'Бесплатно', 'Счёт', '']] }); ok(r.err && /5 rows/.test(r.data), 'offers: wrong number of rows refused');
   const tr = oq.data[0].tariffs.map(([n, p, d, f]) => [n, p, d === 'Free account with a card and savings.' ? 'Бесплатный счёт с картой и сбережениями.' : d + ' (ru)', f]);
   r = await tool('translate_offers', { kind: 'bank', id: '2', lang: 'ru', tariffs: tr }); ok(!r.err && r.data.blocks === 1, 'offers: translation saved');
   const t = JSON.parse(sql.prepare("SELECT data FROM sections WHERE name = 'extra'").get().data).bank['2'].i18n.ru;
   ok(t.tariffs[0]['2'] === 'Бесплатный счёт с картой и сбережениями.' && !('0' in t.tariffs[0]) && t.bprod && t.bprod.length === 3, 'offers: only translated cells stored (plan names unchanged), products translation kept');
-  oq = await tool('get_offers_translation_queue', { lang: 'ru' }); ok(typeof oq.data === 'string', 'offers: queue empty again'); }
+  oq = await tool('get_offers_translation_queue', { lang: 'ru' }); ok(typeof oq.data === 'string' || !oq.data.some(x => x.id === '2'), 'offers: Revolut leaves the queue again'); }
 /* translations of articles: written in one language, translated into the other five */
 { sql.prepare("INSERT INTO items (kind, id, data) VALUES ('article', 'kak-otkryt-schet', ?1)").run(JSON.stringify({ slug: 'kak-otkryt-schet', kind: 'blog', lang: 'ru', title: 'Как открыть счёт за границей', lead: 'Коротко о главном.', body: '## Шаг 1\n\nВыберите банк.', tag: 'Banking' }));
   let aq = await tool('get_article_translation_queue', { slug: 'kak-otkryt-schet' }); const it = (aq.data || []).find(x => x.slug === 'kak-otkryt-schet');

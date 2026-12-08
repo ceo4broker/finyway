@@ -15,12 +15,13 @@ export async function refreshMarkets(env){
       M.ex[i.id] = { ...(M.ex[i.id] || {}), vol24: Math.round((x.trade_volume_24h_btc || 0) * btc), share: total ? +(100 * x.trade_volume_24h_btc / total).toFixed(2) : 0, trust: x.trust_score || null, rank: x.rank }; }
     M.btcUsd = btc; M.listAt = new Date().toISOString(); out.list = true;
   }
-  /* every run: top pairs of two exchanges, round robin */
+  /* every run: top pairs and coin/pair counts of two exchanges, round robin */
   if (items.length) for (let n = 0; n < 2; n++){
     const i = items[(M.cursor || 0) % items.length]; M.cursor = ((M.cursor || 0) + 1) % items.length;
     try {
-      const t = await get(env, `/exchanges/${encodeURIComponent(i.cg)}/tickers?order=volume_desc&page=1`);
-      M.ex[i.id] = { ...(M.ex[i.id] || {}), pairs: (t.tickers || []).filter(x => !x.is_stale && !x.is_anomaly).slice(0, 15).map(x => [x.base, x.target, x.converted_last && x.converted_last.usd, x.bid_ask_spread_percentage, x.converted_volume && x.converted_volume.usd, x.trust_score]), pairsAt: new Date().toISOString() };
+      /* /exchanges/{id}: top 100 tickers by volume plus how many coins and pairs the exchange lists */
+      const t = await get(env, `/exchanges/${encodeURIComponent(i.cg)}`);
+      M.ex[i.id] = { ...(M.ex[i.id] || {}), ...(t.coins != null ? { nCoins: t.coins, nPairs: t.pairs, countsAt: new Date().toISOString() } : {}), pairs: (t.tickers || []).filter(x => !x.is_stale && !x.is_anomaly).slice(0, 15).map(x => [x.base, x.target, x.converted_last && x.converted_last.usd, x.bid_ask_spread_percentage, x.converted_volume && x.converted_volume.usd, x.trust_score]), pairsAt: new Date().toISOString() };
       out.tickers.push(i.cg);
     } catch (e) { out.error = e.message; }
   }

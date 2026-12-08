@@ -2,7 +2,7 @@
 // Used by the admin's one-time setup (/api/admin/setup), so no command line is needed.
 // Rows are written as literals in multi-row INSERTs of at most ~90 KB each (D1: 100 KB per statement).
 const ARRAYS = { banks: 'bank', exch: 'exchange', conv: 'converter', regs: 'regulator', articles: 'article', authors: 'author' };
-const SEED_SECTIONS = ['badges', 'pages', 'extra', 'companies', 'seo', 'adm', 'top3'];
+const SEED_SECTIONS = ['badges', 'pages', 'extra', 'companies', 'seo', 'adm', 'top3', 'markets'];
 const q = v => `'${String(v).replace(/'/g, "''")}'`;
 export function seedStatements(state, users = []){
   const items = [], sections = [];

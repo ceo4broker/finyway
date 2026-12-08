@@ -62,3 +62,5 @@ CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id);
 CREATE TABLE IF NOT EXISTS media (key TEXT PRIMARY KEY, type TEXT NOT NULL, data BLOB NOT NULL, size INTEGER, uploaded_by TEXT, created_at TEXT NOT NULL DEFAULT (datetime('now')));
 -- follow an author: articles already announced to each follower (functions/api/follow.js)
 CREATE TABLE IF NOT EXISTS author_sent (follow_id INTEGER NOT NULL, slug TEXT NOT NULL, PRIMARY KEY (follow_id, slug));
+CREATE TABLE IF NOT EXISTS article_views (slug TEXT PRIMARY KEY, views INTEGER NOT NULL DEFAULT 0);  -- blog article views, one per visitor per day (functions/api/views.js)
+CREATE TABLE IF NOT EXISTS view_hits (slug TEXT NOT NULL, vid TEXT NOT NULL, day TEXT NOT NULL, PRIMARY KEY (slug, vid, day));  -- vid = hash of the visitor, kept two days

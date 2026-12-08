@@ -7,6 +7,6 @@ const ARRAYS = { banks: 'bank', exch: 'exchange', conv: 'converter', regs: 'regu
 const out = [];
 for (const [key, kind] of Object.entries(ARRAYS)) for (const o of s[key] || []) out.push(`INSERT OR REPLACE INTO items (kind, id, data) VALUES (${q(kind)}, ${q(o.id ?? o.slug ?? o.name)}, ${q(JSON.stringify(o))});`);
 for (const [id, d] of Object.entries(s.detail || {})) out.push(`INSERT OR REPLACE INTO items (kind, id, data) VALUES ('detail', ${q(id)}, ${q(JSON.stringify(d))});`);
-for (const name of ['badges', 'pages', 'extra', 'companies', 'seo', 'adm', 'top3']) if (s[name] !== undefined) out.push(`INSERT OR REPLACE INTO sections (name, data) VALUES (${q(name)}, ${q(JSON.stringify(s[name]))});`);
+for (const name of ['badges', 'pages', 'extra', 'companies', 'seo', 'adm', 'top3', 'markets']) if (s[name] !== undefined) out.push(`INSERT OR REPLACE INTO sections (name, data) VALUES (${q(name)}, ${q(JSON.stringify(s[name]))});`);
 fs.writeFileSync(`${ROOT}/data/seed.sql`, out.join('\n') + '\n');
 console.log(`data/seed.sql: ${out.length} statements`);

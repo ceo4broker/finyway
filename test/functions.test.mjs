@@ -161,3 +161,10 @@ ok((await (await LA.onRequestGet({ request: req('/api/admin/leads', { headers: a
 { const { schemaStatements } = await import('../build/gen-schema.mjs'); const { SCHEMA } = await import('../functions/_schema.js'); const { SEED } = await import('../functions/_seed-data.js'); const { seedStatements } = await import('../functions/_seed.js');
   ok(JSON.stringify(schemaStatements(fs.readFileSync('schema.sql', 'utf8'))) === JSON.stringify(SCHEMA), 'functions/_schema.js matches schema.sql (run node build/gen-schema.mjs after changing it)');
   ok(JSON.stringify(SEED) === JSON.stringify(seedStatements(JSON.parse(fs.readFileSync('data/state.json', 'utf8')), JSON.parse(fs.readFileSync('data/launch/bloggers.json', 'utf8')).users)), 'functions/_seed-data.js matches data/state.json and the launch logins'); }
+{ /* blog views: one per visitor per article per day, bots not counted, unknown article refused */
+  const V = await import('../functions/api/views.js'), row = sql.prepare("SELECT id, data FROM items WHERE kind = 'article' LIMIT 1").get(), slug = JSON.parse(row.data).slug || row.id;
+  const hit = (ua, ip = '1.2.3.4', s = slug) => V.onRequestPost({ request: req('/api/views', { method: 'POST', headers: { 'content-type': 'application/json', 'user-agent': ua, 'cf-connecting-ip': ip }, body: JSON.stringify({ slug: s }) }), env }).then(r => r.json());
+  const a = await hit('Mozilla/5.0 Chrome'), b = await hit('Mozilla/5.0 Chrome'), c = await hit('Mozilla/5.0 Chrome', '5.6.7.8'), d = await hit('Googlebot/2.1'), e = await hit('Mozilla/5.0', '1.1.1.1', 'no-such-article');
+  const all = await (await V.onRequestGet({ env })).json();
+  ok(a.counted && !b.counted && c.counted && !d.counted && e.error && all[slug] === 2, 'views: two visitors = 2, repeat and bots not counted, unknown article refused');
+}
