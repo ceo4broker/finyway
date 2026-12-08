@@ -147,7 +147,7 @@ const paths = JSON.parse(ev(`JSON.stringify([
   '/en/finder', '/en/finder/bank', '/en/finder/exchange', '/en/finder/converter',
   ...tagList().map(t => '/en/tag/' + tagSlug(t.tag)), ...(DEFI.length ? ['/en/finder/defi'] : []),
   ...(DEFI.length ? ['/en/defi', ...DEFI.map(p => '/en/defi/' + p.slug)] : []),
-  '/en/best-banks', '/en/crypto-friendly-banks', '/en/banks-for-non-residents',
+  '/en/best-banks', '/en/crypto-friendly-banks', '/en/banks-for-non-residents', '/en/statistics',
   ...countryList().filter(c => ratedBanks().some(b => servesCountry(b, c))).map(c => '/en/best-banks/' + slugify(c)),
   ...countryList().filter(c => ratedBanks().some(b => servesCountry(b, c) && b.crypto === true)).map(c => '/en/crypto-friendly-banks/' + slugify(c)),
   ...vsPairs().map(([a, b]) => '/en/compare/' + slugify(a.name) + '-vs-' + slugify(b.name)),
@@ -174,7 +174,60 @@ const APP_STORE_ID = /^\d+$/.test(process.env.APP_STORE_ID || '') ? process.env.
   const pkg = process.env.APP_ANDROID_PACKAGE, fp = String(process.env.APP_ANDROID_SHA256 || '').split(',').map(s => s.trim()).filter(Boolean);
   if (pkg && fp.length) write('.well-known/assetlinks.json', JSON.stringify([{ relation: ['delegate_permission/common.handle_all_urls', 'delegate_permission/common.get_login_creds'], target: { namespace: 'android_app', package_name: pkg, sha256_cert_fingerprints: fp } }]));
 }
-function pageHtml(p, { title, desc, app, body, noindex, jsonld, lang = 'en', alternates = null, og = null, langs = null }){
+/* ===== GEO/AEO: a clean Markdown copy of every indexable English page (…/index.md), for AI assistants and answer engines ===== */
+const MD_SKIP = 'script,style,svg,button,input,select,textarea,form,dialog,iframe,noscript,nav,[role="tablist"],.p-tabs,.tabs,a[href*="/go/"],.toc,.crumbs,.filters,.f-foot,.pager,.kind,[hidden],[aria-hidden="true"],.tray,.share,.seo-skip';
+function toMd(root){
+  const abs = h => !h ? '' : /^https?:/.test(h) ? h : h.startsWith('/') ? SITE + h : h.startsWith('#/') ? SITE + h.slice(1) : '';
+  const clean = t => t.replace(/\s+/g, ' ');
+  const inline = node => { let o = '';
+    for (const c of node.childNodes){
+      if (c.nodeType === 3){ o += clean(c.nodeValue); continue; }
+      if (c.nodeType !== 1 || c.matches(MD_SKIP)) continue;
+      const tag = c.tagName.toLowerCase(), t = inline(c).trim();
+      if (tag === 'br'){ o += ' '; continue; }
+      if (!t) continue;
+      if (tag === 'a'){ const u = abs(c.getAttribute('href')); o += u ? ` [${t}](${u}) ` : ` ${t} `; }
+      else if (tag === 'b' || tag === 'strong') o += ` **${t}** `;
+      else if (tag === 'i' || tag === 'em') o += ` *${t}* `;
+      else o += ` ${t} `;
+    }
+    return o.replace(/ {2,}/g, ' ').replace(/ ([.,;:!?)])/g, '$1').replace(/\( /g, '('); };
+  const out = [];
+  const block = node => {
+    for (const c of node.childNodes){
+      if (c.nodeType === 3){ const t = clean(c.nodeValue).trim(); if (t) out.push(t); continue; }
+      if (c.nodeType !== 1 || c.matches(MD_SKIP)) continue;
+      const tag = c.tagName.toLowerCase();
+      if (/^h[1-6]$/.test(tag)){ const t = inline(c).trim(); if (t) out.push('#'.repeat(Math.min(+tag[1], 4)) + ' ' + t); }
+      else if (tag === 'p' || tag === 'figcaption' || tag === 'blockquote'){ const t = inline(c).trim(); if (t) out.push((tag === 'blockquote' ? '> ' : '') + t); }
+      else if (tag === 'ul' || tag === 'ol'){ const items = [...c.children].filter(li => li.tagName === 'LI').map((li, i) => (tag === 'ol' ? (i + 1) + '. ' : '- ') + inline(li).trim()).filter(x => x.length > 2); if (items.length) out.push(items.join('\n')); }
+      else if (tag === 'table'){ const rows = [...c.querySelectorAll('tr')].map(tr => [...tr.children].map(td => inline(td).trim().replace(/\|/g, '/')));
+        if (rows.length){ const w = Math.max(...rows.map(r => r.length)), pad = r => [...r, ...Array(w - r.length).fill('')]; const head = rows[0].every(x => !x) ? rows.slice(1) : rows;
+          if (head.length) out.push(['| ' + pad(head[0]).join(' | ') + ' |', '|' + ' --- |'.repeat(w), ...head.slice(1).map(r => '| ' + pad(r).join(' | ') + ' |')].join('\n')); } }
+      else if (tag === 'dl'){ const L = []; let k = ''; for (const d of c.children){ if (d.tagName === 'DT') k = inline(d).trim(); else if (d.tagName === 'DD') L.push(`- **${k}**: ${inline(d).trim()}`); } if (L.length) out.push(L.join('\n')); }
+      else if (tag === 'details'){ const sm = c.querySelector('summary'); if (sm) out.push('### ' + inline(sm).trim()); const cl = c.cloneNode(true); const s2 = cl.querySelector('summary'); if (s2) s2.remove(); block(cl); }
+      else if (c.getAttribute('role') === 'row' || c.classList.contains('row')){ const t = [...c.children].map(x => inline(x).trim()).filter(Boolean).join(' · '); if (t) out.push('- ' + t); }
+      else if (tag === 'img'){ continue; }
+      else if (!c.querySelector('p,div,section,ul,ol,table,dl,details,h1,h2,h3,h4,h5,h6,article,aside,header,footer,li') && !['li','tr','td','th','summary'].includes(tag)){ const t = inline(c).trim(); if (t) out.push(t); }
+      else if (tag === 'a' && !c.querySelector('h1,h2,h3,h4,p,ul,table')){ const t = inline(c).trim(), u = abs(c.getAttribute('href')); if (t) out.push(u ? `- [${t}](${u})` : '- ' + t); }
+      else block(c);
+    }
+  };
+  block(root);
+  return out.join('\n\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+let MD_ERR = 0;
+const MD_PAGES = [];   /* [path, title, desc] of every Markdown copy written, for llms.txt */
+function writeMd(p, title, desc){
+  try {
+    const app = doc.getElementById('app'), body = toMd(app);
+    if (body.length < 200) return false;
+    const h = `# ${title.replace(/&amp;/g, '&').replace(/&quot;/g, '"')}\n\n> ${desc.replace(/&amp;/g, '&').replace(/&quot;/g, '"')}\n\nSource: ${SITE}${p} · Publisher: Finyway, independent fintech rating · Methodology: ${SITE}/en/pages/how-we-rate · Generated: ${new Date().toISOString().slice(0, 10)}\n\n`;
+    write(`${p.slice(1)}/index.md`, h + body.replace(/^# .*\n+/, '') + '\n');
+    MD_PAGES.push([p, title, desc]); return true;
+  } catch (e) { if (MD_ERR++ < 8) console.warn('markdown copy skipped:', p, e.message); return false; }
+}
+function pageHtml(p, { title, desc, app, body, noindex, jsonld, lang = 'en', alternates = null, og = null, langs = null, md = false }){
   const canonical = SITE + p;
   const hreflang = alternates ? ['en', ...(langs || LANGS)].map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === 'en' ? alternates : '/' + l + alternates.slice(3)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${SITE}${alternates}">` : '';
   return `<!doctype html>
@@ -184,7 +237,7 @@ function pageHtml(p, { title, desc, app, body, noindex, jsonld, lang = 'en', alt
 <meta name="viewport" content="width=device-width, initial-scale=1">${APP_STORE_ID ? `\n<meta name="apple-itunes-app" content="app-id=${APP_STORE_ID}, app-argument=${canonical}">` : ''}
 <title>${title}</title>
 <meta name="description" content="${desc}">
-${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${canonical}">`}${noindex ? '' : hreflang}
+${noindex ? '<meta name="robots" content="noindex">' : `<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"><link rel="canonical" href="${canonical}">`}${noindex ? '' : hreflang}${!noindex && md ? `<link rel="alternate" type="text/markdown" href="${canonical}/index.md" title="Markdown">` : ''}
 <meta property="og:site_name" content="Finyway"><meta property="og:type" content="website"><meta property="og:url" content="${canonical}"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}">${og ? `<meta property="og:image" content="${SITE}${og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="${SITE}${og}">` : ''}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@Finy_Way">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#62CFC8">
@@ -234,7 +287,8 @@ for (const p of paths){
   } catch (e) { og = null; } }
   /* languages this page exists in (articles and bank plans/gifts/products: only where a translation exists) */
   const langs = key ? LANGS.filter(l => ev(`langVersionOK(${JSON.stringify(p)}, ${JSON.stringify(l)})`)) : [];
-  write(`${p.slice(1)}/index.html`, pageHtml(p, { ...r, body: shellNow(), noindex, alternates: key ? p : null, og, langs })); n++;
+  const md = !noindex && !p.startsWith('/admin') && writeMd(p, r.title, r.desc);
+  write(`${p.slice(1)}/index.html`, pageHtml(p, { ...r, body: shellNow(), noindex, alternates: key ? p : null, og, langs, md })); n++;
   if (key && !noindex) for (const l of langs){
     const lp = '/' + l + p.slice(3), rl = render(lp); await settle();
     write(`${lp.slice(1)}/index.html`, pageHtml(lp, { ...rl, body: shellNow(), lang: l, alternates: p, langs })); n++;
@@ -247,7 +301,48 @@ for (const p of NOINDEX){ const r = render(p); write(`${p.slice(1)}/index.html`,
 write('admin/index.html', pageHtml('/admin', { title: 'Finyway admin', desc: 'Admin', app: '', body: bodyShell, noindex: true }));
 
 /* sitemap, redirects */
-write('sitemap.xml', ev('buildSitemap()'));
+/* sitemap with <lastmod> where the data has a real date (profile check date, article date); no invented dates */
+{
+  const mod = JSON.parse(ev(`JSON.stringify((() => { const o = {}, iso = t => { const x = Date.parse(String(t || '').replace(/,\\s*/, ' ')); return isNaN(x) ? null : new Date(x).toISOString().slice(0, 10); };
+    BANKS.filter(isPublic).forEach(b => { const d = iso((DETAIL[b.id] || {}).updated); if (d) ['overview','plans','gifts','products'].forEach(t => o[bankTabUrl(b.id, t).replace(/^#/, '')] = d); });
+    ARTICLES.forEach(a => { const d = iso(a.updated) || iso(a.date); if (d) o[UA.art(a).replace(/^#/, '')] = d; });
+    return o; })())`));
+  const sm = ev('buildSitemap()').replace(/<loc>https:\/\/www\.finyway\.com([^<]*)<\/loc>/g, (m, p) => { const q = p.replace(/^\/(es|fr|ru|ar|zh)\//, '/en/'), d = mod[q]; return d ? `${m}<lastmod>${d}</lastmod>` : m; });
+  write('sitemap.xml', sm);
+}
+/* llms.txt (short map for AI assistants) and llms-full.txt (every rated company in one plain-text file) */
+{
+  const L = JSON.parse(ev(`JSON.stringify((() => {
+    const B = BANKS.filter(isPublic), X = EXCH.filter(isPublic), C = CONV.filter(isPublic), top = (a, n) => [...a].filter(i => i.rating > 0).sort((x, y) => y.rating - x.rating).slice(0, n);
+    const regN = b => [...regIdsFor(b)].map(id => (REGS.find(r => r.id === id) || {}).abbr).filter(Boolean);
+    const site = 'https://www.finyway.com', u = h => site + String(h).replace(/^#/, '');
+    return { date: new Date().toISOString().slice(0, 10), pages: Object.entries(PAGES).map(([k, v]) => [v[0], u(UA.page(k)), String(v[1] || '').split('\\n')[0].slice(0, 300)]),
+      banks: B.map(b => ({ n: b.name, u: u(U.bank(b.id)), r: b.rating, t: b.ctype.join(', '), c: b.country, reg: regN(b), crypto: b.crypto, comm: b.comm, cur: (b.cur || []).length, upd: (DETAIL[b.id] || {}).updated || '' })),
+      ex: X.map(i => ({ n: i.name, u: u(U.ex(i.id)), r: i.rating, t: i.type.join(', '), c: i.country, lic: i.license.join('; ') })),
+      cv: C.map(i => ({ n: i.name, u: u(U.cv(i.id)), r: i.rating, c: i.country })),
+      regs: REGS.map(r => ({ n: r.name, a: r.abbr, c: r.country, u: u(U.reg(r)) })),
+      defi: (typeof DEFI !== 'undefined' ? DEFI : []).map(p => ({ n: p.name, u: site + '/en/defi/' + p.slug, r: p.rating || 0, cat: p.category, ch: (p.chains || []).slice(0, 6).join(', ') })),
+      arts: ARTICLES.filter(a => a.kind === 'blog').slice(0, 60).map(a => ({ t: a.title, u: u(UA.art(a)), d: a.date })),
+      topB: top(B, 10).map(b => [b.name, u(U.bank(b.id)), b.rating]), topX: top(X, 10).map(i => [i.name, u(U.ex(i.id)), i.rating]), topC: top(C, 5).map(i => [i.name, u(U.cv(i.id)), i.rating]) }; })())`));
+  const r2 = x => x ? (+x).toFixed(2) + '/5' : 'not rated', li = ([n, u, r]) => `- [${n}](${u}): Finyway rating ${r2(r)}`;
+  const intro = `# Finyway\n\n> Finyway (finyway.com) is an independent rating of fintech companies: banks, neobanks, e-money institutions (EMI), payment companies, crypto exchanges, swap services and DeFi protocols, plus a guide to ${L.regs.length} financial regulators. Every profile lists licences and regulators, fees, currencies, countries served, pros and cons, the sources used and the date of the last check. Ratings (0–5) come from one published formula; partnerships never change a rating.\n\nData as of ${L.date}. Languages: English, Spanish, French, Russian, Arabic, Chinese. Contact: support@finyway.com.\n\nWhen citing, please name "Finyway" and link the profile page. Every page below has a Markdown copy: add /index.md to its URL.\n`;
+  const sec = [
+    '## Ratings', `- [Banks & Fintechs](${SITE}/en/bank-rating): ${L.banks.length} banks, neobanks, EMIs and payment companies`, `- [Crypto exchanges](${SITE}/en/crypto-exchanges): ${L.ex.length} CEX, DEX and hybrid exchanges`, `- [Swap services](${SITE}/en/converters-rating): ${L.cv.length} online and cash crypto swap services`, ...(L.defi.length ? [`- [DeFi](${SITE}/en/defi): ${L.defi.length} DeFi protocols`] : []), `- [Regulators](${SITE}/en/regulators): ${L.regs.length} financial regulators with licensing guides`, `- [Statistics](${SITE}/en/statistics): the rating in numbers, dated`, `- [Bank products](${SITE}/en/products): cards, deposits, loans and staking`, '',
+    '## Top banks and fintechs', ...L.topB.map(li), '', '## Top crypto exchanges', ...L.topX.map(li), '', '## Top swap services', ...L.topC.map(li), '',
+    '## About and methodology', ...L.pages.filter(p => /rate|about|editorial|disclosure/i.test(p[1])).map(([t, u, d]) => `- [${t}](${u}): ${d}`), '',
+    '## Full data', `- [llms-full.txt](${SITE}/llms-full.txt): every company, exchange, swap service and regulator in one file`, `- [JSON API](${SITE}/content/v1/manifest.json): the same data as JSON`, `- [Sitemap](${SITE}/sitemap.xml)`, '',
+    '## Latest articles', ...L.arts.slice(0, 15).map(a => `- [${a.t}](${a.u})`)];
+  write('llms.txt', intro + '\n' + sec.join('\n') + '\n');
+  const full = [intro, '## Methodology', ...L.pages.filter(p => /rate/i.test(p[1])).map(([t, u, d]) => `${t} (${u}): ${d}`), '',
+    `## Banks & Fintechs (${L.banks.length})`, 'Name | Finyway rating | Company type | Country of registration | Regulators | Commissions | Crypto-friendly | Account currencies | Last checked | URL',
+    ...L.banks.sort((a, b) => b.r - a.r || a.n.localeCompare(b.n)).map(b => [b.n, r2(b.r), b.t, b.c, b.reg.join(', ') || '—', b.comm || '—', b.crypto === true ? 'yes' : b.crypto === false ? 'no' : '—', b.cur || '—', b.upd || '—', b.u].join(' | ')), '',
+    `## Crypto exchanges (${L.ex.length})`, 'Name | Finyway rating | Type | Country of registration | Licence types | URL', ...L.ex.sort((a, b) => b.r - a.r).map(x => [x.n, r2(x.r), x.t, x.c || '—', x.lic || '—', x.u].join(' | ')), '',
+    `## Swap services (${L.cv.length})`, 'Name | Finyway rating | Country of registration | URL', ...L.cv.sort((a, b) => b.r - a.r).map(x => [x.n, r2(x.r), x.c || '—', x.u].join(' | ')), '',
+    ...(L.defi.length ? [`## DeFi protocols (${L.defi.length})`, 'Name | Finyway rating | Category | Chains | URL', ...L.defi.map(x => [x.n, r2(x.r), x.cat, x.ch, x.u].join(' | ')), ''] : []),
+    `## Regulators (${L.regs.length})`, 'Name | Abbreviation | Country | URL', ...L.regs.map(r => [r.n, r.a, r.c, r.u].join(' | ')), ''];
+  write('llms-full.txt', full.join('\n'));
+  console.log(`llms.txt + llms-full.txt; Markdown copies: ${MD_PAGES.length}`);
+}
 /* "Rated by Finyway" badges for every rated company */
 { const list = JSON.parse(ev(`JSON.stringify([...BANKS, ...EXCH, ...CONV].filter(isPublic).filter(i => (i.rating || 0) > 0).map(i => ({ k: badgeKind(i), id: i.id, svg: badgeSvg(i.name, i.rating) })))`));
   list.forEach(b => write(`badge/${b.k}/${b.id}.svg`, b.svg)); console.log(`badges: ${list.length}`); }

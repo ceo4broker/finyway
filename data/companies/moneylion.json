@@ -1,0 +1,14 @@
+{
+ "name": "MoneyLion", "country": "United States", "seg": ["Individuals"], "focus": ["Digital Banking", "Lending"], "ctype": ["Lending Platform"],
+ "license": "Money Services Business (MSB)", "cur": ["USD"], "comm": "Medium-Low", "crypto": null,
+ "detail": {
+  "desc": "MoneyLion is a US financial technology company (not a bank) owned by Gen Digital since April 2025: a spending account and Mastercard debit card through Pathward, N.A., Instacash advances of up to $500, Credit Builder Plus and managed investing.",
+  "fullName": "MoneyLion Inc.", "address": "249-245 West 17th Street, Floor 4, New York, NY 10011, United States", "founded": 2013,
+  "website": "https://www.moneylion.com", "mobile": ["iOS", "Android"], "cards": ["Mastercard"], "products": ["Loans - Consumer loans"], "languages": ["English"],
+  "area": {"North America": "United States"},
+  "pros": [["Cash advances up to $500", "Instacash advances of up to $500"], ["Free membership with direct deposit", "MoneyLion One costs $0 a month with at least $500 of eligible direct deposits in the previous 30 days"], ["Credit building", "Credit Builder Plus to build a credit history"]],
+  "cons": [["Paid membership without direct deposit", "MoneyLion One costs $9.99 a month without qualifying direct deposits"], ["Not a bank", "Deposit accounts are provided by Pathward, N.A., Member FDIC"]]
+ },
+ "refs": [["moneylion.com", "https://www.moneylion.com/"], ["SEC 8-K (Dec 2024)", "https://www.sec.gov/Archives/edgar/data/0001807846/000095010324017537/dp221891_8k-1.htm"], ["Gen: acquisition completed (Apr 2025)", "https://newsroom.gendigital.com/2025-04-17-Gen-Completes-Acquisition-of-MoneyLion,-Accelerating-the-Companys-Leadership-in-Financial-Wellness"], ["Finovate", "https://finovate.com/cyber-safety-company-gen-digital-acquires-moneylion-for-1-billion/"]],
+ "affp": null, "checked": "2026-12-08"
+}

@@ -1,0 +1,14 @@
+{
+ "name": "Moneybox", "country": "United Kingdom", "seg": ["Individuals", "Legal Entities"], "focus": ["Digital Banking"], "ctype": ["PI"],
+ "license": "Payment Institutions (PIs)", "cur": ["GBP"], "comm": "Low", "crypto": null,
+ "detail": {
+  "desc": "Moneybox is a UK savings and investing app: Cash ISA and easy-access savings, Stocks & Shares ISA, Lifetime ISA, a personal pension, a business saver and mortgage services. Authorised and regulated by the FCA.",
+  "fullName": "Digital Moneybox Limited", "idn": "09597755", "address": "Suite 1.07, 1–2 Hatfields, London SE1 9PG, United Kingdom", "phone": "+44 330 808 1866",
+  "founded": 2015, "website": "https://www.moneyboxapp.com", "mobile": ["iOS", "Android"], "products": ["Trading accounts"], "languages": ["English"],
+  "regulators": ["FCA"], "auth": ["FCA"], "area": {"Europe": "United Kingdom"},
+  "pros": [["No fee on savings", "Opening an account and the savings products carry no platform fee"], ["Wide product range", "ISAs, Lifetime ISA, pension, investing and business savings in one app"], ["FSCS protection", "Covered by the Financial Services Compensation Scheme"]],
+  "cons": [["Subscription for investing", "£1 a month for investment products (first three months free), plus service and fund fees"], ["Lifetime ISA penalty", "25% government penalty on withdrawals other than a first home or retirement"]]
+ },
+ "refs": [["moneyboxapp.com", "https://www.moneyboxapp.com/"], ["Moneybox: is my money secure (FCA FRN 712935, 792703)", "https://www.moneyboxapp.com/faqs/fees-and-security/is-my-money-secure/"], ["Companies House 09597755", "https://find-and-update.company-information.service.gov.uk/company/09597755"], ["CB Insights", "https://www.cbinsights.com/company/moneybox"]],
+ "affp": null, "checked": "2026-12-08"
+}

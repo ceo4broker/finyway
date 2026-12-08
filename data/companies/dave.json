@@ -1,0 +1,15 @@
+{
+ "name": "Dave", "country": "United States", "seg": ["Individuals"], "focus": ["Digital Banking", "Lending"], "ctype": ["Lending Platform"],
+ "license": "Money Services Business (MSB)", "cur": ["USD"], "comm": "Low", "crypto": null,
+ "detail": {
+  "desc": "Dave is a US banking app from a financial technology company (not a bank): a checking account held at a partner bank, a Mastercard debit card, ExtraCash advances of up to $500 and a Goals savings account.",
+  "fullName": "Dave Inc.", "address": "1265 S Cochran Ave, Los Angeles, CA 90019, United States", "phone": "+1 844 857 3283",
+  "idn": "NMLS ID 2675197 (Dave Operating LLC)", "ceo": "Jason Wilk", "founded": 2016, "website": "https://dave.com",
+  "mobile": ["iOS", "Android"], "cards": ["Mastercard"], "features": ["Overdrafts"], "languages": ["English"],
+  "area": {"North America": "United States"},
+  "pros": [["Cash advances up to $500", "ExtraCash gives advances of up to $500 between paychecks"], ["Deposits insured through a partner bank", "Accounts are FDIC-insured up to $250,000 through Coastal Community Bank or another partner bank"]],
+  "cons": [["Monthly membership fee", "Up to $5 a month for ExtraCash and other membership services"], ["Fees on advances", "ExtraCash charges the greater of $5 or 5%; external debit card transfers cost 1.5%"], ["Not a bank", "Dave itself is not a bank; deposits sit with partner banks"]]
+ },
+ "refs": [["dave.com", "https://dave.com/"], ["Investor relations: management", "https://investors.dave.com/management-0"], ["Wikipedia: Dave (company)", "https://en.wikipedia.org/wiki/Dave.com"], ["Stock Analysis: company profile", "https://stockanalysis.com/stocks/dave/company/"]],
+ "affp": null, "checked": "2026-12-08"
+}
