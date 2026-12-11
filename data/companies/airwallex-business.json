@@ -1,0 +1,99 @@
+{
+ "id": 565,
+ "name": "Airwallex Business",
+ "country": "Singapore",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "PSP"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "cur": [
+  "SGD",
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Airwallex Business in Singapore is a multi-currency business account for Singapore-registered companies: global accounts to receive funds in 20+ currencies, transfers to 200+ countries at interbank rates, corporate cards, expense management and online payment acceptance, with no monthly account fees. Airwallex (Singapore) Pte. Ltd. is a Major Payment Institution licensed by the Monetary Authority of Singapore (licence PS20200541); customer funds are safeguarded in a client trust account.",
+  "fullName": "Airwallex (Singapore) Pte. Ltd.",
+  "idn": "UEN 201626561Z",
+  "website": "https://www.airwallex.com/sg",
+  "regulators": [
+   "MAS"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Expense Management Tools"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Asia": "Singapore"
+  },
+  "na": [
+   "Authorities",
+   "Products"
+  ],
+  "unverified": [
+   "cards",
+   "mobile",
+   "cur",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly fees for local and foreign currency accounts"
+   ],
+   [
+    "Fast International Transfers",
+    "Transfers to 200+ countries at interbank rates"
+   ]
+  ],
+  "cons": [
+   [
+    "Not a bank",
+    "Major Payment Institution: funds safeguarded, not deposit-insured"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Airwallex SG: business account (MAS licence PS20200541)",
+   "https://www.airwallex.com/sg/business-account/digital-business-account"
+  ],
+  [
+   "Airwallex: Singapore MPI licence announcement",
+   "https://www.airwallex.com/global/newsroom/airwallex-bolsters-asean-presence-with-regulatory-approval-in-singapore"
+  ],
+  [
+   "Airwallex SG: is Airwallex safe (UEN)",
+   "https://www.airwallex.com/en-sg/blog/is-airwallex-safe"
+  ],
+  [
+   "Airwallex — Acceptable Use Policy",
+   "https://www.airwallex.com/en-uk/terms/acceptable-use-policy"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

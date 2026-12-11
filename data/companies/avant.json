@@ -1,0 +1,100 @@
+{
+  "id": 346,
+  "name": "Avant",
+  "country": "United States",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Lending"
+  ],
+  "ctype": [
+    "Lending Platform"
+  ],
+  "license": "Money Services Business (MSB)",
+  "comm": "High",
+  "cur": [
+    "USD"
+  ],
+  "detail": {
+    "desc": "Avant is a Chicago-based online lending platform founded in 2012 for middle-income and fair-credit borrowers, offering unsecured personal loans of $2,000–$35,000 with APRs of 9.95%–35.99% and an administration fee of up to 9.99%, terms of 24–60 months and minimum credit score around 580, plus the AvantCard credit card and a Credit Builder product. It reports more than 4.5 million customers and $16.8 billion in credit since launch. Its credit products are issued by WebBank, Member FDIC, while Avant (NMLS 1246731) services them. Its own regulator could not be confirmed from sources. No crypto services were found.",
+    "fullName": "Avant, LLC",
+    "website": "https://www.avant.com",
+    "founded": 2012,
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Mastercard"
+    ],
+    "products": [
+      "Loans - Consumer loans"
+    ],
+    "na": [
+      "Features",
+      "International Transfers",
+      "Authorities",
+      "Regulators"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "mobile",
+      "cards",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Accessible credit",
+        "Scores from about 580"
+      ],
+      [
+        "Fast funding",
+        "Often the next business day"
+      ]
+    ],
+    "cons": [
+      [
+        "High APRs",
+        "Up to 35.99% on loans and cards"
+      ],
+      [
+        "Administration fee",
+        "Up to 9.99% of the loan"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "NerdWallet: Avant review 2026",
+      "https://www.nerdwallet.com/personal-loans/reviews/avant-personal-loans"
+    ],
+    [
+      "Bills.com: Avant review (WebBank)",
+      "https://www.bills.com/personal-loans/avant-review"
+    ],
+    [
+      "ConsumerAffairs: Avant (NMLS)",
+      "https://www.consumeraffairs.com/finance/avant.html"
+    ],
+    [
+      "CFPB: AvantCard agreement (WebBank)",
+      "https://files.consumerfinance.gov/a/assets/credit-card-agreements/pdf/WEBBANK/AvantCard_Cardmember_Agreement_-_Annual_INTRO_04_01_2026.pdf-485749.pdf"
+    ],
+    [
+      "Simplify: Avant (customers, volume)",
+      "https://simplify.jobs/c/Avant"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

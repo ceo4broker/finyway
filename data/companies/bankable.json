@@ -1,0 +1,113 @@
+{
+  "id": 460,
+  "name": "Bankable",
+  "country": "United Kingdom",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Banking-as-a-Service"
+  ],
+  "ctype": [
+    "White-label BaaS Platform"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "GBP",
+    "EUR",
+    "USD"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Bankable is a London-based Banking-as-a-Service and digital core banking platform founded in 2010, offering virtual account management, e-ledgers, multi-currency wallets, virtual and plastic card programmes, payments and embedded credit in white label or via APIs to banks, corporates, fintechs, insurers, travel firms, NGOs and governments (for example the British Red Cross and teen bank Kard). It does not hold its own licence: IBANs in several jurisdictions are issued through partner sponsor banks, and it has worked with Aion Bank and Vodeno and with Visa in the CEMEA region. In 2023 it bought Arex Markets to embed working-capital finance. No crypto services were found.",
+    "fullName": "Bankable Ltd",
+    "website": "https://www.bnkbl.com",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "transfers": [
+      "Faster Payments",
+      "CHAPS Transfers",
+      "SWIFT",
+      "SEPA"
+    ],
+    "features": [
+      "International Transfers"
+    ],
+    "regulators": [],
+    "area": {
+      "Europe": "United Kingdom"
+    },
+    "risk": "Medium risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "license",
+      "regulators",
+      "area",
+      "cur"
+    ],
+    "pros": [
+      [
+        "White label or API",
+        "Flexible deployment"
+      ],
+      [
+        "Accounts, cards and credit",
+        "Broad product set"
+      ]
+    ],
+    "cons": [
+      [
+        "Not licensed",
+        "Depends on partner banks"
+      ],
+      [
+        "Small team",
+        "Limited public information"
+      ]
+    ],
+    "cards": [
+      "Visa"
+    ],
+    "founded": 2010,
+    "na": [
+      "Products",
+      "Authorities",
+      "Regulators"
+    ]
+  },
+  "refs": [
+    [
+      "CB Insights: Bankable (founded 2010, London)",
+      "https://www.cbinsights.com/investor/bankable"
+    ],
+    [
+      "Bankable: virtual accounts via partner banks",
+      "https://www.bnkbl.com/"
+    ],
+    [
+      "The Power 50: Bankable white label or API",
+      "https://www.thepower50.com/profile/bankable"
+    ],
+    [
+      "Finextra: Bankable buys Arex Markets",
+      "https://finextra.com/newsarticle/42505/bankable-buys-embedded-finance-firm-arex-markets"
+    ],
+    [
+      "Bankable: news (British Red Cross, Kard)",
+      "https://bnkbl.com/category/news-article"
+    ],
+    [
+      "FF News: Bankable and Visa",
+      "https://ffnews.com/newsarticle/banking-as-a-service-pioneer-bankable-and-visa-enter-strategic-partnership-to-accelerate-digital-banking-solutions/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

@@ -1,0 +1,120 @@
+{
+ "id": 412,
+ "name": "Česká spořitelna",
+ "country": "Czech Republic",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CZK",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Česká spořitelna is the largest bank in the Czech Republic and part of Austria's Erste Group, offering personal, business and corporate banking through branches and its George app and internet banking. In George, clients can invest in fractional shares and ETFs — including bitcoin-linked exchange-traded products — and it was the first big Czech bank to offer fractional trading. In August 2026 it said it was considering direct crypto purchases after Partners Banka became the first Czech bank to launch them, but direct crypto buying is not yet available. Its seed fund has also invested in the crypto start-up Blockmate.",
+  "fullName": "Česká spořitelna, a.s.",
+  "website": "https://www.csas.cz",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Czech",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CNB"
+  ],
+  "area": {
+   "Europe": "Czech Republic"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest Czech bank",
+    "Strong branch and app network"
+   ],
+   [
+    "Fractional investing",
+    "Shares and ETFs in the George app"
+   ]
+  ],
+  "cons": [
+   [
+    "No direct crypto",
+    "Only bitcoin-linked ETPs for now"
+   ],
+   [
+    "App outages",
+    "Occasional George outages"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "CzechCrunch: George investing and bitcoin ETFs",
+   "https://cc.cz/ceska-sporitelna-vyrazi-proti-revolutu-v-aplikaci-spousti-investice-do-akcii-a-pres-etf-i-do-bitcoinu/"
+  ],
+  [
+   "E15: Czech banks prepare bitcoin",
+   "https://www.e15.cz/byznys/finance-a-bankovnictvi/velky-obrat-ceskych-bank-po-partners-se-k-bitcoinu-chysta-i-ceska-sporitelna-i-raiffeisenbank-1434775"
+  ],
+  [
+   "Top.cz: bitcoin in Czech banks",
+   "https://www.top.cz/bitcoin-v-ceskych-bankach"
+  ],
+  [
+   "CzechCrunch: Česká spořitelna invests in Blockmate",
+   "https://cc.cz/kryptomeny-nemuzeme-ignorovat-rika-nejvetsi-ceska-banka-investuje-do-nastroje-ktery-s-nimi-pomaha/"
+  ],
+  [
+   "Finex: fractional shares in George",
+   "https://finex.cz/ceska-sporitelna-zavadi-investovani-do-frakci/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

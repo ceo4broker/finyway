@@ -1,0 +1,115 @@
+{
+ "id": 542,
+ "name": "Brubank",
+ "country": "Argentina",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ARS",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Brubank is Argentina's first and largest fully digital bank, founded by former Citi Argentina CEO Juan Bruchou and licensed by the central bank in 2018. It runs entirely in the cloud and serves about 4.5 million individual customers plus Brubank Empresas for SMEs, offering free accounts in pesos and dollars, cards, salary advances, UVA mortgages, investments and international transfers; it is a certified B Corp. In 2022 it briefly offered crypto before the central bank banned banks from doing so, and the ban remains in force. It is supervised by the Central Bank of Argentina (BCRA).",
+  "fullName": "Brubank S.A.U.",
+  "website": "https://www.brubank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans",
+   "Time Deposits"
+  ],
+  "regulators": [
+   "BCRA"
+  ],
+  "area": {
+   "South America": "Argentina"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest digital bank",
+    "About 4.5 million customers"
+   ],
+   [
+    "Free accounts",
+    "Pesos and dollars, no maintenance fees"
+   ]
+  ],
+  "cons": [
+   [
+    "Country risk",
+    "Argentina macro volatility"
+   ],
+   [
+    "No crypto",
+    "Crypto banned for Argentine banks"
+   ]
+  ],
+  "founded": 2017,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "InfoNegocios: Brubank 4.5 million clients, Empresas",
+   "https://infonegocios.info/nota-principal/brubank-empresas-llego-a-10-000-clientes-pymes-apunta-a-100-000-en-dos-anos-sin-cobrar-un-peso-de-mantenimiento"
+  ],
+  [
+   "Wikipedia: Brubank (Juan Bruchou, 2018 licence)",
+   "https://en.wikipedia.org/wiki/Brubank"
+  ],
+  [
+   "Mercado: Brubank first bank in the cloud",
+   "https://mercado.com.ar/negocios/brubank-alcanza-mas-de-36-millones-de-clientes"
+  ],
+  [
+   "Cronista: Galicia and Brubank crypto stopped by BCRA",
+   "https://www.cronista.com/finanzas-mercados/cepo-al-bitcoin-que-va-a-pasar-con-los-que-ya-invirtieron-en-criptomonedas"
+  ],
+  [
+   "Mercado: Brubank international transfers",
+   "https://mercado.com.ar/finanzas/brubank-habilita-envios-internacionales-de-dinero-desde-su-aplicacion-movil-en-argentina"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

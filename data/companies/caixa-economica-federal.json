@@ -1,0 +1,116 @@
+{
+ "id": 549,
+ "name": "Caixa Econômica Federal",
+ "country": "Brazil",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "BRL"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Caixa Econômica Federal is Brazil's state-owned bank and the country's largest by number of clients, credit and savings deposits, led by President Carlos Vieira, serving about 160 million clients in 97% of Brazilian municipalities. It dominates housing finance (over R$1 trillion of mortgages, a first in 2026), pays federal social benefits through the Caixa Tem app, and launched a super-app unifying 15 apps; current-account clients grew 42% to 28.2 million. It earned R$15.5 billion in 2025 and R$10.9 billion in the first nine months of 2026. No crypto services were found. It is supervised by the Central Bank of Brazil.",
+  "fullName": "Caixa Econômica Federal",
+  "website": "https://www.caixa.gov.br",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BCB"
+  ],
+  "area": {
+   "South America": "Brazil"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Brazil's largest by clients",
+    "About 160 million clients"
+   ],
+   [
+    "Mortgage leader",
+    "Over R$1 trillion housing loans"
+   ]
+  ],
+  "cons": [
+   [
+    "State-owned",
+    "Policy-driven lending"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "PR Newswire: Caixa 1Q26 (largest bank by clients)",
+   "https://www.prnewswire.com/br/comunicados-para-a-imprensa/lucro-liquido-recorrente-de-r-3-5-bilhoes-no-1t26--crescimento-de-25-4-sobre-o-4t25--302773644.html"
+  ],
+  [
+   "Tribuna do Sertão: 160.4 million clients",
+   "https://www.tribunadosertao.com.br/financas/2026/08/27/968205-caixa-atinge-pela-primeira-vez-a-marca-de-r-1-trilhao-no-credito-habitacional"
+  ],
+  [
+   "Folha PE: R$1 trillion housing credit, Carlos Vieira",
+   "https://www.folhape.com.br/economia/caixa-atinge-pela-primiera-vez-a-marca-de-r-1-trilhao-no-credito/509079/"
+  ],
+  [
+   "AUVP: Caixa 3T26, super-app",
+   "https://analitica.auvp.com.br/noticias/caixa-economica-registra-lucro-de-r-35-bi-no-3t26-com-expansao-de-credito"
+  ],
+  [
+   "SBT News: record 2025 profit",
+   "https://sbtnews.sbt.com.br/noticia/brasil/caixa-tem-lucro-recorde-de-r-15-5-bilhoes-em-2025-e-amplia-credito-imobiliario"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

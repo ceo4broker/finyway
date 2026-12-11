@@ -1,0 +1,124 @@
+{
+ "id": 449,
+ "name": "Capitec Bank",
+ "country": "South Africa",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ZAR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Capitec is South Africa's largest bank by clients, founded about 25 years ago in Stellenbosch on simple, low-cost banking and led by CEO Graham Lee; it has 26.6 million active clients, 10.4 million of them fully banked, more than 15 million app users and 686,000 business banking clients (August 2026). It earned R16.8 billion in the year to February 2026 with a 31% return on equity and R9.5 billion in the six months to August 2026; its fintech arm, including the mobile network Capitec Connect, provides about a quarter of earnings. Capitec has a deal that lets clients fund Binance wallets from its app, but it does not offer crypto accounts or trading itself. It is regulated by the SARB's Prudential Authority and the FSCA.",
+  "fullName": "Capitec Bank Limited",
+  "website": "https://www.capitecbank.co.za",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Afrikaans"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SARB",
+   "FSCA"
+  ],
+  "area": {
+   "Africa": "South Africa"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Low fees",
+    "Simple and affordable banking"
+   ],
+   [
+    "Huge client base",
+    "26.6 million active clients"
+   ]
+  ],
+  "cons": [
+   [
+    "South Africa only",
+    "Retail only in South Africa"
+   ],
+   [
+    "No own crypto",
+    "Only funding of Binance wallets"
+   ]
+  ],
+  "auth": [
+   "FSCA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Capitec: interim results 2026",
+   "https://www.capitecbank.co.za/blog/news/2026/interim-results/"
+  ],
+  [
+   "ITWeb: Capitec clients and Capitec Connect",
+   "https://www.itweb.co.za/article/capitecs-fintech-income-surges-amid-mvno-gains/KBpdgvpm5xE7LEew"
+  ],
+  [
+   "Mail & Guardian: Capitec FY2026 (R16.8 billion)",
+   "https://mg.co.za/partner-content/2026-04-22-capitec-at-25-how-scale-trust-and-practical-innovation-are-reshaping-access-to-finance/"
+  ],
+  [
+   "BusinessDay: business banking clients",
+   "https://www.businessday.co.za/companies/2026-10-01-capitec-grows-profits-and-lifts-dividend-as-group-diversifies/"
+  ],
+  [
+   "BusinessDay: Capitec and Binance wallets",
+   "https://www.businessday.co.za/companies/2026-10-07-fnb-eyes-more-crypto-options-and-asset-tokenisation/"
+  ],
+  [
+   "BusinessTech: 15 million app users",
+   "https://businesstech.co.za/news/?p=858072"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

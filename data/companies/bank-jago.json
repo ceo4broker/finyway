@@ -1,0 +1,107 @@
+{
+ "id": 519,
+ "name": "Bank Jago",
+ "country": "Indonesia",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "IDR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank Jago is an Indonesia-listed digital bank backed by GoTo, led by President Director Arief Harris Tandjung, that works through digital ecosystems: its Jago app is embedded in Gojek/GoPay and the Bibit and Stockbit investment apps, letting customers save in 'pockets', pay and buy mutual funds, bonds and stocks. It served about 20 million customers in mid-2026 (around 14–15 million funding customers), with deposits of Rp 26.4 trillion and loans through partners such as BFI Finance plus its own Jago Dana Cepat loans; it also runs Jago Syariah. Profit rose about 50% in 2026. No crypto services were found. It is supervised by Indonesia's OJK.",
+  "fullName": "PT Bank Jago Tbk",
+  "website": "https://www.jago.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OJK",
+   "BI"
+  ],
+  "area": {
+   "Asia": "Indonesia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Ecosystem bank",
+    "Inside Gojek, Bibit and Stockbit"
+   ],
+   [
+    "Profitable growth",
+    "20 million customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Indonesia only",
+    "For Indonesian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Bank Jago: H1 2026 press release (20.1 million)",
+   "https://www.jago.com/en/media-center/press-release/bank-jago-continues-growth-with-solid-fundamentals"
+  ],
+  [
+   "Bank Jago: Q1 2026 press release",
+   "https://www.jago.com/en/media-center/press-release/bank-jago-consistently-grows-in-early-2026"
+  ],
+  [
+   "DealStreetAsia: Bank Jago Q3 2026",
+   "https://www.dealstreetasia.com/?p=499429"
+  ],
+  [
+   "Bank Jago: 2025 results (Jago Dana Cepat)",
+   "https://www.jago.com/en/media-center/press-release/consistent-growth-continues-in-2025-as-bank-jago-delivers-tangible-benefits-for-customer"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,115 @@
+{
+ "id": 493,
+ "name": "Bank Hapoalim",
+ "country": "Israel",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ILS",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank Hapoalim is one of Israel's largest and most systemically important banks, listed on the Tel Aviv Stock Exchange and led by CEO Yadin Antebi. It earned a record NIS 9.8 billion in 2025 (ROE 15.9%) and NIS 4.6 billion in the first half of 2026 despite a special tax on banks and the wartime economy. It runs bit, Israel's leading payment app with 3.5 million active users — about two-thirds of them customers of other banks — handling around NIS 2.6 billion of P2P transfers a month. It offers retail, business and corporate banking, mortgages, loans and securities trading. No crypto trading for customers was found. It is supervised by the Bank of Israel.",
+  "fullName": "Bank Hapoalim B.M.",
+  "website": "https://www.bankhapoalim.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Hebrew",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BoI"
+  ],
+  "area": {
+   "Asia": "Israel"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Leading Israeli bank",
+    "Systemically important"
+   ],
+   [
+    "bit app",
+    "3.5 million active users"
+   ]
+  ],
+  "cons": [
+   [
+    "Special bank tax",
+    "Extra tax on Israeli banks in 2026"
+   ],
+   [
+    "Israel focus",
+    "Retail mainly for Israeli residents"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Bank Hapoalim: Q1 2026 press release (bit)",
+   "https://www.bankhapoalim.com/sites/bnhpcom/files/media/com/FinancialInformation/Bank%20Hapoalim%20First%20Quarter%202026%20Press%20Release.pdf"
+  ],
+  [
+   "Bank Hapoalim: FY2025 results",
+   "https://www.bankhapoalim.com/sites/bnhpcom/files/media/com/RegulatoryFilings/2026/Bank%20Hapoalim%20Fourth%20Quarter%202025%20Press%20Release.pdf"
+  ],
+  [
+   "Webull/PR Newswire: Q2 2026 results",
+   "https://www.webull.com/news/15382986158728192"
+  ],
+  [
+   "Globes: Hapoalim 2025 profit (CEO Yadin Antebi)",
+   "https://en.globes.co.il/en/article-1001536743"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

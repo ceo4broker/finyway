@@ -1,0 +1,107 @@
+{
+ "id": 229,
+ "name": "Afterpay",
+ "country": "Australia",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Lending Platform"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "crypto": false,
+ "comm": "Low",
+ "cur": [
+  "AUD",
+  "USD",
+  "NZD",
+  "CAD"
+ ],
+ "detail": {
+  "desc": "Afterpay is a buy now, pay later service founded in Sydney in 2014 and owned by Block since 2022. Pay in 4 splits purchases into four interest-free instalments; there are no fees when paying on time, and late fees are capped — in Australia at the lower of A$68 or 25% of the order value. Since June 2026 US Cash App Card customers can use Afterpay on any Visa purchase for a flat 7.5% fee. Afterpay Australia Pty Ltd holds Australian Credit Licence 527911 and is regulated by ASIC. In the UK the service operates as Clearpay. No crypto services were found.",
+  "fullName": "Afterpay Australia Pty Ltd",
+  "website": "https://www.afterpay.com",
+  "founded": 2014,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "products": [
+   "Loans - Consumer loans"
+  ],
+  "na": [
+   "Features",
+   "International Transfers"
+  ],
+  "regulators": [
+   "ASIC"
+  ],
+  "auth": [
+   "ASIC"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Interest-free",
+    "Pay in 4 has no interest"
+   ],
+   [
+    "Capped late fees",
+    "Late fees capped at 25% of the order"
+   ]
+  ],
+  "cons": [
+   [
+    "Late fees",
+    "Missed payments incur late fees"
+   ],
+   [
+    "Spending limits",
+    "Low initial limits that rise only with on-time payments"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Afterpay AU: Pay in 4 product terms",
+   "https://www.afterpay.com/en-AU/Product-Terms-Payin4"
+  ],
+  [
+   "Afterpay AU: Australian Credit Licence 527911",
+   "https://www.afterpay.com/en-AU/financial-wellness"
+  ],
+  [
+   "Block: responsible credit (late fee cap)",
+   "https://block.xyz/inside/building-the-future-of-responsible-credit"
+  ],
+  [
+   "Cash App: Afterpay on Cash App Card",
+   "https://cash.app/press/afterpay-on-cash-app-card-ga"
+  ],
+  [
+   "Lilach Bullock: Afterpay founded 2014, acquired by Block 2022",
+   "https://www.lilachbullock.com/?p=145169"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

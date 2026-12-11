@@ -1,0 +1,108 @@
+{
+ "id": 455,
+ "name": "Buckaroo",
+ "country": "Netherlands",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "PI",
+  "Payment Gateway"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "detail": {
+  "desc": "Buckaroo is a Utrecht-based payment service provider founded in 2005 that serves more than 47,000 businesses in the Benelux and processes over one billion transactions a year, with 40+ online payment methods and in-store terminals. It holds a payment institution (PSD) licence from De Nederlandsche Bank and an iDEAL acquiring licence, and grew through the acquisitions of Sisow and SEPAY, the largest independent provider of PIN terminals in the Benelux. In 2026 it took over Payconiq Luxembourg's merchants and appointed Tamás Fogl as CEO. It serves businesses only.",
+  "fullName": "Buckaroo B.V.",
+  "website": "https://www.buckaroo.eu",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Dutch",
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Products",
+   "International Transfers",
+   "Authorities"
+  ],
+  "regulators": [
+   "DNB"
+  ],
+  "auth": [],
+  "area": {
+   "Europe": "Netherlands"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "fullName",
+   "languages",
+   "cards",
+   "mobile"
+  ],
+  "pros": [
+   [
+    "Large merchant base",
+    "47,000+ businesses"
+   ],
+   [
+    "Online and in-store",
+    "Payment methods plus PIN terminals"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "No services for consumers"
+   ],
+   [
+    "Benelux focus",
+    "Mainly Netherlands, Belgium, Luxembourg"
+   ]
+  ],
+  "founded": 2005
+ },
+ "refs": [
+  [
+   "Buckaroo: secure payment (DNB licence)",
+   "https://www.buckaroo.eu/safety"
+  ],
+  [
+   "Buckaroo: Payconiq (47,000 businesses)",
+   "https://www.buckaroo.eu/en-lu/payconiq"
+  ],
+  [
+   "Buckaroo: about (Sisow, SEPAY)",
+   "https://buckaroo.eu/about"
+  ],
+  [
+   "Buckaroo: new CEO 2026",
+   "https://www.buckaroo.eu/press-releases/tamas-fogl-appointed-as-ceo-of-buckaroo"
+  ],
+  [
+   "The Paypers: Buckaroo payment institution licence",
+   "https://thepaypers.com/online-payments/buckaroo-granted-payment-institution-licence-from-the-dutch-central-bank--745125"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

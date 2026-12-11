@@ -1,0 +1,120 @@
+{
+ "id": 440,
+ "name": "CIBC",
+ "country": "Canada",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CAD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "CIBC (Canadian Imperial Bank of Commerce) is one of Canada's big five banks, serving over 11 million individual and business clients in Canada, with CIBC Bank USA, wealth management and capital markets; CEO is Harry Culham. It reported record results for fiscal 2026, with adjusted EPS up 23% and a 16.6% return on equity. It also owns the direct bank Simplii Financial, and its Smart Account for Newcomers was named Canada's best retail banking product for 2026. No crypto services were found. It is supervised by Canada's OSFI and FINTRAC.",
+  "fullName": "Canadian Imperial Bank of Commerce",
+  "website": "https://www.cibc.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OSFI",
+   "FINTRAC"
+  ],
+  "area": {
+   "North America": "Canada"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Newcomer friendly",
+    "Award-winning account for newcomers"
+   ],
+   [
+    "Record 2026",
+    "Strong profit and returns"
+   ]
+  ],
+  "cons": [
+   [
+    "Canada focus",
+    "Retail mainly for Canadian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Finterra: CIBC (11 million clients)",
+   "https://markets.financialcontent.com/stocks/article/finterra-2026-2-26-cibc-cm-q1-2026-earnings-analysis-record-beats-and-the-mortgage-renewal-wall"
+  ],
+  [
+   "Webull: CIBC Q4 2026 call",
+   "https://www.webull.com/news/16030608993379328"
+  ],
+  [
+   "CIBC: Q2 2026 report (newcomer account award)",
+   "https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/q226report-en.pdf"
+  ],
+  [
+   "BNN Bloomberg: Simplii owned by CIBC",
+   "https://www.bnnbloomberg.ca/investing/personal-finance/2026/10/13/simplii-financial-rolls-out-tools-for-diy-banking-in-bid-for-growth/"
+  ],
+  [
+   "CIBC: Q1 2026 report",
+   "https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/q126report-en.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

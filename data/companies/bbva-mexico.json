@@ -1,0 +1,115 @@
+{
+ "id": 537,
+ "name": "BBVA México",
+ "country": "Mexico",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "MXN",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "BBVA México is Mexico's largest bank, part of Spain's BBVA group and led by Eduardo Osuna, serving about 37% of Mexicans; it had 27.1 million digital clients at end-2025 (80% of the total) and processed 4.7 billion transactions in 2025, 73% of them digitally. It serves 1.1 million micro and small businesses, had a performing loan book of MXN 2.2 trillion in June 2026 (+10%) and accounts for about a third of the Mexican banking system's profit. No crypto services for customers in Mexico were found. It is supervised by the CNBV and Banco de México.",
+  "fullName": "BBVA México, S.A., Institución de Banca Múltiple",
+  "website": "https://www.bbva.mx",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CNBV",
+   "Banxico"
+  ],
+  "area": {
+   "North America": "Mexico"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Mexico's largest bank",
+    "Serves 37% of Mexicans"
+   ],
+   [
+    "Highly digital",
+    "80% of clients digital"
+   ]
+  ],
+  "cons": [
+   [
+    "Mexico focus",
+    "Accounts for Mexican residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services in Mexico"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "BBVA: 2025 results (37% of Mexicans, 27.1 million digital)",
+   "https://www.bbva.com/es/mx/economia-y-finanzas/bbva-mexico-impulso-el-desarrollo-del-pais-en-2025-atiende-al-37-de-los-mexicanos-su-cartera-equivale-a-6-del-pib-y-aporto-mas-de-46000-mdp-en-impuestos/"
+  ],
+  [
+   "BBVA: H1 2026 results",
+   "https://www.bbva.com/es/mx/bbva-mexico-incrementa-en-mas-de-199-mil-millones-de-pesos-su-cartera-de-credito-fortaleciendo-el-financiamiento-a-familias-pymes-y-grandes-empresas-del-pais/"
+  ],
+  [
+   "Expansión: CEO Eduardo Osuna",
+   "https://expansion.mx/economia/2026/04/23/quienes-dirigen-los-bancos-mas-grandes-de-mexico"
+  ],
+  [
+   "BBVA México: 2Q26 quarterly report",
+   "https://investors.bbva.mx/wp-content/uploads/2026/08/Reporte-Trimestral-BBVA-México-2T26.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

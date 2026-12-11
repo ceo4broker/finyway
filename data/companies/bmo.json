@@ -1,0 +1,120 @@
+{
+ "id": 439,
+ "name": "BMO",
+ "country": "Canada",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CAD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "BMO (Bank of Montreal) is one of Canada's big five banks and, through BMO Bank N.A., a major US bank in the Midwest and West; it reports Canadian Personal and Commercial Banking, U.S. Banking, Wealth Management and Capital Markets segments. It bought Burgundy Asset Management in November 2025, and its Wealth Management earnings rose 39% in the second quarter of 2026. It earned C$2.52 billion in the fourth quarter of fiscal 2026 (+10%) and raised its dividend. No crypto services for retail customers were found. It is supervised by Canada's OSFI and FINTRAC.",
+  "fullName": "Bank of Montreal",
+  "website": "https://www.bmo.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OSFI",
+   "FINTRAC"
+  ],
+  "area": {
+   "North America": "Canada, United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Canada and US",
+    "Large presence in both countries"
+   ],
+   [
+    "Growing wealth arm",
+    "Wealth earnings up strongly"
+   ]
+  ],
+  "cons": [
+   [
+    "Restructuring costs",
+    "Severance and goodwill charges in 2026"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Finviz: BMO Q4 and fiscal 2026 results",
+   "https://finviz.com/news/428963/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results"
+  ],
+  [
+   "BMO: Q1 2026 report (Burgundy)",
+   "https://www.bmo.com/ir/qtrinfo/1/2026-q1/Q126_ReportToShareholders.pdf"
+  ],
+  [
+   "Yahoo Finance: BMO Q2 2026 (wealth +39%)",
+   "https://finance.yahoo.com/markets/stocks/articles/bank-montreal-bmo-q2-2026-210045511.html"
+  ],
+  [
+   "BMO: Q3 2026 report",
+   "https://www.bmo.com/ir/qtrinfo/1/2026-q3/Q326_ReportToShareholders.pdf"
+  ],
+  [
+   "BMO: 2025 results (segments)",
+   "https://newsroom.bmo.com/2025-12-04-BMO-Financial-Group-Reports-Fourth-Quarter-and-Fiscal-2025-Results"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,94 @@
+{
+ "id": 108,
+ "name": "Bluevine",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Lending"
+ ],
+ "ctype": [
+  "Digital Bank",
+  "Lending Platform"
+ ],
+ "license": "Money Services Business (MSB)",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Bluevine is a US business checking and lending platform for small businesses, the self-employed and accounting firms: Standard (no monthly fee), Plus and Premier plans with interest on balances, a Business Debit Mastercard, bill pay, international payments and a line of credit of up to $250,000 issued by Celtic Bank. Banking services are provided by Coastal Community Bank, Member FDIC, with up to $3 million FDIC coverage through program banks.",
+  "fullName": "Bluevine Inc.",
+  "website": "https://www.bluevine.com",
+  "regulators": [
+   "California DFPI"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "International Transfers",
+   "Expense Management Tools"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities",
+   "Products"
+  ],
+  "unverified": [
+   "crypto",
+   "mobile",
+   "regulators",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Standard plan has no monthly fee"
+   ],
+   [
+    "High Savings APY",
+    "Up to 3.3% APY on Plus and Premier"
+   ]
+  ],
+  "cons": [
+   [
+    "Limited international payments",
+    "International payments only for US-registered businesses with owners in select countries"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Bluevine",
+   "https://www.bluevine.com/"
+  ],
+  [
+   "California DFPI: alert naming Bluevine Capital as a licensed lender",
+   "https://dfpi.ca.gov/alert/abd-al-rashid-fahim-lending-consultant-scam/"
+  ],
+  [
+   "Bluevine — restricted industries for banking products",
+   "https://www.bluevine.com/banking-restricted-industries"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

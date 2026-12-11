@@ -1,0 +1,114 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "country": "Spain",
+ "id": 389,
+ "name": "Banco Sabadell",
+ "detail": {
+  "regulators": [
+   "BdE",
+   "ECB"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Spain"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "na": [
+   "Authorities"
+  ],
+  "desc": "Banco de Sabadell, S.A. is one of Spain's largest banks, with more than 1,000 branches; in 2026 it completed the sale of its UK subsidiary TSB to Santander. Its Cuenta Online for new customers resident in Spain has no fees or conditions, free Visa debit and credit cards for each holder, free euro transfers within the EEA including instant ones, and free withdrawals at Sabadell and EURO 6000 ATMs from €60; promotions add interest on balances. Non-SEPA or foreign-currency transfers cost 0.75% (min €22). Deposits are covered by the Spanish deposit guarantee fund up to €100,000.",
+  "fullName": "Banco de Sabadell, S.A.",
+  "website": "https://www.bancsabadell.com",
+  "cards": [
+   "Visa"
+  ],
+  "unverified": [
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Online account with no fees or conditions"
+   ],
+   [
+    "Cards for each holder",
+    "Free debit and credit cards for both holders"
+   ]
+  ],
+  "cons": [
+   [
+    "Expensive International Wire Transfers",
+    "0.75% (min €22) for non-SEPA or foreign-currency transfers"
+   ],
+   [
+    "New customers only",
+    "Online account only for new customers living in Spain"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "El Independiente: Sabadell Cuenta Online 2026",
+   "https://www.elindependiente.com/de-tiendas/2026/03/11/abre-tu-cuenta-sin-comisiones-ni-condiciones-sabadell-cuenta-online/amp/"
+  ],
+  [
+   "Selectra: Sabadell Cuenta Online fees",
+   "https://selectra.es/finanzas/bancos/sabadell/cuenta-online-sabadell"
+  ],
+  [
+   "BankingGeek: Sabadell Cuenta Online (Visa)",
+   "https://bankinggeek.com/?p=26734"
+  ],
+  [
+   "Kelisto: Sabadell (FGD €100,000)",
+   "https://www.kelisto.es/cuentas-bancarias/bancos/banc-sabadell"
+  ],
+  [
+   "Santander UK: TSB acquisition completed",
+   "https://www.santander.co.uk/about-santander/media-centre/press-releases/santander-uk-completes-cash-acquisition-of-tsb-banking"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

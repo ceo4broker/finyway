@@ -1,0 +1,106 @@
+{
+ "id": 110,
+ "name": "Brex",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Issuing",
+  "Treasury"
+ ],
+ "ctype": [
+  "Card Issuer Processor",
+  "Digital Bank"
+ ],
+ "license": "Money Services Business (MSB)",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": true,
+ "detail": {
+  "desc": "Brex is a US spend platform for startups, mid-size companies and enterprises: corporate cards, business banking, expense management, bill pay, travel and global payments in 120+ countries. Brex is a financial technology company, not a bank: checking is offered by Column N.A., cash management by Brex Treasury LLC (member FINRA/SIPC), and the Brex Mastercard Corporate Credit Card is issued by Emigrant Bank, Fifth Third Bank or Airwallex (Netherlands) B.V. Brex is now owned by Capital One.",
+  "fullName": "Brex Inc.",
+  "website": "https://www.brex.com",
+  "regulators": [
+   "FINRA"
+  ],
+  "cards": [
+   "Mastercard",
+   "Visa"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Expense Management Tools",
+   "International Transfers"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities",
+   "Products"
+  ],
+  "unverified": [
+   "mobile",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Up to $6M FDIC coverage",
+    "Additional FDIC insurance through program banks"
+   ],
+   [
+    "Global spend",
+    "Available in 120+ countries"
+   ]
+  ],
+  "cons": [
+   [
+    "Not a bank",
+    "Accounts and cards rely on partner banks"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Brex",
+   "https://www.brex.com/"
+  ],
+  [
+   "Brex: legal disclosures (card issuers, Column N.A.)",
+   "https://partners.brex.com/directory/sesh"
+  ],
+  [
+   "Brex: disclosures (Capital One ownership)",
+   "https://www.brex.com/smog"
+  ],
+  [
+   "Brex: launch of stablecoin payments",
+   "https://www.brex.com/journal/press/brex-announces-launch-of-stablecoin-payments"
+  ],
+  [
+   "Banking Dive: Brex to accept stablecoins",
+   "https://www.bankingdive.com/news/brex-to-accept-stablecoins-as-payment-genius-act-cards-business-credit/781763/"
+  ],
+  [
+   "Brex — prohibited and restricted activities",
+   "https://brex.com/legal/prohibited_activities"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

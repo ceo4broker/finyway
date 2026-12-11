@@ -1,0 +1,125 @@
+{
+ "id": 450,
+ "name": "Absa",
+ "country": "South Africa",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ZAR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Absa Group is one of South Africa's big four banks and a pan-African group operating in 11 African countries, led by CEO Kenny Fihla, with about 12 million customers and 5.4 million digitally active customers. It grew headline earnings 12% to R24.8 billion in 2025 and reported a solid first half of 2026, cutting SME account-opening time sharply and growing its Absa Rewards programme and AI assistant. Absa was the first African bank to offer institutional digital-asset custody, mainly for bitcoin, but it offers no crypto trading to retail customers. Absa Bank is regulated by the SARB's Prudential Authority and the FSCA.",
+  "fullName": "Absa Bank Limited",
+  "website": "https://www.absa.co.za",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Afrikaans"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SARB",
+   "FSCA"
+  ],
+  "area": {
+   "Africa": "South Africa"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Pan-African bank",
+    "Operates in 11 African countries"
+   ],
+   [
+    "Growing digital use",
+    "5.4 million digitally active customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Prior-period restatement",
+    "Corrected a prior-period error in 2025 results"
+   ],
+   [
+    "No retail crypto",
+    "Crypto custody only for institutions"
+   ]
+  ],
+  "auth": [
+   "FSCA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Absa: 2025 results (R24.8 billion)",
+   "https://www.absa.africa/?p=16602"
+  ],
+  [
+   "Absa: full-year speaker notes (11 countries)",
+   "https://www.absa.africa/wp-content/uploads/2026/03/Speaker-notes-Full-year-results-investor-presentation.pdf"
+  ],
+  [
+   "Absa: 1H26 speaker notes (12 million customers)",
+   "https://www.absa.africa/wp-content/uploads/2026/08/Speaker-notes-–-Interim-results-investor-presentation.pdf"
+  ],
+  [
+   "Absa: digitally active customers 5.4 million",
+   "https://www.absa.africa/?p=16644"
+  ],
+  [
+   "Nairametrics: Absa institutional crypto custody",
+   "https://nairametrics.com/?p=551176"
+  ],
+  [
+   "Absa: results booklet 2025 (restatement)",
+   "https://www.absa.africa/wp-content/uploads/2026/03/Results-booklet-for-the-period-ended-31-December-2025-double-page.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,111 @@
+{
+ "country": "United States",
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Card Issuer Processor"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "id": 374,
+ "name": "Capital One",
+ "detail": {
+  "regulators": [
+   "OCC",
+   "FDIC",
+   "CFPB"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "desc": "Capital One, N.A. is a large US bank best known for credit cards, which completed its acquisition of Discover on 18 May 2025, creating the sixth-largest US bank by deposits; new Discover banking products can no longer be opened. Capital One 360 Checking has no monthly fees, no minimums, no overdraft fees and no foreign transaction fees, with 70,000+ fee-free ATMs, cash deposits and Capital One Cafés; debit cards are moving to the Discover network. It also offers 360 Performance Savings, CDs, credit cards, auto loans and business banking. Deposits are FDIC-insured.",
+  "fullName": "Capital One, N.A.",
+  "website": "https://www.capitalone.com",
+  "cards": [
+   "Discover Financial Services",
+   "Mastercard"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Time Deposits",
+   "Loans - Car loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "unverified": [
+   "cards",
+   "regulators",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly, overdraft or foreign transaction fees on 360 Checking"
+   ],
+   [
+    "Extensive ATM Network",
+    "70,000+ fee-free ATMs; cash deposits accepted"
+   ]
+  ],
+  "cons": [
+   [
+    "Expensive International Wire Transfers",
+    "$30 for outgoing domestic wires"
+   ],
+   [
+    "Card network change",
+    "Debit cards moving from Mastercard to Discover's smaller network"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Capital One: 360 Checking",
+   "https://www.capitalone.com/bank/checking/"
+  ],
+  [
+   "Finder: Capital One and the Discover merger",
+   "https://www.finder.com/banking/is-capital-one-a-good-bank"
+  ],
+  [
+   "NerdWallet: Capital One–Discover and bank accounts",
+   "https://www.nerdwallet.com/banking/news/capital-one-discover-deal-impact-on-bank-accounts"
+  ],
+  [
+   "Bankrate: Capital One review (Discover network)",
+   "https://www.bankrate.com/credit-cards/reviews/why-i-love-capital-one-savorone-cash-rewards/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

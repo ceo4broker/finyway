@@ -1,0 +1,90 @@
+{
+ "id": 115,
+ "name": "Atom bank",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Lending"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Atom bank is a UK app-based bank for savings, mortgages and business lending: Cash ISA, instant-access and fixed savers, residential and commercial mortgages and business loans. Authorised by the PRA and regulated by the FCA and PRA; eligible deposits are protected by the FSCS.",
+  "fullName": "Atom bank plc",
+  "idn": "08632552",
+  "address": "The Pattern Shop, Sussex Street, Newcastle upon Tyne NE1 3PD, United Kingdom",
+  "website": "https://www.atombank.co.uk",
+  "regulators": [
+   "PRA",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "products": [
+   "Time Deposits",
+   "Loans - Mortgage loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "na": [
+   "Card Networks / Card Schemes",
+   "Features",
+   "Crypto-Friendly"
+  ],
+  "unverified": [
+   "crypto",
+   "mobile",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "High Savings APY",
+    "Instant-access, fixed and ISA savings in one app"
+   ]
+  ],
+  "cons": [
+   [
+    "Expensive International Wire Transfers",
+    "No current account or card: savings, mortgages and business loans only"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Atom bank",
+   "https://www.atombank.co.uk/"
+  ],
+  [
+   "Companies House 08632552",
+   "https://find-and-update.company-information.service.gov.uk/company/08632552"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

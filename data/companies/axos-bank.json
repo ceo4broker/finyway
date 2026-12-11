@@ -1,0 +1,108 @@
+{
+ "country": "United States",
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "id": 377,
+ "name": "Axos Bank",
+ "detail": {
+  "regulators": [
+   "FDIC",
+   "CFPB"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "desc": "Axos Bank is a US online bank (Axos Financial) offering several checking accounts — Essential, Rewards (up to 3.30% APY with direct deposit and Visa debit card use), CashBack (up to 1% cash back) and others — all with no monthly maintenance fees, no overdraft or NSF fees and unlimited reimbursement of domestic ATM fees, plus early direct deposit. It also offers high-yield savings, money market, CDs, Axos Invest and business banking. The Visa debit card carries a 1% foreign currency conversion fee. Deposits are FDIC-insured.",
+  "fullName": "Axos Bank",
+  "website": "https://www.axosbank.com",
+  "cards": [
+   "Visa"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts",
+   "Payment Cards - CashbackCard"
+  ],
+  "unverified": [
+   "regulators",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly, overdraft or NSF fees"
+   ],
+   [
+    "Extensive ATM Network",
+    "Unlimited domestic ATM fee reimbursements"
+   ]
+  ],
+  "cons": [
+   [
+    "No branches",
+    "Online only"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "1% foreign transaction fee; international ATM fees not reimbursed"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Axos Bank: checking accounts",
+   "https://www.axosbank.com/checking"
+  ],
+  [
+   "Axos Bank: compare checking",
+   "https://axosbank.com/Personal/Checking"
+  ],
+  [
+   "NerdWallet: Axos Bank review",
+   "https://www.nerdwallet.com/banking/reviews/axos-bank"
+  ],
+  [
+   "Finder: Axos ONE (Visa, 1% FX)",
+   "https://www.finder.com/banking/axos-one"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

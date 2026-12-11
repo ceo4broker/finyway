@@ -1,0 +1,96 @@
+{
+ "id": 154,
+ "name": "BoursoBank",
+ "country": "France",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "BoursoBank (formerly Boursorama Banque) is France's largest online bank and a wholly owned subsidiary of Société Générale: a free current account with Visa Welcome or Visa Ultim cards, the paid Ultim Metal card (€9.90 a month), savings, a wide range of investments, consumer loans, mortgages and Bourso Business for sole traders. It is a credit institution supervised by the ACPR; crypto exposure is available only through exchange-traded notes, not crypto accounts.",
+  "website": "https://www.boursobank.com",
+  "regulators": [
+   "ACPR"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "French"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "France"
+  },
+  "unverified": [
+   "transfers",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free account and Visa card"
+   ],
+   [
+    "Free card payments abroad",
+    "No fees on card payments outside the EU with every card"
+   ]
+  ],
+  "cons": [
+   [
+    "Inactivity fee",
+    "Card fee applies if the card is not used each month"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "BoursoBank: price list",
+   "https://www.boursorama.com/content/brochure_tarifaire/boursorama_bt-new.pdf"
+  ],
+  [
+   "Moneyvox: BoursoBank (Société Générale subsidiary)",
+   "https://www.moneyvox.fr/epargne/boursorama-banque"
+  ],
+  [
+   "Meilleurtaux: BoursoBank offers and fees",
+   "https://banque.meilleurtaux.com/frais-bancaires/frais-bancaires-par-banque/boursorama-banque.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

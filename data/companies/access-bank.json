@@ -1,0 +1,119 @@
+{
+ "id": 451,
+ "name": "Access Bank",
+ "country": "Nigeria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "NGN",
+  "USD",
+  "GBP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Access Bank is a leading Nigerian commercial bank owned by Access Holdings, with more than 700 branches and service outlets in over 20 countries across Africa, Europe and Asia and more than 60 million customers; CEO is Roosevelt Ogbonna. Operations outside Nigeria, especially Access Bank UK's trade finance, produced about 82% of banking profit in the first nine months of 2026, and Access Bank UK bought the British SME digital bank Zempler. It won 16 Euromoney awards in 2026 and was the first bank to meet Nigeria's new N500 billion capital requirement. No crypto services were found. It is regulated by the Central Bank of Nigeria (CBN).",
+  "fullName": "Access Bank Plc",
+  "website": "https://www.accessbankplc.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBN"
+  ],
+  "area": {
+   "Africa": "Nigeria"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Pan-African network",
+    "Over 20 countries and 60 million customers"
+   ],
+   [
+    "Award-winning",
+    "16 Euromoney honours in 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Naira volatility",
+    "Exposure to Nigerian currency risk"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "UNEP FI: Access Bank profile (60 million customers)",
+   "https://www.unepfi.org/member/access-bank-plc/"
+  ],
+  [
+   "Rio Times: Access Holdings 9M 2026",
+   "https://www.riotimesonline.com/access-holdings-profit-nine-months-2026/"
+  ],
+  [
+   "Access Bank: 16 Euromoney honours",
+   "https://www.accessbankplc.com/media/news/access-bank-earns-16-euromoney-honours-as-strategy,-innovation-and-impact-deliver-global-recognition"
+  ],
+  [
+   "Rio Times: foreign earnings and Zempler",
+   "https://www.riotimesonline.com/access-holdings-leads-nigerian-banks-foreign-earnings/"
+  ],
+  [
+   "BusinessDay: capital requirement",
+   "https://businessday.ng/?p=1130519"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

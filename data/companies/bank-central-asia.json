@@ -1,0 +1,115 @@
+{
+ "id": 517,
+ "name": "Bank Central Asia",
+ "country": "Indonesia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "IDR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank Central Asia (BCA) is Indonesia's largest private bank and most valuable lender, led by President Director Hendra Lembong, with about 34.5 million customers (+18%) using myBCA, myBCA Bisnis and the Ocean by BCA business platform; 99.8% of its transactions are digital. Its loan book passed Rp 1,000 trillion for the first time in 2026 and it earned Rp 45.2 trillion in the first nine months of 2026. The myBCA app now lets customers open brokerage accounts with BCA Sekuritas, apply for cards and pay via QRIS, and won six Digital CX awards in 2026. No crypto services were found. It is supervised by Indonesia's OJK and Bank Indonesia.",
+  "fullName": "PT Bank Central Asia Tbk",
+  "website": "https://www.bca.co.id",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OJK",
+   "BI"
+  ],
+  "area": {
+   "Asia": "Indonesia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Indonesia's top private bank",
+    "34.5 million customers"
+   ],
+   [
+    "Digital leader",
+    "99.8% of transactions digital"
+   ]
+  ],
+  "cons": [
+   [
+    "Indonesia focus",
+    "Retail mainly for Indonesian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Investortrust: BCA 9M 2026 profit",
+   "https://investortrust.id/business/120699/bca-net-profit-climbs-to-284-billion-as-robust-corporate-lending-triggers-full-year-guidance-hike"
+  ],
+  [
+   "Investortrust: BCA loans pass Rp 1,000 trillion",
+   "https://investortrust.id/market/111022/indonesias-banking-giant-bca-surges-past-historic-65-billion-loan-milestone-as-h1-profit-hits-185-billion"
+  ],
+  [
+   "Infobank: 34.5 million customers, 99.8% digital",
+   "https://infobanknews.com/perkuat-digital-banking-998-persen-transaksi-bca-sudah-lewat-kanal-digital"
+  ],
+  [
+   "Kontan: Digital CX Awards 2026",
+   "https://keuangan.kontan.co.id/news/bca-perkuat-bisnis-digital-998-transaksi-sudah-beralih-ke-kanal-digital"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,108 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "id": 363,
+ "name": "Barclays",
+ "detail": {
+  "regulators": [
+   "FCA",
+   "PRA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "desc": "Barclays Bank UK PLC is the UK ring-fenced retail bank of Barclays. Its current accounts have no monthly account fee, a Visa debit card, free Faster Payments and online CHAPS and international payments, optional packaged Barclays Blue Rewards, plus savings, credit cards, loans, mortgages and business banking. Debit card payments and cash withdrawals in a foreign currency carry a 2.99% Non-Sterling Transaction Fee. Deposits are protected by the FSCS.",
+  "fullName": "Barclays Bank UK PLC",
+  "website": "https://www.barclays.co.uk",
+  "cards": [
+   "Visa"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits"
+  ],
+  "unverified": [
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly account fee"
+   ],
+   [
+    "Free online payments",
+    "No fee for Faster Payments, CHAPS or international payments online"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "2.99% Non-Sterling Transaction Fee abroad; £25 for branch or phone international payments"
+   ],
+   [
+    "Expensive overdraft",
+    "Arranged overdraft 35% (variable) above a £15 buffer"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Barclays: fee information (Flexible account)",
+   "https://www.Barclays.co.uk/content/dam/documents/personal/important-information/FeeInformation-Flexible.pdf"
+  ],
+  [
+   "Barclays: using your debit card abroad (Visa)",
+   "https://barclays.co.uk/travel/using-debit-card-abroad"
+  ],
+  [
+   "Barclays: tariff for personal customers",
+   "https://www.barclays.Co.uk/content/dam/documents/personal/current-accounts/barclays-tariff-for-personal-customers.pdf"
+  ],
+  [
+   "Financial Ombudsman: Barclays Bank UK PLC non-sterling fee",
+   "https://www.financial-ombudsman.org.uk/decision/DRN-5427335.pdf"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "country": "United Kingdom"
+}

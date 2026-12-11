@@ -1,0 +1,114 @@
+{
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "id": 373,
+ "name": "Citibank",
+ "detail": {
+  "regulators": [
+   "OCC",
+   "FDIC",
+   "CFPB"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "desc": "Citibank, N.A. is the US retail bank of Citigroup, founded in 1812 and headquartered in New York. Regular Checking costs $15 a month and Access Checking $5, both waived with $250+ in monthly direct deposits or a Citi relationship tier; Citi charges no overdraft or returned item fees. The contactless Citibank Mastercard Debit Card works at 65,000+ fee-free ATMs in the US; its 3% foreign exchange fee is waived for Citi Priority, Citigold and Citigold Private Client. It also offers savings, CDs, credit cards, mortgages, investing and wealth management. Deposits are FDIC-insured.",
+  "fullName": "Citibank, N.A.",
+  "founded": 1812,
+  "website": "https://www.citi.com",
+  "cards": [
+   "Mastercard"
+  ],
+  "unverified": [
+   "regulators",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No overdraft fees",
+    "No overdraft or returned item fees"
+   ],
+   [
+    "Free abroad on higher tiers",
+    "FX fee waived for Priority, Citigold and Private Client"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "$15 on Regular Checking unless waived"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "3% foreign exchange fee on the basic tier; $2.50 at other ATMs"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Citi: checking accounts and fees",
+   "https://www.citi.com:443/banking/checking-account"
+  ],
+  [
+   "Citi: compare bank accounts (FX fee by tier)",
+   "https://www.citi.com/banking/compare-bank-accounts?Tier=GOLD"
+  ],
+  [
+   "Citi: Mastercard debit card",
+   "https://www.citi.com/online-services/debit-card"
+  ],
+  [
+   "NerdWallet: Citibank review",
+   "https://www.nerdwallet.com/banking/reviews/citibank"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

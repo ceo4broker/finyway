@@ -1,0 +1,116 @@
+{
+ "id": 527,
+ "name": "BDO Unibank",
+ "country": "Philippines",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "PHP",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "BDO Unibank is the Philippines' largest bank by assets, loans, deposits and trust funds, part of the Sy family's SM Investments group and led by President and CEO Nestor V. Tan. It has nearly 2,000 branches and over 7,700 ATMs nationwide plus full-service branches in Hong Kong and Singapore and offices in Europe, North America and the Middle East serving Filipinos abroad. It earned a record ₱87.2 billion in 2025 and ₱63.6 billion in the first nine months of 2026, with gross loans of ₱4.1 trillion. No crypto services were found. It is supervised by the Bangko Sentral ng Pilipinas.",
+  "fullName": "BDO Unibank, Inc.",
+  "website": "https://www.bdo.com.ph",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Filipino"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau",
+   "American Express",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BSP"
+  ],
+  "area": {
+   "Asia": "Philippines, Hong Kong, Singapore"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest Philippine bank",
+    "No. 1 by assets and deposits"
+   ],
+   [
+    "Huge network",
+    "Nearly 2,000 branches"
+   ]
+  ],
+  "cons": [
+   [
+    "Higher provisions",
+    "Profit growth flat in 2026"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "BDO: 9M 2026 net income",
+   "https://www.bdo.com.ph/about-bdo/learn/news-and-features/bdo-9m-2026-net-income"
+  ],
+  [
+   "BDO: 2026 ASM press release (record 2025, overseas)",
+   "https://www.bdo.com.ph/content/dam/bdounibank/en-ph/about-bdo/disclosures/sec-17-c/2026/press-release-2026-asm.pdf"
+  ],
+  [
+   "Quartr: BDO Q1 2026 (branches, #1 position)",
+   "https://quartr.com/events/bdo-unibank-inc-bdo-q1-2026_FMHuXOsq"
+  ],
+  [
+   "Manila Bulletin: BDO H1 2026 (CEO Nestor Tan, SM group)",
+   "https://mb.com.ph/2026/07/27/bdo-nets-41-billion-in-first-half-as-loan-expansion-counters-higher-provisions"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

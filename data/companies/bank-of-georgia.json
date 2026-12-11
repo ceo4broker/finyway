@@ -1,0 +1,115 @@
+{
+ "id": 487,
+ "name": "Bank of Georgia",
+ "country": "Georgia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "GEL",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank of Georgia (JSC Bank of Georgia) is one of Georgia's two leading banks and the core of London-listed Lion Finance Group (formerly Bank of Georgia Group), which also owns Ameriabank in Armenia and the investment bank Galt & Taggart. The group earned a record of just under GEL 2.2 billion in 2025 with a 28.4% return on equity, driven by fast loan and deposit growth in both countries. The bank focuses on being customers' main bank through digital retail banking, alongside SME and corporate services. No crypto services were found. JSC Bank of Georgia is supervised by the National Bank of Georgia.",
+  "fullName": "JSC Bank of Georgia",
+  "website": "https://bankofgeorgia.ge",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Georgian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "NBG"
+  ],
+  "area": {
+   "Europe": "Georgia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Leading Georgian bank",
+    "Strong digital retail banking"
+   ],
+   [
+    "Very profitable",
+    "Group ROE above 28%"
+   ]
+  ],
+  "cons": [
+   [
+    "Emerging-market risk",
+    "Exposure to Georgian economy"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Lion Finance: 3Q26 results (GFS = Bank of Georgia)",
+   "https://www.stockopedia.com/share-prices/lion-finance-LON:BGEO/news/3rd-quarter-results-01a1a55e-2e3f-74d5-a834-64759a21e328/"
+  ],
+  [
+   "AlphaSpread: Lion Finance 2025 record results",
+   "https://www.alphaspread.com/security/lse/bgeo/investor-relations"
+  ],
+  [
+   "Investegate: Lion Finance 1Q26 (main bank focus)",
+   "https://www.investegate.co.uk/announcement/rns/lion-finance-group-plc--bgeo/1st-quarter-results/9555891"
+  ],
+  [
+   "MarketBeat: Lion Finance loan growth",
+   "https://www.marketbeat.com/earnings/reports/2026-3-25-bank-of-georgia-group-plc-bgeol-stock/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

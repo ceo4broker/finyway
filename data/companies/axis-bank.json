@@ -1,0 +1,115 @@
+{
+ "id": 515,
+ "name": "Axis Bank",
+ "country": "India",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "INR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Axis Bank is one of India's largest private-sector banks, led by MD and CEO Amitabh Chaudhry, serving retail, corporate, rural and international customers with about 5,900 domestic branches, the Burgundy wealth franchise and the 'neo by Axis Bank' API platforms for corporates and businesses. It earned ₹24,457 crore in FY26 and grew profit 23% in the June 2026 quarter with deposits up 18% and advances up 19%. In 2026 it became the first and only Indian bank to enable Apple Pay for its credit cards and was named Financial Express Best Digital Bank of the Year. No crypto services were found. It is regulated by the Reserve Bank of India.",
+  "fullName": "Axis Bank Limited",
+  "website": "https://www.axis.bank.in",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Rupay",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "RBI"
+  ],
+  "area": {
+   "Asia": "India"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Leading private bank",
+    "Strong digital and wealth offer"
+   ],
+   [
+    "Apple Pay",
+    "First in India for credit cards"
+   ]
+  ],
+  "cons": [
+   [
+    "Profit dip in FY26",
+    "Annual profit fell 7%"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Axis Bank: Q1 FY27 results",
+   "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/quarterly-result/2026-2027/axis-bank-announces-financial-results-for-the-quarter-ended-30th-june-2026.pdf"
+  ],
+  [
+   "Axis Bank: Q2 FY27 call (Apple Pay)",
+   "https://www.axis.bank.in/docs/default-source/shareholders/financial-results-and-other-information/call-transcript/2026-2027/q2fy27-earnings-call.pdf"
+  ],
+  [
+   "Angel One: Axis FY26 results",
+   "https://www.angelone.in/news/stocks/axis-bank-fy26-results-fee-income-rises-profit-falls-yoy-dividend-announced"
+  ],
+  [
+   "Axis Bank: annual report 2025-26",
+   "https://www.axis.bank.in/annual-reports/2025-2026/pdf/Welcome to Axis Bank.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

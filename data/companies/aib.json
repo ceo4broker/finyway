@@ -1,0 +1,123 @@
+{
+ "id": 410,
+ "name": "AIB",
+ "country": "Ireland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "AIB (Allied Irish Banks) is one of Ireland's two largest banks, serving about 3.5 million customers in Ireland and the UK through AIB, the challenger brand EBS, the Haven mortgage channel, AIB Life and Payzone, with about 170 branches and a 30% share of Irish mortgages. Rescued by the State in 2010 and relisted in 2017, it returned to full private ownership when the State completed its exit on 17 June 2025, having recovered about €20–21 billion. It earned €0.9 billion in the first half of 2026, had a 2025 CET1 ratio of 16.2%, and 84% of personal customers are digitally active. Allied Irish Banks, p.l.c. is licensed and regulated by the Central Bank of Ireland. No crypto services were found.",
+  "fullName": "Allied Irish Banks, p.l.c.",
+  "website": "https://aib.ie",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Irish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBI"
+  ],
+  "area": {
+   "Europe": "Ireland"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Market leader",
+    "30% of Irish mortgages"
+   ],
+   [
+    "Fully private again",
+    "State exit completed in 2025"
+   ]
+  ],
+  "cons": [
+   [
+    "Low deposit rates",
+    "Criticised for low savings rates"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "AIB: annual financial report 2025 announcement",
+   "https://aib.ie/content/dam/frontdoor/investorrelations/docs/resultscentre/annualreport/2025/aib-group-plc-afr-announcement-2025.pdf"
+  ],
+  [
+   "AIB: CEO review 2025 (State exit)",
+   "https://aib.ie/content/dam/frontdoor/investorrelations/docs/resultscentre/annualreport/2025/ceo-review.pdf"
+  ],
+  [
+   "AIB: corporate governance (Central Bank of Ireland)",
+   "https://www.aib.ie/investorrelations/about-aib/corporate-governance"
+  ],
+  [
+   "RTÉ: AIB 2025 results (30% mortgages)",
+   "https://www.rte.ie/news/business/2026/0304/1561535-aib-annual-results"
+  ],
+  [
+   "Investegate: AIB H1 2026",
+   "https://www.investegate.co.uk/announcement/rns/aib-group-cdi---aibg/half-year-financial-report-2026/9694690"
+  ],
+  [
+   "Nasdaq: AIB H1 call (3.5 million customers)",
+   "https://www.nasdaq.com/articles/aib-group-h1-earnings-call-highlights"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

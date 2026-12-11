@@ -1,0 +1,118 @@
+{
+ "id": 531,
+ "name": "BRAC Bank",
+ "country": "Bangladesh",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "BDT",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "BRAC Bank is one of Bangladesh's leading private banks, founded in 2001 by Sir Fazle Hasan Abed to serve small and medium businesses and led by Managing Director and CEO Tareq Refat Ullah Khan. It owns 51% of bKash, the country's largest mobile financial service with about 82 million customers, and runs the Astha retail app and CorpNet corporate platform. Its NPL ratio was 2.27% at end-2025 versus over 30% for the sector, consolidated profit rose 57% in the first half of 2026, and it was Bangladesh's third-largest remittance bank in FY26 with $2.97 billion of inflows. No crypto services were found. It is supervised by Bangladesh Bank.",
+  "fullName": "BRAC Bank PLC",
+  "website": "https://www.bracbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Bengali"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BB"
+  ],
+  "area": {
+   "Asia": "Bangladesh"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Owns bKash",
+    "Majority stake in 82-million-user wallet"
+   ],
+   [
+    "Clean loan book",
+    "NPL 2.27% vs sector over 30%"
+   ]
+  ],
+  "cons": [
+   [
+    "Country risk",
+    "Bangladesh banking sector under stress"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 2001,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "The Daily Star: BRAC Bank from SME roots (NPL, bKash)",
+   "https://www.thedailystar.net/business/economy/news/brac-bank-rises-sme-roots-banking-leader-4215806"
+  ],
+  [
+   "bdnews24: BRAC Bank H1 2026 profit",
+   "https://bdnews24.com/business/7758794c5605"
+  ],
+  [
+   "TBS: bKash ownership",
+   "https://www.tbsnews.net/node/1438551"
+  ],
+  [
+   "Dhaka Tribune: third-largest remittance bank",
+   "https://www.dhakatribune.com/business/banks/415131/brac-bank-becomes-bangladesh-s-third-largest"
+  ],
+  [
+   "Prothom Alo: CEO Tareq Refat Ullah Khan",
+   "https://en.prothomalo.com/corporate/fcnsfcpe87"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

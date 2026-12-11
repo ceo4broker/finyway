@@ -1,0 +1,111 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 186,
+ "name": "C6 Bank",
+ "country": "Brazil",
+ "cur": [
+  "BRL",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "C6 Bank is a Brazilian digital bank launched in 2019 and partly owned by JPMorganChase. It offers a free current account, Mastercard credit and debit cards (including Black and the metal Graphene), the C6 Invest platform, business and MEI accounts, and C6 Conta Global — Brazil's first dollar and euro account, with a 0.7% spread on remittances and fee-free withdrawals at Chase ATMs in the US. Crypto exposure is only through funds and ETFs, not direct crypto accounts.",
+  "fullName": "Banco C6 S.A.",
+  "idn": "CNPJ 31.872.495/0001-72",
+  "address": "Av. 9 de Julho 3186, São Paulo, SP 01406-000, Brazil",
+  "founded": 2019,
+  "website": "https://www.c6bank.com.br",
+  "regulators": [
+   "BCB",
+   "CVM"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Portuguese"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "South America": "Brazil"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "mobile",
+   "languages",
+   "products"
+  ],
+  "pros": [
+   [
+    "Dollar and euro account",
+    "C6 Conta Global with a 0.7% remittance spread"
+   ],
+   [
+    "Zero Account Maintenance Fees",
+    "Free current account"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "US$/€5 per ATM withdrawal and US$/€10 for incoming wires on the Global Account"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "C6 Bank: C6 Conta Global fees",
+   "https://www.c6bank.com.br/conta-global/"
+  ],
+  [
+   "C6 Bank: JPMorganChase partnership",
+   "https://www.c6bank.com.br/"
+  ],
+  [
+   "App Store: C6 Bank (Banco C6 S.A.)",
+   "https://apps.apple.com/app/id1463463143"
+  ],
+  [
+   "C6 Bank blog: crypto funds",
+   "https://www.c6bank.com.br/blog/quer-investir-em-criptoativos-fundos-deixam-isso-mais-facil"
+  ],
+  [
+   "Money Times: C6 crypto funds via Hashdex",
+   "https://www.moneytimes.com.br/plataforma-da-c6-bank-permite-que-clientes-invistam-em-fundos-cripto-da-hashdex/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,118 @@
+{
+ "id": 413,
+ "name": "Air Bank",
+ "country": "Czech Republic",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CZK",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Air Bank is a Czech retail bank launched on 22 November 2011 and owned by PPF Group through Home Credit N.V., known for simple, low-fee accounts and its My Air app. It had about 2.1 million clients in mid-2026 and its group earned a net profit of CZK 3.848 billion in 2025 (+23%); it offers everyday banking, savings, loans, mortgages (including renewal of the fixed rate in the app), US shares in the app, the DIP pension account, the Cvak payment solution and O2 customer benefits. Clients can withdraw cash free of charge from a shared network of almost 2,000 ATMs with Komerční banka, MONETA and UniCredit. No crypto services were found.",
+  "fullName": "Air Bank a.s.",
+  "website": "https://www.airbank.cz",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Czech"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CNB"
+  ],
+  "area": {
+   "Europe": "Czech Republic"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Low fees",
+    "Simple accounts with few charges"
+   ],
+   [
+    "Shared ATM network",
+    "About 2,000 free ATMs"
+   ]
+  ],
+  "cons": [
+   [
+    "Czech market only",
+    "For Czech residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "E15: Air Bank record half-year (2.1 million clients)",
+   "https://www.e15.cz/byznys/finance-a-bankovnictvi/air-bank-hlasi-rekordni-pololeti-zisk-skocil-o-petinu-klientu-uz-ma-2-1-milionu-1435301"
+  ],
+  [
+   "Měšec: Air Bank 2025 profit",
+   "https://www.mesec.cz/adresar/air-bank/aktuality/"
+  ],
+  [
+   "Banky.cz: Air Bank (2011, PPF, products)",
+   "https://www.banky.cz/banky/air-bank/bankomaty/beroun/"
+  ],
+  [
+   "Banky.cz: Air Bank shared ATMs",
+   "https://www.banky.cz/banky/air-bank/vkladomaty/olomouc/"
+  ],
+  [
+   "Novinky: Air Bank and PPF",
+   "https://www.novinky.cz/clanek/ekonomika-skupine-air-bank-loni-stoupl-cisty-zisk-o-23-procent-40567066"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

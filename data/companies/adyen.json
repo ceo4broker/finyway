@@ -1,0 +1,125 @@
+{
+ "id": 129,
+ "name": "Adyen",
+ "country": "Netherlands",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "PSP",
+  "Bank",
+  "Payment Processor"
+ ],
+ "license": "Retail and Commercial Banks",
+ "crypto": false,
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "USD",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "Adyen N.V. is an Amsterdam-based global payments platform for large merchants, founded in 2006 and listed on Euronext Amsterdam since 2018. It processes online, in-app and in-person payments on a single platform and acts as its own acquirer. Pricing is Interchange++ or blended: a fixed processing fee per transaction (around €0.11 / $0.13) plus a payment-method fee, with no setup or monthly fees. Adyen N.V. is a credit institution licensed by De Nederlandsche Bank and passported across the EEA; in the UK it operates as a branch authorised by the PRA and regulated by the FCA. No crypto services were found.",
+  "fullName": "Adyen N.V.",
+  "website": "https://www.adyen.com",
+  "founded": 2006,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "Discover Financial Services",
+   "Japan Credit Bureau",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange"
+  ],
+  "na": [
+   "Products"
+  ],
+  "regulators": [
+   "DNB",
+   "ECB",
+   "PRA",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "Netherlands"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "cards",
+   "transfers",
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Own banking licence",
+    "Acquires directly as a licensed bank"
+   ],
+   [
+    "Interchange++ pricing",
+    "Transparent pass-through pricing at scale"
+   ]
+  ],
+  "cons": [
+   [
+    "Enterprise focus",
+    "Built for large merchants; less suited to small businesses"
+   ],
+   [
+    "Integration effort",
+    "Requires technical integration work"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Adyen: European licences (DNB)",
+   "https://www.adyen.com/en_GB/licenses/europe"
+  ],
+  [
+   "Adyen: EMEA licences (PRA)",
+   "https://www.adyen.com/licenses/emea"
+  ],
+  [
+   "Adyen: accounting principles (Interchange++)",
+   "https://www.adyen.com/legal/accounting-principles-for-afp"
+  ],
+  [
+   "European Alternatives: Adyen",
+   "https://europe-alternatives.pages.dev/en/company/adyen/"
+  ],
+  [
+   "European Purpose: Adyen pricing",
+   "https://europeanpurpose.com/tool/adyen"
+  ],
+  [
+   "Yahoo Finance: Adyen banking licence",
+   "https://uk.finance.yahoo.com/news/dutch-payments-processor-takes-pan-124909791.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

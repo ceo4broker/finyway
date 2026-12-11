@@ -1,0 +1,120 @@
+{
+ "id": 393,
+ "name": "ABN AMRO",
+ "country": "Netherlands",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "ABN AMRO is one of the three largest Dutch banks, based in Amsterdam and led by CEO Marguerite Bérard, offering personal, business, private and corporate banking across Northwest Europe; it held a 21% share of new Dutch mortgages in late 2025 and earned €693 million in Q1 2026 with a CET1 ratio of 15.5%. In 2026 it completed the purchase of NIBC from Blackstone (about €960 million), adding about 325,000 savings and 200,000 mortgage clients, and it owns the neobroker BUX, where users can invest in shares, ETFs and cryptocurrencies. The bank itself offers no crypto accounts. It is supervised by De Nederlandsche Bank within the ECB's banking supervision.",
+  "fullName": "ABN AMRO Bank N.V.",
+  "website": "https://www.abnamro.nl",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Dutch",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "DNB",
+   "ECB"
+  ],
+  "area": {
+   "Europe": "Netherlands"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Strong in mortgages",
+    "21% share of new Dutch mortgages"
+   ],
+   [
+    "Investing via BUX",
+    "Neobroker subsidiary for shares, ETFs and crypto"
+   ]
+  ],
+  "cons": [
+   [
+    "Mainly Dutch market",
+    "Focused on the Netherlands"
+   ],
+   [
+    "No crypto in the bank",
+    "Crypto only via BUX"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "ABN AMRO: Q1 2026 results",
+   "https://www.abnamro.com/en/news/abn-amro-posts-net-profit-of-eur-693-million-in-q1-2026"
+  ],
+  [
+   "Euronext: ABN AMRO Q4 2025 (21% mortgages)",
+   "https://live.euronext.com/en/products/equities/company-news/2026-02-11-abn-amro-posts-net-profit-eur-410-million-q4-2025"
+  ],
+  [
+   "ABN AMRO: completes NIBC acquisition",
+   "https://www.abnamro.com/en/news/abn-amro-completes-acquisition-of-nibc"
+  ],
+  [
+   "WealthBriefing: NIBC price",
+   "https://www.wealthbriefing.com/html/printarticle.php?id=206899"
+  ],
+  [
+   "Finextra: ABN AMRO acquires BUX",
+   "https://www.finextra.com/newsarticle/43434/abn-amro-acquires-european-neobroker-bux"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

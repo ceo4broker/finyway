@@ -1,0 +1,106 @@
+{
+  "id": 459,
+  "name": "BLIK",
+  "country": "Poland",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Digital Wallet"
+  ],
+  "ctype": [
+    "PI",
+    "Digital Wallet"
+  ],
+  "license": "Payment Institutions (PIs)",
+  "comm": "Medium-Low",
+  "cur": [
+    "PLN",
+    "EUR"
+  ],
+  "detail": {
+    "desc": "BLIK is Poland's most popular mobile payment system, built into the apps of Polish banks and operated by Polski Standard Płatności, owned by Alior Bank, Bank Millennium, Erste Bank Polska, ING Bank Śląski, mBank, PKO Bank Polski and Mastercard. Users pay online, in shops (with a code or contactless), withdraw cash and send money to a phone number; BLIK had 21.1 million active users and processed 822 million transactions in the third quarter of 2026, and it now supports recurring payments, pay-later and payments in Slovakia and eurozone e-commerce. In September 2026 the National Bank of Poland classed it as a systemically important payment system. Users access it through their bank's app rather than a separate BLIK account.",
+    "fullName": "Polski Standard Płatności sp. z o.o.",
+    "website": "https://www.blik.com",
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "Polish",
+      "English"
+    ],
+    "cards": [
+      "Mastercard"
+    ],
+    "features": [],
+    "na": [
+      "Products",
+      "Features",
+      "Authorities"
+    ],
+    "regulators": [
+      "KNF"
+    ],
+    "auth": [],
+    "area": {
+      "Europe": "Poland"
+    },
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "license",
+      "regulators",
+      "cards",
+      "fullName"
+    ],
+    "pros": [
+      [
+        "Hugely popular",
+        "21 million active users in Poland"
+      ],
+      [
+        "Many uses",
+        "Online, in-store, ATM and phone transfers"
+      ]
+    ],
+    "cons": [
+      [
+        "No own account",
+        "Works only through bank apps"
+      ],
+      [
+        "Mostly Poland",
+        "Limited use abroad"
+      ]
+    ],
+    "transfers": [
+      "BLIK"
+    ]
+  },
+  "refs": [
+    [
+      "BLIK: first half of 2026",
+      "https://www.blik.com/en/blik-delivers-a-strong-first-half-of-2026-1-6-billion-transactions-and-over-2-million-more-active-users-year-on-year"
+    ],
+    [
+      "BLIK: pressroom Q3 2026",
+      "https://www.blik.com/en/pressroom"
+    ],
+    [
+      "Infor: BLIK 21.1 million active users",
+      "https://www.infor.pl/twoje-pieniadze/zakupy/7575503,tak-polacy-najchetniej-placa-za-zakupy.html"
+    ],
+    [
+      "RMF24: BLIK shareholders",
+      "https://www.rmf24.pl/zdrowie/news-polacy-pokochali-blika-statystyki-robia-wrazenie,nIdn,1024744"
+    ],
+    [
+      "GSMonline: systemically important system (NBP)",
+      "https://gsmonline.pl/artykuly/blik-nie-zwalnia-polacy-korzystaja-z-niego-na-niespotykana-skale"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

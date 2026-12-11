@@ -1,0 +1,120 @@
+{
+ "id": 477,
+ "name": "Banca Transilvania",
+ "country": "Romania",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "RON",
+  "EUR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Banca Transilvania (BT) is Romania's largest bank, based in Cluj-Napoca and led by CEO Ömer Tetik, with more than 5.17 million active clients (September 2026), over 5 million of whom use its digital services such as the BT Pay app. In 2025 it merged with OTP Bank Romania and ranked first among large Romanian banks for customer satisfaction (NPS); BT Group earned RON 2.5 billion in the first half of 2026 (+26.8%) and its assets reached RON 242 billion. It is also growing among the Romanian diaspora and in Moldova. No crypto services were found. It is supervised by the National Bank of Romania (BNR).",
+  "fullName": "Banca Transilvania S.A.",
+  "website": "https://www.bancatransilvania.ro",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Romanian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BNR"
+  ],
+  "area": {
+   "Europe": "Romania"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Romania's largest bank",
+    "More than 5 million active clients"
+   ],
+   [
+    "Top satisfaction",
+    "Highest NPS among large Romanian banks"
+   ]
+  ],
+  "cons": [
+   [
+    "Turnover tax",
+    "Higher bank taxes in Romania weigh on results"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Forbes Romania: BT 9M 2026 (5.17 million clients)",
+   "https://www.forbes.ro/?p=532960"
+  ],
+  [
+   "Banca Transilvania: H1 2026 results",
+   "https://www.bancatransilvania.ro/news/en/comunicate-de-presa/banca-transilvania-si-a-continuat-cresterea-in-primele-sase-luni-sustinand-economia-romaneasca"
+  ],
+  [
+   "Forbes Romania: BT 2025 (NPS, OTP merger)",
+   "https://www.forbes.ro/?p=489670"
+  ],
+  [
+   "BVB: BT Q1 2026 results",
+   "https://bvb.ro/infocont/infocont26/TLV_20260522075319_Rezultate-financiare-31-03-2026.pdf"
+  ],
+  [
+   "Capital: BT Q1 2026 (cost ratio incl. turnover tax)",
+   "https://www.capital.ro/rezultate-banca-transilvania-cum-a-evoluat-in-t1-2026-omer-tetik-crestem-la-dimensiunea-unui-campion-regional.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

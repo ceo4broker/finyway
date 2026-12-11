@@ -1,0 +1,123 @@
+{
+ "id": 465,
+ "name": "Belfius",
+ "country": "Belgium",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Belfius is a Belgian bank-insurer owned by the Belgian state, serving more than 3.8 million customers — individuals, SMEs, corporates and the public and social sector — under CEO Marc Raisière. It had €212.8 billion of savings and investments and a 15.5% solvency ratio in mid-2026, granted €12.5 billion in new long-term loans in the first half, and reports 94% customer satisfaction; its app has over 2.2 million users and the AI assistant Hey Belfius, and it runs the digital investment platform Re=Bel. Under its Unlock 2030 strategy it plans international expansion. No crypto services were found. It is supervised by the ECB, the National Bank of Belgium and the FSMA.",
+  "fullName": "Belfius Bank SA/NV",
+  "website": "https://www.belfius.be",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Dutch",
+   "French",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "NBB",
+   "FSMA"
+  ],
+  "area": {
+   "Europe": "Belgium"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "High satisfaction",
+    "94% satisfied customers"
+   ],
+   [
+    "Bank and insurer",
+    "Banking and insurance in one"
+   ]
+  ],
+  "cons": [
+   [
+    "Belgium focus",
+    "Retail mainly for Belgian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "auth": [
+   "FSMA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Belfius: results 2025 (3.8 million customers)",
+   "https://www.belfius.be/about-us/dam/corporate/investors/results/fr/Resultats-2025.pdf"
+  ],
+  [
+   "Belfius: half-year results 2026",
+   "https://www.belfius.be/site/about-us/fr/press-room/actualites/resultats-1s-2026/"
+  ],
+  [
+   "Belfius: half-year press release (app users)",
+   "https://www.belfius.be/about-us/dam/corporate/press-room/press-articles/downloads/fr/2026/Communiqué Belfius_Résultats semestriels 2026.pdf"
+  ],
+  [
+   "Belfius: 1H 2026 analyst conference (Unlock 2030)",
+   "https://www.belfius.be/about-us/dam/corporate/investors/results/en/1H 2026 Analysts an Investors Conference.pdf"
+  ],
+  [
+   "Belfius: results 2025 (Re=Bel)",
+   "https://www.belfius.be/about-us/en/news/results-2025"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

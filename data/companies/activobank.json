@@ -1,0 +1,105 @@
+{
+ "id": 163,
+ "name": "ActivoBank",
+ "country": "Portugal",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "ActivoBank is the digital bank of the Millennium bcp group in Portugal, founded in 1994 as Banco7 and renamed in 2001. Accounts are opened in the app with the Digital Mobile Key; the Conta Simples, with or without salary, has zero annual cost according to DECO PROteste (January 2026), with Visa debit and credit cards, ETF investing and a few branches. Cash and cheques can be deposited at Millennium bcp branches and machines.",
+  "fullName": "Banco ActivoBank, S.A.",
+  "founded": 1994,
+  "website": "https://www.activobank.pt",
+  "regulators": [
+   "BdP"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Portugal"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "regulators",
+   "transfers",
+   "mobile",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Conta Simples with zero annual cost"
+   ],
+   [
+    "Big bank backing",
+    "Millennium bcp group; deposits at its branches"
+   ]
+  ],
+  "cons": [
+   [
+    "Residents only",
+    "Online opening needs a Portuguese NIF or Digital Mobile Key"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Millennium bcp: DECO choice for ActivoBank accounts (Jan 2026)",
+   "https://ind.millenniumbcp.pt/pt/Institucional/imprensa/Documents/2026/DECO_Escolha_acertada_ActivoBank_21012026.pdf"
+  ],
+  [
+   "ActivoBank: price list",
+   "https://www.activobank.pt/PDF/precarios/precario_jul26.pdf"
+  ],
+  [
+   "ActivoBank: open an account",
+   "https://www.activobank.pt/en/contas"
+  ],
+  [
+   "EuroDicas: how ActivoBank works",
+   "https://www.eurodicas.com.br/activobank-como-funciona/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

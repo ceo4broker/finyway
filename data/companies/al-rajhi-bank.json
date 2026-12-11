@@ -1,0 +1,119 @@
+{
+ "id": 419,
+ "name": "Al Rajhi Bank",
+ "country": "Saudi Arabia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "SAR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Al Rajhi Bank (alrajhi bank) is one of the world's largest Islamic banks, founded in 1957 and based in Riyadh, with more than 19 million customers, 537 branches and 4,322 ATMs in Saudi Arabia and total assets of about SAR 1,043 billion. It earned a record SAR 24.8 billion in 2025 (+26%) and SAR 20.9 billion in the first nine months of 2026 (+13%). All products are Sharia-compliant; group companies include Al Rajhi Capital (brokerage), Al Rajhi Takaful (insurance), Emkan (microfinance), Neoleap (payments) and the Drahim money app, and 97% of new retail customers are onboarded online. No crypto services were found. It is supervised by the Saudi Central Bank (SAMA).",
+  "fullName": "Al Rajhi Banking and Investment Corporation",
+  "website": "https://www.alrajhibank.com.sa",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SAMA"
+  ],
+  "area": {
+   "Asia": "Saudi Arabia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Islamic banking",
+    "Fully Sharia-compliant products"
+   ],
+   [
+    "Huge network",
+    "19 million customers and 537 branches"
+   ]
+  ],
+  "cons": [
+   [
+    "Saudi focus",
+    "Mainly for residents of Saudi Arabia"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 1957,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Al Rajhi Bank: homepage (customers, branches, ATMs)",
+   "https://www.alrajhibank.com.sa/en/"
+  ],
+  [
+   "Al Rajhi Bank: 9M 2026 results",
+   "https://www.alrajhibank.com.sa/en/about-alrajhi-bank/media-center/2026/alrajhiq3"
+  ],
+  [
+   "The Asian Banker: Al Rajhi 2025 profit",
+   "https://www.theasianbanker.com/updates-and-articles/al-rajhi-bank-posts-26-profit-growth-driven-by-diversification-and-lending-shift"
+  ],
+  [
+   "Al Rajhi Bank: digitalisation 2025",
+   "https://alrajhibank.com.sa/ir25/services/pdf/digitalisation_and_automation.pdf"
+  ],
+  [
+   "Al Rajhi Bank: strategic direction (group companies)",
+   "https://www.alrajhibank.com.sa/ir25/context/strategic_direction.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

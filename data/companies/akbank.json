@@ -1,0 +1,120 @@
+{
+ "id": 415,
+ "name": "Akbank",
+ "country": "Turkey",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "TRY",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Akbank is one of Turkey's largest private banks, part of the Sabancı Group and led by CEO Kaan Gür, serving 15.5 million active customers (up 7 million since end-2021) with retail, SME, corporate and digital banking and growing AI-based services. It earned a consolidated net profit of TL 45.9 billion in the first nine months of 2026 and extended more than TL 3 trillion of loans. Akbank does not offer crypto trading itself, but runs promotions with the crypto platform Stablex for customers who verify their Stablex accounts with Akbank. It is supervised by Turkey's banking regulator BDDK.",
+  "fullName": "Akbank T.A.Ş.",
+  "website": "https://www.akbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BDDK"
+  ],
+  "area": {
+   "Europe": "Turkey"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Large customer base",
+    "15.5 million active customers"
+   ],
+   [
+    "Digital and AI focus",
+    "Heavy investment in digital services"
+   ]
+  ],
+  "cons": [
+   [
+    "Lira volatility",
+    "High inflation and currency risk in Turkey"
+   ],
+   [
+    "No own crypto",
+    "Crypto only via partner Stablex"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Dünya: Akbank 9M 2026 (15.5 million customers)",
+   "https://dunya.com/ekonomi/kredi-destegi-3-trilyonu-gecti-musteri-sayisi-155-milyona-cikti-haberi-849408"
+  ],
+  [
+   "Capital: Akbank CEO year-end review",
+   "https://www.capital.com.tr/finans/bankacilik/akbankta-degisen-dunyanin-ihtiyaclarina-onculuk-eden-cozumler-gelistiriyoruz"
+  ],
+  [
+   "Akbank: 9M 2026 loans",
+   "https://www.akbank.com/en/news/akbank-supports-the-turkish-economy-through-loans-of-tl-3-trillion-35-billion-in-the-nine-months-of-2026"
+  ],
+  [
+   "Akbank: Stablex crypto commission offer",
+   "https://www.akbank.com/1e1-bankacilik/ayricaliklar-dunyasi/stablex-islemlerinde-1e1-ozel-komisyon-indirimi"
+  ],
+  [
+   "Sabancı IR: Akbank segment",
+   "https://yatirimciiliskileri.sabanci.com/en/segments/detail/Akbank/204/555/0"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

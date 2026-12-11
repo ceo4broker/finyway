@@ -1,0 +1,120 @@
+{
+ "id": 433,
+ "name": "ANZ",
+ "country": "Australia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "AUD",
+  "NZD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "ANZ (Australia and New Zealand Banking Group) is one of Australia's four major banks, with large operations in New Zealand and institutional banking across Asia and the Pacific, led by CEO Nuno Matos under its ANZ 2030 strategy. It made a net profit of A$7.27 billion in fiscal 2026 with a CET1 ratio of 11.99%. It bought Suncorp Bank in 2024 for A$4.9 billion and plans to complete its integration by June 2027, moving customers to a single ANZ digital platform and brand. No retail crypto services were found. It is regulated by APRA and ASIC.",
+  "fullName": "Australia and New Zealand Banking Group Limited",
+  "website": "https://www.anz.com.au",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "APRA",
+   "ASIC"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Strong in Asia-Pacific",
+    "Australia, New Zealand and Asia"
+   ],
+   [
+    "Growing with Suncorp",
+    "Suncorp Bank being merged in"
+   ]
+  ],
+  "cons": [
+   [
+    "Integration changes",
+    "Suncorp customers moving to ANZ by 2027"
+   ],
+   [
+    "No retail crypto",
+    "No crypto services for individuals"
+   ]
+  ],
+  "auth": [
+   "ASIC"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Canberra Times: ANZ FY26 profit and Suncorp",
+   "https://www.canberratimes.com.au/story/9387895/anz-plan-delivers-with-big-banks-best-result-in-years/"
+  ],
+  [
+   "ANZ: FY26 result",
+   "https://www.anz.com.au/newsroom/media/2026/november/2026-full-year-result---proposed-final-dividend/"
+  ],
+  [
+   "ANZ: CEO remarks FY26",
+   "https://www.anz.com.au/newsroom/media/2026/november/anz-ceo-nuno-matos-remarks-investor-briefing-anz-2026-full-year-results/"
+  ],
+  [
+   "Interest.co.nz: ANZ CET1",
+   "https://www.interest.co.nz/sites/default/files/2026-11/ANZ%20Group%20press%20release.pdf"
+  ],
+  [
+   "ANZ: annual report 2026",
+   "https://announcements.asx.com.au/asxpdf/20261109/pdf/076cgg1vdh0167.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

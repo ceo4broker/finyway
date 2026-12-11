@@ -1,0 +1,108 @@
+{
+ "country": "United States",
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "seg": [
+  "Individuals"
+ ],
+ "id": 376,
+ "name": "Ally Bank",
+ "detail": {
+  "regulators": [
+   "FDIC",
+   "CFPB"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "desc": "Ally Bank is an online-only US bank with no branches, offering savings, money market, CDs and the Spending Account, all with no monthly maintenance fees. The Spending Account has no minimum balance and no overdraft fees, free CoverDraft cover up to $250, a Mastercard debit card, 75,000+ fee-free Allpoint and MoneyPass ATMs, paychecks up to two days early and spending buckets; international transactions cost up to 1%. Ally also provides auto financing, Ally Invest trading and credit cards; 24/7 phone support. Deposits are FDIC-insured.",
+  "fullName": "Ally Bank",
+  "website": "https://www.ally.com",
+  "cards": [
+   "Mastercard"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts",
+   "Loans - Car loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "unverified": [
+   "regulators",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly or overdraft fees"
+   ],
+   [
+    "Extensive ATM Network",
+    "75,000+ fee-free ATMs"
+   ]
+  ],
+  "cons": [
+   [
+    "No branches",
+    "Online only; cash deposits limited"
+   ],
+   [
+    "Expensive International Wire Transfers",
+    "No outgoing international wires; up to 1% fee abroad"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Ally: Straight Talk product guide (fees)",
+   "https://www.ally.com/docs/bank/straight-talk-product-guide"
+  ],
+  [
+   "Ally: Mastercard debit card",
+   "https://www.ally.com/go/bank/auto-customer-cash-offer/"
+  ],
+  [
+   "Money Crashers: Ally Spending Account review",
+   "https://www.moneycrashers.com/ally-bank-spending-account-review/"
+  ],
+  [
+   "CNBC Select: Ally Spending Account review",
+   "https://www.cnbc.com/select/ally-interest-checking-account-review/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

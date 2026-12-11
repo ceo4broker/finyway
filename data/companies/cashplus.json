@@ -1,0 +1,86 @@
+{
+ "id": 118,
+ "name": "Zempler Bank",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities",
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Zempler Bank, formerly Cashplus, is a UK bank for small businesses and sole traders: Business Go (free), Business Extra (£9 a month) and Business Pro (£19 a month), plus the Freedom and Activeplus personal current accounts. Authorised by the PRA and regulated by the FCA and PRA; eligible deposits are FSCS-protected up to £120,000.",
+  "fullName": "Zempler Bank Limited",
+  "idn": "04947027",
+  "address": "Cottons Centre, Cottons Lane, London SE1 2QG, United Kingdom",
+  "website": "https://www.zemplerbank.com",
+  "regulators": [
+   "PRA",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "Expense Management Tools"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "crypto",
+   "features",
+   "mobile",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Business Go account has no monthly fee"
+   ]
+  ],
+  "cons": []
+ },
+ "refs": [
+  [
+   "Zempler Bank (formerly Cashplus)",
+   "https://www.zemplerbank.com/"
+  ],
+  [
+   "Companies House 04947027",
+   "https://find-and-update.company-information.service.gov.uk/company/04947027"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

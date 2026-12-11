@@ -1,0 +1,120 @@
+{
+ "id": 475,
+ "name": "Bank of Valletta",
+ "country": "Malta",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank of Valletta (BOV) is Malta's largest bank, describing itself as the 'Bank of Choice in Malta', chaired by economist Gordon Cordina and led by CEO Kenneth Farrugia. It made a pre-tax profit of €260.4 million in 2025 (17.9% return on equity) and €189.6 million in the first nine months of 2026, and paid one of its highest dividends in recent years. After past AML problems it has invested heavily in its anti-money-laundering framework, with a team of about 150 people. No crypto services were found. Bank of Valletta p.l.c. is licensed by the Malta Financial Services Authority and supervised by the ECB.",
+  "fullName": "Bank of Valletta p.l.c.",
+  "website": "https://www.bov.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Maltese"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "MFSA"
+  ],
+  "area": {
+   "Europe": "Malta"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Malta's main bank",
+    "Largest bank in Malta"
+   ],
+   [
+    "Strong capital",
+    "High returns and dividends"
+   ]
+  ],
+  "cons": [
+   [
+    "Malta focus",
+    "Retail mainly for Maltese residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "auth": [
+   "MFSA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Malta Chamber: BOV 2025 results",
+   "https://maltachamber.org.mt/bov-closes-financial-year-2025-with-e260-4m-profit-before-tax/"
+  ],
+  [
+   "MaltaToday: BOV 9M 2026",
+   "https://www.maltatoday.com.mt/business/business_news/145344/bov_reports_1896_million_in_profit_before_tax"
+  ],
+  [
+   "BOV: annual report 2025 (MFSA licence)",
+   "https://www.bov.com/api/v1/download/bov-annual-report-2025"
+  ],
+  [
+   "Malta CEOs: BOV AML team",
+   "https://maltaceos.mt/bov-reports-strong-performance-as-leaders-highlight-banks-role-in-maltas-economic-resilience/"
+  ],
+  [
+   "Malta Chamber: BOV 52nd AGM dividend",
+   "https://maltachamber.org.mt/bov-approves-strong-dividend-at-its-52nd-agm/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

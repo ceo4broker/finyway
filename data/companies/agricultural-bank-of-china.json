@@ -1,0 +1,117 @@
+{
+ "id": 508,
+ "name": "Agricultural Bank of China",
+ "country": "China",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CNY",
+  "USD",
+  "HKD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Agricultural Bank of China (ABC) is one of China's big four state-owned banks, tracing back to 1951, restored in 1979 and listed in Shanghai and Hong Kong since 2010, with a mission to serve agriculture, rural areas and farmers. By June 2026 it had 905 million personal customers — the most in the industry — over 14 million corporate customers, 829 million mobile banking users and 77 million credit card customers. It earned RMB 292 billion in 2025. No crypto services were found. It is supervised by the NFRA and the People's Bank of China.",
+  "fullName": "Agricultural Bank of China Limited",
+  "website": "https://www.abchina.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "cards": [
+   "UnionPay",
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "NFRA",
+   "PBOC"
+  ],
+  "area": {
+   "Asia": "China, Hong Kong"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "area"
+  ],
+  "pros": [
+   [
+    "Most customers in China",
+    "905 million personal customers"
+   ],
+   [
+    "Rural reach",
+    "Leading bank for rural areas"
+   ]
+  ],
+  "cons": [
+   [
+    "State-controlled",
+    "Policy-driven lending"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "ABC: 2026 interim call (905 million customers)",
+   "https://www.roic.ai/quote/ACGBY/transcripts"
+  ],
+  [
+   "ABC: 2025 annual report (history)",
+   "https://static.cninfo.com.cn/finalpage/2026-03-31/1225056196.PDF"
+  ],
+  [
+   "HKEX: ABC 2026 interim results",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800437.pdf"
+  ],
+  [
+   "Quartr: ABC 2025 net profit",
+   "https://quartr.com/events/agricultural-bank-of-china-limited-1288-h2-2025_FYz0sG8h"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

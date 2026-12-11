@@ -1,0 +1,110 @@
+{
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "country": "France",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "id": 383,
+ "name": "BNP Paribas",
+ "detail": {
+  "regulators": [
+   "ACPR",
+   "ECB"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "French"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "France"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "desc": "BNP Paribas is France's largest bank, with more than 1,500 branches in France and an online channel. The account costs €2.60 a month for residents (€31.20 a year), included in the Esprit Libre Référence package, whose price depends on the Visa card chosen (Origin, Classic, Premier or Infinite) — from €3.95 to €7.95 a month for 18–24-year-olds and from €7 to €32.65 from age 25. It offers savings, life insurance, securities accounts, consumer loans, mortgages and business banking. Supervised by the ACPR and the ECB.",
+  "fullName": "BNP Paribas SA",
+  "website": "https://mabanque.bnpparibas",
+  "cards": [
+   "Visa"
+  ],
+  "unverified": [
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Big bank backing",
+    "France's largest bank with 1,500+ branches"
+   ],
+   [
+    "Package option",
+    "Esprit Libre bundles account fees, card and insurance"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "€2.60 a month account fee, or an Esprit Libre package from €3.95"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "SMS alerts €2 a month; limited free withdrawals on basic cards"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "BNP Paribas: tariff information document 2026",
+   "https://www.moneyvox.fr/tarif-bancaire/bnp-paribas/pdf/document-information-tarifaire-2026.pdf"
+  ],
+  [
+   "BNP Paribas: Esprit Libre Référence",
+   "https://mabanque.bnpparibas/fr/notre-offre/comptes-cartes-et-services/comptes-et-formules/decouvrir-les-formules-esprit-libre/esprit-libre-reference"
+  ],
+  [
+   "Bourse des crédits: Esprit Libre prices 2026",
+   "https://www.boursedescredits.com/guide-esprit-libre-bnp-paribas-tarifs-services-avis-6507.php"
+  ],
+  [
+   "Moneyvox: BNP Paribas fees",
+   "https://www.moneyvox.fr/tarif-bancaire/bnp-paribas/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

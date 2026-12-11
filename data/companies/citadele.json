@@ -1,0 +1,122 @@
+{
+ "id": 404,
+ "name": "Citadele",
+ "country": "Latvia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Citadele banka is a Riga-headquartered universal bank serving about 413,000 active retail, SME and corporate customers across Latvia, Lithuania and Estonia, with about 1,300 employees. It earned €84.7 million in 2025 and €39.8 million in the first half of 2026, when its loan portfolio reached a record €3.95 billion; its CET1 ratio was 17.3% in September 2026, and in April 2026 Moody's upgraded its long-term deposit rating to A3. Its digital offering includes the C-Trade platform for trading funds, shares, ETFs and bonds in the internet bank and a digital insurance portal. No crypto services were found.",
+  "fullName": "AS Citadele banka",
+  "website": "https://www.citadele.lv",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Latvian",
+   "Lithuanian",
+   "Estonian",
+   "English",
+   "Russian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "LB"
+  ],
+  "area": {
+   "Europe": "Latvia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Strong capital",
+    "CET1 ratio of 17.3%"
+   ],
+   [
+    "Pan-Baltic",
+    "Latvia, Lithuania and Estonia"
+   ]
+  ],
+  "cons": [
+   [
+    "Regional bank",
+    "Only in the Baltics"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Citadele: Q1 2026 results",
+   "https://www.cblgroup.com/en/investors/announcements/2026/citadele-delivers-resilient-start-to-2026-with-solid-q1-performance-and-strong-digital-momentum/"
+  ],
+  [
+   "Citadele: H1 2026 results",
+   "https://www.cblgroup.com/en/media/press-releases/2026/first-half-of-2026-results/"
+  ],
+  [
+   "Citadele: 2025 results (C-Trade)",
+   "https://www.cblgroup.com/en/investors/announcements/2026/citadele-advances-baltic-growth-in-2025-with-eur-1-dot-6-billion-in-new-financing-and-an-expanded-di/"
+  ],
+  [
+   "Citadele: investor highlights (CET1)",
+   "https://www.cblgroup.com/en/investors/highlights"
+  ],
+  [
+   "Citadele: responsible banking statement 2025",
+   "https://www.cblgroup.com/files/pdf/UNEP%20FI%20PRB_self%20assessment%202025.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

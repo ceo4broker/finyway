@@ -1,0 +1,92 @@
+{
+ "id": 100,
+ "name": "Chime",
+ "country": "United States",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Digital Bank"
+ ],
+ "license": "Money Services Business (MSB)",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Chime is a US financial technology company, not a bank: its checking and savings accounts are held at The Bancorp Bank, N.A. and Stride Bank, N.A., members of the FDIC, and it offers a Visa debit card and the Secured Chime Visa credit card.",
+  "fullName": "Chime Financial, Inc.",
+  "address": "101 California Street, Floor 5, San Francisco, CA 94111, United States",
+  "website": "https://www.chime.com",
+  "founded": 2012,
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Microloans"
+  ],
+  "regulators": [
+   "CFPB"
+  ],
+  "auth": [],
+  "na": [
+   "Authorities"
+  ],
+  "risk": "Low risk",
+  "area": {
+   "North America": "United States"
+  },
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No mandatory monthly fees"
+   ]
+  ],
+  "cons": [
+   [
+    "Expensive International Wire Transfers",
+    "US-only accounts; no international wires"
+   ]
+  ],
+  "unverified": [
+   "crypto",
+   "features",
+   "founded",
+   "mobile",
+   "products",
+   "regulators",
+   "transfers"
+  ],
+  "aml": "Medium-Low"
+ },
+ "refs": [
+  [
+   "Chime: policies and partner banks",
+   "https://www.chime.com/policies/"
+  ],
+  [
+   "Chime",
+   "https://www.chime.com"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

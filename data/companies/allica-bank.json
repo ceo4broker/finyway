@@ -1,0 +1,108 @@
+{
+ "id": 117,
+ "name": "Allica Bank",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Allica Bank is a British bank for established small and medium-sized businesses, headquartered in London and Milton Keynes. Its Business Rewards Account has no monthly fees and no transaction fees on bank payments, a Visa deferred debit card with up to 1.5% cashback, an instant-access savings pot and a dedicated UK relationship manager; it also offers commercial mortgages, business loans, overdrafts and savings. It is authorised by the PRA and regulated by the FCA and PRA; deposits are FSCS-protected.",
+  "fullName": "Allica Bank Ltd",
+  "website": "https://www.allica.bank",
+  "regulators": [
+   "FCA",
+   "PRA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "Expense Management Tools",
+   "Personal Manager"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "unverified": [
+   "transfers",
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly or transaction fees on payments"
+   ],
+   [
+    "Personal Manager",
+    "Dedicated UK-based relationship manager"
+   ]
+  ],
+  "cons": [
+   [
+    "Established firms only",
+    "Businesses incorporated at least 12 months; best rates need £50,000 balance"
+   ],
+   [
+    "No cash or cheques",
+    "Cash and cheque deposits are not supported"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Allica Bank: business current account",
+   "https://www.allica.bank/"
+  ],
+  [
+   "Allica Bank: key product information (Visa deferred debit)",
+   "https://allica.bank/business-current-account/key-product-information?hsLang=en"
+  ],
+  [
+   "NerdWallet UK: Allica Bank business account review",
+   "https://www.nerdwallet.com/uk/business-bank-accounts/allica-bank-business-account-review"
+  ],
+  [
+   "Allica Bank: Business Rewards Account vs AIB (CHAPS, FCA/PRA)",
+   "https://allica.bank/aib/rewards-account?hsLang=en"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

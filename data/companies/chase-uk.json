@@ -1,0 +1,95 @@
+{
+ "id": 114,
+ "name": "Chase UK",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Chase UK is the app-based UK bank of J.P. Morgan: current account, Chase Saver and regular saver, round-ups, a credit card and J.P. Morgan Personal Investing, with no fees on card spending abroad. Chase is a trading name of J.P. Morgan Europe Limited, authorised by the PRA and regulated by the FCA and PRA; deposits are FSCS-protected.",
+  "fullName": "J.P. Morgan Europe Limited (trading as Chase)",
+  "idn": "00938937",
+  "address": "25 Bank Street, Canary Wharf, London E14 5JP, United Kingdom",
+  "website": "https://www.chase.co.uk",
+  "regulators": [
+   "PRA",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "unverified": [
+   "cards",
+   "transfers",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly fee"
+   ],
+   [
+    "Cashback & Rewards",
+    "Round-ups and savings boosts"
+   ]
+  ],
+  "cons": [
+   [
+    "Strict Crypto Restrictions",
+    "Payments to crypto exchanges are blocked"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Chase UK",
+   "https://www.chase.co.uk/gb/en/"
+  ],
+  [
+   "Companies House 00938937",
+   "https://find-and-update.company-information.service.gov.uk/company/00938937"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

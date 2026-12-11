@@ -1,0 +1,130 @@
+{
+ "id": 123,
+ "name": "Airwallex",
+ "country": "Australia",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Cross-border Payments",
+  "Merchant Payments",
+  "Card Issuing",
+  "API Banking"
+ ],
+ "ctype": [
+  "PSP",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "crypto": false,
+ "cur": [
+  "AUD",
+  "USD",
+  "EUR",
+  "GBP",
+  "SGD",
+  "HKD",
+  "CAD",
+  "JPY",
+  "NZD",
+  "CNY",
+  "CHF"
+ ],
+ "detail": {
+  "desc": "Airwallex is a global business account and payments platform founded in Melbourne in 2015: multi-currency accounts, FX, cards, online payments and an API. It says it holds 80 licences, including AFSLs from ASIC in Australia, an FCA e-money licence in the UK, a Major Payment Institution licence from MAS in Singapore and US money transmitter licences.",
+  "fullName": "Airwallex Pty Ltd",
+  "website": "https://www.airwallex.com",
+  "founded": 2015,
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT",
+   "SEPA",
+   "ACH Transfers",
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Chinese"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Expense Management Tools",
+   "Acquiring bank"
+  ],
+  "products": [],
+  "regulators": [
+   "ASIC",
+   "AUSTRAC",
+   "FCA",
+   "MAS",
+   "DNB"
+  ],
+  "auth": [
+   "ASIC",
+   "FCA",
+   "MAS"
+  ],
+  "na": [
+   "Products"
+  ],
+  "risk": "Medium risk",
+  "pros": [
+   [
+    "Multi-Currency Accounts",
+    "Business accounts in many currencies"
+   ],
+   [
+    "Fast International Transfers",
+    "Global transfers with local payment rails"
+   ]
+  ],
+  "cons": [],
+  "unverified": [
+   "cards",
+   "crypto",
+   "cur",
+   "features",
+   "languages",
+   "mobile",
+   "transfers"
+  ],
+  "aml": "Medium-High",
+  "area": {
+   "Global": "50+ countries of business registration"
+  }
+ },
+ "refs": [
+  [
+   "Airwallex: how is Airwallex licensed and regulated",
+   "https://help.airwallex.com/hc/en-gb/articles/900001757106"
+  ],
+  [
+   "Airwallex: is Airwallex safe",
+   "https://www.airwallex.com/au/blog/is-airwallex-safe"
+  ],
+  [
+   "Airwallex Malaysia licences (company announcement)",
+   "https://www.airwallex.com/global/newsroom/airwallex-secures-key-regulatory-approvals-for-full-commercial-launch-in"
+  ],
+  [
+   "Airwallex — Acceptable Use Policy",
+   "https://www.airwallex.com/en-uk/terms/acceptable-use-policy"
+  ],
+  [
+   "Airwallex — supported business registration countries (50+)",
+   "https://help.airwallex.com/hc/en-gb/articles/4408591334937"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

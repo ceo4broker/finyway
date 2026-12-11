@@ -1,0 +1,120 @@
+{
+ "id": 466,
+ "name": "Caixa Geral de Depósitos",
+ "country": "Portugal",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Caixa Geral de Depósitos (CGD) is Portugal's state-owned bank and market leader, founded in 1876 and celebrating 150 years in 2026, with about 22.9% of Portuguese deposits, 30.9% of retail deposits and 24.2% of mortgages. It earned €1,434 million in the first nine months of 2026, holds €105.3 billion of customer funds in Portugal and has paid large dividends to the state. It offers everyday accounts, mortgages, consumer and business loans, investment funds and insurance. No crypto services were found. It is supervised by the ECB and Banco de Portugal.",
+  "fullName": "Caixa Geral de Depósitos, S.A.",
+  "website": "https://www.cgd.pt",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BdP"
+  ],
+  "area": {
+   "Europe": "Portugal"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Market leader",
+    "Largest share of Portuguese deposits"
+   ],
+   [
+    "State-owned",
+    "Owned by the Portuguese state"
+   ]
+  ],
+  "cons": [
+   [
+    "Portugal focus",
+    "Retail mainly for Portuguese residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 1876,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "CGD: 9M 2026 results",
+   "https://www.cgd.pt/English/Investor-Relations/Financial-Information/CGD/2026/Documents/Press-Release-EN-3Q-2026.pdf"
+  ],
+  [
+   "RTP: CGD profit to September",
+   "https://www.rtp.pt/noticias/economia/lucros-da-caixa-crescem-2-5-para-1-434-mil-milhoes-ate-setembro_n1777179"
+  ],
+  [
+   "The Portugal News: CGD market shares",
+   "https://www.theportugalnews.com/pt/noticias/2026-07-10/a-caixa-foi-eleita-o-banco-com-melhor-desempenho-de-portugal-e-assegura-o-seu-lugar-no-top-200-mundial/1053280"
+  ],
+  [
+   "CGD: 2025 results presentation (150 years, dividends)",
+   "https://www.cgd.pt/English/Investor-Relations/Financial-Information/CGD/Presentations/Documents/Presentation-Consolidated-Operations-4Q-2025.pdf"
+  ],
+  [
+   "Executive Digest: CGD dividends to the state",
+   "https://executivedigest.sapo.pt/?p=835871"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,114 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": true,
+ "country": "Spain",
+ "id": 387,
+ "name": "BBVA",
+ "detail": {
+  "regulators": [
+   "BdE",
+   "ECB"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "Spain"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "na": [
+   "Authorities"
+  ],
+  "desc": "BBVA (Banco Bilbao Vizcaya Argentaria, S.A.) is Spain's second-largest bank. Its Cuenta Online Sin Comisiones has no fees and no need to bring a salary, with a free Aqua debit card (Visa, no printed numbers, dynamic CVV), free immediate online transfers and free withdrawals at 4,500 BBVA ATMs and 1,800 branches in Spain; card payments in any currency are fee-free up to €300 a month. Since July 2025 all adult retail customers in Spain can buy, sell and hold bitcoin and ether in the BBVA app. It also offers mortgages, loans, investing and business banking.",
+  "fullName": "Banco Bilbao Vizcaya Argentaria, S.A.",
+  "website": "https://www.bbva.es",
+  "cards": [
+   "Visa"
+  ],
+  "unverified": [
+   "mobile",
+   "products"
+  ],
+  "pros": [
+   [
+    "Crypto in a bank app",
+    "Buy, sell and hold bitcoin and ether in the app"
+   ],
+   [
+    "Zero Account Maintenance Fees",
+    "Online account and Aqua debit card free with no conditions"
+   ]
+  ],
+  "cons": [
+   [
+    "Limits on free FX",
+    "Fee-free card payments in other currencies only up to €300 a month"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "4.5% (min €3) for withdrawals at foreign ATMs"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "BBVA: Cuenta Online Sin Comisiones",
+   "https://www.bbva.es/general/landings/captacion/revolucion-selfie.html"
+  ],
+  [
+   "BBVA: bitcoin and ether for all retail customers in Spain",
+   "https://www.bbva.com/en/es/innovation/bbva-launches-its-bitcoin-and-ether-trading-and-custody-service-for-all-retail-customers-in-spain/"
+  ],
+  [
+   "Funds Society: BBVA crypto for retail",
+   "https://www.fundssociety.com/es/?p=278004"
+  ],
+  [
+   "HelpMyCash: Aqua debit card (Visa)",
+   "https://www.helpmycash.com/tarjetas/bbva/tarjeta-aqua-debito"
+  ],
+  [
+   "Rankia: Aqua Débito fees",
+   "https://www.rankia.com/tarjetas/tarjeta-aqua-debito-bbva-bbva"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

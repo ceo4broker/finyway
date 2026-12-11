@@ -1,0 +1,117 @@
+{
+ "id": 227,
+ "name": "Banking Circle",
+ "country": "Luxembourg",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service",
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "Bank",
+  "BaaS Provider"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP",
+  "USD",
+  "DKK",
+  "NOK",
+  "SEK",
+  "AUD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Banking Circle is a Luxembourg-headquartered bank (formerly Saxo Payments, founded in 2013) that provides payments infrastructure, multi-currency accounts and clearing to banks, payment companies and marketplaces through APIs, in 24 currencies. It holds a CSSF banking licence (since 2020) with branches in Denmark, Norway, Sweden, Germany and the UK, subsidiaries in Liechtenstein, Singapore and Australia — including an acquired Australian deposit-taking bank — and processed about 495 million payments. In April 2026 it became the first institution in Luxembourg to hold banking, e-money token and MiCA CASP licences, launching stablecoin settlement with its euro stablecoin EURI, USDC and USDG. Licensed in several countries, so it is multi-jurisdiction.",
+  "fullName": "Banking Circle S.A.",
+  "website": "https://www.bankingcircle.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT",
+   "Faster Payments"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Cryptocurrency exchange"
+  ],
+  "regulators": [
+   "CSSF"
+  ],
+  "area": {
+   "Europe": "Luxembourg, Denmark, Norway, Sweden, Germany, United Kingdom, Liechtenstein",
+   "Asia": "Singapore",
+   "Australia and Oceania": "Australia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "cur"
+  ],
+  "pros": [
+   [
+    "Global bank network",
+    "Branches and subsidiaries in many countries"
+   ],
+   [
+    "Stablecoin settlement",
+    "EURI, USDC and USDG under MiCA"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "No accounts for individuals"
+   ],
+   [
+    "Pricing on request",
+    "No public price list"
+   ]
+  ],
+  "founded": 2013,
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products",
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Banking Circle: LinkedIn (CSSF, branches, subsidiaries)",
+   "https://linkedin.com/company/bankingcircle"
+  ],
+  [
+   "Euromoney: best challenger cash management 2026",
+   "https://www.euromoney.com/article/bmektz1bjfkgs8cs40cssgsss/corporate-banking/the-worlds-best-challenger-for-cash-management-2026-banking-circle/"
+  ],
+  [
+   "Luxembourg Trade & Invest: banking, EMT and CASP",
+   "https://luxembourgtradeandinvest.com/news/banking-circle-sets-regulatory-milestone-in-luxembourg’s-digital-finance-landscape"
+  ],
+  [
+   "Cointelegraph: Banking Circle stablecoin settlement",
+   "https://cointelegraph.com/news/mica-licensed-banking-circle-launches-stablecoin-settlement-europe"
+  ],
+  [
+   "CB Insights: Banking Circle (24 currencies, founded 2013)",
+   "https://www.cbinsights.com/company/banking-circle"
+  ]
+ ],
+ "multi": true,
+ "checked": "2026-12-10",
+ "affp": null
+}

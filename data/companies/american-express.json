@@ -1,0 +1,124 @@
+{
+ "id": 248,
+ "name": "American Express",
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Issuing",
+  "Card Processing"
+ ],
+ "ctype": [
+  "Card Network",
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "High",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "CAD",
+  "AUD",
+  "JPY"
+ ],
+ "detail": {
+  "desc": "American Express (NYSE: AXP) runs a global, closed-loop card network and is both a card issuer and merchant acquirer for consumers, small businesses and corporations. Its premium cards carry annual fees — the US Platinum Card costs $895 a year since September 2025, offering over $3,500 in yearly benefits such as lounge, dining and travel credits and no foreign transaction fees — and fee-based cards made up 73% of new accounts in early 2026. Partners such as Coinbase issue cards on its network. In the US cards are issued by American Express National Bank, chartered and examined by the OCC, which in 2026 issued a civil money penalty order against it. No crypto services of its own were found.",
+  "fullName": "American Express Company",
+  "website": "https://www.americanexpress.com",
+  "founded": 1850,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Spanish",
+   "French",
+   "German",
+   "Japanese"
+  ],
+  "cards": [
+   "American Express"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange"
+  ],
+  "products": [
+   "Payment Cards - Travel",
+   "Payment Cards - CashbackCard"
+  ],
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "regulators": [
+   "OCC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "founded",
+   "languages",
+   "cur",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Premium benefits",
+    "Platinum offers over $3,500 in annual benefits"
+   ],
+   [
+    "No FX fees",
+    "No foreign transaction fees on Platinum"
+   ]
+  ],
+  "cons": [
+   [
+    "High annual fee",
+    "Platinum costs $895 a year"
+   ],
+   [
+    "Acceptance gaps",
+    "Accepted at fewer merchants than Visa or Mastercard in some countries"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "American Express: Platinum cardmember agreement ($895)",
+   "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-adhoc-2025-09-18/platinum-card-09-18-2025.pdf"
+  ],
+  [
+   "Amex IR: updated Platinum cards",
+   "https://ir.americanexpress.com/news/investor-relations-news/investor-relations-news-details/2025/Theres-Nothing-Like-Platinum-American-Express-Unveils-Updated-U-S--Consumer-and-Business-Platinum-Cards-Each-with-Over-3500-in-Annual-Value/default.aspx"
+  ],
+  [
+   "OCC: order against American Express National Bank (2026)",
+   "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-87b.pdf"
+  ],
+  [
+   "American Express: annual report 2025 (closed-loop network)",
+   "https://s26.q4cdn.com/747928648/files/doc_financials/2025/ar/American-Express-Annual-Report-2025.pdf"
+  ],
+  [
+   "Webull/Motley Fool: 73% of new cards fee-based",
+   "https://www.webull.com/news/15231397658174464"
+  ],
+  [
+   "Experian: Amex Platinum (no FX fees)",
+   "https://www.experian.com/credit-cards/details/american-express-platinum-card/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false
+}

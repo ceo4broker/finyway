@@ -1,0 +1,117 @@
+{
+ "id": 521,
+ "name": "CIMB",
+ "country": "Malaysia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "MYR",
+  "SGD",
+  "IDR",
+  "THB",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "CIMB Group is one of ASEAN's leading universal banks, led by Group CEO Novan Amirudin, with major operations in Malaysia, Indonesia (CIMB Niaga), Singapore and Thailand. It earned RM7.9 billion in 2025 (ROE 11.3%) and about RM1.9 billion a quarter in 2026, with deposits of RM524 billion. Its apps include CIMB OCTO and OCTO Biz, it is a partner in Touch 'n Go Digital, and it is launching a Private Wealth offer across its markets and exploring innovations with Ant International; it also takes part in Bank Negara Malaysia's Digital Asset Innovation Hub. No retail crypto services were found. It is supervised by Bank Negara Malaysia.",
+  "fullName": "CIMB Bank Berhad",
+  "website": "https://www.cimb.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Malay",
+   "English",
+   "Chinese"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BNM"
+  ],
+  "area": {
+   "Asia": "Malaysia, Indonesia, Singapore, Thailand"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Regional ASEAN bank",
+    "Malaysia, Indonesia, Singapore, Thailand"
+   ],
+   [
+    "Digital apps",
+    "CIMB OCTO and Touch 'n Go"
+   ]
+  ],
+  "cons": [
+   [
+    "FX headwinds",
+    "Profit hit by stronger ringgit"
+   ],
+   [
+    "No crypto",
+    "No retail crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "CIMB: FY2025 results (RM7.9 billion, apps)",
+   "https://www.cimb.com/en/newsroom/2026/cimb-delivers-net-profit-of-rm7-9-billion-with-roe-at-11-3-percent-strengthens-long-term-value-creation-for-shareholders.html"
+  ],
+  [
+   "Bernama: CIMB 1Q26 (CEO, Private Wealth, Ant)",
+   "https://mrem.bernama.com/viewsm.php?idm=54428"
+  ],
+  [
+   "NST: CIMB Q2 2026",
+   "https://www.nst.com.my/amp/business/corporate/2026/08/1520640/cimb-group-q2-earnings-climb-rm194bil-declares-1965-sen-dividend"
+  ],
+  [
+   "The Star: CIMB 3Q 2026",
+   "https://www.thestar.com.my/business/business-news/2026/11/25/cimb-records-rm188bil-net-profit-in-3q-55c-divshare"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

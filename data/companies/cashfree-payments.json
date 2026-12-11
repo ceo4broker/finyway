@@ -1,0 +1,118 @@
+{
+  "id": 306,
+  "name": "Cashfree Payments",
+  "country": "India",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "INR"
+  ],
+  "detail": {
+    "desc": "Cashfree Payments is a Bengaluru-based payments company that marked 10 years in January 2026, serving more than 1.2 million businesses with a payment gateway (UPI, cards, net banking, wallets), payouts, subscriptions and cross-border collections, and integrations with PayPal and J.P. Morgan Payments. Standard pricing is 1.95% for UPI and domestic cards and 2.99% for international Visa and Mastercard, plus 18% GST; new merchants get 0% on the first ₹20 lakh of monthly sales until 31 March 2027. Cashfree is authorised by the Reserve Bank of India as a payment aggregator (online, physical and cross-border, CoA 266/2025) and as a prepaid payment instrument issuer (CoA 209/2024); in March 2026 the RBI fined it ₹3.10 lakh for non-compliance with certain directions. No crypto services were found.",
+    "fullName": "Cashfree Payments India Private Limited",
+    "website": "https://www.cashfree.com",
+    "founded": 2015,
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "Rupay"
+    ],
+    "features": [
+      "Currency exchange"
+    ],
+    "na": [
+      "Products",
+      "Authorities"
+    ],
+    "regulators": [
+      "RBI"
+    ],
+    "area": {
+      "Asia": "India"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "founded",
+      "languages",
+      "features",
+      "crypto",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Low domestic pricing",
+        "1.95% with 0% offer for new merchants"
+      ],
+      [
+        "Fully licensed",
+        "RBI payment aggregator, cross-border and PPI licences"
+      ]
+    ],
+    "cons": [
+      [
+        "Regulatory penalty",
+        "RBI fine in March 2026"
+      ],
+      [
+        "GST on top",
+        "18% GST added to every fee"
+      ]
+    ],
+    "transfers": [
+      "UPI",
+      "IMPS / NEFT"
+    ]
+  },
+  "refs": [
+    [
+      "Cashfree: official site (RBI CoA 266/2025, 209/2024)",
+      "https://cashfree.com"
+    ],
+    [
+      "Cashfree: payment gateway charges",
+      "https://www.cashfree.com/payment-gateway-charges/"
+    ],
+    [
+      "Cashfree docs: pricing",
+      "https://www.cashfree.com/docs/help/account/pricing.md"
+    ],
+    [
+      "RBI: monetary penalty on Cashfree (March 2026)",
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62386"
+    ],
+    [
+      "Startupik: Razorpay, PayU, Cashfree compared",
+      "https://startupik.com/?p=34529"
+    ],
+    [
+      "Xflow: Cashfree charges (PA-CB)",
+      "https://www.xflowpay.com/blog/cashfree-payment-gateway-charges"
+    ],
+    [
+      "Cashfree: newsroom (10 years)",
+      "https://www.cashfree.com/news-room/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

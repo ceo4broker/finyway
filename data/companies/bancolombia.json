@@ -1,0 +1,118 @@
+{
+ "id": 446,
+ "name": "Bancolombia",
+ "country": "Colombia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "COP",
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Bancolombia is Colombia's largest bank, founded in Medellín about 150 years ago, and since 2025 part of the holding Grupo Cibest with Nequi, Wompi and banks in Panama, Guatemala and El Salvador; its Mi Bancolombia app has about 9.3 million active digital clients. Through the group's crypto company Wenia (licensed by the Bermuda Monetary Authority), clients can buy, sell, send and receive bitcoin, ether, USDC and the peso stablecoin COPW, and buy digital dollars directly in Mi Bancolombia and Nequi; Wenia passed 170,000 users in 2026. In February 2026 the bank suffered a multi-day systems outage and topped complaint rankings for 2025. It is supervised by Colombia's Financial Superintendence (SFC).",
+  "fullName": "Bancolombia S.A.",
+  "website": "https://www.bancolombia.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SFC CO"
+  ],
+  "area": {
+   "South America": "Colombia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products"
+  ],
+  "pros": [
+   [
+    "Crypto in the app",
+    "Wenia crypto and digital dollars in Mi Bancolombia"
+   ],
+   [
+    "Market leader",
+    "Largest bank in Colombia"
+   ]
+  ],
+  "cons": [
+   [
+    "Outages and complaints",
+    "System failures in 2026"
+   ],
+   [
+    "Crypto via offshore subsidiary",
+    "Wenia is a Bermuda company"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Valora Analitik: Wenia 170,000 users",
+   "https://www.valoraanalitik.com/?p=623387"
+  ],
+  [
+   "Portafolio: Wenia licensed in Bermuda",
+   "https://www.portafolio.co/opinion/analisis/wenia-criptos-para-colombia-506864"
+  ],
+  [
+   "Forbes Colombia: digital dollars in Bancolombia and Nequi",
+   "https://forbes.co/2026/03/05/economia-y-finanzas/clientes-de-bancolombia-y-nequi-podran-comprar-dolares-digitales-desde-sus-apps/"
+  ],
+  [
+   "La República: Wenia operations",
+   "https://www.larepublica.co/finanzas/bancolombia-anuncio-el-inicio-de-operacion-de-weina-su-negocio-de-activos-digitales-3852379"
+  ],
+  [
+   "Forbes Colombia: outages and complaints",
+   "https://forbes.co/tag/bancolombia"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,120 @@
+{
+ "id": 478,
+ "name": "BRD Groupe Société Générale",
+ "country": "Romania",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "RON",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "BRD Groupe Société Générale is one of Romania's largest banks, founded on 1 December 1990 and 60.17% owned by France's Société Générale, led by CEO Maria Rousseva; it runs a network of 334 units, the YOU BRD app with 1.9 million users, BRD Sogelease leasing and BRD Asset Management, which manages 12 funds for more than 220,000 clients. It earned RON 1.18 billion in the first nine months of 2026, with results held back by Romania's doubled bank turnover tax. Clients can send free instant payments to people and merchants via RoPay. No crypto services were found. It is supervised by the National Bank of Romania (BNR).",
+  "fullName": "BRD - Groupe Société Générale S.A.",
+  "website": "https://www.brd.ro",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Romanian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BNR"
+  ],
+  "area": {
+   "Europe": "Romania"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Backed by Société Générale",
+    "Majority-owned by a large French group"
+   ],
+   [
+    "Popular app",
+    "YOU BRD with 1.9 million users"
+   ]
+  ],
+  "cons": [
+   [
+    "Higher taxes",
+    "Turnover tax doubled to 4%"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 1990,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Wall-Street.ro: BRD 9M 2026 (YOU BRD users)",
+   "https://www.wall-street.ro/articol/banking/brd-a-facut-profit-de-aproape-12-miliarde-de-lei-in-2026.html"
+  ],
+  [
+   "Economica: BRD 9M 2026 (334 units, turnover tax)",
+   "https://www.economica.net/?p=990216"
+  ],
+  [
+   "BRD: quarterly report Q1 2026 (founding, SG stake)",
+   "https://www.brd.ro/sites/default/files/_files/pdf/BoD%20Report%203M%202026_RO.pdf"
+  ],
+  [
+   "Profit.ro: RoPay in YOU BRD",
+   "https://profit.ro/povesti-cu-profit/financiar/brd-anunta-clientii-extinde-functionalitatile-ropay-in-youbrd-si-lanseaza-platile-ropay-instant-catre-comercianti-22591941"
+  ],
+  [
+   "BVB: BRD H1 2026 report",
+   "https://bvb.ro/infocont/infocont26/BRD_20260730075522_BRD-Raport-semestrial-30062026.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

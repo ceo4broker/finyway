@@ -1,0 +1,110 @@
+{
+ "id": 210,
+ "name": "AMINA Bank",
+ "country": "Switzerland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Crypto Infrastructure"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "CHF",
+  "EUR",
+  "USD"
+ ],
+ "comm": "Medium-High",
+ "crypto": true,
+ "detail": {
+  "desc": "AMINA Bank AG (formerly SEBA Bank, renamed on 1 December 2023) is a Swiss crypto bank in Zug that received a FINMA banking and securities dealer licence in August 2019. It serves professional investors, companies, family offices and institutions with fiat and crypto accounts, custody, trading, staking, lending and investment products, and offers crypto-as-a-service to other banks; it also has an ADGM branch in Abu Dhabi.",
+  "fullName": "AMINA Bank AG",
+  "address": "Kolinplatz 15, 6300 Zug, Switzerland",
+  "founded": 2018,
+  "website": "https://aminagroup.com",
+  "regulators": [
+   "FINMA"
+  ],
+  "auth": [
+   "FINMA"
+  ],
+  "transfers": [
+   "SWIFT",
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "German"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "Personal Manager"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-High",
+  "area": {
+   "Europe": "Switzerland",
+   "Asia": "United Arab Emirates"
+  },
+  "na": [
+   "Card Networks / Card Schemes"
+  ],
+  "unverified": [
+   "cur",
+   "transfers",
+   "mobile",
+   "languages",
+   "products"
+  ],
+  "pros": [
+   [
+    "Swiss bank licence",
+    "FINMA banking and securities dealer licence since 2019"
+   ],
+   [
+    "Crypto in a bank",
+    "Custody, trading, staking and lending in one bank"
+   ]
+  ],
+  "cons": [
+   [
+    "Not for retail",
+    "Aimed at professional investors and institutions"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "AMINA: we've changed our name (SEBA → AMINA)",
+   "https://aminagroup.com/press/weve-changed-our-name/"
+  ],
+  [
+   "The Block: SEBA rebrands to AMINA",
+   "https://www.theblock.co/amp/post/265569/swiss-crypto-bank-seba-rebrands-to-amina"
+  ],
+  [
+   "CB Insights: AMINA Bank (Zug, services)",
+   "https://www.cbinsights.com/company/seba-crypto"
+  ],
+  [
+   "AMINA: FINMA licence",
+   "https://aminagroup.com/press/finma-licence-received/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

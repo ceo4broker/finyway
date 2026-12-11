@@ -1,0 +1,109 @@
+{
+  "id": 234,
+  "name": "Authorize.net",
+  "country": "United States",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "crypto": false,
+  "comm": "Medium-High",
+  "cur": [
+    "USD",
+    "CAD",
+    "GBP",
+    "EUR",
+    "AUD"
+  ],
+  "detail": {
+    "desc": "Authorize.net is a long-established US payment gateway owned by Visa, used by hundreds of thousands of businesses to accept cards, digital wallets, PayPal and eChecks online, by phone and through invoices. Every plan costs $25 a month: All-in-One (merchant account plus gateway) charges 2.9% + 30¢ per transaction, while Gateway Only connects to an existing merchant account for 10¢ per transaction plus a 10¢ daily batch fee; eChecks cost 0.75%. Plans include recurring billing, fraud tools, customer profiles and 24/7 support, with no contract or early termination fees. No crypto services were found.",
+    "fullName": "Authorize.net (Visa Inc.)",
+    "website": "https://www.authorize.net",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "American Express",
+      "Discover Financial Services",
+      "Japan Credit Bureau",
+      "UnionPay"
+    ],
+    "transfers": [
+      "ACH Transfers"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "na": [
+      "Authorities",
+      "Products",
+      "Regulators"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "cur",
+      "languages",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Owned by Visa",
+        "Long-established gateway backed by Visa"
+      ],
+      [
+        "No contract",
+        "No setup contract or early termination fees"
+      ]
+    ],
+    "cons": [
+      [
+        "Monthly fee",
+        "$25 a month on every plan"
+      ],
+      [
+        "Limited in-person",
+        "No robust POS for in-person sales"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Authorize.net: pricing",
+      "https://authorize.net/pricing"
+    ],
+    [
+      "Authorize.net: payments",
+      "https://authorize.net/payments.html"
+    ],
+    [
+      "Authorize.net: sign-up (monthly fee)",
+      "https://www.authorize.net/sign-up.html"
+    ],
+    [
+      "NerdWallet: Stripe vs Authorize.net (Visa owns)",
+      "https://www.nerdwallet.com/business/software/learn/stripe-vs-authorize-net"
+    ],
+    [
+      "Capterra: Authorize.net pricing 2026",
+      "https://www.capterra.com/p/54911/Authorize-Net/"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

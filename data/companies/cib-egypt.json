@@ -1,0 +1,114 @@
+{
+ "id": 495,
+ "name": "CIB Egypt",
+ "country": "Egypt",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EGP",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Commercial International Bank (CIB) is Egypt's largest private-sector bank, listed on the Egyptian Exchange and London, with about 2.5 million customers at the end of 2025 after adding 393,000 new clients that year. It earned EGP 82.2 billion in 2025 (+49%, ROAE 48%) and EGP 63.1 billion in the first nine months of 2026, with one of the lowest cost-to-income ratios in the region (about 15%). It offers retail and business banking, a dedicated business app, loans and deposits. No crypto services were found. It is supervised by the Central Bank of Egypt.",
+  "fullName": "Commercial International Bank (Egypt) S.A.E.",
+  "website": "https://www.cibeg.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBE"
+  ],
+  "area": {
+   "Africa": "Egypt"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Very profitable",
+    "ROAE above 30%"
+   ],
+   [
+    "Fast growth",
+    "380,000 new clients in 9M 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Currency risk",
+    "Exposure to the Egyptian pound"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "LSE: CIB FY2025 earnings (2.5 million clients)",
+   "https://www.lse.co.uk/rns/CBKD/fy25-earnings-release-v1tzy54a96udbio.html"
+  ],
+  [
+   "CIB: 3Q26 press release",
+   "https://www.cibeg.com/-/media/project/downloads/investor-relations/ir-library/earning-releases/2026/3q26-press-release.pdf"
+  ],
+  [
+   "Daily News Egypt: CIB H1 2026",
+   "https://www.dailynewsegypt.com/?p=851380"
+  ],
+  [
+   "Zawya: CIB Q1 2026",
+   "https://www.zawya.com/en/business/banking-and-insurance/egypts-cib-posts-7-rise-in-q1-net-profit-as-loan-growth-accelerates-p17z4p22"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

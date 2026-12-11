@@ -1,0 +1,120 @@
+{
+ "id": 496,
+ "name": "Attijariwafa Bank",
+ "country": "Morocco",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "MAD",
+  "EUR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Attijariwafa bank is Morocco's largest bank and a leading pan-African group, formed in 2004 by merging Banque Commerciale du Maroc (1911) and Wafabank (1904), chaired by Mohamed El Kettani and led by CEO Ismail Douiri. It serves over 12 million clients through more than 7,000 branches, with banks in 15 African countries (including Egypt, Tunisia, Senegal, Côte d'Ivoire, Cameroon and Gabon) and offices in Europe and the Middle East, and holds about 27% of Moroccan lending. In 2026 it launched the neobank Simple and grew group-share net income by 10.3% in the first nine months; Euromoney named it Morocco's best private bank. No crypto services were found. It is supervised by Bank Al-Maghrib.",
+  "fullName": "Attijariwafa bank S.A.",
+  "website": "https://www.attijariwafabank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "French",
+   "Arabic",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BAM"
+  ],
+  "area": {
+   "Africa": "Morocco, Egypt, Tunisia, Mauritania, Senegal, Burkina Faso, Mali, Ivory Coast, Togo, Niger, Benin, Congo, Gabon, Cameroon, Chad"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Pan-African reach",
+    "Banks in 15 African countries"
+   ],
+   [
+    "Largest network",
+    "More than 7,000 branches"
+   ]
+  ],
+  "cons": [
+   [
+    "Emerging-market risk",
+    "Exposure to several African economies"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 2004,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Attijariwafa: about us (12 million clients, 27 countries)",
+   "https://ir.attijariwafabank.com/node/5811"
+  ],
+  [
+   "Attijariwafa: 2025 results",
+   "https://attijariwafabank.gcs-web.com/static-files/7540168d-4642-423a-8e97-1c28110d971a"
+  ],
+  [
+   "Attijariwafa: H1 2026 results (Simple neobank)",
+   "https://attijariwafabank.gcs-web.com/static-files/28772d44-0ee2-450d-bdca-ed9c91817bf2"
+  ],
+  [
+   "Morocco World News: CEO Ismail Douiri, 15 countries",
+   "https://www.moroccoworldnews.com/2026/10/342940/attijariwafa-bank-sees-growth-opportunities-across-africa-amid-banking-shift/"
+  ],
+  [
+   "Euromoney: best private bank Morocco 2026",
+   "https://www.euromoney.com/article/4fvnxbsmyy2ogk4os8o8s0g0k/private-banking-awards-national-winners-2026-morocco/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

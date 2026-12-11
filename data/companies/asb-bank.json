@@ -1,0 +1,117 @@
+{
+ "id": 555,
+ "name": "ASB Bank",
+ "country": "New Zealand",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "NZD",
+  "AUD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "ASB Bank is one of New Zealand's four big banks and the NZ subsidiary of Commonwealth Bank of Australia, led by Chief Executive Vittoria Shortt. In FY2026 (to June) it earned NZ$1.32 billion cash profit (-2%) with its strongest business-lending growth in almost a decade; together with CBA's NZ branch it is the country's second-largest business bank and ASB Rural holds 17.7% of agricultural lending. It has the highest reputation score among NZ's major banks, offers digital joint home-loan applications and the ASB Share Central trading platform with CMC Markets, and supports open banking. No crypto services were found. It is supervised by the Reserve Bank of New Zealand.",
+  "fullName": "ASB Bank Limited",
+  "website": "https://www.asb.co.nz",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "RBNZ"
+  ],
+  "area": {
+   "Australia and Oceania": "New Zealand"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Big-four NZ bank",
+    "Backed by Commonwealth Bank"
+   ],
+   [
+    "Share trading",
+    "ASB Share Central with CMC Markets"
+   ]
+  ],
+  "cons": [
+   [
+    "Profit slipping",
+    "Cash profit down 2% in FY2026"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "CBA/ASX: ASB FY2026 media release",
+   "https://announcements.asx.com.au/asxpdf/20260812/pdf/072nr345nrllhj.pdf"
+  ],
+  [
+   "Stockwirex: ASB FY26 cash NPAT",
+   "https://stockwirex.com/asx-stock-news/financials-fintech/cba-commonwealth-bank-asb-fy26-results-august-2026/"
+  ],
+  [
+   "MPA: ASB business lending, CEO Vittoria Shortt",
+   "https://www.mpamag.com/nz/news/general/asb-business-lending-surges-to-decade-high-despite-profit-fall/585790"
+  ],
+  [
+   "NZX: ASB Share Central",
+   "https://announcements.nzx.com/attachment/474315.pdf"
+  ],
+  [
+   "CBA: half-year transcript (reputation)",
+   "https://www.commbank.com.au/content/dam/commbank-assets/investors/2026/CBA%202026%20Half%20Year%20Results%20Transcript.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

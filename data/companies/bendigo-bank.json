@@ -1,0 +1,116 @@
+{
+ "id": 553,
+ "name": "Bendigo Bank",
+ "country": "Australia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "AUD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bendigo and Adelaide Bank (Bendigo Bank) is an Australian bank headquartered in Bendigo, Victoria, led by CEO and Managing Director Richard Fennell, known for its Community Bank model and for owning Up, Australia's first mobile-only digital bank popular with younger customers (Up deposits up 45% to A$4.1 billion). It serves about 2.95 million customers, earned A$530 million in cash earnings in FY2026, and has moved to a single core banking system with digital onboarding in the Bendigo app. In August 2026 it disclosed regulatory matters raised by APRA. No crypto services were found. It is supervised by APRA and ASIC.",
+  "fullName": "Bendigo and Adelaide Bank Limited",
+  "website": "https://www.bendigobank.com.au",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "APRA",
+   "ASIC"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Owns Up",
+    "Popular digital bank for young people"
+   ],
+   [
+    "Customer satisfaction",
+    "NPS well above industry"
+   ]
+  ],
+  "cons": [
+   [
+    "Regulatory matters",
+    "APRA issues disclosed in 2026"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Bendigo: FY2026 results",
+   "https://www.bendigobank.com.au/media/financial-results-for-the-full-year-ended-30-june-2026/"
+  ],
+  [
+   "Bendigo: Creating value in 2026 (2.95 million customers)",
+   "https://www.bendigobank.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/creating-value-in-2026.pdf"
+  ],
+  [
+   "Bendigo: FY2026 results transcript (Up deposits)",
+   "https://www.bendigobank.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/investor-presentations/2026-full-year-results-transcript.pdf"
+  ],
+  [
+   "Bendigo: 2026 annual report (Richard Fennell)",
+   "https://www.bendigobank.com.au/globalassets/documents/bendigoadelaide/investorcentre/results-and-reporting/annual-reviews/2026-annual-financial-report.pdf"
+  ],
+  [
+   "ASX: regulatory matters 18 August 2026",
+   "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vwcc915hyp1.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

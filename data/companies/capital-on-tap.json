@@ -1,0 +1,120 @@
+{
+ "id": 350,
+ "name": "Capital on Tap",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Lending",
+  "Card Issuing"
+ ],
+ "ctype": [
+  "Lending Platform",
+  "Card Issuer Processor"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "comm": "High",
+ "cur": [
+  "GBP",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Capital on Tap is a London-based provider launched in 2012 that sells UK limited companies a Visa business credit card with limits up to £250,000, 1% uncapped cashback, unlimited free employee and virtual cards, accounting integrations and no annual, FX or ATM fees on the free plan; a Pro plan costs £299 a year and adds lounge access and a metal card. It serves more than 200,000 UK small businesses, who have spent over £20 billion on its cards, and also operates in the US; in October 2026 it stopped offering business loans, keeping only servicing of old Bounce Back Loans. The representative APR is 34.9%, while reviewers report an average rate of about 46% for balances carried. It issues its own cards under an FCA licence. No crypto services were found.",
+  "fullName": "New Wave Capital Ltd (Capital on Tap)",
+  "website": "https://www.capitalontap.com",
+  "founded": 2012,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "features": [
+   "Expense Management Tools",
+   "Currency exchange"
+  ],
+  "products": [
+   "Payment Cards - CashbackCard"
+  ],
+  "na": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "fullName",
+   "languages",
+   "features",
+   "license",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No fees on the free plan",
+    "No annual, FX or ATM fees"
+   ],
+   [
+    "Cashback",
+    "1% uncapped cashback on all spend"
+   ]
+  ],
+  "cons": [
+   [
+    "High interest",
+    "Representative APR 34.9%, higher in practice"
+   ],
+   [
+    "Personal guarantee",
+    "Directors must guarantee the credit"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Capital on Tap: official site",
+   "https://www.capitalontap.com"
+  ],
+  [
+   "Capital on Tap: card benefits",
+   "https://www.capitalontap.com/en/business-credit-cards/benefits/"
+  ],
+  [
+   "Nilson Report: Capital on Tap (FCA licence)",
+   "https://nilsonreport.com/articles/capital-on-tap-credit-cards-for-small-businesses/"
+  ],
+  [
+   "Funding Circle: Capital on Tap card review",
+   "https://www.fundingcircle.com/uk/resources/business-finance/capital-on-tap-business-credit-card/"
+  ],
+  [
+   "iwoca: Capital on Tap review (loans ended)",
+   "https://www.iwoca.co.uk/lenders/capital-on-tap-loan"
+  ],
+  [
+   "Business Expert: Capital on Tap APR",
+   "https://www.businessexpert.co.uk/credit-cards/capital-on-tap-review"
+  ],
+  [
+   "Capital on Tap — businesses outside lending policy (gambling, arms)",
+   "https://www.capitalontap.com/en/blog/posts/business-credit-card-eligibility/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

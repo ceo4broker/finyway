@@ -1,0 +1,116 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "country": "Spain",
+ "id": 386,
+ "name": "Banco Santander",
+ "detail": {
+  "regulators": [
+   "BdE",
+   "ECB"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Spain"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "na": [
+   "Authorities"
+  ],
+  "desc": "Banco Santander, S.A. is Spain's largest bank and one of the biggest in the euro area. Its Cuenta Online for new adult customers has no fees and no conditions — no salary, bills or minimum stay — with a free debit card, free credit card (subject to approval), Bizum and free non-urgent online transfers in euros; cash withdrawals are free at more than 30,000 Santander ATMs worldwide, over 7,000 of them in Spain. It also offers savings, mortgages, loans, investing and business banking. Openbank is its separately licensed digital bank. Deposits are covered by the Spanish deposit guarantee fund.",
+  "fullName": "Banco Santander, S.A.",
+  "website": "https://www.bancosantander.es",
+  "cards": [
+   "Mastercard",
+   "Visa"
+  ],
+  "unverified": [
+   "cards",
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Cuenta Online with no fees or conditions"
+   ],
+   [
+    "Extensive ATM Network",
+    "Free withdrawals at 30,000+ Santander ATMs worldwide"
+   ]
+  ],
+  "cons": [
+   [
+    "New customers only",
+    "Cuenta Online is only for new customers"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "Urgent transfers are charged; travel perks cost extra"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Banco Santander: become a customer",
+   "https://www.bancosantander.es/particulares/hazte-cliente"
+  ],
+  [
+   "Banco Santander: joint account (30,000 ATMs)",
+   "https://www.bancosantander.es/particulares/cuentas-bancarias/cuenta-conjunta"
+  ],
+  [
+   "HelpMyCash: Santander Cuenta Online",
+   "https://www.helpmycash.com/cuentas/santander/santander-online/"
+  ],
+  [
+   "HelpMyCash: Santander debit card (Mastercard)",
+   "https://www.helpmycash.com/tarjetas/santander/tarjeta-one-debito/"
+  ],
+  [
+   "BankingGeek: Santander Cuenta Online review",
+   "https://bankinggeek.com/es/cuenta-online-sin-comisiones-santander-opiniones/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

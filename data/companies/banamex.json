@@ -1,0 +1,119 @@
+{
+ "id": 538,
+ "name": "Banamex",
+ "country": "Mexico",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "MXN",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Banamex (Banco Nacional de México) is one of Mexico's largest and oldest banks, separated from Citi's institutional business in 2024 ahead of a planned IPO. Mexican businessman Fernando Chico Pardo bought 25% in December 2025 and chairs the board, investors agreed to buy another 24% in 2026, and Citi plans to deconsolidate it in early 2027; Edgardo del Rincón became CEO in April 2026. It earned MXN 11.2 billion in the first half of 2026 (+62%), the fastest growth among systemic banks, and aims to regain market share. No crypto services were found. It is supervised by the CNBV and Banco de México.",
+  "fullName": "Banco Nacional de México, S.A.",
+  "website": "https://www.banamex.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CNBV",
+   "Banxico"
+  ],
+  "area": {
+   "North America": "Mexico"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Historic bank",
+    "Large branch network"
+   ],
+   [
+    "Fast profit growth",
+    "H1 2026 profit +62%"
+   ]
+  ],
+  "cons": [
+   [
+    "Ownership change",
+    "Separation from Citi until 2027"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Citi: 24% stake agreements (Chico Pardo chair)",
+   "https://www.citigroup.com/global/news/press-release/2026/citi-announces-agreements-with-investors-for-commitments-to-purchase-an-aggregate-24-equity-stake-in-banamex"
+  ],
+  [
+   "Expansión: Edgardo del Rincón CEO",
+   "https://expansion.mx/economia/2026/04/22/manuel-romo-deja-banamex-edgardo-del-rincon-asume-la-direccion-en-la-era-chico-pardo"
+  ],
+  [
+   "Bloomberg Línea: deconsolidation Q1 2027",
+   "https://www.bloomberglinea.com/latinoamerica/mexico/citi-espera-concluir-desconsolidacion-de-banamex-en-primer-trimestre-de-2027-ernesto-torres-cantu/"
+  ],
+  [
+   "Yahoo Finance: Citi sells 24% of Banamex",
+   "https://finance.yahoo.com/news/citi-sells-another-24-banamex-120853758.html"
+  ],
+  [
+   "LinkedIn analysis: Banamex H1 2026 profit",
+   "https://cr.linkedin.com/in/esmunoz"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

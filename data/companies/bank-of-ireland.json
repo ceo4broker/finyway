@@ -1,0 +1,120 @@
+{
+ "id": 411,
+ "name": "Bank of Ireland",
+ "country": "Ireland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank of Ireland is a diversified financial services group with a history of almost 250 years, serving more than four million customers across Ireland, the UK and the EU in consumer, business and corporate banking, wealth management (Davy), life and pensions (New Ireland Assurance), specialist finance and leasing (Northridge Finance, Marshall Leasing). It made a pre-tax profit of €1.4 billion in 2025 and €960 million in the first half of 2026 with a 14.4% return, and its Strategy 2028 targets net interest income above €3.85 billion and growth in wealth assets. CEO Myles O'Grady leads the group. No crypto services were found.",
+  "fullName": "Bank of Ireland Group plc",
+  "website": "https://www.bankofireland.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Irish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBI"
+  ],
+  "area": {
+   "Europe": "Ireland"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Wealth and insurance",
+    "Davy and New Ireland in one group"
+   ],
+   [
+    "Large customer base",
+    "More than four million customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Mainly Ireland and UK",
+    "Limited reach elsewhere"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Bank of Ireland: digital banking growth (four million customers)",
+   "https://www.bankofireland.com/about-bank-of-ireland/press-releases/2026/bank-of-ireland-digital-banking-growth-in-q2/"
+  ],
+  [
+   "Bank of Ireland: H1 2026 results transcript",
+   "https://investorrelations.bankofireland.com/app/uploads/Interim-Results-2026-Announcement-and-QA-Transcript.pdf"
+  ],
+  [
+   "Irish Examiner: 2025 pre-tax profit",
+   "https://www.irishexaminer.com/business/companies/arid-41802539.html"
+  ],
+  [
+   "Quartr: Bank of Ireland 2025 and Strategy 2028",
+   "https://quartr.com/events/bank-of-ireland-group-plc-birg-q4-2025_F9o070yP"
+  ],
+  [
+   "Bank of Ireland: Strategy 2028",
+   "https://www.bankofireland.com/about-bank-of-ireland/strategy-2028/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

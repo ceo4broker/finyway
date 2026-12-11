@@ -1,0 +1,108 @@
+{
+  "id": 347,
+  "name": "Bondora",
+  "country": "Estonia",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Lending"
+  ],
+  "ctype": [
+    "Lending Platform"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "High",
+  "cur": [
+    "EUR"
+  ],
+  "detail": {
+    "desc": "Bondora is a Tallinn-based consumer lender founded in 2008 (originally isePankur) that issues unsecured personal loans of about €100–€15,000 in Estonia, Finland, the Netherlands, Spain, Latvia and, since 2025, Denmark, funded by investors. Its Go & Grow investment product, launched in 2018 and offering up to about 6% a year with daily access, was spun off in April 2026 as an independent brand (Go&Grow OÜ, formerly Bondora Capital). Bondora AS reported turnover of about €69 million. Its regulator could not be confirmed from sources. No crypto services were found.",
+    "fullName": "Bondora AS",
+    "website": "https://www.bondora.com",
+    "founded": 2008,
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English",
+      "Estonian",
+      "Finnish",
+      "Dutch",
+      "Spanish"
+    ],
+    "products": [
+      "Loans - Consumer loans"
+    ],
+    "na": [
+      "Features",
+      "International Transfers",
+      "Authorities",
+      "Card Networks / Card Schemes",
+      "Regulators"
+    ],
+    "area": {
+      "Europe": "Estonia"
+    },
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "mobile",
+      "license",
+      "comm",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Long track record",
+        "Lending since 2008"
+      ],
+      [
+        "Several markets",
+        "Loans in six European countries"
+      ]
+    ],
+    "cons": [
+      [
+        "Investor risk",
+        "Go & Grow returns depend on loan performance"
+      ],
+      [
+        "Licence unclear",
+        "No public regulator information found"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "CB Insights: Bondora (founded 2008)",
+      "https://www.cbinsights.com/investor/bondora"
+    ],
+    [
+      "Northern Finance: Bondora review (Go & Grow spin-off)",
+      "https://northern.finance/en/?p=296767"
+    ],
+    [
+      "Dealroom: Bondora",
+      "https://app.dealroom.co/companies/bondora"
+    ],
+    [
+      "Go & Grow: June 2026 statistics",
+      "https://goandgrow.eu/en/?p=466155"
+    ],
+    [
+      "Crowdfund Insider: Bondora growth (Denmark)",
+      "https://www.crowdfundinsider.com/2026/02/261729-european-investment-platform-bondora-reports-steady-yoy-growth/"
+    ],
+    [
+      "Inforegister: Bondora AS",
+      "https://www.inforegister.ee/11483929-BONDORA-AS/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

@@ -1,0 +1,118 @@
+{
+ "id": 445,
+ "name": "Banorte",
+ "country": "Mexico",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "MXN",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Banorte (Grupo Financiero Banorte) is Mexico's largest Mexican-owned banking group, named Best Bank in Mexico by Global Finance for the third year running in 2026. It has more than 10 million digital clients, over 8 million of them on Banorte Móvil, which launched in 2008 as Mexico's first banking app and processes more than 520 million transactions a month. It earned MXN 15.7 billion in the third quarter of 2026 (+20%), with loans up 11%; it is selling its digital bank Bineo and has wound down Tarjetas del Futuro. No crypto services were found. It is supervised by Mexico's CNBV.",
+  "fullName": "Banco Mercantil del Norte, S.A.",
+  "website": "https://www.banorte.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CNBV"
+  ],
+  "area": {
+   "North America": "Mexico"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Award-winning",
+    "Best Bank in Mexico 2026"
+   ],
+   [
+    "Strong app",
+    "Banorte Móvil with 8 million users"
+   ]
+  ],
+  "cons": [
+   [
+    "Mexico focus",
+    "Retail mainly for Mexico residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Banorte: loan growth and Global Finance award",
+   "https://www.banorte.com/GFB/Boletines-de-prensa/Cartera-de-credito-de-Banorte-crece-6--impulsada-por-el-credito-al-consumo"
+  ],
+  [
+   "Banorte: Banorte Móvil 17 years",
+   "https://www.banorte.com/GFB/Boletines-de-prensa/Banorte-Movil-cumple-17-a-os-como-la-primera-app-movil-de-la-banca-en-Mexico-con-mas-de-17-millones-de-transacciones-diarias"
+  ],
+  [
+   "Rio Times: Banorte Q3 2026",
+   "https://www.riotimesonline.com/banorte-profit-jumps-20-percent-third-quarter-2026/"
+  ],
+  [
+   "Publimetro: digital clients and Bineo sale",
+   "https://www.publimetro.com.mx/noticias/2026/03/17/banca-digital-no-elimina-sucursales-banorte/"
+  ],
+  [
+   "BMV: Banorte 3T26 report",
+   "https://bmv.com.mx/docs-pub/infingps/gpsinfin_1601140_2026-03_2.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

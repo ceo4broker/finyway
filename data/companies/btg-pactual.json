@@ -1,0 +1,120 @@
+{
+  "id": 550,
+  "name": "BTG Pactual",
+  "country": "Brazil",
+  "seg": [
+    "Individuals",
+    "Legal Entities"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Bank"
+  ],
+  "license": "Retail and Commercial Banks",
+  "comm": "Medium-Low",
+  "cur": [
+    "BRL",
+    "USD"
+  ],
+  "crypto": true,
+  "detail": {
+    "desc": "BTG Pactual is Latin America's largest investment bank, led by CEO Roberto Sallouti and partner André Esteves, with R$2.6 trillion of assets under management and administration, a digital bank and investment platform for individuals, SME banking and, since buying out Banco Pan in 2026, a consumer-finance arm. It earned a record R$16.7 billion in 2025 and R$4.8–5.1 billion a quarter in 2026 with ROAE near 27%. Its crypto platform Mynt, launched in 2022 with 20+ coins, crypto transfers in and out and the BTG Dol stablecoin, was merged into the BTG Pactual account from September 2026, so clients can buy, hold and transfer crypto at the bank. It is supervised by the Central Bank of Brazil.",
+    "fullName": "Banco BTG Pactual S.A.",
+    "website": "https://www.btgpactual.com",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "Portuguese",
+      "English",
+      "Spanish"
+    ],
+    "cards": [
+      "Mastercard"
+    ],
+    "transfers": [
+      "SWIFT"
+    ],
+    "features": [
+      "International Transfers",
+      "Cryptocurrency exchange",
+      "Currency exchange"
+    ],
+    "products": [
+      "Loans - Mortgage loans",
+      "Loans - Consumer loans",
+      "Loans - Car loans",
+      "Time Deposits",
+      "Trading accounts"
+    ],
+    "regulators": [
+      "BCB",
+      "CVM"
+    ],
+    "area": {
+      "South America": "Brazil"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "products"
+    ],
+    "pros": [
+      [
+        "Crypto in the bank",
+        "Mynt merged into BTG account"
+      ],
+      [
+        "Top investment bank",
+        "Largest in Latin America"
+      ]
+    ],
+    "cons": [
+      [
+        "Wealth-focused",
+        "Best for investors"
+      ],
+      [
+        "Asset quality",
+        "Provisions rising in 2026"
+      ]
+    ],
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Money Times: Mynt integrated into BTG",
+      "https://moneytimes.com.br/btg-ira-integrar-plataforma-de-criptomoedas-mynt-ao-seu-ecossistema-rens/"
+    ],
+    [
+      "Investidor10: Mynt clients migrate from 4 Sept 2026",
+      "https://investidor10.com.br/noticias/adeus-mynt-btg-pactual-bpac11-absorve-a-plataforma-de-criptomoedas-121842/"
+    ],
+    [
+      "Bloomberg Línea: BTG Q1 2026 (AuM, largest investment bank)",
+      "https://www.bloomberglinea.com.br/negocios/btg-pactual-lucra-r-48-bi-e-bate-recordes-apesar-de-volatilidade-global-no-1-tri/?outputType=amp"
+    ],
+    [
+      "Seu Dinheiro: BTG Q2 2026",
+      "https://www.seudinheiro.com/2026/empresas/btg-pactual-bpac11-balanco-lucro-rentabilidade-roe-2t26-miql/"
+    ],
+    [
+      "Startupi: BTG Dol stablecoin on Mynt",
+      "https://startupi.com.br/btg-pactual-cria-stablecoin/"
+    ],
+    [
+      "NeoFeed: Banco Pan consolidated",
+      "https://neofeed.com.br/negocios/operacoes-de-varejo-aparecem-como-avenida-de-crescimento-do-btg-pactual/en/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

@@ -1,0 +1,113 @@
+{
+ "id": 336,
+ "name": "Banxa",
+ "country": "Australia",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "Crypto Infrastructure",
+  "PSP"
+ ],
+ "license": "Virtual Asset Service Providers (VASPs)",
+ "comm": "Medium-High",
+ "cur": [
+  "AUD",
+  "EUR",
+  "GBP",
+  "USD",
+  "CAD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Banxa is a crypto on- and off-ramp founded in Melbourne in 2014 by Holger Arians and Domenic Carosa, embedded in 100+ wallets and exchanges such as Ledger Live, MetaMask, Trust Wallet, OKX and Bybit, where users buy and sell crypto by card, Apple Pay or Google Pay; a typical fee is around 3.5%. Formerly listed on the TSX Venture Exchange, it was taken private by OSL Group (HKEX: 863) in January 2026. Its licences include AUSTRAC digital currency exchange registration in Australia, a MiCA crypto-asset service provider licence in the Netherlands (October 2025), FCA cryptoasset registration in the UK (FRN 999863), FINTRAC registration in Canada and money transmitter licences in 37 US states.",
+  "fullName": "Banxa Holdings Inc.",
+  "website": "https://banxa.com",
+  "founded": 2014,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "features": [
+   "Cryptocurrency exchange"
+  ],
+  "na": [
+   "Products",
+   "International Transfers"
+  ],
+  "regulators": [
+   "AUSTRAC",
+   "AFM",
+   "FCA",
+   "FINTRAC"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "cards",
+   "comm"
+  ],
+  "pros": [
+   [
+    "Widely integrated",
+    "Built into Ledger Live, MetaMask and 100+ apps"
+   ],
+   [
+    "Multi-licensed",
+    "AUSTRAC, MiCA, FCA, FINTRAC and US MTLs"
+   ]
+  ],
+  "cons": [
+   [
+    "Card fees",
+    "Typical fee around 3.5%"
+   ],
+   [
+    "Less transparency",
+    "No public financial reporting since going private"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Banxa: global licences (Aug 2026)",
+   "https://banxa.com/wp-content/uploads/2026/08/BANXA-_-Global-Website-Licenses-as-of-26.08.2026.pdf"
+  ],
+  [
+   "Banxa: MiCA licence in the Netherlands",
+   "https://banxa.com/press/banxa-secures-mica-licence-in-the-netherlands/"
+  ],
+  [
+   "Crowdfund Insider: Banxa MiCA licence",
+   "https://www.crowdfundinsider.com/?p=254546"
+  ],
+  [
+   "Skrumble: Banxa review (OSL, founded 2014)",
+   "https://skrumble.com/on-ramps/banxa-review/"
+  ],
+  [
+   "Stock Titan: Banxa MiCA",
+   "https://www.stocktitan.net/news/BNXAF/banxa-secures-mica-license-expanding-regulated-crypto-services-39j1oi9ldft3.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

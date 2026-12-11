@@ -1,0 +1,115 @@
+{
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "id": 371,
+ "name": "Bank of America",
+ "detail": {
+  "regulators": [
+   "OCC",
+   "FDIC",
+   "CFPB"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "desc": "Bank of America is one of the largest US banks, headquartered in Charlotte, North Carolina. Its Advantage Banking range includes SafeBalance ($4.95 a month, no overdraft fees, free under 25), Advantage Plus ($12 a month, rising to $15 from 19 February 2027, waived with a $250 direct deposit, a $1,500 daily balance or BofA Rewards tiers) and Relationship ($25). Debit card purchases abroad carry a 3% international transaction fee and foreign ATMs $5. It also offers savings, CDs, credit cards, mortgages, auto loans, Merrill investing and business banking. Deposits are FDIC-insured.",
+  "fullName": "Bank of America, N.A.",
+  "address": "100 North Tryon Street, Charlotte, NC 28255, USA",
+  "website": "https://www.bankofamerica.com",
+  "cards": [
+   "Visa"
+  ],
+  "unverified": [
+   "cards",
+   "regulators",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Fee waivers",
+    "Several ways to waive the monthly fee, including direct deposit"
+   ],
+   [
+    "Rewards",
+    "BofA Rewards tiers waive fees and add benefits"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "$12 on Advantage Plus, $15 from February 2027"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "3% on international card purchases; $5 at foreign ATMs"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Bank of America: checking accounts",
+   "https://www.bankofamerica.com/deposits/checking/checking-accounts/es"
+  ],
+  [
+   "Bank of America: Advantage Banking guide (fee from Feb 2027)",
+   "https://resources.bankofamerica.com/private/render-resource/154aaf28579740a382bd26e600018b5f"
+  ],
+  [
+   "Bankrate: Bank of America checking",
+   "https://www.bankrate.com/banking/checking/bank-of-america-checking-accounts"
+  ],
+  [
+   "Money Crashers: Bank of America Advantage review",
+   "https://www.moneycrashers.com/bank-of-america-advantage-banking-review/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

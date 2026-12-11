@@ -1,0 +1,115 @@
+{
+ "id": 518,
+ "name": "Bank Mandiri",
+ "country": "Indonesia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "IDR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank Mandiri is Indonesia's largest state-owned bank by loans, led by President Director Riduan, with its Livin' by Mandiri super-app reaching about 41 million registered users by June 2026 (+24%), adding around 27,000 users a day, and the Kopra platform serving 354,000 business users. It earned Rp 45.5 trillion in the first nine months of 2026 (+20.7%) with bank-only loans of Rp 1,606 trillion. It is the first conventional Indonesian bank with a bullion-bank licence, offering digital gold savings in Livin', and won Euromoney's Asia's best SME banking ecosystem 2026. No crypto services were found. It is supervised by Indonesia's OJK and Bank Indonesia.",
+  "fullName": "PT Bank Mandiri (Persero) Tbk",
+  "website": "https://www.bankmandiri.co.id",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OJK",
+   "BI"
+  ],
+  "area": {
+   "Asia": "Indonesia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Livin' super-app",
+    "41 million registered users"
+   ],
+   [
+    "Gold savings",
+    "First conventional bullion bank in Indonesia"
+   ]
+  ],
+  "cons": [
+   [
+    "State-owned",
+    "Policy-driven lending"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Investortrust: Mandiri H1 2026 (Riduan, Livin', Kopra)",
+   "https://investortrust.id/market/110471/bank-mandiri-net-profit-soars-24-to-19-billion-as-loan-growth-crushes-industry-average"
+  ],
+  [
+   "Katadata: Mandiri Q3 2026",
+   "https://katadata.co.id/finansial/korporasi/6adb72519e4aa/kinerja-cemerlang-bank-mandiri-dengan-laba-rp45-5-triliun"
+  ],
+  [
+   "Bank Mandiri: bullion bank, gold savings",
+   "https://www.bankmandiri.co.id/news-detail?primaryKey=622485222"
+  ],
+  [
+   "BCA Sekuritas: Livin' 41 million users",
+   "https://bcasekuritas.co.id/en/latest-news/news/bank-mandiri-pengguna-aplikasi-livin-tembus-41-juta-per-juni-2026"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

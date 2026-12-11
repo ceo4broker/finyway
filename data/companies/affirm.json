@@ -1,0 +1,109 @@
+{
+ "id": 228,
+ "name": "Affirm",
+ "country": "United States",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Lending Platform"
+ ],
+ "license": "Money Services Business (MSB)",
+ "crypto": false,
+ "comm": "Medium-High",
+ "cur": [
+  "USD",
+  "CAD",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "Affirm (Nasdaq: AFRM) is a US buy now, pay later lender with 26.8 million active consumers and 515,000 merchants as of March 2026. Shoppers split purchases into interest-free Pay in 4 instalments or longer monthly plans at 0–36% APR depending on credit, with no late or hidden fees; Affirm also offers the Affirm Card (a Visa debit card issued by Evolve or Stride Bank) and the Affirm Money savings account held at Cross River Bank. Loans are originated through partner banks such as Cross River Bank and Celtic Bank; Affirm has announced plans for its own bank subsidiary. It operates in the US, Canada and the UK, where Affirm UK Limited is authorised by the FCA (756087). No crypto services were found.",
+  "fullName": "Affirm Holdings, Inc.",
+  "website": "https://www.affirm.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "products": [
+   "Loans - Consumer loans"
+  ],
+  "na": [
+   "Features",
+   "International Transfers"
+  ],
+  "regulators": [
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No late fees",
+    "Never charges late or hidden fees"
+   ],
+   [
+    "0% options",
+    "Pay in 4 at 0% APR; many 0% merchant offers"
+   ]
+  ],
+  "cons": [
+   [
+    "High APR possible",
+    "Up to 36% APR on longer plans"
+   ],
+   [
+    "Credit check",
+    "Approval depends on a credit check"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Affirm: home (0–36% APR)",
+   "https://www.affirm.com"
+  ],
+  [
+   "Shopify: how Affirm works (26.8M consumers)",
+   "https://www.shopify.com/ae/blog/how-does-affirm-work"
+  ],
+  [
+   "Affirm: Affirm Money (Cross River Bank)",
+   "https://www.affirm.com/en-gb/money"
+  ],
+  [
+   "Affirm IR: Affirm Card (Evolve, Stride)",
+   "https://investors.affirm.com/taxonomy/term/4111"
+  ],
+  [
+   "Business Wire: Affirm UK (FCA 756087)",
+   "https://www.businesswire.com/news/home/20241103449736/en"
+  ],
+  [
+   "PYMNTS: Affirm Q2 FY2026",
+   "https://www.pymnts.com/bnpl/2026/affirm-bnpl-volumes-jump-36-as-0-loans-drive-broader-use/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

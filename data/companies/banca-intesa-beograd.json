@@ -1,0 +1,115 @@
+{
+ "id": 483,
+ "name": "Banca Intesa Beograd",
+ "country": "Serbia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "RSD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Banca Intesa Beograd is Serbia's leading bank and part of Italy's Intesa Sanpaolo group, whose International Banks Division covers Central and Eastern Europe and Egypt. It was named Serbia's best bank by Euromoney for 2026, its ninth such award, and in May 2026 began processing SEPA payments after Serbia joined the SEPA scheme, cutting the cost of euro transfers to and from more than 40 countries by up to 80% versus standard international transfers. It offers retail, SME and corporate banking, loans, mortgages and investment products. No crypto services were found. It is supervised by the National Bank of Serbia.",
+  "fullName": "Banca Intesa a.d. Beograd",
+  "website": "https://www.bancaintesa.rs",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Serbian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "NBS RS"
+  ],
+  "area": {
+   "Europe": "Serbia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Serbia's leading bank",
+    "Euromoney best bank in Serbia 2026"
+   ],
+   [
+    "SEPA payments",
+    "Cheaper euro transfers since 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Serbia focus",
+    "Retail mainly for Serbian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Kurir: Euromoney best bank in Serbia 2026",
+   "https://biznis.kurir.rs/info-biz/10051369/banca-intesa-i-ove-godine-najbolja-banka-u-srbiji"
+  ],
+  [
+   "Banca Intesa: first SEPA transactions",
+   "https://www.bancaintesa.rs/document/documents/BIB/pressRelease/Saop%C5%A1tenje-za-medije---Banca-Intesa-uspe%C5%A1no-realizovala-prve-SEPA-transakcije.docx"
+  ],
+  [
+   "Banca Intesa: brand repositioning (Intesa Sanpaolo)",
+   "https://www.bancaintesa.rs/document/documents/BIB/pressRelease/Press-release---Banca-Intesa-Bank-on-the-right-advice.docx"
+  ],
+  [
+   "SAS: Banca Intesa Beograd, Serbian unit of Intesa Sanpaolo",
+   "https://www.sas.com/de_at/news/press-releases/2024/november/bancaintesabeograd-data-riskmanagement-cx.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

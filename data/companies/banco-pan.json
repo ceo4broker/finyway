@@ -1,0 +1,109 @@
+{
+ "id": 551,
+ "name": "Banco Pan",
+ "country": "Brazil",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "BRL"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Banco Pan is a Brazilian digital bank for lower- and middle-income customers, with over 32 million clients, known for payroll-deductible (consignado) loans, used-car financing, credit cards and a free digital account with Pix. BTG Pactual, its long-time controller, bought out the remaining shares and since 2026 fully consolidates Pan and Too Seguros into a new Consumer Finance & Banking division, aiming to lift Pan's ROE to group level by mid-2028. No crypto services were found. It is supervised by the Central Bank of Brazil.",
+  "fullName": "Banco Pan S.A.",
+  "website": "https://www.bancopan.com.br",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Loans - Car loans"
+  ],
+  "regulators": [
+   "BCB"
+  ],
+  "area": {
+   "South America": "Brazil"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Large client base",
+    "Over 32 million clients"
+   ],
+   [
+    "BTG backing",
+    "Part of BTG Pactual"
+   ]
+  ],
+  "cons": [
+   [
+    "Credit-focused",
+    "Mainly loans and cards"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "App Store: Banco PAN (32 million clients)",
+   "https://apps.apple.com/app/id1410400504"
+  ],
+  [
+   "NeoFeed: BTG consolidates Pan and Too Seguros",
+   "https://neofeed.com.br/negocios/operacoes-de-varejo-aparecem-como-avenida-de-crescimento-do-btg-pactual/en/"
+  ],
+  [
+   "Bloomberg Línea: Pan ROE target 2028",
+   "https://www.bloomberglinea.com.br/negocios/ceo-do-btg-pactual-ve-rentabilidade-do-banco-pan-alcancar-a-do-grupo-ate-2028/?outputType=amp"
+  ],
+  [
+   "Investidor10: Pan 3Q25 (32.5 million, consignado)",
+   "https://investidor10.com.br/acoes/link_comunicado/BPAN4/25635"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

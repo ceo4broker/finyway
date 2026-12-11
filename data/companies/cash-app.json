@@ -1,0 +1,119 @@
+{
+ "id": 360,
+ "name": "Cash App",
+ "country": "United States",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Digital Wallet"
+ ],
+ "license": "Money Services Business (MSB)",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Cash App is Block's US payments and banking app with about 60 million monthly transacting actives (September 2026), of whom about 9.7 million use it as their main bank; it offers P2P payments, the Cash App Card (26 million monthly users), direct deposit, savings, Borrow loans, Afterpay buy-now-pay-later, stock investing and accounts for teens and children, with banking products provided through Square Financial Services or partner banks. It is a leading bitcoin app: users can buy, sell, hold and send bitcoin on-chain and over the Lightning Network, pay at bitcoin-accepting merchants (including over a million Square sellers) and send and receive stablecoins. In January 2025 Block agreed to pay $175 million to the CFPB over Cash App fraud handling and $80 million to 48 state regulators over AML failures. Block, Inc. is a licensed money transmitter.",
+  "fullName": "Block, Inc. (Cash App)",
+  "website": "https://cash.app",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "Cryptopayments"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Trading accounts",
+   "Payment Cards - Crypto"
+  ],
+  "regulators": [
+   "FinCEN",
+   "CFPB",
+   "NYDFS"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Bitcoin leader",
+    "Buy, hold, send BTC including Lightning"
+   ],
+   [
+    "Everyday banking",
+    "Card, direct deposit, savings, loans"
+   ]
+  ],
+  "cons": [
+   [
+    "Regulatory penalties",
+    "$175M CFPB and $80M state AML actions (2025)"
+   ],
+   [
+    "US only",
+    "For US residents"
+   ]
+  ],
+  "founded": 2013,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Block: Cash App 59 million actives, 26 million card users (June 2026)",
+   "https://block.xyz/inside/how-we-re-investing-in-trust-as-cash-app-grows"
+  ],
+  [
+   "Pulse 2.0: Block Q3 2026, Cash App 60 million actives",
+   "https://pulse2.com/block-reports-3-24-billion-in-third-quarter-2026-gross-profit-up-22-as-cash-app-reaches-60-million-active-users/"
+  ],
+  [
+   "Motley Fool: Block Q1 2026 (9.7 million primary banking actives)",
+   "https://www.fool.com/earnings/call-transcripts/2026/05/08/block-xyz-q1-2026-earnings-transcript/"
+  ],
+  [
+   "Cash App: bitcoin and stablecoin features",
+   "https://cash.app/press/cash-unlocks-bitcoin-everyday-stablecoins"
+  ],
+  [
+   "Yahoo Finance: Square 1 million bitcoin merchants",
+   "https://finance.yahoo.com/news/square-reaches-1-million-bitcoin-173000780.html"
+  ],
+  [
+   "CFPB: $175 million order against Block",
+   "https://www.consumerfinance.gov/about-us/newsroom/cfpb-orders-operator-of-cash-app-to-pay-175-million-and-fix-its-failures-on-fraud"
+  ],
+  [
+   "Washington DFI: $80 million multistate AML action",
+   "https://dfi.wa.gov/node/26893"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

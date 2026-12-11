@@ -1,0 +1,123 @@
+{
+ "id": 488,
+ "name": "Ameriabank",
+ "country": "Armenia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "AMD",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Ameriabank is Armenia's largest bank and lender, with assets above AMD 1 trillion and a loan market share of about 22–23%, owned since 2024 by Lion Finance Group (Bank of Georgia's parent) and led by Artak Hanesyan. It started as Armenia's first investment bank and is now a universal bank with digital platforms MyAmeria, MyHome, MyCar and MyInvest — which gives clients direct access to the Armenia Stock Exchange — serving residents, non-residents and diaspora clients who can open accounts remotely. Global Finance named it Armenia's best bank for 2026, its 11th such award. No crypto services were found. It is supervised by the Central Bank of Armenia.",
+  "fullName": "Ameriabank CJSC",
+  "website": "https://ameriabank.am",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Armenian",
+   "English",
+   "Russian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBA"
+  ],
+  "area": {
+   "Europe": "Armenia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Armenia's largest bank",
+    "Biggest lender in the country"
+   ],
+   [
+    "Diaspora friendly",
+    "Remote account opening for non-residents"
+   ]
+  ],
+  "cons": [
+   [
+    "Emerging-market risk",
+    "Exposure to Armenian economy"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Ameriabank: investor relations (largest, assets)",
+   "https://ameriabank.am/ir"
+  ],
+  [
+   "Ameriabank: annual report 2025 (loan share)",
+   "https://ameriabank.am/Portals/0/files/ir/annual-reports/annual_report_2025_eng.pdf"
+  ],
+  [
+   "Ameriabank: Global Finance best bank 2026",
+   "https://ameriabank.am/en/media-room/articleid/9147"
+  ],
+  [
+   "Ameriabank: digital platforms and diaspora",
+   "https://ameriabank.am/en/media-room/articleid/9103"
+  ],
+  [
+   "Armenpress: MyInvest and AMX",
+   "https://armenpress.am/en/article/1251854/amp"
+  ],
+  [
+   "Lion Finance: Ameriabank part of group",
+   "https://www.stockopedia.com/share-prices/lion-finance-LON:BGEO/news/3rd-quarter-results-01a1a55e-2e3f-74d5-a834-64759a21e328/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

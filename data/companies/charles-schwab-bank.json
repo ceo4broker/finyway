@@ -1,0 +1,118 @@
+{
+  "id": 379,
+  "name": "Charles Schwab Bank",
+  "country": "United States",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Bank"
+  ],
+  "license": "Retail and Commercial Banks",
+  "comm": "Medium-Low",
+  "cur": [
+    "USD"
+  ],
+  "crypto": true,
+  "detail": {
+    "desc": "Charles Schwab Bank is the banking arm of The Charles Schwab Corporation, one of the largest US brokerage and wealth firms with about $11.8–12.2 trillion in client assets and 39 million active brokerage accounts in 2026; it provides checking, savings, mortgages and lending linked to Schwab brokerage accounts. In April–May 2026 Schwab began rolling out Schwab Crypto, letting eligible US retail clients buy and sell bitcoin and ether directly in a separate crypto account linked to their brokerage account, at 75 basis points per trade, with Paxos providing sub-custody and execution; crypto deposits, withdrawals and transfers are not available at launch, and New York and Louisiana are excluded. Its bank regulator could not be confirmed from sources.",
+    "fullName": "Charles Schwab Bank, SSB",
+    "website": "https://www.schwab.com/banking",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "ACH Transfers"
+    ],
+    "features": [
+      "ATM support",
+      "Cryptocurrency exchange"
+    ],
+    "products": [
+      "Loans - Mortgage loans",
+      "Time Deposits",
+      "Trading accounts"
+    ],
+    "regulators": [
+      "FRB",
+      "FDIC"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "fullName",
+      "cards",
+      "products",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Linked to Schwab brokerage",
+        "Banking alongside investing"
+      ],
+      [
+        "Direct crypto trading",
+        "Buy BTC and ETH via Schwab Crypto"
+      ]
+    ],
+    "cons": [
+      [
+        "Crypto limits",
+        "No crypto deposits or withdrawals at launch"
+      ],
+      [
+        "Crypto fee",
+        "75 basis points per crypto trade"
+      ]
+    ],
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "The Block: Schwab begins spot crypto rollout",
+      "https://www.theblock.co/news/business/2026-04-16-charles-schwab-begins-rollout-spot-bitcoin-ethereum-trading-platform-397756"
+    ],
+    [
+      "The Block: Schwab Crypto for select clients",
+      "https://www.theblock.co/news/business/2026-05-13-charles-schwab-spot-btc-eth-401069"
+    ],
+    [
+      "Cointelegraph: Schwab spot BTC/ETH",
+      "https://cointelegraph.com/news/charles-schwab-to-roll-out-spot-bitcoin-ether-trading-for-retail-clients"
+    ],
+    [
+      "Bloomberg Law: Schwab Crypto (Paxos)",
+      "https://news.bloomberglaw.com/crypto/charles-schwab-to-launch-spot-crypto-trading-for-retail-clients"
+    ],
+    [
+      "InvestmentNews: Schwab phased rollout",
+      "https://www.investmentnews.com/alternatives/schwab-moves-into-spot-crypto-trading-with-phased-retail-rollout/266184"
+    ],
+    [
+      "Federal Reserve: CRA evaluation of Charles Schwab Bank, SSB (Fed Dallas)",
+      "https://www.federalreserve.gov/apps/CRAPubWeb/CRA/DownloadPDF/3150447_20251014"
+    ],
+    [
+      "FDIC: Schwab Bank resolution plan (Fed member, Texas state savings bank)",
+      "https://www.fdic.gov/resolutions/charles-schwab-2025-idi-resolution-plan-public-section.pdf"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

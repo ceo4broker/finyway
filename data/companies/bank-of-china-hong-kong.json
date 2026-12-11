@@ -1,0 +1,118 @@
+{
+ "id": 504,
+ "name": "Bank of China (Hong Kong)",
+ "country": "Hong Kong",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "HKD",
+  "CNY",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "BOC Hong Kong (BOCHK) is one of Hong Kong's three note-issuing banks and a subsidiary of Bank of China, listed in Hong Kong in both HKD and RMB counters. It earned HK$40.1 billion in 2025 with total assets of about HK$4.77 trillion by mid-2026, leads offshore RMB clearing, and is growing in Southeast Asia, where its deposits rose about 20%. Nearly 90% of personal banking transactions are digital; its Global Remittance service sends HKD, CNY and 15 other currencies to over 200 countries. No retail crypto trading was confirmed. It is supervised by the HKMA.",
+  "fullName": "Bank of China (Hong Kong) Limited",
+  "website": "https://www.bochk.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "HKMA",
+   "SFC"
+  ],
+  "area": {
+   "Asia": "Hong Kong, China"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Note-issuing bank",
+    "Strong backing from Bank of China"
+   ],
+   [
+    "Global remittances",
+    "To over 200 countries in 17 currencies"
+   ]
+  ],
+  "cons": [
+   [
+    "Lower growth",
+    "Profit growth around 5%"
+   ],
+   [
+    "No crypto",
+    "No retail crypto trading confirmed"
+   ]
+  ],
+  "auth": [
+   "HKMA",
+   "SFC"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "HKEX: BOCHK 2026 interim results",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800459.pdf"
+  ],
+  [
+   "Quartr: BOCHK 2025 results (RMB clearing, SEA)",
+   "https://quartr.com/events/boc-hong-kong-holdings-limited-2388-h2-2025_FYGbpEWO"
+  ],
+  [
+   "Quartr: BOCHK H1 2026 digital share",
+   "https://quartr.com/events/boc-hong-kong-2388-h1-2026_FYGbiEto"
+  ],
+  [
+   "The Asian Banker: BOCHK Global Remittance",
+   "https://www.theasianbanker.com/updates-and-articles/what-the-best-retail-bank-is-doing-differently"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

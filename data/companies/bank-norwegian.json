@@ -1,0 +1,125 @@
+{
+ "id": 561,
+ "name": "Bank Norwegian",
+ "country": "Norway",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Lending",
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "NOK",
+  "SEK",
+  "EUR",
+  "DKK"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank Norwegian is a Nordic digital bank founded in 2007 at Fornebu, Norway, offering credit cards, unsecured consumer loans, refinancing and savings accounts in Norway, Sweden, Finland, Denmark, Germany and Spain. Since its 2022 merger with Nordax Bank it is a branch of the Swedish NOBA Bank Group, which has over 2 million customers and SEK 143 billion in loans; Bank Norwegian serves about 1.4 million credit-card customers, with a Visa card offering cashback. Deposits are protected under the Swedish scheme up to €100,000. No crypto services were found. It is supervised by Finansinspektionen in Sweden, with the Norwegian FSA overseeing the branch.",
+  "fullName": "Bank Norwegian, en filial av NOBA Bank Group AB (publ)",
+  "website": "https://www.banknorwegian.no",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Norwegian",
+   "Swedish",
+   "Finnish",
+   "Danish",
+   "German",
+   "Spanish",
+   "English"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "regulators": [
+   "FI",
+   "NFSA"
+  ],
+  "area": {
+   "Europe": "Norway, Sweden, Finland, Denmark, Germany, Spain"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Popular credit card",
+    "About 1.4 million cardholders"
+   ],
+   [
+    "Multi-country",
+    "Six European markets"
+   ]
+  ],
+  "cons": [
+   [
+    "Credit-focused",
+    "Mainly cards and loans"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 2007,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Bank Norwegian: our history (branch of Nordax)",
+   "https://banknorwegian.com/our-history"
+  ],
+  [
+   "NOBA: interim report H1 2026 (2 million customers, loans)",
+   "https://storage.mfn.se/069c48f2-01cc-4bc6-946c-e67ee29e778a/noba-bank-group-ab-publ-interim-report-january-june-2026.pdf"
+  ],
+  [
+   "FF News: 1.4 million credit card customers",
+   "https://ffnews.com/newsarticle/fintech/tietoevry-banking-and-bank-norwegian-extend-strategic-partnership-for-five-more-years/"
+  ],
+  [
+   "Verivox: Swedish deposit protection",
+   "https://www.verivox.de/kreditkarte/bank-norwegian/"
+  ],
+  [
+   "MDWiki: Bank Norwegian markets, founded 2007",
+   "https://www.mdwiki.org/wiki/Bank_Norwegian"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

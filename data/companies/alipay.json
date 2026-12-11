@@ -1,0 +1,110 @@
+{
+  "id": 352,
+  "name": "Alipay",
+  "country": "China",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Merchant Payments"
+  ],
+  "ctype": [
+    "Digital Wallet",
+    "PSP"
+  ],
+  "license": "Payment Institutions (PIs)",
+  "comm": "Low",
+  "cur": [
+    "CNY"
+  ],
+  "detail": {
+    "desc": "Alipay, operated by Ant Group, is one of China's two dominant payment apps, used for QR payments, online shopping, transfers, bills and public services in 300+ Chinese cities, and its Alipay AI Pay passed 100 million users in 2026. Foreign visitors can link Visa, Mastercard, JCB, Diners Club, Discover or UnionPay cards issued abroad; payments under ¥200 are free and larger ones carry a 3% fee (UnionPay is exempt), with PBOC-set institutional limits of $5,000 per transaction and $50,000 a year for foreign cards. Its sister network Alipay+ (Ant International) connects merchants in 100+ countries to 1.8 billion users of 40 partner wallets. Alipay is a licensed payment institution under the People's Bank of China. No crypto services were found.",
+    "fullName": "Alipay (Ant Group)",
+    "website": "https://global.alipay.com",
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "Japan Credit Bureau",
+      "Discover Financial Services",
+      "UnionPay"
+    ],
+    "features": [
+      "Currency exchange"
+    ],
+    "na": [
+      "Products",
+      "Authorities",
+      "International Transfers"
+    ],
+    "regulators": [
+      "PBOC"
+    ],
+    "area": {
+      "Asia": "China"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "features",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Accepted almost everywhere in China",
+        "Works for foreigners with foreign cards"
+      ],
+      [
+        "Free small payments",
+        "No fee under ¥200"
+      ]
+    ],
+    "cons": [
+      [
+        "3% fee on larger payments",
+        "For foreign cards above ¥200"
+      ],
+      [
+        "Limits for foreigners",
+        "Per-transaction and annual caps"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "China Navigators: Alipay for foreigners 2026",
+      "https://www.chinavigators.com/alipay-for-foreigners/"
+    ],
+    [
+      "Travel of China: new limits for foreigners",
+      "https://www.travelofchina.com/alipay-wechat-new-5000-limit-for-foreigners-2026/"
+    ],
+    [
+      "China for Travelers: Alipay guide (networks, fees)",
+      "https://chinafortravelers.com/guides/alipay-for-foreigners/"
+    ],
+    [
+      "Alipay+: 100+ countries, 1.8 billion users",
+      "https://www.alipayplus.com/news/detail/alipayplus-expands-payments-and-digital-ecosystem-as-mobile-wallets-become-a-catalyst-for-new-travel-habits-and-inclusive-growth"
+    ],
+    [
+      "Business Wire: Alipay AI Pay 100 million users",
+      "https://www.businesswire.com/news/home/20260526337824/en/"
+    ],
+    [
+      "Plisio: what is Alipay",
+      "https://plisio.net/fiat-money/what-is-alipay-and-how-does-it-work"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

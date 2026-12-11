@@ -1,0 +1,117 @@
+{
+ "id": 543,
+ "name": "Banco de Chile",
+ "country": "Chile",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CLP",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Banco de Chile is one of Chile's largest and most profitable banks, nearly 133 years old, chaired by Pablo Granifo, with about 20% of local-currency demand deposits and a 14.5% CET1 ratio. Its digital FAN account, launched five years ago, reached about 2.4 million customers (+25%) and feeds sales of current accounts, credit cards and microloans; digital current-account openings grew over 30% in 2026. It earned CLP 1.19 trillion in 2025 and won the PROCALIDAD customer-satisfaction award for the fourth year in 2026. No crypto services were found. It is supervised by Chile's CMF.",
+  "fullName": "Banco de Chile",
+  "website": "https://www.bancochile.cl",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CMF"
+  ],
+  "area": {
+   "South America": "Chile"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Top profitability",
+    "No. 1 Chilean bank by profit"
+   ],
+   [
+    "Digital FAN account",
+    "2.4 million customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Chile focus",
+    "Accounts for Chilean residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Rio Times: Banco de Chile profit, CET1, FAN",
+   "https://www.riotimesonline.com/chiles-banco-de-chile-holds-1-profit-crown/"
+  ],
+  [
+   "Panabee: Banco de Chile deposits share",
+   "https://www.panabee.com/news/banco-de-chile-earnings-q4-2025-2026-02-03"
+  ],
+  [
+   "DF: Pablo Granifo, FAN account",
+   "https://www.df.cl/mercados/banca-fintech/permisologia-y-mejorar-el-sistema-politico-las-preocupaciones-de-pablo"
+  ],
+  [
+   "Banco de Chile: PROCALIDAD 2026",
+   "https://sitiospublicos.bancochile.cl/nuestro-banco/es/sala-de-prensa/detalle/banco-de-chile-obtiene-por-cuarto-ano-consecutivo-el-premio-mejor-de-los-mejores-en-satisfaccion-de-clientes-y-reafirma-su-liderazgo-en-atraccion-de-talentos"
+  ],
+  [
+   "Quartr: Banco de Chile 2025 net income",
+   "https://quartr.com/events/banco-de-chile-chile-q1-2026_F3VkoTq3"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

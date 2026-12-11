@@ -1,0 +1,82 @@
+{
+ "id": 119,
+ "name": "ANNA Money",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Bank"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "detail": {
+  "desc": "ANNA Money is a UK business account and admin app for sole traders, freelancers, startups, limited companies and landlords. Cards are issued by PayrNet, an FCA-authorised e-money institution; some accounts are provided by Griffin Bank. Plans: Free, Grow (£12.90 + VAT), Business (£22.90 + VAT) and Big Business (£59.90 + VAT) a month.",
+  "fullName": "Absolutely No Nonsense Admin Ltd",
+  "idn": "10149389",
+  "address": "Brunel House, 2 Fitzalan Road, Cardiff CF24 0EB, United Kingdom",
+  "website": "https://anna.money",
+  "regulators": [
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "crypto",
+   "mobile",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free plan available"
+   ]
+  ],
+  "cons": []
+ },
+ "refs": [
+  [
+   "ANNA Money",
+   "https://anna.money/"
+  ],
+  [
+   "Companies House 10149389",
+   "https://find-and-update.company-information.service.gov.uk/company/10149389"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

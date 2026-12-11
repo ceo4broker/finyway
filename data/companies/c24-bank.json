@@ -1,0 +1,101 @@
+{
+ "id": 145,
+ "name": "C24 Bank",
+ "country": "Germany",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "C24 Bank is the CHECK24 group's German direct bank (founded 2020, Frankfurt am Main): current accounts Smart (free), Plus (€5.90) and Max (€9.90 a month), each with a Mastercard debit card and optional girocard, interest on the current account and overnight savings, and cashback on card spend. Supervised by BaFin and the Bundesbank; deposits protected up to €100,000.",
+  "fullName": "C24 Bank GmbH",
+  "founded": 2020,
+  "address": "Frankfurt am Main, Germany",
+  "website": "https://www.c24.de",
+  "regulators": [
+   "BaFin"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "German"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Germany"
+  },
+  "unverified": [
+   "crypto",
+   "mobile",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Smart account is free with no conditions"
+   ],
+   [
+    "Cashback & Rewards",
+    "Cashback on card spend"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "1.75% foreign-currency fee on Smart and Plus; limited free ATM withdrawals"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "BaFin account comparison: C24 Maxkonto",
+   "https://kontenvergleich.bafin.de/en/account/1def3ba2"
+  ],
+  [
+   "C24: price and service list",
+   "https://api.c24.de/api/documents/price_service_list/download/"
+  ],
+  [
+   "Finanztip: C24 Bank",
+   "https://finanztip.de/c24-bank/"
+  ],
+  [
+   "GIGA: C24 experiences (BaFin, Bundesbank)",
+   "https://www.giga.de/tech/c24-erfahrungen-wie-serioes-ist-die-direktbank--01KD38YN491X81F19EGNY774MA"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

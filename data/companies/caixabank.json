@@ -1,0 +1,110 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "country": "Spain",
+ "id": 388,
+ "name": "CaixaBank",
+ "detail": {
+  "regulators": [
+   "BdE",
+   "ECB"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Spain"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "na": [
+   "Authorities"
+  ],
+  "desc": "CaixaBank, S.A. is Spain's largest bank by domestic business, with more than 11,000 own ATMs. Its Cuenta Online Sin Comisiones, for new customers opening online, has no opening, maintenance or administration fees, free SEPA transfers and a free debit card for the first holder; existing branch accounts under the Día a Día programme cost up to €240 a year unless conditions are met. Debit cards are Visa. imagin is CaixaBank's mobile banking brand for young people, supervised by the Banco de España. It also offers mortgages, loans, investing and business banking.",
+  "fullName": "CaixaBank, S.A.",
+  "website": "https://www.caixabank.es",
+  "cards": [
+   "Visa"
+  ],
+  "unverified": [
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Online account for new customers has no fees"
+   ],
+   [
+    "Extensive ATM Network",
+    "More than 11,000 own ATMs"
+   ]
+  ],
+  "cons": [
+   [
+    "New customers only",
+    "The no-fee online account is only for new customers"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "Standard accounts cost up to €240 a year without Día a Día conditions; extra cards charged"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "CaixaBank: account without fees",
+   "https://www.caixabank.es/particular/cuentas/cuenta-sin-comisiones-oficina.html"
+  ],
+  [
+   "CaixaBank: open an online account",
+   "https://www.caixabank.es/particular/abrir-cuenta-online.html"
+  ],
+  [
+   "Rankia: CaixaBank online account review",
+   "https://www.rankia.com/blog/cuentas-corrientes/7017080-cuenta-online-caixabank-opiniones"
+  ],
+  [
+   "HelpMyCash: CaixaBank Día a Día",
+   "https://www.helpmycash.com/cuentas/caixa-bank/cuenta-family-de-caixabank/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

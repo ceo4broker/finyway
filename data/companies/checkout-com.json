@@ -1,0 +1,132 @@
+{
+ "id": 130,
+ "name": "Checkout.com",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "PSP",
+  "Payment Processor"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "crypto": true,
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Checkout.com is a London-based global digital payments platform for enterprise merchants, offering online acquiring, processing, fraud tools and payouts with custom pricing. Checkout Ltd is an FCA-authorised e-money institution (900816), Checkout SAS is authorised by the ACPR in France, Checkout APAC is a MAS Major Payment Institution and Checkout US, Inc. is a licensed money transmitter; it has US approval for its own bank charter. In 2026 it launched stablecoin acceptance with Coinbase and stablecoin settlement into merchants' wallets with Fireblocks, and acquired Blue EMI, a Lithuanian e-money institution authorised to issue euro stablecoins under MiCA.",
+  "fullName": "Checkout Ltd",
+  "website": "https://www.checkout.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT",
+   "Faster Payments",
+   "ACH Transfers"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange",
+   "Cryptopayments"
+  ],
+  "na": [
+   "Products"
+  ],
+  "regulators": [
+   "FCA",
+   "ACPR",
+   "MAS"
+  ],
+  "auth": [
+   "FCA",
+   "ACPR",
+   "MAS"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "cards",
+   "transfers",
+   "languages",
+   "comm"
+  ],
+  "pros": [
+   [
+    "Stablecoin settlement",
+    "Settle into stablecoin wallets 24/7 and accept stablecoin payments"
+   ],
+   [
+    "Global licences",
+    "Licensed in the UK, EU, Singapore, Hong Kong and US"
+   ]
+  ],
+  "cons": [
+   [
+    "Enterprise focus",
+    "Custom pricing for large merchants; not for small businesses"
+   ],
+   [
+    "No public price list",
+    "Fees agreed individually"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Checkout.com: licences and certificates",
+   "https://cfworker-www.checkout.com/legal/certificates"
+  ],
+  [
+   "Checkout.com: stablecoin acceptance with Coinbase",
+   "https://www.checkout.com/newsroom/checkout-com-enables-stablecoin-acceptance-for-merchants-in-partnership-with-coinbase"
+  ],
+  [
+   "Checkout.com: stablecoin settlement with Fireblocks",
+   "https://www.checkout.com/newsroom/checkout-com-scales-stablecoin-settlement-for-us-merchants-in-partnership-with-fireblocks"
+  ],
+  [
+   "Checkout.com: acquires Blue EMI",
+   "https://www.checkout.com/newsroom/checkout-com-acquires-blue-emi-a-licensed-issuer-of-euro-stablecoins-and-establishes-lithuania-technology-centre"
+  ],
+  [
+   "Ledger Insights: Checkout.com MiCA licence",
+   "https://www.ledgerinsights.com/checkout-com-acquires-eu-mica-stablecoin-license/"
+  ],
+  [
+   "Finovate: Checkout.com bank charter",
+   "https://finovate.com/?p=92422"
+  ],
+  [
+   "Checkout.com — eligibility to become a client",
+   "https://support.checkout.com/hc/en-us/articles/15260165363602"
+  ],
+  [
+   "Checkout.com — restricted and prohibited industries",
+   "https://support.checkout.com/hc/en-us/articles/15260165363602"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

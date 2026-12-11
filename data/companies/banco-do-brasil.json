@@ -1,0 +1,121 @@
+{
+ "id": 444,
+ "name": "Banco do Brasil",
+ "country": "Brazil",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "BRL",
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Banco do Brasil is Brazil's state-controlled universal bank and the country's leading agribusiness lender, with about 35.8 million digitally active clients and a new App BB 5.0. It earned BRL 20.68 billion in 2025, a year its CEO Tarciana Medeiros called the most challenging in her career because of rising agricultural defaults; adjusted profit was BRL 3.9 billion in the second quarter of 2026. Since January 2026 customers can buy bitcoin and ether directly through the bank, which had offered crypto funds and ETFs since 2022; the service had moved more than BRL 11 million by September 2026. It is authorised by the Central Bank of Brazil (BCB).",
+  "fullName": "Banco do Brasil S.A.",
+  "website": "https://www.bb.com.br",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BCB"
+  ],
+  "area": {
+   "South America": "Brazil"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products"
+  ],
+  "pros": [
+   [
+    "Direct crypto purchases",
+    "Bitcoin and ether in the bank"
+   ],
+   [
+    "Huge network",
+    "State bank across all of Brazil"
+   ]
+  ],
+  "cons": [
+   [
+    "Higher defaults",
+    "Agribusiness and consumer credit stress"
+   ],
+   [
+    "Few cryptocurrencies",
+    "Only bitcoin and ether"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Sumsub: Brazilian banks broaden crypto (BB since January)",
+   "https://sumsub.com/media/news/brazilian-banks-broaden-crypto-offerings-licensing-deadline/"
+  ],
+  [
+   "Decrypt: Banco do Brasil crypto volumes",
+   "https://decrypt.co/377621/brazilian-banks-expand-crypto-offerings?rand=52368"
+  ],
+  [
+   "Band: Banco do Brasil 2025 profit",
+   "https://www.band.com.br/economia/banco-do-brasil-tem-lucro-de-r-2068-bilhoes-em-2025"
+  ],
+  [
+   "Trademap: BB 2T26",
+   "https://trademap.com.br/noticias/news-8201683"
+  ],
+  [
+   "Banco do Brasil: management report (35.8 million digital clients)",
+   "https://api.mziq.com/mzfilemanager/v2/d/5760dff3-15e1-4962-9e81-322a0b3d0bbd/637e45ff-9331-d07c-5fde-606c69e1bfe1?origin=2"
+  ],
+  [
+   "NeoFeed: CEO on 2025",
+   "https://neofeed.com.br/negocios/no-banco-do-brasil-2025-foi-ruim-e-2026-nao-deve-ser-diferente/es/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,119 @@
+{
+ "id": 469,
+ "name": "Alpha Bank",
+ "country": "Greece",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Alpha Bank is one of Greece's four systemic banks, led by CEO Vassilios Psaltis, and the only Greek bank with a major European banking group — UniCredit, holding about 29.5% — as a core shareholder, giving clients access to UniCredit's network in 13 countries and products such as onemarkets funds. It earned €943 million in 2025 and was named Greece's best bank by Euromoney for 2026 after acquiring AstroBank and Altius in Cyprus, AXIA, FlexFin and a majority of Alpha Trust. No crypto services were found. It is supervised by the ECB and the Bank of Greece.",
+  "fullName": "Alpha Bank S.A.",
+  "website": "https://www.alpha.gr",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BoG"
+  ],
+  "area": {
+   "Europe": "Greece"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "UniCredit partnership",
+    "Access to a 13-country network"
+   ],
+   [
+    "Award-winning",
+    "Euromoney best bank in Greece 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Greece and Cyprus focus",
+    "Retail mainly for local residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Euromoney: Greece's best bank 2026 – Alpha Bank",
+   "https://www.euromoney.com/?p=135784"
+  ],
+  [
+   "Cyprus Mail: Alpha Bank 2025 profit €943m",
+   "https://cyprus-mail.com/2026/02/27/alpha-bank-income-boosted-by-astrobank-acquisition-in-cyprus"
+  ],
+  [
+   "Cyprus Mail: Alpha Bank Q1 2026 (Alpha Trust)",
+   "https://cyprus-mail.com/2026/05/20/alpha-bank-posts-strong-first-quarter-growth-despite-uncertainty"
+  ],
+  [
+   "RE+D: UniCredit stake about 29.5%",
+   "https://ered.gr/?p=65518"
+  ],
+  [
+   "Alpha Bank: CEO on UniCredit partnership",
+   "https://www.alpha.gr/en/Group/investor-relations/our-corporate-news/the-alpha-bank-ceo-vassilios-psaltis-speaks-at-bloomberg"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

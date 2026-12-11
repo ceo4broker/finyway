@@ -1,0 +1,119 @@
+{
+ "id": 443,
+ "name": "Bradesco",
+ "country": "Brazil",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "BRL",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bradesco is one of Brazil's largest private banks, with retail and corporate banking, a large insurance business, the broker Ágora Investimentos, the digital bank Digio, Bradesco Expresso correspondents and Bradesco Bank in the US; it is cutting its branch footprint as about 30 million clients use it fully digitally. It earned a recurring BRL 7.1 billion in the second quarter of 2026 (ROAE 16.2%) as profitability recovers. In August 2026 it launched institutional custody for crypto, stablecoins and tokenised assets, with the exchange Foxbit as first client, but it does not offer crypto buying and selling to retail customers. It is authorised by the Central Bank of Brazil (BCB).",
+  "fullName": "Banco Bradesco S.A.",
+  "website": "https://banco.bradesco",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BCB"
+  ],
+  "area": {
+   "South America": "Brazil"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Large ecosystem",
+    "Bank, insurance, Ágora and Digio"
+   ],
+   [
+    "Recovering profits",
+    "ROAE back above 16%"
+   ]
+  ],
+  "cons": [
+   [
+    "Branch closures",
+    "Many branches being closed"
+   ],
+   [
+    "No retail crypto",
+    "Crypto custody only for institutions"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Investalk BB: Bradesco 2T26",
+   "https://investalk.bb.com.br/noticias/mercado/BBDC2T26"
+  ],
+  [
+   "Investidor10: Bradesco crypto custody (Foxbit)",
+   "https://investidor10.com.br/noticias/bradesco-vai-guardar-cripto-para-fundos-gestoras-e-tesourarias-veja-como-funciona-122008/"
+  ],
+  [
+   "Blocktrends: custody, not retail trading",
+   "https://blocktrends.com.br/?p=368851"
+  ],
+  [
+   "Bradesco: 1Q26 report (30 million digital clients)",
+   "https://api.mziq.com/mzfilemanager/v2/d/80f2e993-0a30-421a-9470-a4d5c8ad5e9f/b7c34f8d-92f6-7ba4-f408-d518a7211a7a?origin=2"
+  ],
+  [
+   "Alta Renda: Bradesco branches and profit",
+   "https://altarendablog.com.br/?p=98093"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,119 @@
+{
+ "id": 233,
+ "name": "Braintree",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "Payment Gateway",
+  "PSP"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "crypto": false,
+ "comm": "Medium-High",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "PayPal Braintree is PayPal's end-to-end payment platform for larger merchants, accepting cards, digital wallets, PayPal and (in the US) Venmo and ACH. In the US the standard rate is 2.89% + 29¢ per card transaction, +1% for cards issued abroad, Venmo 3.49% + 49¢ and ACH 0.75% capped at $5; in most EEA countries cards cost 1.9% + €0.30, in the UK 1.9% + 20p, with custom and interchange-plus pricing for larger businesses. Braintree is a service of PayPal: in the US money transmission is provided by PayPal, Inc. (NMLS 910457), and in Europe by PayPal (Europe) S.à r.l. et Cie, S.C.A., a Luxembourg bank supervised by the CSSF. No crypto services were found.",
+  "fullName": "PayPal, Inc. (Braintree)",
+  "website": "https://www.braintreepayments.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "German",
+   "French",
+   "Spanish",
+   "Italian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "Discover Financial Services",
+   "Japan Credit Bureau",
+   "UnionPay"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange"
+  ],
+  "na": [
+   "Authorities",
+   "Products"
+  ],
+  "regulators": [
+   "CSSF"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "PayPal and Venmo built in",
+    "Cards, wallets, PayPal and Venmo in one integration"
+   ],
+   [
+    "Interchange-plus available",
+    "Custom pricing for larger businesses"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Extra 1% for foreign cards; fees not refunded on refunds"
+   ],
+   [
+    "Part of PayPal",
+    "Account reviews and holds follow PayPal policies"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "PayPal: Braintree fees (US)",
+   "https://paypal.com/us/enterprise/paypal-braintree-fees"
+  ],
+  [
+   "PayPal: Braintree fees (EU)",
+   "https://www.paypal.com/lu/enterprise/paypal-braintree-fees"
+  ],
+  [
+   "PayPal: Braintree fees (UK)",
+   "https://paypal.com/uk/enterprise/paypal-braintree-fees"
+  ],
+  [
+   "PayPal: Braintree US licences (NMLS 910457)",
+   "https://www.paypal.com/uk/legalhub/braintree/us_licenses"
+  ],
+  [
+   "PayPal: about (CSSF)",
+   "https://www.paypal.com/lu/webapps/mpp/about?locale.x=en_LU"
+  ],
+  [
+   "NerdWallet: best payment gateways",
+   "https://www.nerdwallet.com/business/software/best/payment-gateways"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

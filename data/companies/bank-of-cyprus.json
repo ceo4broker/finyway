@@ -1,0 +1,123 @@
+{
+ "id": 473,
+ "name": "Bank of Cyprus",
+ "country": "Cyprus",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank of Cyprus is one of Cyprus's two largest banks and describes itself as the country's leading digital bank: 93% of transactions run through digital channels, it has more than 500,000 active digital users, the QuickPay and Joey apps, the buy-now-pay-later service Fleksy, the AI assistant DANAI and the Jinius business platform. It earned €252 million in the first half of 2026 with deposits of about €22.3 billion, was named Cyprus' best digital bank by Euromoney and Bank of the Year in Cyprus by The Banker, and agreed to buy a 26% stake in Wealthyhood to offer digital stock and ETF investing. No crypto services were found. It is supervised by the ECB and the Central Bank of Cyprus.",
+  "fullName": "Bank of Cyprus Public Company Ltd",
+  "website": "https://www.bankofcyprus.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "CBC"
+  ],
+  "area": {
+   "Europe": "Cyprus"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Leading digital bank",
+    "Most transactions done digitally"
+   ],
+   [
+    "Award-winning",
+    "Euromoney and The Banker awards 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Cyprus focus",
+    "Retail mainly for Cyprus residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Bank of Cyprus: group (digital channels)",
+   "https://www.bankofcyprus.com/en-gb/group/"
+  ],
+  [
+   "Cyprus Mail: best digital bank 2026",
+   "https://cyprus-mail.com/2026/07/30/bank-of-cyprus-named-cyprus-best-digital-bank"
+  ],
+  [
+   "Bank of Cyprus: 1H2026 results",
+   "https://www.bankofcyprus.com/globalassets/group/investor-relations/press-releases/eng/20260804-1h2026-group-press-release_eng_final.pdf"
+  ],
+  [
+   "DOM: Q1 2026 and Wealthyhood",
+   "https://dom.com.cy/en/live/digest/bank-of-cyprus-reports-profit-for-the-first-quarter-of-2026/"
+  ],
+  [
+   "Cyprus Mail: The Banker Bank of the Year (DANAI)",
+   "https://cyprus-mail.com/2026/12/07/bank-of-cyprus-named-bank-of-the-year-in-cyprus-by-the-banker"
+  ],
+  [
+   "Cyprus Mail: digital banking (QuickPay, Joey, Fleksy)",
+   "https://cyprus-mail.com/2026/04/09/digital-banking-in-cyprus-is-the-new-normal"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

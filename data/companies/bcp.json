@@ -1,0 +1,117 @@
+{
+ "id": 547,
+ "name": "BCP",
+ "country": "Peru",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "PEN",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "BCP (Banco de Crédito del Perú) is Peru's largest bank and the main subsidiary of Credicorp, the country's leading financial group, and it operates the Yape super-app (about 17 million users in Peru). BCP earned a 30.5% ROE in Q1 2026, while Credicorp posted record profit (S/2.06 billion in Q1, ROE 21.1%) and raised its 2026 loan-growth outlook to about 12%; BCP's mass-market segment generated about half of incremental profit growth in 2026. No crypto services were found. It is supervised by Peru's SBS.",
+  "fullName": "Banco de Crédito del Perú",
+  "website": "https://www.viabcp.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SBS"
+  ],
+  "area": {
+   "South America": "Peru"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Peru's largest bank",
+    "Core of Credicorp"
+   ],
+   [
+    "Owns Yape",
+    "About 17 million users"
+   ]
+  ],
+  "cons": [
+   [
+    "Peru focus",
+    "Accounts for Peruvian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Nasdaq: Credicorp Q1 2026 (BCP ROE 30.5%)",
+   "https://www.nasdaq.com/articles/credicorp-q1-earnings-call-highlights"
+  ],
+  [
+   "Credicorp: 1Q26 results",
+   "https://credicorp.gcs-web.com/static-files/5c8a23b5-6293-4403-9adc-c0409780ff4b"
+  ],
+  [
+   "Safra: Yape operated by BCP",
+   "https://oespecialista.safra.com.br/analise/credicorp-eleva-meta-rentabilidade-medio-prazo/"
+  ],
+  [
+   "Quartr: Credicorp investor update (BCP mass market)",
+   "https://quartr.com/events/credicorp-ltd-bap-investor-update_Fk4R48eZ"
+  ],
+  [
+   "Nasdaq: Credicorp Q2 2026 loan outlook",
+   "https://www.nasdaq.com/articles/credicorp-q2-earnings-call-highlights"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

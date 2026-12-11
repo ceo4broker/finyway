@@ -1,0 +1,119 @@
+{
+ "id": 492,
+ "name": "Bank Leumi",
+ "country": "Israel",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ILS",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Bank Leumi is Israel's largest bank, serving millions of retail and business customers, with the mobile digital bank PEPPER and the Leumi Trade investment app. In August 2026 it announced a partnership with Galaxy Digital to let Leumi and PEPPER customers buy, hold and sell bitcoin, ether and solana in Leumi Trade from early 2027, subject to Bank of Israel approval — its second attempt after a 2022 plan with Paxos did not go ahead. Until launch it offers no crypto trading. It is supervised by the Bank of Israel.",
+  "fullName": "Bank Leumi le-Israel B.M.",
+  "website": "https://www.leumi.co.il",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Hebrew",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BoI"
+  ],
+  "area": {
+   "Asia": "Israel"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Israel's largest bank",
+    "Retail, business and digital banking"
+   ],
+   [
+    "Crypto coming",
+    "BTC, ETH, SOL planned for early 2027"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto not yet live",
+    "Needs Bank of Israel approval"
+   ],
+   [
+    "Israel focus",
+    "Retail mainly for Israeli residents"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "The Block: Leumi and Galaxy crypto trading",
+   "https://www.theblock.co/post/411868/israels-largest-bank-taps-galaxy-to-offer-bitcoin-ether-and-solana-trading"
+  ],
+  [
+   "Cointelegraph: Leumi crypto from early 2027",
+   "https://cointelegraph.com/news/israels-largest-bank-taps-galaxy-to-offer-bitcoin-ether-and-solana-trading"
+  ],
+  [
+   "Decrypt: second attempt, Bank of Israel approval",
+   "https://decrypt.co/375665/israel-largest-bank-leumi-bitcoin-trading?.tsrc=rss"
+  ],
+  [
+   "FinTech Futures: Leumi and PEPPER",
+   "https://www.fintechfutures.com/blockchain-crypto-digital-assets/bank-leumi-taps-galaxy-digital-to-offer-digital-asset-trading"
+  ],
+  [
+   "Leumi: press release on crypto services",
+   "https://www.leumi.co.il/he/node/2732"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

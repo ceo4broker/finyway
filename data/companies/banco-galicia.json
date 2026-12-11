@@ -1,0 +1,113 @@
+{
+ "id": 541,
+ "name": "Banco Galicia",
+ "country": "Argentina",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ARS",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Banco Galicia is Argentina's largest private bank, part of Grupo Financiero Galicia (also owner of Naranja X and Fondos Fima). After buying HSBC Argentina for about $550 million and integrating it as Galicia Más in 2025, it serves over 5 million clients through more than 350 branches. The group earned ARS 577 billion in the first nine months of 2026 as non-performing loans fell to 9.7%. In 2022 Galicia briefly offered bitcoin and other crypto in its app, but the central bank banned banks from offering crypto and the ban is still in force. It is supervised by the Central Bank of Argentina (BCRA).",
+  "fullName": "Banco de Galicia y Buenos Aires S.A.U.",
+  "website": "https://www.galicia.ar",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BCRA"
+  ],
+  "area": {
+   "South America": "Argentina"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest private bank",
+    "Over 5 million clients"
+   ],
+   [
+    "Wide network",
+    "More than 350 branches"
+   ]
+  ],
+  "cons": [
+   [
+    "High bad loans",
+    "NPL around 10% in 2026"
+   ],
+   [
+    "No crypto",
+    "Crypto banned for Argentine banks"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Mercado: Galicia completes HSBC integration (5 million clients)",
+   "https://mercado.com.ar/protagonistas/galicia-protagonista-de-2025-es-tras-20-anos-la-plataforma-privada-mas-grande-de-argentina"
+  ],
+  [
+   "Bloomberg Línea: Galicia HSBC acquisition $550 million",
+   "https://www.bloomberglinea.com/latinoamerica/argentina/galicia-reporta-primer-rojo-trimestral-en-la-era-milei-que-proyectan-los-analistas/"
+  ],
+  [
+   "Ecosistema Startup: Galicia Q3 2026, NPL 9.7%",
+   "https://ecosistemastartup.com/?p=135063"
+  ],
+  [
+   "CriptoNoticias: BCRA keeps bank crypto ban in 2026",
+   "https://www.criptonoticias.com/regulacion/bcra-argentina-descarta-avances-criptomonedas-2026/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}
