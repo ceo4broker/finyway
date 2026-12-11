@@ -56,7 +56,9 @@
    "ASIC"
   ],
   "area": {
-   "Europe": "United Kingdom"
+   "Europe": "United Kingdom",
+   "Australia and Oceania": "Australia, New Zealand",
+   "Global": "EU customers via Currencies Direct Spain"
   },
   "na": [
    "Products",
@@ -110,8 +112,28 @@
   [
    "Good Money Guide: TorFX founded 2004",
    "https://goodmoneyguide.com/review/key-currency/?reviews-page=2"
+  ],
+  [
+   "FCA register — Tor Currency Exchange Limited (authorised EMI)",
+   "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10531-900706"
+  ],
+  [
+   "TorFX Australia — AFSL 246838, AUSTRAC",
+   "https://www.torfx.com.au/security-of-funds"
+  ],
+  [
+   "FMA — Tor FX Pty Limited Exemption Notice 2024 (New Zealand)",
+   "https://fma.govt.nz/assets/Exemption/Financial-Markets-Conduct-Tor-FX-Pty-Limited-Exemption-Notice-2024.pdf"
+  ],
+  [
+   "TorFX — client terms (Australia and New Zealand offices)",
+   "https://www.torfx.com.au/terms-and-conditions"
+  ],
+  [
+   "Exiap — Is TorFX safe? (EU customers via Currencies Direct Spain)",
+   "https://exiap.co.uk/guides/is-torfx-safe"
   ]
  ],
- "checked": "2026-12-09",
+ "checked": "2026-12-11",
  "affp": null
 }
