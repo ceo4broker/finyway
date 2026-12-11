@@ -63,7 +63,10 @@
    "FCA"
   ],
   "area": {
-   "Europe": "Netherlands"
+   "Europe": "Austria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Gibraltar, Greece, Guernsey, Hungary, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom",
+   "Asia": "Cyprus, Hong Kong, Singapore",
+   "North America": "Canada, United States",
+   "Australia and Oceania": "Australia, New Zealand"
   },
   "risk": "Low risk",
   "aml": "Low",
@@ -118,8 +121,16 @@
   [
    "Yahoo Finance: Adyen banking licence",
    "https://uk.finance.yahoo.com/news/dutch-payments-processor-takes-pan-124909791.html"
+  ],
+  [
+   "Adyen Docs — Platforms: supported countries/regions for onboarding",
+   "https://docs.adyen.com/platforms"
+  ],
+  [
+   "Adyen Docs — Classic platforms: supported countries",
+   "https://docs.adyen.com/classic-platforms"
   ]
  ],
- "checked": "2026-12-09",
+ "checked": "2026-12-11",
  "affp": null
 }
