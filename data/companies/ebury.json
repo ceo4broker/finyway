@@ -65,7 +65,7 @@
    "FCA"
   ],
   "area": {
-   "Europe": "United Kingdom"
+   "Global": "30+ regulated markets; payments to 160+ countries"
   },
   "risk": "Medium risk",
   "aml": "Medium-Low",
@@ -117,9 +117,17 @@
   [
    "PaymentProviders: Ebury licences",
    "https://paymentproviders.io/providers/ebury.md"
+  ],
+  [
+   "Ebury — locations (offices in 30+ markets)",
+   "https://www.ebury.com/en/locations"
+  ],
+  [
+   "Ebury — company facts (Regulated Markets: 30+)",
+   "https://www.ebury.com/llms.txt"
   ]
  ],
- "checked": "2026-12-09",
+ "checked": "2026-12-11",
  "affp": null,
  "crypto": false
 }

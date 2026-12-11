@@ -62,7 +62,7 @@
    "MAS"
   ],
   "area": {
-   "Europe": "United Kingdom"
+   "Global": "Local acquiring in 50+ countries across Europe / North America / Middle East / Asia-Pacific"
   },
   "risk": "Medium risk",
   "aml": "Medium-High",
@@ -125,8 +125,16 @@
   [
    "Checkout.com — restricted and prohibited industries",
    "https://support.checkout.com/hc/en-us/articles/15260165363602"
+  ],
+  [
+   "Checkout.com — local acquiring in over 50 countries",
+   "https://www.checkout.com/"
+  ],
+  [
+   "Checkout.com — 2024 Annual Letter (operations in 55 countries)",
+   "https://www.checkout.com/blog/2024-annual-letter"
   ]
  ],
- "checked": "2026-12-09",
+ "checked": "2026-12-11",
  "affp": null
 }

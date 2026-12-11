@@ -65,7 +65,10 @@
    "FCA"
   ],
   "area": {
-   "Asia": "Singapore"
+   "Asia": "Cyprus, Hong Kong, India, Malaysia, Singapore",
+   "Australia and Oceania": "Australia",
+   "North America": "Canada, United States",
+   "Europe": "Austria, Belgium, Croatia, Estonia, Finland, France, Germany, Greece, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Portugal, Slovakia, Slovenia, Spain, United Kingdom"
   },
   "unverified": [
    "transfers",
@@ -123,8 +126,16 @@
   [
    "The MileLion: Instarem 2025 privacy breach",
    "https://milelion.com/2025/05/14/instarem-major-privacy-breach-customer-and-amaze-card-details-compromised/"
+  ],
+  [
+   "Instarem — From which countries can you send money (Australia, Canada, Singapore, Hong Kong, Malaysia, Euro Zone, UK, India, US)",
+   "https://www.instarem.com/?p=20481"
+  ],
+  [
+   "Wise — Instarem Malaysia review (Malaysia, UK, Eurozone, Singapore, Australia)",
+   "https://wise.com/my/blog/instarem-review"
   ]
  ],
- "checked": "2026-12-09",
+ "checked": "2026-12-11",
  "affp": null
 }

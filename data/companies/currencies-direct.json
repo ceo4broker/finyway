@@ -57,7 +57,10 @@
    "FCA"
   ],
   "area": {
-   "Europe": "United Kingdom"
+   "Europe": "Portugal, Spain, United Kingdom",
+   "North America": "Canada, United States",
+   "Africa": "South Africa",
+   "Global": "Other EU countries via Currencies Direct Spain"
   },
   "na": [
    "Products",
@@ -111,8 +114,16 @@
   [
    "BestMoney: Currencies Direct (120+ countries)",
    "https://www.bestmoney.com/money-transfer/reviews/currencies-direct"
+  ],
+  [
+   "Currencies Direct — regulatory information (UK, EU, Portugal, Canada, USA, South Africa)",
+   "https://www.currenciesdirect.com/en-gb/regulatory-information"
+  ],
+  [
+   "Currencies Direct South Africa — regulatory information",
+   "https://www.currenciesdirect.com/en-za/regulatory-information"
   ]
  ],
- "checked": "2026-12-09",
+ "checked": "2026-12-11",
  "affp": null
 }
