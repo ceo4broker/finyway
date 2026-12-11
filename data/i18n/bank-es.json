@@ -278,5 +278,272 @@
     "Plus cuesta 15 $ por usuario al mes"
    ]
   ]
+ },
+ "112": {
+  "desc": "Monese es una cuenta de dinero móvil para residentes del Reino Unido y de 31 países del EEE: cuentas personales, conjuntas y de empresa con tarjeta de débito Mastercard, huchas de ahorro, transferencias a más de 30 países y un anticipo de efectivo de 50 £. Monese Ltd está regulada por la FCA en el Reino Unido; las cuentas del EEE las presta PPS EU SA bajo la supervisión del Banco Nacional de Bélgica. Pockit adquirió Monese en 2024.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Planes desde 0 £ al mes"
+   ],
+   [
+    "Transferencias internacionales rápidas",
+    "Transferencias a más de 30 países"
+   ]
+  ],
+  "cons": [
+   [
+    "Incidencias del socio bancario",
+    "En diciembre de 2026 un aviso alertó de problemas técnicos de un socio bancario que afectaban al acceso, los pagos con tarjeta y las transferencias"
+   ],
+   [
+    "Cambio de propietario",
+    "Adquirida por Pockit en 2024 tras fuertes pérdidas"
+   ]
+  ]
+ },
+ "113": {
+  "desc": "Curve es una tarjeta que reúne tus demás tarjetas bancarias en una sola Mastercard, con ahorro en el cambio de divisa en el extranjero y la opción de cambiar la tarjeta de pago después de una compra. Curve UK Limited es una entidad de dinero electrónico autorizada por la FCA; Curve Europe UAB tiene licencia de dinero electrónico del Banco de Lituania; Curve Credit Limited ofrece Curve Flex en el Reino Unido.",
+  "pros": [
+   [
+    "Tarjetas virtuales al instante",
+    "Una sola tarjeta para todas las demás"
+   ],
+   [
+    "Transferencias internacionales rápidas",
+    "Menor coste de cambio al pagar en el extranjero"
+   ]
+  ],
+  "cons": []
+ },
+ "114": {
+  "desc": "Chase UK es el banco británico basado en app de J.P. Morgan: cuenta corriente, Chase Saver y ahorro periódico, redondeos, tarjeta de crédito y J.P. Morgan Personal Investing, sin comisiones por pagar con tarjeta en el extranjero. Chase es una marca comercial de J.P. Morgan Europe Limited, autorizada por la PRA y regulada por la FCA y la PRA; los depósitos están protegidos por el FSCS.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Sin cuota mensual"
+   ],
+   [
+    "Cashback y recompensas",
+    "Redondeos e impulsos al ahorro"
+   ]
+  ],
+  "cons": [
+   [
+    "Restricciones estrictas a las criptomonedas",
+    "Bloquea los pagos a exchanges de criptomonedas"
+   ]
+  ]
+ },
+ "115": {
+  "desc": "Atom bank es un banco británico basado en app para ahorro, hipotecas y préstamos a empresas: Cash ISA, ahorro con disponibilidad inmediata y a plazo fijo, hipotecas residenciales y comerciales y préstamos empresariales. Autorizado por la PRA y regulado por la FCA y la PRA; los depósitos elegibles están protegidos por el FSCS.",
+  "pros": [
+   [
+    "Alta rentabilidad del ahorro",
+    "Ahorro inmediato, a plazo e ISA en una sola app"
+   ]
+  ],
+  "cons": [
+   [
+    "Transferencias internacionales caras",
+    "Sin cuenta corriente ni tarjeta: solo ahorro, hipotecas y préstamos a empresas"
+   ]
+  ]
+ },
+ "116": {
+  "desc": "Zopa Bank es un banco digital británico: cuenta corriente Biscuit, Smart Saver y ahorro a plazo fijo, ISA de efectivo y de acciones, préstamos personales, tarjeta de crédito y financiación de coches. Regulado por la PRA y la FCA; depósitos protegidos por el FSCS hasta 120.000 £.",
+  "pros": [
+   [
+    "Alta rentabilidad del ahorro",
+    "Smart Saver, ahorro a plazo e ISA"
+   ],
+   [
+    "Sin comisiones de mantenimiento",
+    "Cuenta corriente sin cuota mensual"
+   ]
+  ],
+  "cons": []
+ },
+ "117": {
+  "desc": "Allica Bank es un banco británico para pequeñas y medianas empresas consolidadas, con sede en Londres y Milton Keynes. Su Business Rewards Account no tiene cuota mensual ni comisiones por pagos bancarios, incluye una tarjeta Visa de débito diferido con hasta un 1,5 % de cashback, una hucha de ahorro con disponibilidad inmediata y un gestor de relación en el Reino Unido; también ofrece hipotecas comerciales, préstamos a empresas, descubiertos y ahorro. Está autorizado por la PRA y regulado por la FCA y la PRA; los depósitos están protegidos por el FSCS.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Sin cuota mensual ni comisiones por pagos"
+   ],
+   [
+    "Gestor personal",
+    "Gestor de relación dedicado en el Reino Unido"
+   ]
+  ],
+  "cons": [
+   [
+    "Solo empresas consolidadas",
+    "Empresas constituidas hace al menos 12 meses; los mejores tipos exigen un saldo de 50.000 £"
+   ],
+   [
+    "Sin efectivo ni cheques",
+    "No admite ingresos de efectivo ni de cheques"
+   ]
+  ]
+ },
+ "118": {
+  "desc": "Zempler Bank, antes Cashplus, es un banco británico para pequeñas empresas y autónomos: Business Go (gratis), Business Extra (9 £ al mes) y Business Pro (19 £ al mes), además de las cuentas corrientes personales Freedom y Activeplus. Autorizado por la PRA y regulado por la FCA y la PRA; los depósitos elegibles están protegidos por el FSCS hasta 120.000 £.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "La cuenta Business Go no tiene cuota mensual"
+   ]
+  ],
+  "cons": []
+ },
+ "119": {
+  "desc": "ANNA Money es una cuenta de empresa y app de gestión administrativa en el Reino Unido para autónomos, freelancers, startups, sociedades limitadas y arrendadores. Las tarjetas las emite PayrNet, entidad de dinero electrónico autorizada por la FCA; algunas cuentas las presta Griffin Bank. Planes al mes: Free, Grow (12,90 £ + IVA), Business (22,90 £ + IVA) y Big Business (59,90 £ + IVA).",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Plan gratuito disponible"
+   ]
+  ],
+  "cons": []
+ },
+ "120": {
+  "desc": "Countingup es una cuenta corriente de empresa en el Reino Unido con contabilidad integrada para autónomos y sociedades limitadas. Las cuentas las presta Griffin Bank (PRA y FCA); algunos clientes tienen cuentas de dinero electrónico con PrePay Technologies. Los planes cuestan 5 £, 12 £ o 20 £ al mes según los ingresos mensuales.",
+  "pros": [
+   [
+    "Gestión de gastos",
+    "Contabilidad y facturación integradas en la cuenta"
+   ]
+  ],
+  "cons": [
+   [
+    "Comisiones ocultas",
+    "El precio mensual sube con el importe ingresado"
+   ]
+  ]
+ },
+ "121": {
+  "desc": "Mettle es una cuenta de empresa gratuita de NatWest para autónomos y sociedades limitadas del Reino Unido con hasta dos propietarios, con el software contable FreeAgent incluido; Mettle+ cuesta 4 £ al mes. Las cuentas bancarias las presta National Westminster Bank plc (protegidas por el FSCS); algunas cuentas de dinero electrónico, PPS (Prepay Technologies Ltd).",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Cuenta de empresa gratuita con software contable"
+   ]
+  ],
+  "cons": [
+   [
+    "Sin alta en remoto",
+    "Solo empresas del Reino Unido con propietarios residentes fiscales en el Reino Unido"
+   ]
+  ]
+ },
+ "122": {
+  "desc": "Payoneer es una plataforma de pagos internacionales para freelancers, vendedores online y empresas: cobra pagos de marketplaces y clientes, mantiene saldos en varias divisas y emite tarjetas Mastercard. Es transmisor de dinero con licencia en EE. UU., entidad de dinero electrónico en el EEE (Banco Central de Irlanda) y en el Reino Unido (FCA), y tiene licencias en Australia, Hong Kong, Japón, Singapur e India.",
+  "pros": [
+   [
+    "Cuentas multidivisa",
+    "Recibe y mantiene saldos en varias divisas"
+   ],
+   [
+    "Transferencias internacionales rápidas",
+    "Pagos a 200 países y territorios"
+   ]
+  ],
+  "cons": [
+   [
+    "Comisiones ocultas",
+    "Varias comisiones por recibir, convertir y retirar fondos"
+   ]
+  ]
+ },
+ "123": {
+  "desc": "Airwallex es una plataforma global de cuentas de empresa y pagos fundada en Melbourne en 2015: cuentas multidivisa, cambio de divisas, tarjetas, pagos online y una API. Afirma tener 80 licencias, entre ellas AFSL de ASIC en Australia, una licencia de dinero electrónico de la FCA en el Reino Unido, una licencia de Major Payment Institution de la MAS en Singapur y licencias de transmisor de dinero en EE. UU.",
+  "pros": [
+   [
+    "Cuentas multidivisa",
+    "Cuentas de empresa en muchas divisas"
+   ],
+   [
+    "Transferencias internacionales rápidas",
+    "Transferencias globales por redes de pago locales"
+   ]
+  ],
+  "cons": []
+ },
+ "124": {
+  "desc": "Paysera es una entidad de dinero electrónico lituana que ofrece cuentas personales y de empresa con IBAN, tarjetas de pago, cambio de divisas, transferencias y cobros para tiendas online. Paysera LT, UAB recibió en 2012 la licencia de dinero electrónico n.º 1 del Banco de Lituania y puede prestar servicios de pago en toda la UE.",
+  "pros": [
+   [
+    "Cuentas de empresa y personales",
+    "Cuentas IBAN para particulares y empresas"
+   ],
+   [
+    "Con licencia desde 2012",
+    "La primera licencia de dinero electrónico emitida en Lituania"
+   ]
+  ],
+  "cons": [
+   [
+    "Multa del regulador",
+    "En 2025 el Banco de Lituania multó a Paysera LT con 362.000 € por no cumplir a tiempo sus instrucciones vinculantes"
+   ]
+  ]
+ },
+ "125": {
+  "desc": "Skrill es una billetera digital de Paysafe para pagos online, transferencias internacionales, depósitos en sitios de apuestas, forex y juegos, y compraventa de criptomonedas. Skrill Limited (FRN 900001) está autorizada por la FCA como entidad de dinero electrónico y registrada como empresa de criptoactivos.",
+  "pros": [
+   [
+    "Cripto en la billetera",
+    "Compra, vende y retira criptomonedas"
+   ],
+   [
+    "Transferencias internacionales rápidas",
+    "Envía dinero al extranjero desde la billetera"
+   ]
+  ],
+  "cons": [
+   [
+    "Comisiones ocultas",
+    "Se aplican comisiones de cambio y de retirada (ver la página de comisiones)"
+   ]
+  ]
+ },
+ "126": {
+  "desc": "Neteller es una billetera digital de Paysafe para pagos online, depósitos en juegos y trading, transferencias internacionales a cuentas bancarias y compraventa de criptomonedas, con tarjetas Net+. Paysafe Financial Services Limited (FRN 900015) está autorizada por la FCA como entidad de dinero electrónico; Neteller también está registrada en FINTRAC en Canadá. No disponible en EE. UU.",
+  "pros": [
+   [
+    "Cripto en la billetera",
+    "Compra y vende criptomonedas"
+   ]
+  ],
+  "cons": [
+   [
+    "No disponible en EE. UU.",
+    "Los clientes de EE. UU. son redirigidos a Skrill"
+   ]
+  ]
+ },
+ "127": {
+  "desc": "PayPal es una billetera digital global y una red de pagos online para consumidores y comercios en unos 200 mercados: pago en tiendas, pagos entre personas, facturación y procesamiento para comercios (incluidos Braintree y Venmo en EE. UU.). En EE. UU., PayPal, Inc. es transmisor de dinero con licencia (NMLS 910457); desde mayo de 2026 los servicios cripto los presta PayPal Digital, Inc., que permite a los titulares de cuentas personales comprar, vender, mantener y enviar criptomonedas y la stablecoin PYUSD a billeteras externas (hasta 25.000 $ por semana). En Europa, PayPal (Europe) S.à r.l. et Cie, S.C.A. es un banco luxemburgués supervisado por la CSSF; PayPal UK Ltd es una entidad de dinero electrónico autorizada por la FCA.",
+  "pros": [
+   [
+    "Alcance global",
+    "Aceptado por millones de comercios en unos 200 mercados"
+   ],
+   [
+    "Cripto en la billetera",
+    "Compra, vende, mantén y envía cripto y PYUSD (EE. UU.)"
+   ]
+  ],
+  "cons": [
+   [
+    "Comisiones ocultas",
+    "Las comisiones de cambio y para comercios son relativamente altas"
+   ],
+   [
+    "Retenciones de cuenta",
+    "Las cuentas y los fondos pueden limitarse o retenerse durante revisiones"
+   ]
+  ]
  }
 }

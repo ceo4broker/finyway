@@ -484,5 +484,437 @@
    ]
   ],
   "updated": "2026-12-10"
+ },
+ "wise": {
+  "name": "Wise",
+  "brands": [
+   "Wise"
+  ],
+  "holding": {
+   "name": "Wise Limited (formerly Wise plc)",
+   "country": "United Kingdom",
+   "note": "Parent of the Wise group as at 31 March 2026 (MIFIDPRU group disclosure)",
+   "url": "https://wise.gcs-web.com/static-files/5bd5ada7-3aa3-4394-a4e6-f70f5da2ae54",
+   "profiles": []
+  },
+  "members": [
+   {
+    "name": "Wise Payments Limited",
+    "country": "United Kingdom",
+    "lic": "EMI",
+    "regs": "FCA",
+    "profiles": [
+     11,
+     563
+    ],
+    "brands": [
+     "Wise"
+    ],
+    "note": "E-money institution, FCA firm reference 900507",
+    "url": "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10531-900507"
+   },
+   {
+    "name": "Wise Europe SA",
+    "country": "Belgium",
+    "lic": "Payment institution",
+    "regs": "National Bank of Belgium",
+    "profiles": [],
+    "brands": [
+     "Wise"
+    ],
+    "note": "Serves EEA customers; licence passported across the EEA",
+    "url": "https://www.wise.com/p/imprint"
+   }
+  ],
+  "partners": [],
+  "sources": [
+   [
+    "Wise — how Wise is regulated in each country",
+    "https://wise.com/help/articles/2932693/how-is-wise-regulated"
+   ],
+   [
+    "Wise — imprint (Wise Europe SA)",
+    "https://www.wise.com/p/imprint"
+   ],
+   [
+    "Wise Limited (formerly Wise plc) — MIFIDPRU 8 disclosures, 31 March 2026",
+    "https://wise.gcs-web.com/static-files/5bd5ada7-3aa3-4394-a4e6-f70f5da2ae54"
+   ],
+   [
+    "FCA register — Wise Payments Limited",
+    "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10531-900507"
+   ]
+  ],
+  "updated": "2026-12-11"
+ },
+ "hsbc": {
+  "name": "HSBC",
+  "brands": [
+   "HSBC UK",
+   "first direct"
+  ],
+  "holding": {
+   "name": "HSBC Holdings plc",
+   "country": "United Kingdom",
+   "note": "Ultimate parent; holds 100% of HSBC UK Bank plc",
+   "url": "https://www.banking.firstdirect.com/content/dam/wpb/fsdt/en/documents/pdf/important_notes_fdin.pdf",
+   "profiles": []
+  },
+  "members": [
+   {
+    "name": "HSBC UK Bank plc",
+    "country": "United Kingdom",
+    "lic": "Bank",
+    "regs": "PRA, FCA",
+    "profiles": [
+     362,
+     36
+    ],
+    "brands": [
+     "HSBC UK",
+     "first direct"
+    ],
+    "note": "first direct is a division of HSBC UK Bank plc (FRN 765112); deposits with both brands share one FSCS limit",
+    "url": "https://firstdirect.com/legals"
+   }
+  ],
+  "partners": [],
+  "sources": [
+   [
+    "first direct — legals",
+    "https://firstdirect.com/legals"
+   ],
+   [
+    "first direct — important notes (FSCS, trading names)",
+    "https://firstdirect.com/legals/important-notes"
+   ],
+   [
+    "first direct — important notes PDF (HSBC Holdings plc owns 100%)",
+    "https://www.banking.firstdirect.com/content/dam/wpb/fsdt/en/documents/pdf/important_notes_fdin.pdf"
+   ]
+  ],
+  "updated": "2026-12-11"
+ },
+ "caixabank": {
+  "name": "CaixaBank",
+  "brands": [
+   "CaixaBank",
+   "imagin"
+  ],
+  "holding": {
+   "name": "CaixaBank, S.A.",
+   "country": "Spain",
+   "note": "Bank registered with the Bank of Spain (code 2100); offers the imagin bank account",
+   "url": "https://www.imagin.com/en/18imaginteens",
+   "profiles": [
+    388
+   ]
+  },
+  "members": [
+   {
+    "name": "ImaginersGen S.A.",
+    "country": "Spain",
+    "lic": "EMI",
+    "regs": "Bank of Spain",
+    "profiles": [],
+    "brands": [
+     "imagin"
+    ],
+    "note": "Offers the imagin app and prepaid card; agent of CaixaBank (Bank of Spain register code 6702)",
+    "url": "https://www.imagin.com/en/18imaginteens"
+   }
+  ],
+  "partners": [],
+  "sources": [
+   [
+    "imagin — legal note (CaixaBank account; ImaginersGen EMI)",
+    "https://www.imagin.com/en/18imaginteens"
+   ],
+   [
+    "imagin — privacy policy (imagin is a commercial brand of CaixaBank)",
+    "https://imagin.com/en/privacy-policy"
+   ],
+   [
+    "CaixaBank — imagin relaunch (imaginTech subsidiary 100% owned by CaixaBank)",
+    "https://www.caixabank.com/es/actualidad/noticias/caixabank-convierte-imagin-en-una-plataforma-de-servicios-digitales-y-estilo-de-vida-para-2-6-millones-de-jovenes"
+   ]
+  ],
+  "updated": "2026-12-11"
+ },
+ "commerzbank": {
+  "name": "Commerzbank",
+  "brands": [
+   "Commerzbank",
+   "comdirect"
+  ],
+  "holding": {
+   "name": "Commerzbank AG",
+   "country": "Germany",
+   "note": "comdirect bank AG merged into Commerzbank AG in November 2020; comdirect continues as a brand",
+   "url": "https://www.comdirect.de/impressum",
+   "profiles": [
+    381,
+    148
+   ]
+  },
+  "members": [],
+  "partners": [],
+  "sources": [
+   [
+    "comdirect — Impressum (eine Marke der Commerzbank AG)",
+    "https://www.comdirect.de/impressum"
+   ],
+   [
+    "comdirect — press release (merger into the parent in November 2020)",
+    "https://www.comdirect.de/cms/ueberuns/de/presse/dauerhaft-guenstiger-derivatehandel.html"
+   ]
+  ],
+  "updated": "2026-12-11"
+ },
+ "deutschebank": {
+  "name": "Deutsche Bank",
+  "brands": [
+   "Deutsche Bank",
+   "Postbank"
+  ],
+  "holding": {
+   "name": "Deutsche Bank AG",
+   "country": "Germany",
+   "note": "Postbank operates as a branch of Deutsche Bank AG (Postbank – eine Niederlassung der Deutsche Bank AG)",
+   "url": "https://www.postbank.de/dam/postbank/pdf/allgemein/Postbank-Bedingungen-Sparkonto-921-001-356-0625.pdf",
+   "profiles": [
+    380,
+    382
+   ]
+  },
+  "members": [],
+  "partners": [],
+  "sources": [
+   [
+    "Postbank — terms (contract partner: Postbank – eine Niederlassung der Deutsche Bank AG)",
+    "https://www.postbank.de/dam/postbank/pdf/allgemein/Postbank-Bedingungen-Sparkonto-921-001-356-0625.pdf"
+   ],
+   [
+    "Postbank — Business Giro form (Deutsche Bank AG, Frankfurt)",
+    "https://www.postbank.de/dam/postbank/pdf/geschaeftskunden/konten-karten/Postbank-Business-Giro-Legitimation-921-113-600-0520.pdf"
+   ]
+  ],
+  "updated": "2026-12-11"
+ },
+ "bnpparibas": {
+  "name": "BNP Paribas",
+  "brands": [
+   "BNP Paribas",
+   "Consorsbank",
+   "Hello bank!"
+  ],
+  "holding": {
+   "name": "BNP Paribas S.A.",
+   "country": "France",
+   "note": "Parent bank, registered in Paris (R.C.S. Paris 662 042 449)",
+   "url": "https://www.bnpparibas.de/en/imprint/",
+   "profiles": [
+    383
+   ]
+  },
+  "members": [
+   {
+    "name": "BNP Paribas S.A. Niederlassung Deutschland",
+    "country": "Germany",
+    "lic": "Bank (branch)",
+    "regs": "ACPR, AMF",
+    "profiles": [
+     558
+    ],
+    "brands": [
+     "Consorsbank"
+    ],
+    "note": "German branch of BNP Paribas S.A.; Consorsbank is one of its brands; deposits covered by the French FGDR",
+    "url": "https://www.bnpparibas.de/en/imprint/"
+   },
+   {
+    "name": "BNP Paribas Fortis SA/NV",
+    "country": "Belgium",
+    "lic": "Bank",
+    "regs": "",
+    "profiles": [
+     155
+    ],
+    "brands": [
+     "Hello bank!"
+    ],
+    "note": "Hello bank! is the mobile brand of BNP Paribas Fortis",
+    "url": "https://www.hellobank.be/join-hello"
+   }
+  ],
+  "partners": [],
+  "sources": [
+   [
+    "BNP Paribas Germany — imprint (Consorsbank customer service)",
+    "https://www.bnpparibas.de/en/imprint/"
+   ],
+   [
+    "BNP Paribas Wealth Management — depositor information sheet (brands of the German branch, FGDR)",
+    "https://www.wealthmanagement.bnpparibas.de/content/dam/de-wm/editorial/Common/PDF/AGB/Informationsbogen-f_r-den-Einleger_gesetzliche-Einlagensicherung.pdf"
+   ],
+   [
+    "Hello bank! Belgium — mobile brand of BNP Paribas Fortis",
+    "https://www.hellobank.be/join-hello"
+   ],
+   [
+    "BNP Paribas Fortis — at a glance (part of BNP Paribas since May 2009)",
+    "https://bnpparibasfortis.be/en/public/about-us"
+   ]
+  ],
+  "updated": "2026-12-11"
+ },
+ "monobank": {
+  "name": "monobank",
+  "brands": [
+   "monobank"
+  ],
+  "holding": {
+   "name": "JSC Universal Bank",
+   "country": "Ukraine",
+   "note": "monobank is a retail product of Universal Bank and operates under its banking licence (NBU)",
+   "url": "https://monobank.ua/about?lang=en",
+   "profiles": [
+    485
+   ]
+  },
+  "members": [],
+  "partners": [
+   {
+    "name": "Fintech Band",
+    "role": "Developer",
+    "service": "Built monobank together with Universal Bank",
+    "brands": [
+     "monobank"
+    ],
+    "url": "https://monobank.ua/about?lang=en"
+   }
+  ],
+  "sources": [
+   [
+    "monobank — about the bank (retail product of Universal Bank JSC with Fintech Band)",
+    "https://monobank.ua/about?lang=en"
+   ],
+   [
+    "The Public — NBU: monobank operates under Universal Bank's licence",
+    "https://thepublic.info/en/news/what-will-happen-to-monobank-the-nbu-has-made-an-important-statement"
+   ]
+  ],
+  "updated": "2026-12-11"
+ },
+ "bendigo": {
+  "name": "Bendigo and Adelaide Bank",
+  "brands": [
+   "Bendigo Bank",
+   "Up"
+  ],
+  "holding": {
+   "name": "Bendigo and Adelaide Bank Limited",
+   "country": "Australia",
+   "note": "Issuer of all Up branded banking products (ABN 11 068 049 178, AFSL and Australian Credit Licence 237879)",
+   "url": "https://up.com.au/cdr-policy/",
+   "profiles": [
+    553,
+    193
+   ]
+  },
+  "members": [
+   {
+    "name": "Up Money Pty Ltd",
+    "country": "Australia",
+    "lic": "App provider (not a bank)",
+    "regs": "",
+    "profiles": [],
+    "brands": [
+     "Up"
+    ],
+    "note": "Provides the Up software application; subsidiary of Bendigo and Adelaide Bank",
+    "url": "https://up.com.au/product-terms/disclaimer/"
+   }
+  ],
+  "partners": [],
+  "sources": [
+   [
+    "Up — Consumer Data Right policy (Up is a brand of Bendigo and Adelaide Bank)",
+    "https://up.com.au/cdr-policy/"
+   ],
+   [
+    "Up — disclaimer (Up Money Pty Ltd, a subsidiary)",
+    "https://up.com.au/product-terms/disclaimer/"
+   ],
+   [
+    "Bendigo and Adelaide Bank — our brands",
+    "https://www.bendigoadelaide.com.au/about-us/our-brands/"
+   ]
+  ],
+  "updated": "2026-12-11"
+ },
+ "cibc": {
+  "name": "CIBC",
+  "brands": [
+   "CIBC",
+   "Simplii Financial"
+  ],
+  "holding": {
+   "name": "Canadian Imperial Bank of Commerce",
+   "country": "Canada",
+   "note": "Simplii Financial is a division of CIBC; products are provided by CIBC (CDIC member, no separate coverage)",
+   "url": "https://www.simplii.com/en/faq.html",
+   "profiles": [
+    440,
+    441
+   ]
+  },
+  "members": [],
+  "partners": [],
+  "sources": [
+   [
+    "Simplii Financial — FAQ (trademark and division of CIBC)",
+    "https://www.simplii.com/en/faq.html"
+   ],
+   [
+    "Simplii Financial — the fine print (products provided by CIBC)",
+    "https://simplii.com/en/legal.html"
+   ]
+  ],
+  "updated": "2026-12-11"
+ },
+ "nab": {
+  "name": "National Australia Bank",
+  "brands": [
+   "NAB",
+   "ubank"
+  ],
+  "holding": {
+   "name": "National Australia Bank Limited",
+   "country": "Australia",
+   "note": "ubank is a division of NAB (ABN 12 004 044 937, AFSL and Australian Credit Licence 230686); merged with 86 400 under the ubank brand",
+   "url": "https://www.ubank.com.au/help/current/everyday-banking/regulatory/is-my-money-safe-and-covered-by-a-government-guarantee",
+   "profiles": [
+    434,
+    195
+   ]
+  },
+  "members": [],
+  "partners": [],
+  "sources": [
+   [
+    "ubank — is my money safe (division of NAB)",
+    "https://www.ubank.com.au/help/current/everyday-banking/regulatory/is-my-money-safe-and-covered-by-a-government-guarantee"
+   ],
+   [
+    "ubank — llms.txt (division of National Australia Bank Limited)",
+    "https://ubank.com.au/llms.txt"
+   ],
+   [
+    "ubank — newsroom (merger with 86 400)",
+    "https://ubank.com.au/newsroom/customers-app-laud-new-ubank-digital-look-and-feel"
+   ]
+  ],
+  "updated": "2026-12-11"
  }
 }
