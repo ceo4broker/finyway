@@ -1,0 +1,121 @@
+{
+  "id": 239,
+  "name": "Xendit",
+  "country": "Indonesia",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "crypto": false,
+  "comm": "Medium-Low",
+  "cur": [
+    "IDR",
+    "PHP",
+    "MYR",
+    "THB",
+    "VND",
+    "SGD",
+    "USD"
+  ],
+  "detail": {
+    "desc": "Xendit is a Jakarta-based payments company founded in 2015 (the first Indonesian Y Combinator startup), giving businesses 100+ local payment methods — virtual accounts, QRIS/QR Ph, e-wallets such as OVO, DANA, GCash and Maya, cards and payouts — through one integration across Indonesia, the Philippines, Malaysia, Thailand, Vietnam, Singapore and Hong Kong, with expansion into Latin America. It has bought Malaysia's Payex and integrated the Philippines' Dragonpay. Pricing is per country and payment method, and since 1 October 2026 every transaction (including refunds) carries an additional Xendit processing fee. Xendit was licensed as a payment gateway by Bank Indonesia in February 2020; Xendit Philippines Inc and XenRemit, Inc are supervised by the Bangko Sentral ng Pilipinas. No crypto services were found.",
+    "fullName": "PT Sinar Digital Terdepan (Xendit)",
+    "website": "https://www.xendit.co",
+    "founded": 2015,
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English",
+      "Indonesian"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "Japan Credit Bureau"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "na": [
+      "Authorities",
+      "Products"
+    ],
+    "regulators": [
+      "BI",
+      "BSP"
+    ],
+    "area": {
+      "Asia": "Indonesia"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "fullName",
+      "cards",
+      "languages",
+      "cur",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Local payment methods",
+        "100+ methods incl. QRIS, GCash, OVO, DANA"
+      ],
+      [
+        "Own licences",
+        "Licensed in Indonesia and the Philippines"
+      ]
+    ],
+    "cons": [
+      [
+        "New processing fee",
+        "Extra fee on every transaction and refund from Oct 2026"
+      ],
+      [
+        "SEA focus",
+        "Built mainly for Southeast Asia"
+      ]
+    ],
+    "transfers": [
+      "QRIS",
+      "QR Ph"
+    ]
+  },
+  "refs": [
+    [
+      "Xendit: is Xendit licensed (Bank Indonesia)",
+      "https://help.xendit.co/hc/en-us/articles/360045244972-Is-Xendit-licensed"
+    ],
+    [
+      "Xendit PH: pricing (BSP)",
+      "https://www.xendit.co/en-ph/pricing/"
+    ],
+    [
+      "Xendit: pricing policy update Oct 2026",
+      "https://help.xendit.co/hc/en-us/articles/59516240127129-Xendit-Pricing-Policy"
+    ],
+    [
+      "Fortune/PR: Xendit 10 years",
+      "https://fortune.com/press-releases/xendit-builds-next-decade-asia-pacific-payments-2026-11-29/"
+    ],
+    [
+      "Learn with Hasan: Xendit (founded 2015, YC)",
+      "https://learnwithhasan.com/payment-gateways/xendit/"
+    ],
+    [
+      "DealStreetAsia: Xendit integrates Dragonpay",
+      "https://www.dealstreetasia.com/?p=488342"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

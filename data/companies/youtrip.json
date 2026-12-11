@@ -1,0 +1,120 @@
+{
+ "id": 180,
+ "name": "YouTrip",
+ "country": "Singapore",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "FX",
+  "Card Issuing"
+ ],
+ "ctype": [
+  "Digital Wallet",
+  "PSP"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "crypto": false,
+ "comm": "Low",
+ "cur": [
+  "SGD",
+  "THB",
+  "MYR",
+  "USD",
+  "EUR",
+  "GBP",
+  "JPY",
+  "AUD"
+ ],
+ "detail": {
+  "desc": "YouTrip is a Singapore multi-currency e-wallet with a prepaid Mastercard, launched in 2018 and used by more than 4 million people. The wallet holds 12+ currencies and the card spends in 150+ countries with no foreign-exchange fee; overseas ATM withdrawals are free up to S$400 a month, then 2%, and bank top-ups are free while credit-card top-ups cost 1.5%. It is available in Singapore, Thailand and, since December 2026 in public beta, Malaysia; YouBiz is its multi-currency business account with corporate cards. YouTrip Pte Ltd is a Major Payment Institution licensed by MAS, with customer money safeguarded in trust accounts. No crypto services were found.",
+  "fullName": "YouTrip Pte Ltd",
+  "website": "https://www.you.co",
+  "founded": 2018,
+  "cards": [
+   "Mastercard"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "Thai"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "Expense Management Tools"
+  ],
+  "products": [
+   "Payment Cards - Travel",
+   "Payment Cards - Prepaid"
+  ],
+  "regulators": [
+   "MAS"
+  ],
+  "auth": [
+   "MAS"
+  ],
+  "area": {
+   "Asia": "Singapore"
+  },
+  "na": [
+   "International Transfers"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No FX fees",
+    "Card payments abroad with no foreign-exchange fee"
+   ],
+   [
+    "Free ATM allowance",
+    "Free overseas withdrawals up to S$400 a month"
+   ]
+  ],
+  "cons": [
+   [
+    "Wallet cap",
+    "Wallet balance capped (S$20,000 in Singapore)"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "1.5% fee for credit-card top-ups; 2% on ATM withdrawals above the free limit"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "WorldFirst: YouTrip card review",
+   "https://www.worldfirst.com/sg/blog/business-banking-insights/youtrip-card-review/"
+  ],
+  [
+   "Wise: YouTrip card review (MAS MPI)",
+   "https://wise.com/sg/blog/youtrip-multi-currency-card"
+  ],
+  [
+   "The Kopi Notes: YouTrip review 2026",
+   "https://thekopinotes.com/?p=5275"
+  ],
+  [
+   "The Kopi Notes: YouTrip fees and limits 2026",
+   "https://thekopinotes.com/?p=12111"
+  ],
+  [
+   "SoyaCincau: YouTrip Malaysia early access",
+   "https://soyacincau.com/2026/12/02/youtrip-malaysia-multi-currency-card-malaysia-public-beta-early-access/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

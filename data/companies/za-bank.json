@@ -1,0 +1,113 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 199,
+ "name": "ZA Bank",
+ "country": "Hong Kong",
+ "cur": [
+  "HKD",
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "ZA Bank Limited is Hong Kong's first and largest virtual bank, licensed by the HKMA in March 2019 and a member of the Deposit Protection Scheme (up to HKD 800,000). It offers app-based accounts with the ZA Card Visa debit card, savings, business accounts for Hong Kong companies and, since November 2024, retail trading of Bitcoin and Ether directly against fiat through HashKey Exchange. Opening needs a Hong Kong ID and address.",
+  "fullName": "ZA Bank Limited",
+  "founded": 2019,
+  "website": "https://bank.za.group",
+  "regulators": [
+   "HKMA"
+  ],
+  "auth": [
+   "HKMA"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "Chinese"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "International Transfers"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Asia": "Hong Kong"
+  },
+  "unverified": [
+   "transfers",
+   "mobile",
+   "languages",
+   "cur",
+   "products"
+  ],
+  "pros": [
+   [
+    "Crypto in a bank app",
+    "Buy and sell Bitcoin and Ether with fiat"
+   ],
+   [
+    "Deposit protection",
+    "Covered up to HKD 800,000"
+   ]
+  ],
+  "cons": [
+   [
+    "Residents only",
+    "Needs a Hong Kong ID and address"
+   ],
+   [
+    "Business opening fee",
+    "HKD 1,200 to open a business account online"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "ZA Bank: crypto trading for retail users",
+   "https://bank.za.group/en/content/2e77475c-f0c0-4d6f-bddc-9aa1121afb95"
+  ],
+  [
+   "Wise: ZA Bank (HKMA licence 2019)",
+   "https://wise.com/hk/blog/za-bank-hong-kong-virtual-bank"
+  ],
+  [
+   "The Block: ZA Bank crypto trading",
+   "https://www.theblock.co/amp/post/328000/za-bank-launches-retail-crypto-trading-services"
+  ],
+  [
+   "App Store: ZA Bank (Visa debit ZA Card)",
+   "https://apps.apple.com/mo/app/za-bank/id1477150600?l=en"
+  ],
+  [
+   "Statrys: ZA Bank business account",
+   "https://www.statrys.com/blog/za-bank/review-za-bank"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

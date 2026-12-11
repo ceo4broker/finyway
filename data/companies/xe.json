@@ -1,0 +1,128 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "FX",
+  "Cross-border Payments"
+ ],
+ "comm": "Medium-Low",
+ "id": 174,
+ "name": "Xe",
+ "country": "United Kingdom",
+ "ctype": [
+  "PSP"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "crypto": false,
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD",
+  "CAD",
+  "AUD",
+  "NZD"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "features": [
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "desc": "Xe is a currency data and international money transfer service owned by Euronet Worldwide, sending to 190+ countries for individuals and businesses. It offers bank-beating rates with transparent fees, market orders that execute at a target rate and forward contracts locking a rate for up to three years. In the UK the service is provided by HiFX Europe Limited, authorised by the FCA as a payment institution; in the EU by Xe Europe B.V., authorised by De Nederlandsche Bank; in Australia and New Zealand by HiFX entities holding ASIC licences. No crypto services were found.",
+  "fullName": "HiFX Europe Limited",
+  "website": "https://www.xe.com",
+  "transfers": [
+   "Faster Payments",
+   "SEPA",
+   "SWIFT"
+  ],
+  "languages": [
+   "English",
+   "German",
+   "French",
+   "Spanish"
+  ],
+  "regulators": [
+   "FCA",
+   "DNB",
+   "ASIC"
+  ],
+  "auth": [
+   "FCA",
+   "ASIC"
+  ],
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "unverified": [
+   "transfers",
+   "languages",
+   "cur",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Rate tools",
+    "Market orders and forward contracts up to three years"
+   ],
+   [
+    "Business accounts",
+    "Free personal and business accounts"
+   ]
+  ],
+  "cons": [
+   [
+    "No cash pickup",
+    "Delivery to bank accounts only"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "Exchange rate includes a margin; third-party bank charges possible"
+   ]
+  ],
+  "area": {
+   "Europe": "Austria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Gibraltar, Greece, Guernsey, Hungary, Ireland, Isle of Man, Italy, Jersey, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Spain, Sweden, United Kingdom",
+   "Asia": "Cyprus",
+   "North America": "Canada, United States",
+   "Australia and Oceania": "Australia, New Zealand"
+  }
+ },
+ "refs": [
+  [
+   "Xe: UK regulatory information",
+   "https://help.xe.com/hc/en-gb/articles/360020236157-United-Kingdom-UK-Regulatory-Information"
+  ],
+  [
+   "Xe: EU regulatory information",
+   "https://help.xe.com/hc/en-gb/articles/360020445578-European-EU-Regulatory-Information"
+  ],
+  [
+   "Xe: send money globally",
+   "https://www.xe.com/en-gb/lp/aff-generic"
+  ],
+  [
+   "Xe: send money from the UK",
+   "https://www.xe.com/mt/uk-money-transfer/"
+  ],
+  [
+   "Xe — unacceptable reasons for transfers (crypto, speculation)",
+   "https://help.xe.com/hc/en-gb/articles/360019648318-Unacceptable-reasons-for-making-transfers"
+  ],
+  [
+   "Xe — countries where you can register to send money",
+   "https://help.xe.com/hc/en-gb/articles/4405589187985"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

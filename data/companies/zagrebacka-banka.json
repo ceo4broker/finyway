@@ -1,0 +1,119 @@
+{
+ "id": 481,
+ "name": "Zagrebačka banka",
+ "country": "Croatia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Zagrebačka banka (Zaba) is Croatia's largest bank and part of Italy's UniCredit group, led by CEO Dalibor Ćubela; its group also includes UniCredit Bank Mostar in Bosnia and Herzegovina and UniCredit Leasing Croatia. It earned €510 million in 2025 and €251 million in the first half of 2026, has group assets of about €28.5 billion, and was named Croatia's best bank in 2026 by Euromoney, Global Finance and The Banker. It offers retail, corporate and investment banking, mortgages, loans and investments. No crypto services were found. It is supervised by the ECB and the Croatian National Bank.",
+  "fullName": "Zagrebačka banka d.d.",
+  "website": "https://www.zaba.hr",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Croatian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "HNB"
+  ],
+  "area": {
+   "Europe": "Croatia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Croatia's largest bank",
+    "Part of UniCredit"
+   ],
+   [
+    "Award-winning",
+    "Best bank in Croatia 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Croatia focus",
+    "Retail mainly for Croatian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Zaba: 2025 report (€510 million profit)",
+   "https://eho.zse.hr/fileadmin/issuers/ZABA/FI-ZABA-1efc09e6c24375c33df6975fb1740cc2.pdf"
+  ],
+  [
+   "Novi list: Zaba H1 2026",
+   "https://www.novilist.hr/?p=1725090"
+  ],
+  [
+   "Novi list: Euromoney best bank in Croatia 2026",
+   "https://www.novilist.hr/?p=1722406"
+  ],
+  [
+   "Euromoney: Croatia best bank 2026",
+   "https://www.euromoney.com/article/9ci33gmhknwgg8g0g8wsk4ggc/awards-for-excellence-national-winners-2026-croatia/"
+  ],
+  [
+   "Zaba: Q1 2026 report (group assets)",
+   "https://eho.zse.hr/fileadmin/issuers/ZABA/FI-ZABA-511f54f7f9c1236f435e9939612a9682.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,122 @@
+{
+ "id": 243,
+ "name": "Worldpay",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "Payment Processor",
+  "PSP"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "crypto": false,
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Worldpay is one of the world's largest merchant acquirers, founded in the UK in the 1990s and part of Global Payments since January 2026, when Global Payments bought it from GTCR and FIS. It provides card machines, online and in-store acceptance, e-commerce and enterprise payments in many currencies and payment methods, from SMEs to global merchants. Worldpay (UK) Limited is authorised by the FCA under the Payment Services Regulations (FRN 530923) and for consumer credit (712965), alongside Worldpay Limited and Worldpay AP Ltd; in the EU Worldpay B.V. is licensed by De Nederlandsche Bank. No crypto services were found.",
+  "fullName": "Worldpay (UK) Limited",
+  "website": "https://www.worldpay.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "German",
+   "French",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "Discover Financial Services",
+   "Japan Credit Bureau",
+   "UnionPay",
+   "Alipay"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange"
+  ],
+  "na": [
+   "Products",
+   "International Transfers"
+  ],
+  "regulators": [
+   "FCA",
+   "DNB"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Huge acceptance",
+    "Wide range of cards and local payment methods"
+   ],
+   [
+    "Part of Global Payments",
+    "Backed by a top global acquirer"
+   ]
+  ],
+  "cons": [
+   [
+    "Contract terms",
+    "Card-machine hire and longer contracts for SMEs"
+   ],
+   [
+    "Ownership changes",
+    "Several owners in recent years"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Worldpay: terms (FCA 530923)",
+   "https://info.worldpay.com/250-Cashback-Offer-Terms-and-Conditions.html"
+  ],
+  [
+   "Santander UK: Worldpay entities (FCA, DNB)",
+   "https://santander.co.uk/business/card-payments"
+  ],
+  [
+   "FIS: Worldpay (UK) Limited authorisation",
+   "https://discover.fisglobal.com/raf.html"
+  ],
+  [
+   "PaymentProviders: Worldpay licences and methods",
+   "https://paymentproviders.io/providers/worldpay.md"
+  ],
+  [
+   "Global Payments: Worldpay acquisition completed",
+   "https://www.globalpayments.com/worldpay"
+  ],
+  [
+   "PSR: card-acquiring directed firms",
+   "https://www.psr.org.uk/information-for-firms/complying-with-our-rules/card-acquiring-market-review-directed-firms/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

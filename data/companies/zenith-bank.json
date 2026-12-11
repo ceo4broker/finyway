@@ -1,0 +1,123 @@
+{
+ "id": 498,
+ "name": "Zenith Bank",
+ "country": "Nigeria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "NGN",
+  "USD",
+  "GBP",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Zenith Bank is Nigeria's number-one bank by Tier-1 capital for 17 years running and the first Nigerian bank to pass a ₦5 trillion market value, led by Group MD and CEO Dame Adaora Umeoji. It added 2.3 million retail customers in 2025 to reach 40.1 million in Nigeria, with subsidiaries in Ghana, Sierra Leone and The Gambia, the UK and the UAE, and expanded to Côte d'Ivoire in 2026. It earned ₦1.04 trillion after tax in 2025 and ₦637.6 billion before tax in the first half of 2026, and was named Africa's and Nigeria's best bank by Euromoney for 2026. No crypto services were found. It is supervised by the Central Bank of Nigeria.",
+  "fullName": "Zenith Bank Plc",
+  "website": "https://www.zenithbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBN"
+  ],
+  "area": {
+   "Africa": "Nigeria, Ghana, Sierra Leone, Gambia, Ivory Coast"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "area"
+  ],
+  "pros": [
+   [
+    "Africa's best bank 2026",
+    "Euromoney award"
+   ],
+   [
+    "Huge customer base",
+    "40.1 million retail customers in Nigeria"
+   ]
+  ],
+  "cons": [
+   [
+    "Currency risk",
+    "Exposure to the naira"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Euromoney: Africa's best bank 2026 (40.1 million)",
+   "https://www.euromoney.com/article/avoravb4sr48080gg4s8cso8k/africas-best-bank-2026-zenith-bank/"
+  ],
+  [
+   "Guardian: Zenith awards (CEO Adaora Umeoji)",
+   "https://guardian.ng/?p=2883479"
+  ],
+  [
+   "Vanguard: Zenith FY2025 profit",
+   "https://www.vanguardngr.com/?p=2857525"
+  ],
+  [
+   "Nairametrics: Zenith H1 2026",
+   "https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/"
+  ],
+  [
+   "AllAfrica: Zenith in Côte d'Ivoire",
+   "https://fr.allafrica.com/stories/202610170019.html"
+  ],
+  [
+   "Nairametrics: Zenith Ghana, Sierra Leone, Gambia",
+   "https://nairametrics.com/2026/04/08/zenith-bank-ghana-reports-n193-3-billion-profit-as-customer-deposits-hit-n2-8-trillion/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}
