@@ -55,6 +55,7 @@ ok(!r.err && JSON.parse(sql.prepare("SELECT data FROM sections WHERE name='affp'
 /* translations */
 sql.prepare("UPDATE items SET data = json_set(data, '$.rating', 4.4) WHERE kind = 'bank' AND id = '2'").run();
 const dRow = sql.prepare("SELECT data FROM items WHERE kind='detail' AND id='2'").get(); if (!dRow) sql.prepare("INSERT INTO items (kind, id, data) VALUES ('detail', '2', ?)").run(JSON.stringify({ desc: 'Revolut is a global super-app.', pros: [['Low fees', 'Cheap FX']] }));
+{ const r2 = sql.prepare("SELECT data FROM items WHERE kind='detail' AND id='2'").get(), d2 = JSON.parse(r2.data); if (d2.i18n) delete d2.i18n.es; sql.prepare("UPDATE items SET data = ? WHERE kind='detail' AND id='2'").run(JSON.stringify(d2)); } /* the seed already carries a Spanish text: start this check untranslated */
 let tq = ((await tool('get_translation_queue', { lang: 'es' })).data || []);
 ok(Array.isArray(tq) && tq.some(x => x.id === '2'), 'translation queue lists untranslated top profiles');
 r = await tool('translate_content', { id: '2', lang: 'es', desc: JSON.parse(sql.prepare("SELECT data FROM items WHERE kind='detail' AND id='2'").get().data).desc });

@@ -75,7 +75,7 @@ let FAV_HAVE = [];
    so visitors never load them from Google; a missing or default 16 px icon means initials are shown */
 {
   const host = u => { try { return u ? new URL(/^https?:/.test(u) ? u : 'https://' + u).hostname.replace(/^www\./, '') : ''; } catch (e) { return ''; } };
-  const doms = new Set([...Object.values(state.detail || {}).map(d => host(d.website)), ...(state.exch || []).map(i => host(i.site)), ...(state.conv || []).map(i => host(i.site)), ...(state.banks || []).map(b => host(b.site || b.website))].filter(Boolean));
+  const doms = new Set([...Object.values(state.detail || {}).map(d => host(d.website)), ...(state.exch || []).map(i => host(i.site)), ...(state.conv || []).map(i => host(i.site)), ...(state.banks || []).map(b => host(b.site || b.website)), ...(await import('../functions/_defi_list.js')).DEFI_LIST.map(p => host(p.url))].filter(Boolean));
   const cache = `${ROOT}/public/logos/fav`; fs.mkdirSync(cache, { recursive: true });
   const todo = process.env.FETCH_FAVICONS === '0' ? [] : [...doms].filter(d => !fs.existsSync(`${cache}/${d}.png`) && !fs.existsSync(`${cache}/${d}.none`));
   const t0f = Date.now(); let got = 0;
@@ -97,8 +97,9 @@ const ev = code => w.eval(code);
 ev(`FAV_LOCAL = ${JSON.stringify(FAV_HAVE)};`);
 /* the rating formula runs here, at build time; visitors get the finished ratings */
 ev('recalcRatings(); _top = null;');
-/* DeFi: data/defi.json (written by build/fetch-defi.mjs) */
-const defi = fs.existsSync(`${ROOT}/data/defi.json`) ? JSON.parse(fs.readFileSync(`${ROOT}/data/defi.json`, 'utf8')) : { protocols: [] };
+/* DeFi: Finyway's own protocol research (functions/_defi_list.js) + CoinGecko market numbers kept by the cron in the 'markets' section */
+const { buildDefi } = await import('./fetch-defi.mjs');
+const defi = buildDefi((state.markets || {}).defi || {});
 const DEFI_ON = defi.protocols.length > 0; ev(`window.__FW_DEFI__ = ${DEFI_ON ? 1 : 0}`);
 ev(`setDefi(${JSON.stringify(defi)}); MS.defi.sel = Object.fromEntries(allFilters(MK.defi).map(f => [f.k, new Set()]));`);
 write('data/defi.json', JSON.stringify(defi));
@@ -108,7 +109,7 @@ write('data/defi.json', JSON.stringify(defi));
 {
   const live = strip(JSON.parse(ev('JSON.stringify(snapshot())')));   /* after the rating formula ran */
   live.reviews = Object.fromEntries(Object.entries(live.reviews || {}).map(([k, l]) => [k, l.filter(r => r.date !== 'Pending moderation')]));
-  const LIST_KEYS = ['area', 'features', 'mobile', 'transfers', 'cards', 'regulators', 'auth', 'risk', 'aml', 'products', 'languages', 'website', 'src', 'updated', 'ios', 'play', 'iosBiz', 'playBiz'];
+  const LIST_KEYS = ['area', 'features', 'mobile', 'transfers', 'cards', 'regulators', 'auth', 'risk', 'aml', 'products', 'languages', 'website', 'src', 'updated', 'na', 'ios', 'play', 'iosBiz', 'playBiz'];
   const detail = live.detail || {};
   write('data/banks-index.json', JSON.stringify({ banks: live.banks, detail: Object.fromEntries(Object.entries(detail).map(([id, d]) => [id, Object.fromEntries(LIST_KEYS.filter(k => d[k] !== undefined).map(k => [k, d[k]]))])) }));
   for (const [id, d] of Object.entries(detail)) write(`data/b/${id}.json`, JSON.stringify(d));
@@ -141,13 +142,13 @@ write('data/defi.json', JSON.stringify(defi));
 /* every public URL, built from the data */
 const paths = JSON.parse(ev(`JSON.stringify([
   '/en', '/en/bank-rating', '/en/crypto-exchanges', '/en/converters-rating', '/en/regulators', '/en/articles', '/en/news',
-  ...BANKS.filter(isPublic).flatMap(b => ['overview','plans','gifts','products'].filter(t => bankHas(b, t) && (t !== 'products' || (xh('bank', b.id).bprod || []).length)).map(t => bankTabUrl(b.id, t).slice(1))),
+  ...BANKS.filter(isPublic).flatMap(b => ['overview','group','plans','gifts','products'].filter(t => bankHas(b, t) && (t !== 'products' || (xh('bank', b.id).bprod || []).length)).map(t => bankTabUrl(b.id, t).slice(1))),
   '/en/gifts', '/en/gifts/exchanges', '/en/gifts/converters', '/en/charts', '/en/for-companies', '/en/products',
   ...Object.keys(CATALOG).map(k => '/en/products/' + k),
   '/en/finder', '/en/finder/bank', '/en/finder/exchange', '/en/finder/converter',
   ...tagList().map(t => '/en/tag/' + tagSlug(t.tag)), ...(DEFI.length ? ['/en/finder/defi'] : []),
   ...(DEFI.length ? ['/en/defi', ...DEFI.map(p => '/en/defi/' + p.slug)] : []),
-  '/en/best-banks', '/en/crypto-friendly-banks', '/en/banks-for-non-residents', '/en/statistics',
+  '/en/best-banks', '/en/crypto-friendly-banks', '/en/banks-for-non-residents', '/en/statistics', '/en/glossary',
   ...countryList().filter(c => ratedBanks().some(b => servesCountry(b, c))).map(c => '/en/best-banks/' + slugify(c)),
   ...countryList().filter(c => ratedBanks().some(b => servesCountry(b, c) && b.crypto === true)).map(c => '/en/crypto-friendly-banks/' + slugify(c)),
   ...vsPairs().map(([a, b]) => '/en/compare/' + slugify(a.name) + '-vs-' + slugify(b.name)),
@@ -304,7 +305,7 @@ write('admin/index.html', pageHtml('/admin', { title: 'Finyway admin', desc: 'Ad
 /* sitemap with <lastmod> where the data has a real date (profile check date, article date); no invented dates */
 {
   const mod = JSON.parse(ev(`JSON.stringify((() => { const o = {}, iso = t => { const x = Date.parse(String(t || '').replace(/,\\s*/, ' ')); return isNaN(x) ? null : new Date(x).toISOString().slice(0, 10); };
-    BANKS.filter(isPublic).forEach(b => { const d = iso((DETAIL[b.id] || {}).updated); if (d) ['overview','plans','gifts','products'].forEach(t => o[bankTabUrl(b.id, t).replace(/^#/, '')] = d); });
+    BANKS.filter(isPublic).forEach(b => { const d = iso((DETAIL[b.id] || {}).updated); if (d) ['overview','group','plans','gifts','products'].filter(t => bankHas(byId(b.id), t)).forEach(t => o[bankTabUrl(b.id, t).replace(/^#/, '')] = d); });
     ARTICLES.forEach(a => { const d = iso(a.updated) || iso(a.date); if (d) o[UA.art(a).replace(/^#/, '')] = d; });
     return o; })())`));
   const sm = ev('buildSitemap()').replace(/<loc>https:\/\/www\.finyway\.com([^<]*)<\/loc>/g, (m, p) => { const q = p.replace(/^\/(es|fr|ru|ar|zh)\//, '/en/'), d = mod[q]; return d ? `${m}<lastmod>${d}</lastmod>` : m; });

@@ -7,6 +7,8 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process
 const calls = []; globalThis.fetch = async (u, o) => { calls.push([String(u), o.headers['x-cg-demo-api-key']]); u = String(u);
   if (u.includes('/exchanges?per_page')) return new Response(JSON.stringify([{ id: 'binance', trade_volume_24h_btc: 150000, trust_score: 10 }, { id: 'coinex', trade_volume_24h_btc: 4000, trust_score: 8 }, { id: 'other', trade_volume_24h_btc: 46000, trust_score: 6 }]));
   if (u.includes('simple/price')) return new Response(JSON.stringify({ bitcoin: { usd: 100000 } }));
+  if (u.includes('/coins/markets')) return new Response(JSON.stringify([{ id: 'aave', market_cap: 4e9, price_change_percentage_7d_in_currency: 2.5, image: 'https://img/aave.png' }]));
+  if (/\/coins\/aave\?/.test(u)) return new Response(JSON.stringify({ market_data: { total_value_locked: { usd: 3e10 } } }));
   if (/\/exchanges\/[\w-]+$/.test(u)) return new Response(JSON.stringify({ coins: 210, pairs: 1200, tickers: [{ base: 'BTC', target: 'USDT', converted_last: { usd: 97000 }, bid_ask_spread_percentage: 0.01, converted_volume: { usd: 1e8 }, trust_score: 'green' }, { base: 'X', target: 'Y', is_anomaly: true }] }));
   return new Response('{}', { status: 404 }); };
 const { refreshMarkets } = await import('../functions/_markets.js');
@@ -20,3 +22,5 @@ ok(r.tickers.length === 2 && M().ex['46'].pairs.length === 1 && M().ex['46'].pai
 ok(M().ex['46'].nCoins === 210 && M().ex['46'].nPairs === 1200, 'number of coins and pairs saved');
 ok(calls.every(c => c[1] === 'demo-key'), 'Demo key sent with every request');
 const n = calls.length; r = await refreshMarkets(env); ok(!r.list && calls.length === n + 2, 'list not re-fetched within the hour; next pairs only');
+
+ok(M().defi && M().defi.aave.mcap === 4e9 && M().defi.aave.ch7 === 2.5 && M().defi.aave.tvl === 3e10, 'DeFi: market cap, 7-day change and TVL from CoinGecko');

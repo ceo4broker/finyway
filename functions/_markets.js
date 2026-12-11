@@ -1,4 +1,5 @@
 // Live exchange data from CoinGecko (free Demo key). Stored in the 'markets' section; the site shows it with "Data: CoinGecko".
+import { DEFI_LIST } from './_defi_list.js';
 const CG = 'https://api.coingecko.com/api/v3';
 const get = (env, path) => fetch(CG + path, { headers: { 'x-cg-demo-api-key': env.COINGECKO_KEY || '', accept: 'application/json' } }).then(r => r.ok ? r.json() : Promise.reject(new Error('CoinGecko ' + r.status)));
 export async function refreshMarkets(env){
@@ -14,6 +15,21 @@ export async function refreshMarkets(env){
     for (const i of items){ const x = byId[i.cg]; if (!x) continue;
       M.ex[i.id] = { ...(M.ex[i.id] || {}), vol24: Math.round((x.trade_volume_24h_btc || 0) * btc), share: total ? +(100 * x.trade_volume_24h_btc / total).toFixed(2) : 0, trust: x.trust_score || null, rank: x.rank }; }
     M.btcUsd = btc; M.listAt = new Date().toISOString(); out.list = true;
+    /* DeFi rating: market cap, 7-day change and logo for every protocol (one call); TVL for three protocols per hour, round robin */
+    try {
+      const ids = DEFI_LIST.map(p => p.cg).filter(Boolean); M.defi = M.defi || {};
+      if (ids.length){
+        const mk = await get(env, `/coins/markets?vs_currency=usd&per_page=250&price_change_percentage=7d&ids=${ids.join(',')}`), now = new Date().toISOString();
+        for (const c of mk || []) M.defi[c.id] = { ...(M.defi[c.id] || {}), mcap: c.market_cap || null, ch7: c.price_change_percentage_7d_in_currency ?? null, logo: c.image || '', at: now };
+        for (let n = 0; n < 3; n++){
+          const id = ids[(M.defiCursor || 0) % ids.length]; M.defiCursor = ((M.defiCursor || 0) + 1) % ids.length;
+          try { const c = await get(env, `/coins/${encodeURIComponent(id)}?localization=false&tickers=false&community_data=false&developer_data=false&sparkline=false`);
+            const tvl = c && c.market_data && c.market_data.total_value_locked && c.market_data.total_value_locked.usd;
+            M.defi[id] = { ...(M.defi[id] || {}), tvl: tvl ? Math.round(tvl) : null, tvlAt: now }; } catch (e) {}
+        }
+        out.defi = true;
+      }
+    } catch (e) { out.defiError = e.message; }
   }
   /* every run: top pairs and coin/pair counts of two exchanges, round robin */
   if (items.length) for (let n = 0; n < 2; n++){
