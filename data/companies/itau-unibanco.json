@@ -1,0 +1,118 @@
+{
+ "id": 442,
+ "name": "Itaú Unibanco",
+ "country": "Brazil",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "BRL",
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Itaú Unibanco is Brazil's largest private bank and one of the largest in Latin America, with retail, wholesale, insurance, investment (íon) and card businesses; it sold its retail operation in Colombia in July 2026 and took control of the US broker Avenue. It earned a recurring BRL 12.6 billion in the third quarter of 2026 with a 23.6% ROE and a BRL 1.5 trillion loan book. Customers can buy and sell crypto directly in the bank's app, with assets held in custody by Itaú itself: trading started with bitcoin and ether on íon in December 2023, opened to all account holders, and grew to 15 assets including XRP, Solana and USDC; in October 2026 it became the first bank to register with the Central Bank of Brazil for crypto trading and custody. It is authorised by the Central Bank of Brazil (BCB).",
+  "fullName": "Itaú Unibanco S.A.",
+  "website": "https://www.itau.com.br",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BCB"
+  ],
+  "area": {
+   "South America": "Brazil"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products"
+  ],
+  "pros": [
+   [
+    "Crypto in the bank app",
+    "15 crypto assets with bank custody"
+   ],
+   [
+    "Very profitable",
+    "ROE about 24%"
+   ]
+  ],
+  "cons": [
+   [
+    "Brazil focus",
+    "Retail mainly for Brazil residents"
+   ],
+   [
+    "Limited coin choice",
+    "Fewer coins than crypto exchanges"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Itaú: crypto trading via íon (custody at Itaú)",
+   "https://www.itau.com.br/relacoes-com-investidores/noticias/itau-unibanco-inicia-negociacao-de-criptomoedas-via-ion/?lang=en"
+  ],
+  [
+   "The Paypers: Itaú registers for crypto trading and custody",
+   "https://thepaypers.com/crypto-web3-and-cbdc/news/itau-unibanco-registers-for-crypto-trading-and-custody-in-brazil"
+  ],
+  [
+   "Decrypt: Brazilian banks expand crypto (Itaú 15 assets)",
+   "https://decrypt.co/377621/brazilian-banks-expand-crypto-offerings"
+  ],
+  [
+   "SEC: Itaú 3Q26 press release",
+   "https://www.sec.gov/Archives/edgar/data/0001132597/000113259726000271/pressrelease_3q26.htm"
+  ],
+  [
+   "Brazil Journal: crypto for all account holders",
+   "https://braziljournal.com/itau-amplia-seu-portfolio-cripto-foi-demanda-dos-clientes/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

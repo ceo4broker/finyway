@@ -1,0 +1,121 @@
+{
+ "id": 505,
+ "name": "ICBC",
+ "country": "China",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CNY",
+  "USD",
+  "EUR",
+  "HKD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Industrial and Commercial Bank of China (ICBC) is the world's largest bank by assets and the first to pass RMB 50 trillion (RMB 53.5 trillion at end-2025). State-controlled and listed in Shanghai and Hong Kong, it serves over 780 million personal and 14 million corporate customers, and by mid-2026 had 398 overseas institutions in 49 countries and regions plus a stake in Africa's Standard Bank. It earned RMB 370.8 billion in 2025. No crypto services were found. It is supervised by the National Financial Regulatory Administration (NFRA) and the People's Bank of China.",
+  "fullName": "Industrial and Commercial Bank of China Limited",
+  "website": "https://www.icbc.com.cn",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "cards": [
+   "UnionPay",
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "NFRA",
+   "PBOC"
+  ],
+  "area": {
+   "Asia": "China, Hong Kong, Kazakhstan, Indonesia",
+   "Europe": "United Kingdom, Luxembourg, Austria",
+   "North America": "Canada, United States",
+   "South America": "Brazil, Argentina"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "area"
+  ],
+  "pros": [
+   [
+    "World's largest bank",
+    "RMB 53 trillion in assets"
+   ],
+   [
+    "Global network",
+    "398 overseas institutions in 49 markets"
+   ]
+  ],
+  "cons": [
+   [
+    "State-controlled",
+    "Policy-driven lending"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "ICBC: 2025 annual report (780 million customers)",
+   "https://v.icbc.com.cn/userfiles/Resources/ICBCLTD/download/2026/2025AnnualReport.pdf"
+  ],
+  [
+   "CGTN: ICBC first RMB 50 trillion bank",
+   "https://news.cgtn.com/news/2026-03-28/World-s-first-50-trillion-yuan-bank-ICBC-releases-2025-results-1LSqosaWcXS/p.html"
+  ],
+  [
+   "SSE/China Daily: ICBC overseas network",
+   "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260902_10831069.shtml"
+  ],
+  [
+   "HKEX: ICBC 2026 interim results",
+   "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082800399.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

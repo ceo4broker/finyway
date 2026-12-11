@@ -1,0 +1,117 @@
+{
+ "id": 558,
+ "name": "Consorsbank",
+ "country": "Germany",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Consorsbank is a German digital bank and online broker founded in Nuremberg in 1994 and owned by BNP Paribas since 2002; it is a brand of BNP Paribas S.A. Niederlassung Deutschland within BNP Paribas Personal Investors (about 2 million clients in Germany with DAB BNP Paribas), led from November 2026 by CEO Tino Benker-Schwuchow. It offers a free securities account with stock, ETF and derivatives trading, a current account, overnight and fixed-term deposits and loans; deposits are protected up to €100,000 plus voluntary cover. It does not offer direct crypto trading or wallets. It is supervised by BaFin as the German branch of a French bank.",
+  "fullName": "BNP Paribas S.A. Niederlassung Deutschland (Consorsbank)",
+  "website": "https://www.consorsbank.de",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Trading accounts",
+   "Time Deposits",
+   "Loans - Consumer loans"
+  ],
+  "regulators": [
+   "BaFin",
+   "ACPR"
+  ],
+  "area": {
+   "Europe": "Germany"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Strong broker",
+    "Online trading since the 1990s"
+   ],
+   [
+    "BNP Paribas backing",
+    "Part of a global bank"
+   ]
+  ],
+  "cons": [
+   [
+    "Germany focus",
+    "For German residents"
+   ],
+   [
+    "No crypto",
+    "No direct crypto trading"
+   ]
+  ],
+  "founded": 1994,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Capitalo: Consorsbank (BaFin, BNP Paribas, deposit protection)",
+   "https://www.capitalo.de/anbieter/consorsbank"
+  ],
+  [
+   "BNP Paribas: Consorsbank brand of German branch (terms)",
+   "https://www.wealthmanagement.bnpparibas.de/content/dam/de-wm/editorial/Transversal/AGB/pdf/Allgemeine-Geschäftsbedingungen.pdf"
+  ],
+  [
+   "Private Banking Magazin: CEO Tino Benker-Schwuchow",
+   "https://www.private-banking-magazin.de/bnp-paribas-beruft-neuen-chef-fuer-private-banking-consorsbank-und-dab/"
+  ],
+  [
+   "BNP Paribas: Personal Investors 2 million clients",
+   "https://group.bnpparibas/decouvrez-le-groupe/nos-metiers-et-expertises/commercial-personal-banking-services/bnp-paribas-personal-investors"
+  ],
+  [
+   "Datawallet: no direct crypto at Consorsbank",
+   "https://www.datawallet.com/de/krypto/krypto-kaufen-bei-der-consorsbank"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

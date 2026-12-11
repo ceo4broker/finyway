@@ -1,0 +1,121 @@
+{
+  "id": 251,
+  "name": "Discover",
+  "country": "United States",
+  "seg": [
+    "Individuals",
+    "Legal Entities"
+  ],
+  "focus": [
+    "Card Issuing",
+    "Card Processing"
+  ],
+  "ctype": [
+    "Card Network",
+    "Bank"
+  ],
+  "license": "Retail and Commercial Banks",
+  "comm": "Medium-Low",
+  "cur": [
+    "USD"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Discover is a US card brand and payment network that has been part of Capital One since May 2025, when Discover Bank merged into Capital One, N.A. in a $35.3 billion deal. The Discover name, cards and rewards (such as 5% quarterly cash back on the Discover it card) continue, but consumer card accounts move to Capital One's systems and app in waves from July 2026 into 2027. Capital One also owns the Discover network, the PULSE debit network and Diners Club International, and since 2026 issues some of its own cards (Savor, Quicksilver, VentureOne) on the Discover network. Discover's online checking, savings and CDs are being converted into Capital One 360 accounts and are closed to new customers. No crypto services were found. Capital One, N.A. is supervised by the OCC; deposits are FDIC-insured.",
+    "fullName": "Capital One, N.A. (Discover)",
+    "website": "https://www.discover.com",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "cards": [
+      "Discover Financial Services"
+    ],
+    "transfers": [
+      "ACH Transfers"
+    ],
+    "features": [
+      "ATM support",
+      "Currency exchange",
+      "International Transfers",
+      "Overdrafts"
+    ],
+    "products": [
+      "Loans - Consumer loans",
+      "Loans - Student loans",
+      "Payment Cards - CashbackCard"
+    ],
+    "regulators": [
+      "OCC",
+      "FDIC"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "products",
+      "cards",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Own card network",
+        "Discover, PULSE and Diners Club"
+      ],
+      [
+        "No annual fee cards",
+        "Cash back rewards"
+      ]
+    ],
+    "cons": [
+      [
+        "Migration to Capital One",
+        "Accounts move to Capital One app 2026–2027"
+      ],
+      [
+        "Banking closed to new clients",
+        "Checking, savings, CDs not open to new customers"
+      ]
+    ],
+    "founded": 1985,
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Discover: now part of Capital One (Discover Bank merged 18 May 2025)",
+      "https://www.discover.com/faqs/discover-online-banking-capital-one-discover-merger"
+    ],
+    [
+      "The Points Guy: Discover card migration from July 2026 to 2027",
+      "https://thepointsguy.com/news/discover-capital-one-migration-2026/"
+    ],
+    [
+      "Payments Journal: Capital One cards on Discover network",
+      "https://www.paymentsjournal.com/capital-one-starts-migrating-core-cards-to-discover-network/"
+    ],
+    [
+      "Yahoo: Capital One acquiring Discover (PULSE, Diners Club)",
+      "https://www.yahoo.com/news/capital-one-acquiring-discover-impacted-191102221.html"
+    ],
+    [
+      "BestMoney: Discover banking closed to new applications since January 2026",
+      "https://www.bestmoney.com/online-banking/learn-more/capital-one-vs-discover"
+    ],
+    [
+      "AOL: $35.3 billion acquisition",
+      "https://www.aol.com/finance/capital-one-foreshadows-changes-select-235325410.html"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

@@ -1,0 +1,119 @@
+{
+ "id": 523,
+ "name": "Kasikornbank",
+ "country": "Thailand",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "THB",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Kasikornbank (KBank) is one of Thailand's largest banks, led by CEO Kattiya Indaravijaya, and the country's leader in digital payments with about 30% market share; its K PLUS app is Thailand's most used mobile banking app with about 24.7 million users, alongside K BIZ for businesses. It holds about 17% of Thai deposits (second largest) through 732 branches and nearly 10,000 ATMs, leads in mutual funds, credit card spending and merchant acquiring, and earned about THB 40.6 billion in the first nine months of 2026. Euromoney named it Thailand's best bank for the third year in 2026. No crypto services for customers were confirmed. It is supervised by the Bank of Thailand.",
+  "fullName": "Kasikornbank Public Company Limited",
+  "website": "https://www.kasikornbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BOT"
+  ],
+  "area": {
+   "Asia": "Thailand"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Thailand's top app",
+    "K PLUS with 24.7 million users"
+   ],
+   [
+    "Payments leader",
+    "About 30% of digital payments"
+   ]
+  ],
+  "cons": [
+   [
+    "Slow economy",
+    "Thai GDP growth around 1%"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "KBank: at a glance (K PLUS, branches, deposits)",
+   "https://www.kasikornbank.com/en/ir/GeneralInformation"
+  ],
+  [
+   "KBank: Euromoney best bank 2026",
+   "https://www.kasikornbank.com/en/News/Pages/Euromoney26.aspx"
+  ],
+  [
+   "KBank: KBank Talk 2026 (payments share)",
+   "https://www.kasikornbank.com/en/news/pages/kbank_talk2026.aspx"
+  ],
+  [
+   "Kaohoon: KBank 9M 2026 profit",
+   "https://www.kaohooninternational.com/markets/593026"
+  ],
+  [
+   "KBank: Q1 2026 (CEO Kattiya Indaravijaya)",
+   "https://www.kasikornbank.com/en/News/Pages/q1_69.aspx"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

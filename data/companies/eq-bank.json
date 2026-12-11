@@ -1,0 +1,113 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 191,
+ "name": "EQ Bank",
+ "country": "Canada",
+ "cur": [
+  "CAD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "EQ Bank is the digital banking platform of Equitable Bank, a Canadian Schedule I bank, launched in 2016. The Personal Account combines chequing and savings with interest on every dollar and no everyday banking fees, and comes with the EQ Bank Card, a reloadable prepaid Mastercard with no foreign transaction fees and reimbursed ATM fees in Canada. It also offers GICs, registered accounts and a business account. Deposits are eligible for CDIC protection.",
+  "fullName": "Equitable Bank (EQ Bank)",
+  "founded": 2016,
+  "website": "https://www.eqbank.ca",
+  "regulators": [
+   "OSFI"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "features": [
+   "ATM support",
+   "International Transfers"
+  ],
+  "products": [
+   "Time Deposits",
+   "Payment Cards - Prepaid",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "Canada"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "regulators",
+   "mobile",
+   "languages",
+   "features",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No everyday banking fees"
+   ],
+   [
+    "Free card payments abroad",
+    "No foreign transaction fees on the EQ Bank Card"
+   ]
+  ],
+  "cons": [
+   [
+    "No standard debit card",
+    "Comes with a prepaid Mastercard instead"
+   ],
+   [
+    "No branches",
+    "Online only; no direct cash deposits"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "EQ Bank: Personal Account fees and features",
+   "https://www.eqbank.ca/personal-banking/personal-account/fees-features"
+  ],
+  [
+   "EQ Bank: card fees (Mastercard)",
+   "https://eqbank.ca/personal-banking/payments/card/fees-features"
+  ],
+  [
+   "EQ Bank: card agreement (Equitable Bank, CDIC)",
+   "https://eqbank.ca/legal/card-agreement"
+  ],
+  [
+   "NerdWallet Canada: EQ Bank review",
+   "https://www.nerdwallet.com/ca/p/reviews/banking/eq-bank-review"
+  ],
+  [
+   "Finder Canada: EQ Bank Personal Account",
+   "https://www.finder.com/ca/banking/eq-bank-review/eq-bank-personal-account-review"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

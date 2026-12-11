@@ -1,0 +1,118 @@
+{
+ "id": 452,
+ "name": "GTBank",
+ "country": "Nigeria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "NGN",
+  "USD",
+  "GBP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "GTBank (Guaranty Trust Bank) is one of Nigeria's leading banks and part of Guaranty Trust Holding Company (GTCO), led by group CEO Segun Agbaje, which also runs payments, pensions and funds management businesses across Nigeria, other African countries and the UK and is listed in Lagos and London. GTCO earned a pre-tax profit of N1.23 trillion in 2025 and N879.9 billion in the first nine months of 2026, with customer deposits of about N13.7 trillion; it met the Central Bank of Nigeria's new capital rules early. No crypto services were found. It is regulated by the Central Bank of Nigeria (CBN).",
+  "fullName": "Guaranty Trust Bank Ltd",
+  "website": "https://www.gtbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBN"
+  ],
+  "area": {
+   "Africa": "Nigeria"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Strong brand",
+    "One of Nigeria's top banks"
+   ],
+   [
+    "Beyond banking",
+    "Payments, pensions and funds"
+   ]
+  ],
+  "cons": [
+   [
+    "CBN penalties",
+    "Paid regulatory penalties in 2026"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Legit: GTCO H1 2026",
+   "https://legit.ng/1733371-gtco-posts-n603bn-profit-h1-2026-declares-n1-interim-dividend.html"
+  ],
+  [
+   "Daily Trust: GTCO Q3 2026",
+   "https://dailytrust.com/?p=1970308"
+  ],
+  [
+   "Guardian Nigeria: GTCO 2025 profit",
+   "https://guardian.ng/business-services/gtco-posts-n1-23-trillion-full-year-profit-n12-76k-dividend/"
+  ],
+  [
+   "The Sun: GTCO operations in Africa and UK",
+   "https://thesun.ng/gtco-posts-n302-9bn-q1-profit-assets-hit-n18-7trn/"
+  ],
+  [
+   "African Financials: GTCO HY2026 (CBN penalties)",
+   "https://africanfinancials.com/document/ng-gtco-2026-ir-hy/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

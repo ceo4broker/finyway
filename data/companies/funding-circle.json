@@ -1,0 +1,105 @@
+{
+ "id": 230,
+ "name": "Funding Circle",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Lending Platform"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Funding Circle is a UK online lender for small businesses: fixed-rate term loans (from about £10,000 to £750,000), the FlexiPay line of credit, a cashback business card and asset finance through partners. Since February 2026 it lends only to limited companies and LLPs. Funding Circle Ltd is authorised and regulated by the FCA (FRN 722513); it is not covered by the FSCS. Parent Funding Circle Holdings plc is listed on the London Stock Exchange.",
+  "fullName": "Funding Circle Ltd",
+  "idn": "FRN 722513",
+  "address": "71 Queen Victoria Street, London EC4V 4AY, United Kingdom",
+  "founded": 2010,
+  "website": "https://www.fundingcircle.com/uk/",
+  "regulators": [
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "products": [
+   "Loans - Consumer loans"
+  ],
+  "risk": "Medium risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "unverified": [
+   "cards",
+   "transfers",
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Fast decisions",
+    "Online application with quick decisions"
+   ],
+   [
+    "No early repayment fees",
+    "Repay term loans early without a fee"
+   ]
+  ],
+  "cons": [
+   [
+    "Limited companies only",
+    "No longer lends to sole traders and partnerships since 23 February 2026"
+   ],
+   [
+    "Not FSCS-covered",
+    "Funding Circle is not covered by the FSCS"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Funding Circle: about us (FCA 722513)",
+   "https://www.fundingcircle.com/uk/about-us/"
+  ],
+  [
+   "FCA firm checker: Funding Circle Ltd",
+   "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10456-722513"
+  ],
+  [
+   "Funding Circle support: business loans (LTD/LLP only)",
+   "https://www.fundingcircle.com/uk/support/business-loans"
+  ],
+  [
+   "Expertsure: Funding Circle review",
+   "https://www.expertsure.com/uk/business-loans/funding-circle-review/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

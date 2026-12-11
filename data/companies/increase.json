@@ -1,0 +1,109 @@
+{
+ "id": 317,
+ "name": "Increase",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service",
+  "API Banking"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Increase is an API-first US banking platform founded in 2020 by Darragh Buckley, Stripe's first employee, used by companies such as Stripe, Ramp, Gusto and Modern Treasury for accounts, ACH, wires, RTP, FedNow, checks and Visa card issuing. In July 2026 it launched its own FDIC-insured bank, Increase Bank — the converted Twin City Bank of Longview, Washington, acquired with regulatory approval in 2025 — while continuing to offer accounts through partner banks Grasshopper Bank, First Internet Bank of Indiana and Core Bank. It handles about $500 billion in annualised transaction volume and was named to the Forbes Fintech 50 in 2026. It works only in the United States. No crypto services were found.",
+  "fullName": "Increase Technologies, Inc. / Increase Bank",
+  "website": "https://increase.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "regulators": [
+   "FDIC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages"
+  ],
+  "pros": [
+   [
+    "Own bank charter",
+    "Increase Bank, Member FDIC, since 2026"
+   ],
+   [
+    "Direct payment rails",
+    "ACH, Fedwire, RTP and FedNow"
+   ]
+  ],
+  "cons": [
+   [
+    "US only",
+    "No coverage outside the United States"
+   ],
+   [
+    "Business only",
+    "For technology companies"
+   ]
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "founded": 2020,
+  "na": [
+   "International Transfers",
+   "Products",
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Increase: about (founded 2020, Increase Bank)",
+   "https://increase.com/press"
+  ],
+  [
+   "Increase: home (partner banks, volume)",
+   "https://increase.com"
+  ],
+  [
+   "Banking Dive: Increase buys Washington bank",
+   "https://bankingdive.com/news/fintech-increase-buys-washington-bank-stripe/826586"
+  ],
+  [
+   "FinTech Futures: Increase Bank launch",
+   "https://www.fintechfutures.com/challenger-banks/former-stipe-exec-launches-increase-bank"
+  ],
+  [
+   "American Banker: Twin City Bank conversion",
+   "https://americanbanker.com/news/darragh-buckley-of-stripe-launches-new-increase-bank"
+  ],
+  [
+   "Increase: Forbes Fintech 50 2026",
+   "https://www.increase.com/articles/forbes-fintech-50-2026"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}

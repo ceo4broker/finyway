@@ -1,0 +1,118 @@
+{
+ "id": 139,
+ "name": "Genome",
+ "country": "Lithuania",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "crypto": false,
+ "comm": "Medium-High",
+ "cur": [
+  "EUR",
+  "USD",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "Genome, operated by UAB Maneuver LT, is a Lithuanian electronic money institution founded in 2018 and supervised by the Bank of Lithuania. It offers online personal and business IBAN accounts, multi-currency transfers and currency exchange, virtual and physical Visa cards, mass payouts and merchant acceptance via SEPA Instant transfers. Business accounts carry opening and monthly fees, and in early 2026 customers reported new monthly fees; reviews also mention compliance-related account reviews and delays. No crypto services were found.",
+  "fullName": "UAB Maneuver LT",
+  "website": "https://genome.eu",
+  "founded": 2018,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Lithuanian",
+   "German"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "Currency exchange",
+   "International Transfers",
+   "Acquiring bank"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "regulators": [
+   "BoL"
+  ],
+  "area": {
+   "Europe": "Lithuania"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "cur",
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Personal and business IBANs",
+    "Online accounts for individuals and companies"
+   ],
+   [
+    "SEPA Instant acceptance",
+    "Accept website payments by instant bank transfer"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "IBAN opening and monthly account fees"
+   ],
+   [
+    "Compliance delays",
+    "Users report account reviews and payment delays"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "PaymentProviders: Genome (Maneuver LT)",
+   "https://paymentproviders.io/providers/genome"
+  ],
+  [
+   "Campio Group: Genome overview",
+   "https://www.campiogroup.com/english/services/scheta/perechen-bankov/genome/"
+  ],
+  [
+   "Trustpilot: Genome (EMI since 2018)",
+   "https://fi.trustpilot.com/review/genome.eu"
+  ],
+  [
+   "Trustpilot: Genome reviews (fees)",
+   "https://no.trustpilot.com/review/genome.eu"
+  ],
+  [
+   "Genome — iGaming financial services (Gamingtec partnership)",
+   "https://prnewswire.com/news-releases/genome-partners-with-gamingtec-to-enhance-igaming-financial-services-301979991.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

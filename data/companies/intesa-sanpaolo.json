@@ -1,0 +1,112 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "country": "Italy",
+ "id": 390,
+ "name": "Intesa Sanpaolo",
+ "detail": {
+  "regulators": [
+   "BdI",
+   "ECB"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Italian"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Italy"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "na": [],
+  "auth": [
+   "CONSOB"
+  ],
+  "desc": "Intesa Sanpaolo S.p.A. is Italy's largest banking group. Its XME Conto comes in plans — Silver (€5.90 a month, with the first XME Debit Card and securities deposit at zero fee), Gold (€10.90, adding the first XME Credit Card) and Platinum (€20.90, with fees waived on main operations); the XME Debit Card works on BANCOMAT and Visa or Mastercard and costs €1.50 a month outside the plans. Isybank is the group's digital bank. It also offers mortgages, loans, investing and business banking. Supervised by the Bank of Italy and the ECB.",
+  "fullName": "Intesa Sanpaolo S.p.A.",
+  "website": "https://www.intesasanpaolo.com",
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "unverified": [
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Big bank backing",
+    "Italy's largest banking group"
+   ],
+   [
+    "Plans with included cards",
+    "Debit card and securities deposit free on every plan"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "No free plan: from €5.90 a month"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "Debit card €1.50 a month outside plans; credit card €5 a month"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Intesa Sanpaolo: XME Conto Silver",
+   "https://www.intesasanpaolo.com/it/persone-e-famiglie/prodotti/conti-e-libretti/xme-conto-silver.html"
+  ],
+  [
+   "Intesa Sanpaolo: XME Conto Platinum",
+   "https://www.intesasanpaolo.com/it/persone-e-famiglie/prodotti/conti-e-libretti/xme-conto-platinum.html"
+  ],
+  [
+   "Intesa Sanpaolo: XME Debit Card",
+   "https://www.intesasanpaolo.com/it/persone-e-famiglie/prodotti/carte/carte-di-debito/xme-debit-card.html"
+  ],
+  [
+   "BankingGeek: XME Conto review",
+   "https://bankinggeek.com/it/xme-conto-recensione/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

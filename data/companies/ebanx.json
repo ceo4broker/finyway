@@ -1,0 +1,119 @@
+{
+  "id": 301,
+  "name": "EBANX",
+  "country": "Brazil",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway",
+    "Cross-border Payments"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Institutions (PIs)",
+  "comm": "Medium-Low",
+  "cur": [
+    "BRL",
+    "MXN",
+    "COP",
+    "CLP",
+    "PEN",
+    "USD"
+  ],
+  "detail": {
+    "desc": "EBANX is a Curitiba-based payments company founded in 2012 that lets global merchants accept local payment methods in emerging markets, organising 200+ methods across 20+ countries; Stripe users can accept Pix in Brazil through EBANX. It is a leading processor of Pix for international merchants — Pix makes up 81% of its business-to-merchant payments in Brazil — and in 2026 it launched Pix Automático recurring payments and, with Pagaleve, Pix instalments. EBANX is authorised by the Central Bank of Brazil, including as a Pix payment initiator. No crypto services were found.",
+    "fullName": "EBANX",
+    "website": "https://business.ebanx.com",
+    "founded": 2012,
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English",
+      "Portuguese",
+      "Spanish"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "features": [
+      "Currency exchange"
+    ],
+    "na": [
+      "Authorities",
+      "Products"
+    ],
+    "regulators": [
+      "BCB"
+    ],
+    "area": {
+      "South America": "Brazil"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cur",
+      "cards",
+      "comm",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Pix specialist",
+        "Pix, Pix Automático and Pix instalments"
+      ],
+      [
+        "Many local methods",
+        "200+ methods in 20+ markets"
+      ]
+    ],
+    "cons": [
+      [
+        "Enterprise focus",
+        "Built for global merchants, not local SMEs"
+      ],
+      [
+        "Quote-based pricing",
+        "Fees agreed individually"
+      ]
+    ],
+    "transfers": [
+      "Pix"
+    ]
+  },
+  "refs": [
+    [
+      "Finextra: EBANX authorised for Pix payment initiation",
+      "https://finextra.com/pressarticle/95781/ebanx-authorised-by-central-bank-of-brazil-for-payment-initiator-service-through-pix"
+    ],
+    [
+      "Fintech Nexus: EBANX Pix initiator (founded 2012)",
+      "https://fintechnexus.com/?p=49204"
+    ],
+    [
+      "AAP/PR Newswire: Nord Security and EBANX Pix (81%)",
+      "https://www.aap.com.au/aapreleases/cision20260624ae91082/"
+    ],
+    [
+      "EBANX: Pix lifts merchant revenue",
+      "https://business.ebanx.com/en/press-room/press-releases/adding-pix-lifts-global-merchant-revenue-by-up-to-37-in-brazil-ebanx-data-shows"
+    ],
+    [
+      "FF News: Stripe users accept Pix via EBANX",
+      "https://ffnews.com/news/stripe-users-can-now-accept-pix-in-brazil-via-ebanx"
+    ],
+    [
+      "The Paypers: EBANX and Pagaleve",
+      "https://thepaypers.com/payments/news/ebanx-pagaleve-launch-pix-instalment-bnpl-solution-in-brazil"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

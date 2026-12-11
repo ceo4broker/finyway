@@ -1,0 +1,119 @@
+{
+ "id": 491,
+ "name": "Freedom Bank",
+ "country": "Kazakhstan",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "KZT",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Freedom Bank is the Kazakh bank of Nasdaq-listed Freedom Holding Corp., founded by Timur Turlov, and one of the country's fastest-growing banks: its client base doubled from 2.52 million in March 2025 to 5.03 million in March 2026 and reached 5.45 million by mid-2026, with a fully digital process for loans, mortgages and car loans in the Freedom SuperApp. The holding, which also runs brokerage (Freedom Broker, Freedom24 in the EU), insurance, telecom and cloud businesses, more than doubled its net income in fiscal 2026 and partnered with Ant International on payments. Crypto services in the group run through separate entities (a crypto card linked to the Freedom Global brokerage account at the AIFC), not through the bank account itself. Freedom Bank is regulated by Kazakhstan's ARDFM.",
+  "fullName": "Freedom Bank Kazakhstan JSC",
+  "website": "https://bankffin.kz",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Kazakh",
+   "Russian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ARDFM"
+  ],
+  "area": {
+   "Asia": "Kazakhstan"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "website"
+  ],
+  "pros": [
+   [
+    "Fast growth",
+    "Over 5 million clients"
+   ],
+   [
+    "Digital lending",
+    "Fully online mortgages and car loans"
+   ]
+  ],
+  "cons": [
+   [
+    "Young bank",
+    "Rapid growth brings risk"
+   ],
+   [
+    "Crypto only via group firms",
+    "No crypto in the bank account itself"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Kapital.kz: Freedom Bank clients doubled",
+   "https://kapital.kz/finance/152217/bolee-5-mln-klientov-kak-freedom-bank-stanovitsya-bankom-dlya-povsednevnyh-finansov.html"
+  ],
+  [
+   "Finratings: Freedom Bank 5.45 million clients",
+   "https://finratings.kz/news/16165-freedom-bank-bank-na-kazhdyi-den-kak-i-pochemu-rastet-odin-iz-krupneishikh-bankovskikh-servisov-kazakhstana/amp"
+  ],
+  [
+   "IntelliNews: Freedom Holding fiscal 2026",
+   "https://www.intellinews.com/net-income-at-freedom-holding-corp-more-than-doubles-in-fiscal-2026-446952/"
+  ],
+  [
+   "Interfax: Freedom crypto card via brokerage app",
+   "https://interfax.com/newsroom/top-stories/117040/"
+  ],
+  [
+   "The Asian Banker: Freedom and Ant International",
+   "https://www.theasianbanker.com/press-releases/freedom-holding-corp-and-ant-international-s-antom-sign-mou-on-cross-border-payments-for-kazakhstan"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

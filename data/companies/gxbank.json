@@ -1,0 +1,111 @@
+{
+ "id": 522,
+ "name": "GXBank",
+ "country": "Malaysia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "MYR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "GXBank is Malaysia's first digital bank, launched in 2023 by Grab with Singtel and the Kuok family, and part of GXS Group, which Euromoney named ASEAN's best digital bank for consumers in 2026. Led by CEO Kaushik Chowdhury, it serves over 1.6 million customers with goal-based savings 'pockets', a debit card, personal loans and GX Biz accounts for Grab merchants, and is built into the Grab app and Touch 'n Go. By June 2026 it held about RM2 billion in deposits and RM1.2 billion in loans, the largest among Malaysia's five digital banks. No crypto services were found. It is licensed by Bank Negara Malaysia; deposits are protected by PIDM up to RM250,000.",
+  "fullName": "GX Bank Berhad",
+  "website": "https://gxbank.my",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits"
+  ],
+  "regulators": [
+   "BNM"
+  ],
+  "area": {
+   "Asia": "Malaysia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Inside Grab",
+    "Pay for Grab services from the bank"
+   ],
+   [
+    "Largest digital bank",
+    "Most deposits among Malaysia's digital banks"
+   ]
+  ],
+  "cons": [
+   [
+    "Malaysia only",
+    "For Malaysian residents"
+   ],
+   [
+    "Young bank",
+    "Launched in 2023"
+   ]
+  ],
+  "founded": 2023,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "The Edge: GXBank assets, deposits, 1.6 million customers",
+   "https://theedgemalaysia.com/node/818902"
+  ],
+  [
+   "IntelliNews: Malaysia's digital banks",
+   "https://www.intellinews.com/malaysia-s-digital-banks-lure-2mn-customers-as-big-lenders-keep-their-grip-461179/"
+  ],
+  [
+   "GXBank: licence and PIDM",
+   "https://gxbank.my"
+  ],
+  [
+   "Kosmo: GXS ASEAN best digital bank",
+   "https://www.kosmo.com.my/?p=982074"
+  ],
+  [
+   "TechNode Global: CEO Kaushik Chowdhury",
+   "https://technode.global/2026/03/19/gxbank/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

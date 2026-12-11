@@ -1,0 +1,107 @@
+{
+ "id": 164,
+ "name": "Knab",
+ "country": "Netherlands",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Knab is a Dutch online bank launched by Aegon in 2012, popular with freelancers (zzp'ers) and one-shareholder BVs; it also offers private and joint accounts, savings and investing. Business accounts cost about €7–11 a month and a private account €6; cards are Debit Mastercard and a Mastercard credit card. Since 29 November 2025 Knab has been a trade name of the Austrian bank BAWAG, operating as BAWAG AG Branch Netherlands under ECB, DNB and AFM supervision; deposits are covered up to €100,000.",
+  "fullName": "BAWAG AG Branch Netherlands (Knab)",
+  "founded": 2012,
+  "website": "https://www.knab.nl",
+  "regulators": [
+   "DNB",
+   "AFM"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Dutch"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Trading accounts"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Netherlands"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Built for freelancers",
+    "Business account aimed at zzp'ers and small BVs"
+   ],
+   [
+    "Free savings accounts",
+    "Unlimited free savings accounts; support 7 days a week"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "No free plan: €6 private, €7–11 business"
+   ],
+   [
+    "No cash deposits",
+    "Cash cannot be deposited"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "GoDutch: Knab is a trade name of BAWAG since 29 Nov 2025",
+   "https://godutch.com/en/business-account/Knab"
+  ],
+  [
+   "BankingGeek: Knab costs 2026",
+   "https://bankinggeek.com/nl/knab-kosten/"
+  ],
+  [
+   "Onderneming.nl: Knab Zakelijk",
+   "https://www.onderneming.nl/zakelijke-rekening/knab/"
+  ],
+  [
+   "Banken.nl: Knab Debit Mastercard",
+   "https://www.banken.nl/bank/knab/nieuws"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,113 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 185,
+ "name": "Inter&Co",
+ "country": "Brazil",
+ "cur": [
+  "BRL",
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Inter&Co (NASDAQ: INTR) is the Brazilian digital bank Banco Inter, which in 2015 launched Brazil's first 100% digital checking account with no fees and now serves about 44 million customers across the Americas. Its super app combines a free account with Pix and transfers, Mastercard credit and debit cards with no annual fee, investments, mortgages and a US-dollar Global Account; the international Global Card is issued by Banco Inter's Cayman branch. Through Inter Invest, in partnership with B3 Digitas, customers buy and sell Bitcoin, Ether and other crypto in the app.",
+  "fullName": "Banco Inter S.A.",
+  "founded": 1994,
+  "website": "https://inter.co",
+  "regulators": [
+   "BCB",
+   "CVM"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese",
+   "English",
+   "Spanish"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "Currency exchange",
+   "International Transfers"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "South America": "Brazil",
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "transfers",
+   "languages",
+   "area"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free digital account and no-annual-fee cards"
+   ],
+   [
+    "Crypto in a bank app",
+    "Buy and sell crypto from R$1"
+   ]
+  ],
+  "cons": [
+   [
+    "Dollar account offshore",
+    "The Global Card and dollar account sit at the Cayman branch"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Inter: Global Card (Cayman branch, Mastercard)",
+   "https://inter.co/us"
+  ],
+  [
+   "Inter investors: history",
+   "https://investors.inter.co/en/?p=17947"
+  ],
+  [
+   "B3: B3 Digitas crypto platform for Inter",
+   "https://www.b3.com.br/pt_br/noticias/b3-digitas-lanca-plataforma-para-oferta-de-criptomedas-do-inter.htm"
+  ],
+  [
+   "App Store: Inter (free account, Pix)",
+   "https://apps.apple.com/BR/app/id839711154"
+  ],
+  [
+   "Inter blog: 44 million customers",
+   "https://blog-us.inter.co/super-app-inter-all-financial-solutions/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

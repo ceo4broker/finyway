@@ -1,0 +1,126 @@
+{
+  "id": 300,
+  "name": "dLocal",
+  "country": "Uruguay",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway",
+    "Cross-border Payments"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "USD",
+    "BRL",
+    "MXN",
+    "ARS",
+    "COP",
+    "CLP"
+  ],
+  "detail": {
+    "desc": "dLocal (Nasdaq: DLO) is a Montevideo-based cross-border payments platform founded in 2016 that connects global enterprise merchants to emerging markets in Latin America, Africa and Asia through one API for pay-ins, payouts and local settlement. In Q3 2026 it processed $18.3 billion in TPV (+77% year on year), with revenue of $398 million and record net income of $68 million; 2025 revenue passed $1 billion. It holds more than 30 licences and registrations, including a Central Bank of Brazil payment institution licence (2023) with payment initiation and eFX authorisation, and a UK FCA authorised payment institution licence (2025). No crypto services were found.",
+    "fullName": "DLocal Limited",
+    "website": "https://dlocal.com",
+    "founded": 2016,
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Portuguese"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "features": [
+      "Currency exchange",
+      "International Transfers"
+    ],
+    "na": [
+      "Products"
+    ],
+    "regulators": [
+      "BCB",
+      "FCA"
+    ],
+    "auth": [
+      "FCA"
+    ],
+    "area": {
+      "South America": "Uruguay"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cur",
+      "cards",
+      "comm",
+      "crypto",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Emerging-market coverage",
+        "One API for many local payment methods"
+      ],
+      [
+        "Fast growth",
+        "TPV up 77% year on year"
+      ]
+    ],
+    "cons": [
+      [
+        "Enterprise only",
+        "Built for large global merchants"
+      ],
+      [
+        "Market risk",
+        "Exposed to FX and volatile markets such as Argentina"
+      ]
+    ],
+    "transfers": [
+      "Pix",
+      "SPEI",
+      "UPI"
+    ]
+  },
+  "refs": [
+    [
+      "dLocal: Q3 2026 results",
+      "https://www.morningstar.com/news/globe-newswire/9876853/dlocal-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "Finviz: dLocal Q3 2026 revenue",
+      "https://finviz.com/news/422184/dlocal-reports-third-quarter-2026-financial-results"
+    ],
+    [
+      "dLocal: Central Bank of Brazil licence",
+      "https://dlocal.com/press-release/dlocal-licensed-by-central-bank-of-brazil-as-payments-institution"
+    ],
+    [
+      "dLocal: FCA authorised payment institution",
+      "https://www.dlocal.com/press-releases/dlocal-announces-new-authorised-payment-institution-license/"
+    ],
+    [
+      "Finance Magnates: dLocal 30+ licences",
+      "https://www.financemagnates.com/fintech/payments/uruguayan-fintech-dlocal-secures-fca-license-to-onboard-uk-merchants/"
+    ],
+    [
+      "AOL/Motley Fool: dLocal Q4 2025 ($1bn revenue)",
+      "https://www.aol.com/articles/dlocal-dlo-q4-2025-earnings-134747704.html"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

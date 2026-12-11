@@ -1,0 +1,119 @@
+{
+ "id": 414,
+ "name": "Garanti BBVA",
+ "country": "Turkey",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "TRY",
+  "USD",
+  "EUR"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Garanti BBVA is one of Turkey's largest private banks, controlled by Spain's BBVA, with about 1,000 branches and 12 regional offices offering retail, SME and corporate banking, insurance and fleet leasing. Through its subsidiary Garanti BBVA Dijital Varlıklar it runs Garanti BBVA Kripto, a crypto wallet and trading app supporting BTC, ETH, SOL, USDC, USDT, XRP, AVAX and other assets, with an OTC desk for large trades; customers fund it directly from their Garanti BBVA accounts and see their crypto portfolio in the bank's app. Garanti BBVA Kripto reached 500,000 customers in October 2026. The bank is supervised by Turkey's banking regulator BDDK.",
+  "fullName": "Türkiye Garanti Bankası A.Ş.",
+  "website": "https://www.garantibbva.com.tr",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BDDK"
+  ],
+  "area": {
+   "Europe": "Turkey"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Crypto from the bank",
+    "Garanti BBVA Kripto app linked to bank accounts"
+   ],
+   [
+    "Large branch network",
+    "About 1,000 branches"
+   ]
+  ],
+  "cons": [
+   [
+    "Lira volatility",
+    "High inflation and currency risk in Turkey"
+   ],
+   [
+    "Crypto via subsidiary",
+    "Crypto runs in a separate app and company"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Garanti BBVA: Garanti BBVA Kripto",
+   "https://www.garantibbva.com.tr/yatirim/garanti-bbva-kripto"
+  ],
+  [
+   "Garanti BBVA: crypto portfolio in mobile",
+   "https://www.garantibbva.com.tr/kurumsal-iletisim/garanti-bbva-kripto-portfoyu-mobilde"
+  ],
+  [
+   "BBVA: Garanti BBVA Kripto 500,000 customers",
+   "https://www.bbva.com/en/innovation/garanti-bbva-kripto-reaches-500000-customers/"
+  ],
+  [
+   "Habertürk: Garanti BBVA Kripto OTC platform",
+   "https://www.haberturk.com/ekonomi/garanti-bbva-kripto-dan-otc-platformu-3897319"
+  ],
+  [
+   "Garanti BBVA: branches and services",
+   "https://www.garantibbva.com.tr/tr/garanti_hakkinda/sosyal_medyada_garanti/hesaplar.page"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

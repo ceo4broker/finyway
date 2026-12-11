@@ -1,0 +1,110 @@
+{
+ "id": 559,
+ "name": "illimity",
+ "country": "Italy",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "illimity is an Italian digital bank founded by Corrado Passera that serves SMEs and offers retail savers the illimitybank.com online account and deposit products. Banca Ifis acquired 92.5% of illimity in 2025 and delisted it; in September 2026 the Bank of Italy fully authorised the merger of illimity Bank into Banca Ifis, to be completed by the end of 2026, with illimity CEO Raffaele Zingone becoming Banca Ifis CEO. The retail brand is planned to continue as 'Ifis illimity'. No crypto services were found. It is supervised by the Bank of Italy.",
+  "fullName": "illimity Bank S.p.A.",
+  "website": "https://www.illimity.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Time Deposits",
+   "Loans - Consumer loans"
+  ],
+  "regulators": [
+   "BdI"
+  ],
+  "area": {
+   "Europe": "Italy"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Digital savings",
+    "Online deposits"
+   ],
+   [
+    "Strong parent",
+    "Part of Banca Ifis"
+   ]
+  ],
+  "cons": [
+   [
+    "Being merged",
+    "Absorbed into Banca Ifis by end-2026"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Calcio e Finanza: Bank of Italy approves merger, Zingone CEO",
+   "https://www.calcioefinanza.it/2026/09/25/banca-ifis-fusione-illimity/"
+  ],
+  [
+   "Il Sole 24 Ore: Ifis illimity retail brand",
+   "https://en.ilsole24ore.com/art/banca-ifis-advances-yard-integration-illimity-AHQsuarC"
+  ],
+  [
+   "AziendaBanca: Banca Ifis 92.5% of illimity",
+   "https://www.aziendabanca.it/notizie/banche/banca-ifis-si-prende-illimity"
+  ],
+  [
+   "Money.it: illimity founded by Corrado Passera",
+   "https://www.money.it/perche-le-azioni-banca-ifis-crollano-a-piazza-affari-14-il-giudizio-di-bankitalia"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

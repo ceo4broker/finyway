@@ -1,0 +1,85 @@
+{
+  "id": 103,
+  "name": "Current",
+  "country": "United States",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Digital Bank"
+  ],
+  "license": "Money Services Business (MSB)",
+  "cur": [
+    "USD"
+  ],
+  "comm": "Low",
+  "crypto": true,
+  "detail": {
+    "desc": "Current is a US banking app from a financial technology company (not a bank): spending account with a Visa debit card, fee-free overdraft, Savings Pods, Paycheck Advance of up to $1,000, the Build secured credit card and crypto trading. Accounts and cards are provided by Cross River Bank, Member FDIC; Paycheck Advance is offered by Finco Advance LLC; crypto is powered by Zero Hash.",
+    "website": "https://current.com",
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "ACH Transfers"
+    ],
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English"
+    ],
+    "features": [
+      "ATM support",
+      "Overdrafts",
+      "Cryptocurrency exchange"
+    ],
+    "products": [
+      "Loans - Microloans"
+    ],
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "area": {
+      "North America": "United States"
+    },
+    "na": [
+      "Authorities",
+      "Regulators"
+    ],
+    "unverified": [
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Fee-free overdraft",
+        "Overdraft without a fee for eligible members"
+      ],
+      [
+        "Crypto in the same app",
+        "Buy and sell crypto without an extra trading fee beyond the spread"
+      ]
+    ],
+    "cons": [
+      [
+        "Not a bank",
+        "Deposits sit with Cross River Bank; FDIC pass-through only if conditions are met"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Current",
+      "https://current.com/"
+    ],
+    [
+      "Current: licenses and registrations",
+      "https://current.com/licenses/"
+    ]
+  ],
+  "checked": "2026-12-08",
+  "affp": null
+}

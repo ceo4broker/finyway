@@ -1,0 +1,118 @@
+{
+ "id": 503,
+ "name": "Hang Seng Bank",
+ "country": "Hong Kong",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "HKD",
+  "CNY",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Hang Seng Bank is Hong Kong's leading domestic bank, serving nearly four million customers through more than 250 outlets in Hong Kong and branches in major mainland Chinese cities. HSBC completed its privatisation on 26 January 2026 — the largest in Hong Kong's history — and the shares were delisted; Hang Seng is now a wholly owned subsidiary of HSBC Asia Pacific but keeps its own brand, governance and branch network. In 2026 it launched 'Money Safe' to protect deposits from fraud, the JustPay payment experience and cross-boundary wealth centres in Tsim Sha Tsui and Shenzhen, and took part in the e-HKD pilot. No crypto services were found. It is supervised by the HKMA.",
+  "fullName": "Hang Seng Bank Limited",
+  "website": "https://www.hangseng.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "HKMA",
+   "SFC"
+  ],
+  "area": {
+   "Asia": "Hong Kong, China"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Leading local bank",
+    "Nearly 4 million customers"
+   ],
+   [
+    "Backed by HSBC",
+    "Wholly owned by HSBC since 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Delisted",
+    "No longer a listed company"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "auth": [
+   "HKMA",
+   "SFC"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "HSBC: privatisation of Hang Seng Bank completed",
+   "https://hsbc.com/investors/hsbc-proposal-to-privatise-hang-seng-bank"
+  ],
+  [
+   "Marketech APAC: Hang Seng delisted",
+   "https://marketech-apac.com/hang-seng-bank-delisted-from-hong-kong-stock-exchange-as-hsbc-completes-privatisation/"
+  ],
+  [
+   "Hang Seng: major milestones 2026",
+   "https://www.hangseng.com/about-us/corporate-information/major-milestones/"
+  ],
+  [
+   "East & Partners: largest privatisation in HK",
+   "https://eastandpartners.com/?p=15991"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

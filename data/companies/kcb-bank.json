@@ -1,0 +1,113 @@
+{
+ "id": 497,
+ "name": "KCB Bank",
+ "country": "Kenya",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "KES",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "KCB Group is East Africa's largest commercial bank, led by CEO Paul Russo and chaired by Joseph Kinyua, serving over 38.6 million customers through 458 branches and 1.3 million agents and merchants in Kenya, Tanzania, Uganda, Rwanda (BPR), Burundi, South Sudan and the DR Congo (TMB). It earned KES 58.6 billion after tax in the first nine months of 2026 (+24%) with total assets of KES 2.36 trillion, and was named Kenya's best bank by Euromoney. It offers mobile lending, M-Pesa-linked banking, loans, mortgages and deposits. No crypto services were found. KCB Bank Kenya is supervised by the Central Bank of Kenya.",
+  "fullName": "KCB Bank Kenya Limited",
+  "website": "https://ke.kcbgroup.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBK KE"
+  ],
+  "area": {
+   "Africa": "Kenya, Tanzania, Uganda, Rwanda, Burundi, South Sudan, Congo (Democratic Republic)"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "East Africa's largest bank",
+    "38.6 million customers"
+   ],
+   [
+    "Huge agent network",
+    "1.3 million agents and merchants"
+   ]
+  ],
+  "cons": [
+   [
+    "Emerging-market risk",
+    "Exposure to East African economies"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "African Financials: KCB Q1 2026 (38.6 million customers)",
+   "https://africanfinancials.com/document/ke-kcb-2026-pr-q1/"
+  ],
+  [
+   "Tech-ish: KCB 9M 2026 profit",
+   "https://tech-ish.com/2026/11/19/kcb-group-q3-2026-profit-58-6-billion/"
+  ],
+  [
+   "Khusoko: KCB H1 2026, Euromoney",
+   "https://khusoko.com/2026/08/12/kcb-group-half-year-profit-2026/"
+  ],
+  [
+   "African Financials: KCB countries",
+   "https://africanfinancials.com/document/ug-kcb-2026-pr-q1/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

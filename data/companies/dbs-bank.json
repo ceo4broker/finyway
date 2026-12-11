@@ -1,0 +1,121 @@
+{
+ "id": 421,
+ "name": "DBS Bank",
+ "country": "Singapore",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "SGD",
+  "USD",
+  "HKD",
+  "EUR"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "DBS is Singapore's largest bank, about 30% owned by Temasek, with retail banking under the DBS and POSB digibank brands and operations across Asia including Hong Kong, China, India, Indonesia and Taiwan; its AI assistants serve more than 10 million customers. Through the DBS Digital Exchange (DDEx), accredited investors can trade cryptocurrencies themselves in the digibank app, and DBS Private Bank offers crypto custody in cold storage, crypto options and crypto ETF-linked notes; Euromoney named it the world's best private bank and best for digital assets in 2026. Crypto is not offered to ordinary retail customers. It is regulated by the Monetary Authority of Singapore (MAS).",
+  "fullName": "DBS Bank Ltd.",
+  "website": "https://www.dbs.com.sg",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Chinese"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "MAS"
+  ],
+  "area": {
+   "Asia": "Singapore"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products"
+  ],
+  "pros": [
+   [
+    "Bank-grade crypto",
+    "Crypto trading and custody inside the bank"
+   ],
+   [
+    "Leading digital bank",
+    "Strong digibank app and AI assistants"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto only for the wealthy",
+    "Only accredited investors can trade crypto"
+   ],
+   [
+    "Singapore focus",
+    "Retail products mainly for Singapore"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "FF News: DBS self-directed crypto trading",
+   "https://ffnews.com/newsarticle/dbs-launches-self-directed-crypto-trading-function-for-accredited-wealth-clients"
+  ],
+  [
+   "Euromoney: Asia's best for digital assets 2026 (DDEx)",
+   "https://www.euromoney.com/article/ajqeuist36gc0kk0wokck4ck8/private-banking/asias-best-for-digital-assets-2026-dbs-private-bank/"
+  ],
+  [
+   "DBS: Euromoney private banking awards 2026",
+   "https://www.dbs.com/about-us/who-we-are/awards-accolades/a-world-first/euromoney-private-banking-awards-2026"
+  ],
+  [
+   "DBS: AI assistants reach 10 million customers",
+   "https://www.dbs.com/newsroom/DBS_Gen_AI_enabled_virtual_assistants_reach_10_million_customers_and_go_agentic"
+  ],
+  [
+   "Forkast: DBS and Temasek stake",
+   "https://forkast.news/headlines/singapore-dbs-crypto-offerings-slump/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

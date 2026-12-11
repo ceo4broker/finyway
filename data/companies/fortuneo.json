@@ -1,0 +1,98 @@
+{
+ "id": 156,
+ "name": "Fortuneo",
+ "country": "France",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Fortuneo is the online bank brand of Arkéa Direct Bank (Crédit Mutuel Arkéa group), founded in 2000: a current account with three Mastercard cards — Fosfo (free with no income condition, one card payment a month), Gold and World Elite — all with no fees on payments and withdrawals abroad, plus savings, life insurance, a low-cost brokerage and PEA, and mortgages. Arkéa Direct Bank holds banking and investment-services licences from the ACPR.",
+  "fullName": "Arkéa Direct Bank",
+  "founded": 2000,
+  "website": "https://www.fortuneo.fr",
+  "regulators": [
+   "ACPR"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "French"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "France"
+  },
+  "unverified": [
+   "transfers",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Free card payments abroad",
+    "No fees on payments and withdrawals abroad on all three cards"
+   ],
+   [
+    "Zero Account Maintenance Fees",
+    "Fosfo card free with one payment a month"
+   ]
+  ],
+  "cons": [
+   [
+    "Inactivity fee",
+    "€3 a month if the Fosfo card is not used"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Fortuneo: price list (Arkéa Direct Bank, ACPR)",
+   "https://www.fortuneo.fr/files/fortuneo-tarifs-06072026.pdf"
+  ],
+  [
+   "Moneyvox: Fortuneo Mastercard cards",
+   "https://www.moneyvox.fr/banque-en-ligne/fortuneo"
+  ],
+  [
+   "Milesopedia: Fortuneo",
+   "https://milesopedia.fr/banque/fortuneo"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

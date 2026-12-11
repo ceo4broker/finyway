@@ -1,0 +1,118 @@
+{
+ "id": 499,
+ "name": "First Bank of Nigeria",
+ "country": "Nigeria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "NGN",
+  "USD",
+  "GBP",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "First Bank of Nigeria (FirstBank) is one of Nigeria's oldest and largest banks and the core of FirstHoldCo Plc, chaired by Femi Otedola, with Wale Oyedeji as group managing director. It has more than 27 million customers on digital channels and over 313,000 FirstMonie agents. After heavy impairments on oil-and-gas loans cut 2025 profit by about 71%, it recovered sharply in 2026: a record ₦653.5 billion pre-tax profit in the first half and ₦744.5 billion in nine months, with customer deposits of ₦21.9 trillion. No crypto services were found. It is supervised by the Central Bank of Nigeria.",
+  "fullName": "First Bank of Nigeria Limited",
+  "website": "https://www.firstbanknigeria.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBN"
+  ],
+  "area": {
+   "Africa": "Nigeria"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Large agent network",
+    "313,000+ FirstMonie agents"
+   ],
+   [
+    "Strong 2026 recovery",
+    "Record half-year profit"
+   ]
+  ],
+  "cons": [
+   [
+    "Loan losses in 2025",
+    "Heavy impairments on oil and gas loans"
+   ],
+   [
+    "Currency risk",
+    "Exposure to the naira"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "AllAfrica: FirstHoldCo H1 2026 (chairman Femi Otedola)",
+   "https://allafrica.com/stories/202607220432.html"
+  ],
+  [
+   "AllAfrica: FirstHoldCo 9M 2026 profit",
+   "https://allafrica.com/stories/202610230510.html"
+  ],
+  [
+   "Nairametrics: FirstHoldCo record H1 2026",
+   "https://nairametrics.com/2026/07/20/first-holdco-posts-record-n653-5-billion-h1-profit-shares-jump-10/"
+  ],
+  [
+   "African Financials: FirstHoldCo 2025 annual report (27m digital, agents)",
+   "https://africanfinancials.com/document/ng-first-2025-ar-00/"
+  ],
+  [
+   "Nairametrics: 2025 profit decline 71%",
+   "https://nairametrics.com/2026/01/30/firstholdco-full-year-unaudited-results-decline-71-to-n229-billion/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

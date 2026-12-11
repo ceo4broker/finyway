@@ -1,0 +1,120 @@
+{
+ "id": 513,
+ "name": "CTBC Bank",
+ "country": "Taiwan",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "TWD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "CTBC Bank is Taiwan's largest private commercial bank and the main subsidiary of CTBC Financial Holding, chaired by James Chen (Chen Jia-wen). It earned a record NT$57.3 billion in 2025, making it Taiwan's most profitable bank, and over 30% of its profit comes from overseas branches in North America, Southeast Asia and Japan (a new Fukuoka branch opened in 2026), driven by Taiwanese AI and chip companies expanding abroad. It offers retail, wealth, digital and institutional banking and was named Taiwan's best retail bank and best private bank in 2026. No crypto services were found. It is supervised by Taiwan's Financial Supervisory Commission.",
+  "fullName": "CTBC Bank Co., Ltd.",
+  "website": "https://www.ctbcbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FSC TW"
+  ],
+  "area": {
+   "Asia": "Taiwan, Japan",
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "area"
+  ],
+  "pros": [
+   [
+    "Most profitable Taiwan bank",
+    "Record 2025 profit"
+   ],
+   [
+    "Global network",
+    "Over 30% of profit from abroad"
+   ]
+  ],
+  "cons": [
+   [
+    "Taiwan focus",
+    "Retail mainly for Taiwan residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Taipei Times: CTBC Bank 2025 record profit",
+   "https://www.taipeitimes.com/News/biz/archives/2026/03/13/2003853716"
+  ],
+  [
+   "Taipei Times: overseas profit over 30%",
+   "https://www.taipeitimes.com/News/biz/archives/2026/08/19/2003862716"
+  ],
+  [
+   "Focus Taiwan: Fukuoka branch (largest private bank)",
+   "https://focustaiwan.tw/business/202612010020"
+  ],
+  [
+   "The Asian Banker: Taiwan awards 2026",
+   "https://live.theasianbanker.com/video/the-asian-banker-taiwan-awards-2026-highlight-banking-leadership-sustainable-finance-and-digital-innovation"
+  ],
+  [
+   "Euromoney: best private bank Taiwan 2026",
+   "https://www.euromoney.com/article/x2ln7fdq7io8kg84c0o8wc0w/private-banking/private-banking-awards-country-territory-winners-2026-taiwan/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,120 @@
+{
+ "id": 165,
+ "name": "Klarna",
+ "country": "Sweden",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Lending Platform"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "SEK",
+  "EUR",
+  "USD",
+  "GBP"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Klarna is a Swedish payments and banking company best known for buy-now-pay-later: pay in instalments, the Klarna Card (Visa), a Klarna balance account with cashback and savings with interest in some markets. Klarna Bank AB has held a full banking licence from Finansinspektionen since 2017; Klarna's UK division holds an FCA e-money licence (2025). In December 2024 Finansinspektionen fined Klarna SEK 500 million for anti-money-laundering breaches.",
+  "fullName": "Klarna Bank AB (publ)",
+  "idn": "556737-0431",
+  "address": "Sveavägen 46, 111 34 Stockholm, Sweden",
+  "founded": 2005,
+  "website": "https://www.klarna.com",
+  "regulators": [
+   "FI",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "Swedish",
+   "German"
+  ],
+  "features": [
+   "Currency exchange"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard",
+   "Time Deposits"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "Sweden and other EU countries, United Kingdom",
+   "North America": "United States"
+  },
+  "unverified": [
+   "transfers",
+   "languages",
+   "features",
+   "products",
+   "cur",
+   "area"
+  ],
+  "pros": [
+   [
+    "Licensed bank since 2017",
+    "Full Swedish banking licence"
+   ],
+   [
+    "Cashback & Rewards",
+    "Cashback in the Klarna app"
+   ]
+  ],
+  "cons": [
+   [
+    "Regulator fine",
+    "SEK 500 million fine from Finansinspektionen in December 2024 for AML deficiencies"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Finansinspektionen: Klarna remark and administrative fine",
+   "https://www.fi.se/en/published/sanctions/financial-firms/2024/klarna-receives-a-remark-and-an-administrative-fine"
+  ],
+  [
+   "Klarna: corporate governance (FI supervision)",
+   "https://www.klarna.com/ie/about-us/the-board/"
+  ],
+  [
+   "Euronews: Klarna receives UK FCA licence",
+   "https://www.euronews.com/2025/07/30/swedens-klarna-receives-licence-from-uks-financial-conduct-authority"
+  ],
+  [
+   "TechCrunch: Klarna gets a full banking license (2017)",
+   "https://techcrunch.com/2017/06/19/klarna-gets-a-full-banking-license-gears-up-to-go-beyond-financing-payments"
+  ],
+  [
+   "Datawallet: Klarna offers no retail crypto trading",
+   "https://www.datawallet.com/de/crypto/buy-crypto-klarna-sofort"
+  ],
+  [
+   "Yahoo Finance: Klarna and Privy crypto wallet plans (KlarnaUSD)",
+   "https://finance.yahoo.com/news/klarna-partners-privy-explore-crypto-135000235.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

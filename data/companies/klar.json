@@ -1,0 +1,113 @@
+{
+  "id": 539,
+  "name": "Klar",
+  "country": "Mexico",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Digital Bank"
+  ],
+  "license": "Savings and Loan (S&L) Associations",
+  "comm": "Medium-Low",
+  "cur": [
+    "MXN"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Klar is a Mexican fintech founded in 2019 by Stefan Möller (CEO), Daniel Autrique and Gianluigi Davassi, with close to 7 million users, offering a no-fee debit account with yield, credit cards, personal loans, payroll accounts and SME lending, and since 2026 mortgages after buying Yave. It operates under a Sofipo licence supervised by the CNBV and is buying Banorte's digital bank Bineo to obtain a full banking licence; antitrust approval came in December 2025 and the CNBV change of control is expected in 2027. It grew 60–70% in 2026 with 11 straight months of operating profit. No crypto services were found.",
+    "fullName": "Klar (Sofipo)",
+    "website": "https://www.klar.mx",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "transfers": [
+      "SWIFT"
+    ],
+    "features": [
+      "ATM support",
+      "Currency exchange",
+      "International Transfers",
+      "Overdrafts"
+    ],
+    "products": [
+      "Loans - Consumer loans",
+      "Loans - Mortgage loans",
+      "Time Deposits"
+    ],
+    "regulators": [
+      "CNBV"
+    ],
+    "area": {
+      "North America": "Mexico"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "products",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Large user base",
+        "Close to 7 million users"
+      ],
+      [
+        "Profitable",
+        "Operating profit in 2026"
+      ]
+    ],
+    "cons": [
+      [
+        "Not yet a bank",
+        "Bineo licence deal closes in 2027"
+      ],
+      [
+        "Mexico only",
+        "For Mexican residents"
+      ]
+    ],
+    "founded": 2019,
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Cronista: Klar close to 7 million users",
+      "https://www.cronista.com/mexico/finanzas-economia/fintech-mexicana-klar-roza-los-7-millones-de-usuarios-duplica-su-tamano-y-alcanza-la-rentabilidad/"
+    ],
+    [
+      "Startup Researcher: Bineo deal to close in 2027",
+      "https://www.startupresearcher.com/news/klar-expects-bineo-bank-acquisition-to-close-in-2027"
+    ],
+    [
+      "The Paypers: Klar acquires Bineo",
+      "https://thepaypers.com/mergers-aquisitions-and-investments/news/klar-acquires-digital-bank-bineo"
+    ],
+    [
+      "DPL News: Klar founders",
+      "https://dplnews.com/klar-supera-4-millones-usuarios/"
+    ],
+    [
+      "Expansión: Klar enters mortgages",
+      "https://expansion.mx/economia/2026/05/25/klar-entra-al-credito-hipotecario-en-medio-de-la-desaceleracion-del-sector"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

@@ -1,0 +1,110 @@
+{
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "country": "Germany",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "id": 381,
+ "name": "Commerzbank",
+ "detail": {
+  "regulators": [
+   "BaFin",
+   "ECB"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Germany"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "desc": "Commerzbank AG is one of Germany's largest banks, serving private and business clients through branches and its app; comdirect is its direct-banking brand. The GiroKonto is free only with at least €700 of monthly incoming payments, otherwise €4.90 a month — since mid-2025 Commerzbank no longer offers an unconditionally free account. It includes a free girocard and a virtual Debit Mastercard (a physical Mastercard costs extra); foreign-currency payments cost 1% (minimum €1.50). It also offers savings, securities accounts, loans and mortgages. Supervised by BaFin and the ECB.",
+  "fullName": "Commerzbank AG",
+  "website": "https://www.commerzbank.de",
+  "cards": [
+   "Mastercard"
+  ],
+  "unverified": [
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Branches and service",
+    "Personal service in branches and by phone"
+   ],
+   [
+    "Free with income",
+    "No account fee from €700 of monthly incoming payments"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "€4.90 a month without €700 of incoming payments"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "Physical Mastercard €3.50 a month; 1% on foreign-currency payments"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Finanzfluss: Commerzbank current account",
+   "https://www.finanzfluss.de/vergleich/girokonto/commerzbank"
+  ],
+  [
+   "CHECK24: no unconditionally free Commerzbank account since mid-2025",
+   "https://www.check24.de/girokonto/ratgeber/commerzbank-konto-kuendigen/"
+  ],
+  [
+   "Monito: Commerzbank current account",
+   "https://www.monito.com/de/geld-senden-mit/commerzbank"
+  ],
+  [
+   "trusted.de: Commerzbank account costs 2026",
+   "https://trusted.de/commerzbank-girokonto-kosten"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

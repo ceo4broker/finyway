@@ -1,0 +1,114 @@
+{
+ "id": 535,
+ "name": "Citizens Bank",
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Citizens Financial Group is a major US bank headquartered in Providence, Rhode Island, led by Chairman and CEO Bruce Van Saun, operating mainly through Citizens Bank with branches, ATMs and digital channels, plus a national corporate bank with hubs in Charlotte, Atlanta, Texas, California and Florida and a fast-growing Private Bank ($17.8 billion of deposits in mid-2026). It held about $186 billion in deposits and $148 billion in loans in June 2026, is the leading US originator of home-equity loans, and earned $587 million in Q2 2026 (+35%). No crypto services were found. Citizens Bank, N.A. is supervised by the OCC; deposits are FDIC-insured.",
+  "fullName": "Citizens Bank, N.A.",
+  "website": "https://www.citizensbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OCC",
+   "FDIC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Home equity leader",
+    "No. 1 US originator"
+   ],
+   [
+    "Private Bank",
+    "Fast-growing wealth business"
+   ]
+  ],
+  "cons": [
+   [
+    "US only",
+    "Retail accounts for US residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Citizens: 2Q26 earnings release",
+   "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/2q26-earnings-press-release.pdf"
+  ],
+  [
+   "Nasdaq: Citizens Q2 2026 call (Bruce Van Saun, HQ)",
+   "https://www.nasdaq.com/articles/citizens-financial-group-q2-earnings-call-highlights"
+  ],
+  [
+   "Yahoo Finance: Citizens Q1 2026 (home equity)",
+   "https://finance.yahoo.com/markets/stocks/articles/citizens-financial-group-q1-earnings-150720118.html"
+  ],
+  [
+   "SEC: Citizens annual report (corporate bank hubs)",
+   "https://www.sec.gov/Archives/edgar/data/759944/000075994426000066/ars_finalforfiling.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

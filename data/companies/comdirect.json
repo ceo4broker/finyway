@@ -1,0 +1,106 @@
+{
+ "id": 148,
+ "name": "comdirect",
+ "country": "Germany",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "comdirect is the direct-banking brand of Commerzbank AG: the Girokonto Aktiv is free with €700 monthly incoming payments, 3 Apple Pay or Google Pay payments or one securities trade a month (otherwise €4.90), with a free Visa debit card; Girokonto Extra (€2.90) adds a Visa credit card and Plus costs €9.90. It also offers overnight savings, a securities account and loans. Supervised by BaFin as part of Commerzbank.",
+  "fullName": "Commerzbank AG (comdirect)",
+  "address": "Pascalkehre 15, 25451 Quickborn, Germany",
+  "website": "https://www.comdirect.de",
+  "regulators": [
+   "BaFin"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "German"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts",
+   "Loans - Consumer loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Germany"
+  },
+  "unverified": [
+   "transfers",
+   "mobile",
+   "products"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free Girokonto Aktiv under simple conditions"
+   ],
+   [
+    "Commerzbank backing",
+    "Brand of Commerzbank AG"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "1.75% foreign-currency fee; €4.90 per Visa debit withdrawal after 3 a month"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "comdirect: price and service list (Commerzbank AG)",
+   "https://www.comdirect.de/formulare/preis-leistungsverzeichnis"
+  ],
+  [
+   "comdirect: current account",
+   "https://www.comdirect.de/cms/girokonto.html"
+  ],
+  [
+   "Finanztip: comdirect current account",
+   "https://www.finanztip.de/girokonto/comdirect-girokonto/"
+  ],
+  [
+   "BTC-ECHO: comdirect review (crypto only via certificates)",
+   "https://www.btc-echo.de/reviews/erfahrungen/comdirect/"
+  ],
+  [
+   "Cryptoticker: crypto at comdirect — certificates, no coins",
+   "https://cryptoticker.io/de/comdirect-krypto-kosten/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

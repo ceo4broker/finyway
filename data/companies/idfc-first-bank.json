@@ -1,0 +1,118 @@
+{
+ "id": 516,
+ "name": "IDFC FIRST Bank",
+ "country": "India",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "cur": [
+  "INR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "IDFC FIRST Bank is a fast-growing Indian private bank led by MD and CEO V. Vaidyanathan, building its products 'like a fintech' and serving over 40 million customers with deposits of about ₹3.4 lakh crore by September 2026. It is the first and only Indian bank to waive fees on 36 common savings-account services, and has 4.8 million credit cards in force. It posted a record ₹1,075 crore profit in the June 2026 quarter (+132%) after an isolated incident hit Q4 FY26. No crypto services were found. It is regulated by the Reserve Bank of India.",
+  "fullName": "IDFC FIRST Bank Limited",
+  "website": "https://www.idfcfirst.bank.in",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Rupay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "RBI"
+  ],
+  "area": {
+   "Asia": "India"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero-fee savings",
+    "No fees on 36 common services"
+   ],
+   [
+    "Fast growth",
+    "40 million customers"
+   ]
+  ],
+  "cons": [
+   [
+    "One-off loss",
+    "Isolated incident hit Q4 FY26"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "IDFC FIRST Bank: about (40 million customers)",
+   "https://www.idfcfirst.bank.in/about-us/our-bank"
+  ],
+  [
+   "IDFC FIRST Bank: Q1 FY27 press release (zero-fee services)",
+   "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/financial-results/Press-Release-Q1-FY27.pdf"
+  ],
+  [
+   "Tribune: Q4 FY26 isolated incident",
+   "https://www.tribuneindia.com/news/business/idfc-first-bank-q4-fy26-pat-up-5-at-rs-319-crore-normalized-pat-excluding-the-isolated-incident-at-rs-746-crore-up-145-yoy/"
+  ],
+  [
+   "Quartr: credit cards in force",
+   "https://quartr.com/events/idfc-first-bank-limited-idfcfirstb-q1-26-27_onma9yEH"
+  ],
+  [
+   "Daily Pioneer: CEO V Vaidyanathan",
+   "https://dailypioneer.com/india/idfc-first-bank-reports-highest-ever-q1-pat-of-rs-1075-crore-up-132-4-yoy"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

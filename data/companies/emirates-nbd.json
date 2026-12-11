@@ -1,0 +1,119 @@
+{
+ "id": 416,
+ "name": "Emirates NBD",
+ "country": "United Arab Emirates",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "AED",
+  "USD",
+  "EUR",
+  "GBP"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Emirates NBD is Dubai's biggest bank by assets and is owned by the Dubai government, serving more than 25 million customers across 13 countries in the Middle East, North Africa, Türkiye (DenizBank) and South Asia, with total assets of about AED 1.2 trillion. Since March 2025 its digital bank Liv has let customers buy, hold and sell bitcoin, ether, Solana, XRP and Cardano in the Liv X app, with Aquanow as the crypto provider and Zodia Custody for custody; in November 2026 Liv added the CBUAE-registered USD stablecoin USDU and a 90-day zero-fee crypto trading offer. It is regulated by the Central Bank of the UAE.",
+  "fullName": "Emirates NBD Bank PJSC",
+  "website": "https://www.emiratesnbd.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBUAE"
+  ],
+  "area": {
+   "Asia": "United Arab Emirates"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Crypto in a bank app",
+    "Trade crypto and a stablecoin via Liv X"
+   ],
+   [
+    "Large regional group",
+    "13 countries, 25 million customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto only via Liv",
+    "Crypto limited to the Liv digital bank"
+   ],
+   [
+    "Limited coins",
+    "Only a handful of cryptocurrencies"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Cointelegraph: Emirates NBD Liv crypto",
+   "https://cointelegraph.com/news/emirates-nbd-liv-digital-bank-crypto-trading"
+  ],
+  [
+   "Emirates NBD: Liv and USDU stablecoin",
+   "https://www.emiratesnbd.com/en/media-center/liv-emirates-nbd-universal-and-aquanow-to-deliver-cbuae-registered-usd-backed-stablecoin"
+  ],
+  [
+   "Tbreak: Liv USDU (25 million customers)",
+   "https://tbreak.com/liv-usdu-stablecoin-uae/"
+  ],
+  [
+   "The National: Dubai's biggest bank enters crypto",
+   "https://www.thenationalnews.com/business/money/2025/03/06/emirates-nbd-enters-digital-asset-space-with-new-crypto-offering-from-liv/"
+  ],
+  [
+   "The Asian Banker: UAE banks by assets",
+   "https://www.theasianbanker.com/updates-and-articles/fab-closes-2025-with-24-net-earnings-growth-as-ai-deployment-anchors-core-banking-operations"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

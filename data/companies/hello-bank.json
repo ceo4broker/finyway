@@ -1,0 +1,107 @@
+{
+ "id": 155,
+ "name": "Hello bank!",
+ "country": "Belgium",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Hello bank! is the 100% digital bank of BNP Paribas Fortis in Belgium, launched in 2013: the free Hello Pack current account with a debit card, managed through the Hello bank! and Easy Banking apps, optional Visa Classic credit card (€2.25 a month), plus mortgages and instalment loans distributed by BNP Paribas Fortis. Deposits are covered by the Belgian deposit guarantee.",
+  "fullName": "BNP Paribas Fortis SA (Hello bank!)",
+  "idn": "TVA BE 0403.199.702",
+  "address": "Montagne du Parc 3, 1000 Brussels, Belgium",
+  "founded": 2013,
+  "website": "https://www.hellobank.be",
+  "regulators": [
+   "NBB",
+   "ECB"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "Dutch",
+   "French",
+   "German"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Belgium"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "regulators",
+   "cards",
+   "transfers",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Hello Pack current account is free"
+   ],
+   [
+    "Big bank backing",
+    "Part of BNP Paribas Fortis"
+   ]
+  ],
+  "cons": [
+   [
+    "Residents only",
+    "Online opening for adults living in Belgium who are not yet clients"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "BNP Paribas Fortis: free Hello account",
+   "https://www.bnpparibasfortis.be/fr/public/particuliers/banque-au-quotidien/comptes-bancaires/compte-a-vue/compte-a-vue-gratuit"
+  ],
+  [
+   "BNP Paribas Fortis: compare current accounts",
+   "https://bnpparibasfortis.be/en/public/individuals/daily-banking/accounts/current-account-compare"
+  ],
+  [
+   "Selectra Belgium: Hello bank!",
+   "https://selectra.be/fr/banque/fournisseurs/hellobank"
+  ],
+  [
+   "App Store: Hello bank! Belgium",
+   "https://apps.apple.com/lu/app/id642897716"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,115 @@
+{
+ "id": 242,
+ "name": "Global Payments",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "Payment Processor"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "crypto": false,
+ "comm": "Medium-Low",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "CAD",
+  "AUD"
+ ],
+ "detail": {
+  "desc": "Global Payments Inc. (NYSE: GPN) is an Atlanta-based merchant payments and software company. In January 2026 it completed the purchase of Worldpay from GTCR and FIS and sold its Issuer Solutions business (formerly TSYS) to FIS for $13.5 billion, becoming a pure-play merchant solutions provider serving more than 6 million merchant locations and processing about $3.7 trillion in volume and 94 billion transactions a year in 175+ countries. It offers acquiring, POS (including Genius), e-commerce and vertical software; Worldpay continues to operate its own licensed entities. In Europe Global Payments s.r.o. is a payment institution supervised by the Czech National Bank. No crypto services were found.",
+  "fullName": "Global Payments Inc.",
+  "website": "https://www.globalpayments.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "Discover Financial Services"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange"
+  ],
+  "na": [
+   "Authorities",
+   "Products",
+   "International Transfers"
+  ],
+  "regulators": [
+   "CNB"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "cards",
+   "languages",
+   "cur",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Global scale",
+    "6M+ merchant locations in 175+ countries"
+   ],
+   [
+    "Pure-play merchant focus",
+    "Owns Worldpay; issuing business sold"
+   ]
+  ],
+  "cons": [
+   [
+    "Integration risk",
+    "Large Worldpay integration under way"
+   ],
+   [
+    "Enterprise pricing",
+    "Fees negotiated per merchant"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Barchart/BW: Global Payments completes Worldpay acquisition",
+   "https://www.barchart.com/story/news/36994332/global-payments-completes-acquisition-of-worldpay-and-divestiture-of-issuer-solutions-business-creating-leading-pure-play-commerce-solutions-provider"
+  ],
+  [
+   "Global Payments: Worldpay combination",
+   "https://www.globalpayments.com/worldpay"
+  ],
+  [
+   "FIS: acquires Issuer Solutions",
+   "https://www.barchart.com/story/news/36994322/fis-completes-strategic-acquisition-of-global-payments-issuer-solutions-business-and-sale-of-worldpay-stake"
+  ],
+  [
+   "AJC: Global Payments deal complete",
+   "https://www.ajc.com/business/2026/01/georgia-is-a-payments-giant-a-blockbuster-deal-in-that-world-is-complete"
+  ],
+  [
+   "Latvijas Banka: Global Payments s.r.o.",
+   "https://uzraudziba.bank.lv/en//market/payment-service-providers/payment-institutions/service-providers-from-the-eea/freedom-to-provide-services/global-payments-s-r-o"
+  ],
+  [
+   "Global Payments Europe: CNB supervision",
+   "https://eu.globalpayments.com/sitemap"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,89 @@
+{
+ "id": 120,
+ "name": "Countingup",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Countingup is a UK business current account with built-in accounting for sole traders and limited companies. Accounts are provided by Griffin Bank (PRA and FCA); some customers hold e-money accounts with PrePay Technologies. Plans cost £5, £12 or £20 a month depending on monthly deposits.",
+  "fullName": "Counting Ltd",
+  "idn": "10729748",
+  "website": "https://www.countingup.com",
+  "regulators": [
+   "PRA",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "crypto",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Expense Management Tools",
+    "Bookkeeping and invoicing built into the account"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Monthly price rises with the amount deposited"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Countingup",
+   "https://www.countingup.com/"
+  ],
+  [
+   "Companies House 10729748",
+   "https://find-and-update.company-information.service.gov.uk/company/10729748"
+  ],
+  [
+   "Countingup — business types and industries not supported",
+   "https://support.countingup.com/hc/en-gb/articles/34565073615645-Business-types-and-industries-we-don-t-support"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

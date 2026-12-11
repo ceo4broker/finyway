@@ -1,0 +1,111 @@
+{
+ "id": 312,
+ "name": "Column",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service"
+ ],
+ "ctype": [
+  "Bank",
+  "BaaS Provider"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Column N.A. is a San Francisco nationally chartered bank supervised by the OCC and insured by the FDIC, built by Plaid co-founder William Hockey and Annie Hockey as a 'developer infrastructure bank': it bought a small Chico, California bank and rebuilt its whole stack, launching publicly in 2022. Through direct APIs, without middleware, it gives fintechs such as Brex, Mercury, Bilt, Oportun and Zip accounts, ACH, wires, real-time payments, international payments, lending and card issuing, and in 2026 added full-stack card issuing, multicurrency and stablecoin products. It has no outside investors and no public enforcement orders. It reported about $153 million revenue in 2025. Licensed only in the US.",
+  "fullName": "Column N.A.",
+  "website": "https://column.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "OCC",
+   "FDIC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "crypto",
+   "cur"
+  ],
+  "pros": [
+   [
+    "Own national charter",
+    "No middleware between bank and fintech"
+   ],
+   [
+    "No outside investors",
+    "Founder and employee owned"
+   ]
+  ],
+  "cons": [
+   [
+    "US only",
+    "Licence only in the United States"
+   ],
+   [
+    "Business only",
+    "Via fintech partners"
+   ]
+  ],
+  "founded": 2021,
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products",
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Column: announcing Column (national bank)",
+   "https://column.com/blog/announcing-column/"
+  ],
+  [
+   "Column: llms-full (products)",
+   "https://column.com/llms-full.txt"
+  ],
+  [
+   "private.law: Column OCC charter, no orders",
+   "https://wiki.private.law/en/column-bank"
+  ],
+  [
+   "Sacra: Column revenue 2025",
+   "https://sacra.com/c/column/"
+  ],
+  [
+   "FF News: Column card issuing and stablecoins",
+   "https://ffnews.com/news/completing-the-stack-column-626e1856"
+  ],
+  [
+   "Crypto Briefing: Column founders, no VC",
+   "https://cryptobriefing.com/column-stablecoin-card-issuing-mastercard-marqeta/"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}

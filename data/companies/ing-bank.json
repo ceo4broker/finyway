@@ -1,0 +1,110 @@
+{
+ "id": 392,
+ "name": "ING Bank",
+ "country": "Netherlands",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "detail": {
+  "desc": "ING Bank N.V. is one of the largest banks in the Netherlands, offering payments, savings, loans, mortgages and investments to personal and business customers. Personal payment packages (OranjePakket from about €3.45–€3.90 a month) include a current account and a Debit Mastercard; the standard business package costs €9.90 a month. ING Bank N.V. is registered with De Nederlandsche Bank and the AFM; deposits are protected by the Dutch deposit guarantee scheme up to €100,000.",
+  "fullName": "ING Bank N.V.",
+  "idn": "KvK 33031431",
+  "address": "Amsterdam, Netherlands",
+  "website": "https://www.ing.nl",
+  "regulators": [
+   "DNB",
+   "AFM",
+   "ECB"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Dutch",
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Netherlands"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "crypto",
+   "mobile",
+   "products",
+   "regulators",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Deposit guarantee",
+    "Deposits protected up to €100,000"
+   ],
+   [
+    "Business & Personal Accounts",
+    "Packages for individuals and businesses"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly package fee",
+    "Payment packages cost from about €3.45 a month; €0.80 per cash withdrawal in the EEA"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "ING: costs and charges for payment products (personal)",
+   "https://assets.ing.com/m/168b84ce21aa46c9/original/ING_Summary-of-costs-and-charges-for-ING-payment-products-for-personal-customers.pdf"
+  ],
+  [
+   "ING: business payment fees",
+   "https://assets.ing.com/asset/6f35c3f0-7901-4dbc-a01c-1cdae48603c5/Tarieven-zakelijk-betalingsverkeer.pdf"
+  ],
+  [
+   "ING: deposit guarantee information",
+   "https://assets.ing.com/m/313d1cb6a26c33cc/original/deposit-guarantee-scheme.pdf"
+  ],
+  [
+   "ING: business terms (DNB/AFM registration)",
+   "https://assets.ing.com/m/d90134a7ed4becea/original/ING-voorwaarden-en-overige-regelingen-zakelijk-1-april-2022.pdf"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

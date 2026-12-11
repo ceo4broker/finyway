@@ -1,0 +1,119 @@
+{
+ "id": 431,
+ "name": "Commonwealth Bank",
+ "country": "Australia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "AUD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Commonwealth Bank of Australia (CBA) is Australia's largest bank, serving about 18 million customers, led by CEO Matt Comyn, with the CommBank app rated among the world's best banking apps by Forrester and the CommSec brokerage, where almost 45% of new accounts start in the app's Investing Hub. In 2021–22 it piloted in-app crypto trading with Gemini but stopped the pilot in 2022 and has not resumed it. From 30 September 2026 it limits payments to cryptocurrency exchanges to $10,000 a month and may decline them to manage scam risk, while withdrawals from exchanges are not restricted. It is regulated by APRA and ASIC.",
+  "fullName": "Commonwealth Bank of Australia",
+  "website": "https://www.commbank.com.au",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "APRA",
+   "ASIC"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Top banking app",
+    "Highly rated CommBank app"
+   ],
+   [
+    "Investing built in",
+    "CommSec share trading in the app"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto payment limits",
+    "Payments to crypto exchanges capped at $10,000 a month"
+   ],
+   [
+    "No crypto trading",
+    "Crypto pilot was stopped"
+   ]
+  ],
+  "auth": [
+   "ASIC"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "CBA: FY26 results, CEO (18 million customers)",
+   "https://www.commbank.com.au/content/dam/caas/newsroom/docs/CBA-FY26-results-CEO-audio-video-transcript%20.pdf"
+  ],
+  [
+   "CBA: inside Australia's top banking app",
+   "https://www.commbank.com.au/articles/newsroom/2026/11/inside-australias-top-banking-app.html"
+  ],
+  [
+   "CommBank: cryptocurrency payments limits",
+   "https://www.commbank.com.au/support/security/cryptocurrency-payments.html"
+  ],
+  [
+   "Decrypt: CommBank halts crypto pilot",
+   "https://decrypt.co/100848/australias-largest-bank-halts-crypto-trading-pilot-says-more-regulation-needed"
+  ],
+  [
+   "Blockworks: CBA ceases crypto pilot (Gemini)",
+   "https://blockworks.co/top-australian-bank-ceases-crypto-pilot-amid-market-downturn-report"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

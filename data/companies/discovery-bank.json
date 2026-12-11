@@ -1,0 +1,109 @@
+{
+ "id": 502,
+ "name": "Discovery Bank",
+ "country": "South Africa",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ZAR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Discovery Bank is a South African digital bank launched in 2019 by insurer Discovery and led by CEO Hylton Kallner, built around the Vitality shared-value model that rewards healthy behaviour and good money habits with better rates and cashback. It reached about 1.57 million clients and 3.77 million accounts by June 2026 (+26%), with 70% of new clients coming from outside the Discovery group, retail deposits of R27.2 billion, and posted its first full-year profit of R370 million. It plans a 'Superbank' with SME and family banking and targets 3 million clients by 2029. No crypto services were confirmed. It is supervised by the Prudential Authority of the SARB.",
+  "fullName": "Discovery Bank Limited",
+  "website": "https://www.discovery.co.za/bank",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "Currency exchange",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "regulators": [
+   "SARB",
+   "FSCA"
+  ],
+  "area": {
+   "Africa": "South Africa"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Rewards for good habits",
+    "Vitality Money shared-value model"
+   ],
+   [
+    "Fast growth",
+    "About 2,000 new clients a day"
+   ]
+  ],
+  "cons": [
+   [
+    "Young bank",
+    "First full-year profit in 2026"
+   ],
+   [
+    "SA only",
+    "For South African residents"
+   ]
+  ],
+  "founded": 2019,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "ITWeb: Discovery Bank R370m profit",
+   "https://www.itweb.co.za/article/discovery-bank-hits-r370m-profit-clients-near-2m/kYbe9MXbN3jvAWpG"
+  ],
+  [
+   "Daily Investor: clients and accounts",
+   "https://dailyinvestor.com/banking/152648/discovery-bank-enters-a-new-era-with-600-profit-jump/"
+  ],
+  [
+   "TimesLIVE: Superbank, 3 million by 2029",
+   "https://www.timeslive.co.za/news/business/2026-11-28-discoverys-superbank-strategy-targets-smes-and-families/"
+  ],
+  [
+   "BusinessDay: Moody's, CEO Hylton Kallner",
+   "https://www.businessday.co.za/companies/2026-10-15-moodys-forecasts-21-asset-growth-for-discovery-bank/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

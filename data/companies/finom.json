@@ -1,0 +1,103 @@
+{
+ "id": 151,
+ "name": "Finom",
+ "country": "Netherlands",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Bank"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Finom is a business account for freelancers, sole traders and small companies in Europe: an IBAN, Visa cards with up to 3% cashback, invoicing and e-invoicing, expense management, and payments in 17+ currencies to 150+ countries. Payment and e-money services are provided by Finom Payments B.V., licensed by De Nederlandsche Bank as an electronic money institution (relation number R180074); client funds are safeguarded.",
+  "fullName": "Finom Payments B.V.",
+  "idn": "KVK 78680751",
+  "address": "Jachthavenweg 109h, 1081 KM Amsterdam, Netherlands",
+  "website": "https://finom.co",
+  "regulators": [
+   "DNB"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "German",
+   "French",
+   "Italian",
+   "Spanish"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Expense Management Tools"
+  ],
+  "products": [
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "European Economic Area"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "mobile",
+   "languages",
+   "crypto",
+   "area"
+  ],
+  "pros": [
+   [
+    "Cashback & Rewards",
+    "Up to 3% cashback"
+   ],
+   [
+    "Fast International Transfers",
+    "17+ currencies to 150+ countries"
+   ]
+  ],
+  "cons": [
+   [
+    "Not a bank",
+    "E-money account: funds safeguarded, no deposit guarantee"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Finom: legal documents (DNB licence R180074)",
+   "https://finom.co/en-ie/legal-documents/"
+  ],
+  [
+   "Finom: e-money licence in the Netherlands",
+   "https://finom.co/en-de/news/finom-acquires-electronic-money-license/"
+  ],
+  [
+   "Finantsinspektsioon: Finom Payments B.V. cross-border e-money services",
+   "https://www.fi.ee/en/print/pdf/node/52524"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

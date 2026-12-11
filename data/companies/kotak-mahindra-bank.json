@@ -1,0 +1,119 @@
+{
+ "id": 427,
+ "name": "Kotak Mahindra Bank",
+ "country": "India",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "INR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Kotak Mahindra Bank is one of India's large private-sector banks and part of a financial group spanning insurance, securities, asset management and investment banking, with about 5.1 crore (51 million) customers in September 2026. Its digital account Kotak 811 holds 12.7% of the bank's savings balances. In the July–September 2026 quarter it earned a standalone net profit of ₹4,212 crore (+29%) and a consolidated ₹5,645 crore, with a capital adequacy ratio of 21.9% and a net NPA ratio of 0.24%. No crypto services were found. It is regulated by the Reserve Bank of India (RBI).",
+  "fullName": "Kotak Mahindra Bank Limited",
+  "website": "https://www.kotak.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Rupay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "RBI"
+  ],
+  "area": {
+   "Asia": "India"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Strong capital",
+    "Capital adequacy about 22%"
+   ],
+   [
+    "Digital account",
+    "Kotak 811 for app-only banking"
+   ]
+  ],
+  "cons": [
+   [
+    "Margin pressure",
+    "Net interest margin is falling"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Kotak Neo: Kotak Q2 FY27 results",
+   "https://www.kotakneo.com/news/stocks/kotak-mahindra-bank-shares-rise-as-q2-fy27-advances-and-deposits-grow/"
+  ],
+  [
+   "PSU Connect: Kotak Q2 FY27 (5.1 crore customers)",
+   "https://www.psuconnect.in/financial/kotak-mahindra-bank-q2fy27-results-standalone-pat-rises-29-to-4212-crore"
+  ],
+  [
+   "JM Financial: Kotak Q2 FY27",
+   "https://www.jmfinancialservices.in/market-news-and-insights/1739461"
+  ],
+  [
+   "Sovrenn: Kotak concall (811)",
+   "https://www.sovrenn.com/concall-summary/kotak-mahindra-bank"
+  ],
+  [
+   "NewsBytes: Kotak asset quality",
+   "https://www.newsbytesapp.com/news/business/kotak-mahindra-bank-s-q2-fy27-results-are-now-out/story"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

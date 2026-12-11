@@ -1,0 +1,118 @@
+{
+ "id": 453,
+ "name": "Equity Bank",
+ "country": "Kenya",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "KES",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Equity Bank is Kenya's largest bank by customers and part of Equity Group Holdings, led by CEO James Mwangi, with subsidiaries in Uganda, Tanzania, Rwanda, the DRC (EquityBCDC) and South Sudan; the group serves 22.7 million customers through 86,910 agency outlets and 1.4 million merchants, and about 90% of customers bank digitally. It made a record KSh 75.5 billion profit in 2025 and KSh 71.5 billion in the first nine months of 2026, and is the leading lender to small businesses in Kenya. It aims for 15 countries and 100 million customers by 2030. No crypto services were found. Equity Bank (Kenya) is regulated by the Central Bank of Kenya.",
+  "fullName": "Equity Bank (Kenya) Limited",
+  "website": "https://equitygroupholdings.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBK KE"
+  ],
+  "area": {
+   "Africa": "Kenya"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest by customers",
+    "22.7 million group customers"
+   ],
+   [
+    "SME champion",
+    "Top lender to small businesses"
+   ]
+  ],
+  "cons": [
+   [
+    "East Africa focus",
+    "Mainly for residents of its markets"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Standard Media: Kenya's largest bank by customers",
+   "https://www.standardmedia.co.ke/sports/amp/business/article/2001548325/www.digger.co.ke"
+  ],
+  [
+   "Citizen Digital: Equity Q3 2026",
+   "https://citizen.digital/article/equity-group-q3-2026-profit-hits-ksh715-billion-on-strong-regional-and-digital-growth-n394029"
+  ],
+  [
+   "New Times: Equity 2025 record profit",
+   "https://www.newtimes.co.rw/article/34163/National/rpf-members-vow-to-ensure-peaceful-elections/amp"
+  ],
+  [
+   "Hapa Kenya: 22.7 million customers",
+   "https://hapakenya.com/2026/05/19/equity-group-outlines-tech-driven-future-after-impressive-ksh-19-1b-q1-net-profit/"
+  ],
+  [
+   "TechTrends: digital channels 89.7%",
+   "https://techtrendske.co.ke/2026/08/19/equity-group-h1-2026-results-digital-growth/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

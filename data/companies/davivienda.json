@@ -1,0 +1,119 @@
+{
+ "id": 546,
+ "name": "Davivienda",
+ "country": "Colombia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "COP",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Davivienda is one of Colombia's largest banks, led by Javier José Suárez, and since December 2025 part of Davivienda Group, which absorbed Scotiabank's businesses in Colombia, Costa Rica and Panama (Scotiabank holds about 20%). The group serves over 27 million clients with operations in Colombia, Costa Rica, Panama, Honduras, El Salvador and Miami, had COP 263.7 trillion in assets and earned COP 1.13 trillion in the first half of 2026; 93% of clients are digital. Scotiabank Colpatria (DAVIbank) was merged into Davivienda in November 2026. Its DaviPlata neobank keeps growing fast. No crypto services were found. It is supervised by the Financial Superintendence of Colombia (SFC).",
+  "fullName": "Banco Davivienda S.A.",
+  "website": "https://www.davivienda.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SFC CO"
+  ],
+  "area": {
+   "South America": "Colombia",
+   "North America": "Costa Rica, Panama, Honduras, El Salvador, United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Regional group",
+    "Colombia, Central America and Miami"
+   ],
+   [
+    "DaviPlata neobank",
+    "Fast-growing digital wallet"
+   ]
+  ],
+  "cons": [
+   [
+    "Integration ongoing",
+    "Tech migration into 2027"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Portafolio: Davivienda Group 27.1 million clients, assets",
+   "https://www.portafolio.co/economia/finanzas/davivienda-group-alcanzo-los-263-billones-en-activos-al-cierre-de-490832"
+  ],
+  [
+   "La República: Scotiabank integration (countries, 20%)",
+   "https://www.larepublica.co/finanzas/se-formalizo-la-integracion-de-las-operaciones-de-scotiabank-dentro-de-davivienda-group-4282364"
+  ],
+  [
+   "Valora Analitik: H1 2026 profit, 93% digital",
+   "https://www.valoraanalitik.com/davivienda-group-primer-semestre-2026/"
+  ],
+  [
+   "ImpactoTIC: DAVIbank merged 1 November",
+   "https://impactotic.co/formatos/noticias-tic/integracion-de-davibank-a-davivienda/"
+  ],
+  [
+   "La República: CEO Javier Suárez, DaviPlata",
+   "https://www.larepublica.co/finanzas/entrevista-con-javier-jose-suarez-esparragoza-presidente-de-davivienda-group-4357544"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

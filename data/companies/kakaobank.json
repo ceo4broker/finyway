@@ -1,0 +1,110 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "crypto": false,
+ "id": 196,
+ "name": "KakaoBank",
+ "country": "South Korea",
+ "cur": [
+  "KRW"
+ ],
+ "detail": {
+  "desc": "KakaoBank is South Korea's largest internet-only bank, established in 2016 by Korea Investment Holdings and Kakao and launched in 2017; it had more than 23 million customers by 2024. It offers accounts, savings, loans and the Friends Check Card with cashback (Mastercard for overseas use) and a Shinhan Card co-branded credit card. Since October 2026 foreign residents can open accounts remotely and send money to about 200 countries in the same app. Supervised by the Financial Services Commission and the Financial Supervisory Service.",
+  "fullName": "KakaoBank Corp.",
+  "founded": 2016,
+  "website": "https://www.kakaobank.com",
+  "regulators": [
+   "FSC KR",
+   "FSS"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Asia": "South Korea"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "regulators",
+   "transfers",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Transfer and ATM fees waived"
+   ],
+   [
+    "Open to foreign residents",
+    "Remote account opening since October 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Korea only",
+    "Built for residents of Korea"
+   ],
+   [
+    "Overseas card for foreigners pending",
+    "Foreign residents first get a domestic-only card"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Wikipedia: KakaoBank",
+   "https://wikipedia.com/wiki/KakaoBank"
+  ],
+  [
+   "The Paypers: KakaoBank opens to foreign residents",
+   "https://thepaypers.com/payments/news/kakaobank-opens-banking-app-to-foreign-residents-in-south-korea"
+  ],
+  [
+   "Card Gorilla: Friends Check Card (Mastercard)",
+   "https://www.card-gorilla.com/contents/detail/357"
+  ],
+  [
+   "Korea Times: internet-only banks and foreign customers",
+   "https://www.koreatimes.co.kr/business/banking-finance/20261202/internet-only-banks-step-up-competition-for-foreign-customers"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

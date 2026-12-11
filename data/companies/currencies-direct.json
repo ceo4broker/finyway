@@ -1,0 +1,118 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "FX",
+  "Cross-border Payments"
+ ],
+ "crypto": false,
+ "comm": "Medium-Low",
+ "id": 176,
+ "name": "Currencies Direct",
+ "country": "United Kingdom",
+ "ctype": [
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD",
+  "AUD",
+  "CAD",
+  "ZAR"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "features": [
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "aml": "Medium-Low",
+  "desc": "Currencies Direct is a UK currency broker trading since the mid-1990s, sending money in 60+ currencies to 120+ countries for individuals and businesses — often for property, pensions and large payments. It charges no transfer fees on personal transfers and earns on the exchange rate margin; it offers a dedicated dealer, limit orders and forward contracts up to 24 months. Currencies Direct Ltd is an FCA-authorised e-money institution (FRN 900669); EU services are provided by Currencies Direct Spain, an e-money institution authorised by the Bank of Spain (No. 6716). The group also owns TorFX.",
+  "fullName": "Currencies Direct Ltd",
+  "website": "https://www.currenciesdirect.com",
+  "transfers": [
+   "Faster Payments",
+   "SEPA",
+   "SWIFT"
+  ],
+  "languages": [
+   "English",
+   "Spanish",
+   "French"
+  ],
+  "regulators": [
+   "FCA",
+   "BdE"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "unverified": [
+   "transfers",
+   "languages",
+   "cur",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No transfer fees",
+    "No fee on personal transfers"
+   ],
+   [
+    "Personal Manager",
+    "Dedicated dealer and forward contracts up to 24 months"
+   ]
+  ],
+  "cons": [
+   [
+    "Quote-based pricing",
+    "Rate shown only after a quote"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "Margin built into the exchange rate; recipient bank may charge"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Currencies Direct: FCA and Bank of Spain authorisation",
+   "https://www.currenciesdirect.com/en-gb/ppc/vptest-investor"
+  ],
+  [
+   "Business Expert: Currencies Direct review 2026",
+   "https://www.businessexpert.co.uk/money-transfer/currencies-direct-review/"
+  ],
+  [
+   "Finder: Currencies Direct review",
+   "https://www.finder.com/uk/international-money-transfers/currencies-direct"
+  ],
+  [
+   "MoneyTransfers: Currencies Direct review",
+   "https://moneytransfers.com/reviews/currencies-direct"
+  ],
+  [
+   "BestMoney: Currencies Direct (120+ countries)",
+   "https://www.bestmoney.com/money-transfer/reviews/currencies-direct"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

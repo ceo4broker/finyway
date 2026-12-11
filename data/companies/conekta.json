@@ -1,0 +1,110 @@
+{
+  "id": 303,
+  "name": "Conekta",
+  "country": "Mexico",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-High",
+  "cur": [
+    "MXN"
+  ],
+  "detail": {
+    "desc": "Conekta is a Mexican online payments company operating for about 14 years, letting merchants accept credit and debit cards, Apple Pay and Google Pay, cash at OXXO and 19,000+ retail points, SPEI bank transfers, BNPL and BBVA direct app payments through one API. It reported more than 428 million transactions and US$15 billion processed by September 2026. In September 2026 the CNBV authorised it as a direct non-bank acquirer, and its unit Conekta Transmisor was registered with the CNBV as a money transmitter, enabling payouts to bank accounts in Mexico and abroad. Published fees are about 3.4% + MXN 3 for domestic cards, 3.6% + MXN 3 for foreign cards, 2.6% + MXN 3 for cash and MXN 12.50 per SPEI payment, plus VAT. No crypto services were found.",
+    "fullName": "Conekta",
+    "website": "https://www.conekta.com",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "American Express"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "na": [
+      "Authorities",
+      "Products"
+    ],
+    "regulators": [
+      "CNBV"
+    ],
+    "area": {
+      "North America": "Mexico"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Local methods",
+        "Cards, OXXO cash and SPEI in one contract"
+      ],
+      [
+        "Direct acquirer",
+        "CNBV-authorised non-bank acquirer"
+      ]
+    ],
+    "cons": [
+      [
+        "Mexico only",
+        "Processes Mexican pesos only"
+      ],
+      [
+        "VAT on top",
+        "Published fees exclude VAT"
+      ]
+    ],
+    "transfers": [
+      "SPEI"
+    ]
+  },
+  "refs": [
+    [
+      "Latam Fintech: Conekta direct non-bank acquirer",
+      "https://www.latamfintech.co/articles/paytech-conekta-recibio-la-autorizacion-en-mexico-para-operar-como-adquirente-no-bancario-directo"
+    ],
+    [
+      "DPL News: Conekta money transmitter registration",
+      "https://dplnews.com/?p=339247"
+    ],
+    [
+      "Descubre: Conekta CNBV authorisation",
+      "https://www.descubre.vc/noticia/conekta-obtiene-autorizaci-n-de-la-cnbv-como-adquirente-no-bancario-directo-2026-09-23"
+    ],
+    [
+      "Startupik: Mexico gateways (Conekta fees)",
+      "https://startupik.com/payment-gateways-for-startups-in-mexico/"
+    ],
+    [
+      "PaymentProviders: Conekta",
+      "https://paymentproviders.io/providers/conekta.md"
+    ],
+    [
+      "Yespress: Conekta (428M transactions)",
+      "https://yespress.io/conekta.md"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

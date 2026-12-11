@@ -1,0 +1,114 @@
+{
+ "id": 161,
+ "name": "Hype",
+ "country": "Italy",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Bank"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": true,
+ "detail": {
+  "desc": "HYPE is an Italian app-based e-money account with an Italian IBAN and a payment card, launched in 2015 by the Sella group. Plans: HYPE (free), Next (€2.90 a month) and Premium (€9.90 a month, with a World Elite Mastercard), plus a business account. According to the April 2026 information sheet, HYPE is a trademark of Banca Sella S.p.A., which issues the e-money and the card. Through Conio, customers can buy, sell, hold and send Bitcoin in the app.",
+  "fullName": "Banca Sella S.p.A. (HYPE)",
+  "address": "Piazza Gaudenzio Sella 1, 13900 Biella, Italy",
+  "founded": 2015,
+  "website": "https://www.hype.it",
+  "regulators": [
+   "BdI"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Italian"
+  ],
+  "features": [
+   "ATM support",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Payment Cards - Prepaid"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "Italy"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "cards",
+   "transfers",
+   "mobile",
+   "languages",
+   "products"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free HYPE plan with a virtual card"
+   ],
+   [
+    "Bitcoin in the app",
+    "Buy, sell and send Bitcoin via Conio"
+   ]
+  ],
+  "cons": [
+   [
+    "Limits on free plan",
+    "Free withdrawals only up to €250 a month; balance cap on the basic plan"
+   ],
+   [
+    "Not a deposit",
+    "E-money earns no interest and is not a bank deposit"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "HYPE: information sheet (April 2026, Banca Sella)",
+   "https://res.cloudinary.com/dlhhugvi8/image/upload/v1776695095/financial/B34_HYP_16_04_2026_c0c6d19c81.pdf"
+  ],
+  [
+   "HYPE x Confcommercio: plans and Bank of Italy supervision",
+   "https://www.confcommerciomilano.it/export/sites/unione/doc/impresa_persona/banche/HYPE-x-Confcommercio_2025.pdf"
+  ],
+  [
+   "Conio–HYPE terms (June 2026)",
+   "https://a.storyblok.com/f/146424/x/ddb03ed6bc/terminicondizioni_hype_v2-docx.pdf"
+  ],
+  [
+   "AziendaBanca: HYPE Bitcoin with Conio",
+   "https://www.aziendabanca.it/notizie/hype-bitcoin"
+  ],
+  [
+   "Money.it: HYPE card costs",
+   "https://www.money.it/Carta-Hype-costi-opinioni-sicura"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

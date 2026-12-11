@@ -1,0 +1,130 @@
+{
+ "id": 178,
+ "name": "Instarem",
+ "country": "Singapore",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "PSP"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "crypto": false,
+ "comm": "Medium-Low",
+ "cur": [
+  "SGD",
+  "USD",
+  "AUD",
+  "GBP",
+  "EUR",
+  "CAD",
+  "HKD",
+  "MYR"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "features": [
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "aml": "Medium-High",
+  "desc": "Instarem is the consumer and SME money transfer brand of Singapore's Nium, sending to 160+ countries with low fees (about 0.25–1%) plus a small exchange rate markup, InstaPoints rewards and a Rate Watch tool; it also issues the amaze Mastercard travel card with no foreign-currency fees. Nium Pte. Ltd. is a Major Payment Institution licensed by MAS (PS20200276); Nium Fintech Limited is an FCA-authorised e-money institution (FRN 901024) and UAB Nium EU is licensed by the Bank of Lithuania. Since 3–5 December 2026 Instarem has suspended its app, website, transfers and amaze card payments after detecting irregular system activity; it says customer funds are safe, and MAS will require Nium to investigate.",
+  "fullName": "Nium Pte. Ltd.",
+  "website": "https://www.instarem.com",
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT",
+   "ACH Transfers",
+   "SEPA",
+   "Faster Payments"
+  ],
+  "languages": [
+   "English"
+  ],
+  "products": [
+   "Payment Cards - Travel"
+  ],
+  "regulators": [
+   "MAS",
+   "FCA",
+   "BoL"
+  ],
+  "auth": [
+   "MAS",
+   "FCA"
+  ],
+  "area": {
+   "Asia": "Singapore"
+  },
+  "unverified": [
+   "transfers",
+   "languages",
+   "cur",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Low fees",
+    "Fees about 0.25–1% with small markups on major pairs"
+   ],
+   [
+    "Travel card",
+    "amaze card with no foreign-currency fees"
+   ]
+  ],
+  "cons": [
+   [
+    "Service suspended",
+    "All services suspended since December 2026 after irregular system activity"
+   ],
+   [
+    "Data incident",
+    "Customer data was exposed to other users in 2025"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Instarem: licenses",
+   "https://www.instarem.com/licenses/"
+  ],
+  [
+   "Instarem: FCA EMI 901024",
+   "https://instarem.com/faqs/is-instarem-a-licensed-service-provider"
+  ],
+  [
+   "Nium: regulatory disclosures (Bank of Lithuania)",
+   "https://www.nium.com/regulatory-disclosures"
+  ],
+  [
+   "Fintech News SG: Instarem disruption, MAS",
+   "https://fintechnews.sg/143298/payments/instarem-disruption/"
+  ],
+  [
+   "MissLobang: Instarem suspends services, Dec 2026",
+   "https://www.misslobang.com/article/instarem-amaze-services-suspended-dec-2026"
+  ],
+  [
+   "Finder AU: Instarem review",
+   "https://www.finder.com.au/instarem-money-transfer"
+  ],
+  [
+   "The MileLion: Instarem 2025 privacy breach",
+   "https://milelion.com/2025/05/14/instarem-major-privacy-breach-customer-and-amaze-card-details-compromised/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

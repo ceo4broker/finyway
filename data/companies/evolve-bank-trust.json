@@ -1,0 +1,122 @@
+{
+ "id": 314,
+ "name": "Evolve Bank & Trust",
+ "country": "United States",
+ "seg": [
+  "Legal Entities",
+  "Individuals"
+ ],
+ "focus": [
+  "Banking-as-a-Service"
+ ],
+ "ctype": [
+  "Bank",
+  "BaaS Provider"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "detail": {
+  "desc": "Evolve Bank & Trust is a community bank founded in 1925 as First State Bank in Parkin, Arkansas, renamed Evolve in 2005, with branches in Eastern Arkansas and Memphis, Tennessee. It offers personal checking (eFreedom, eLife, eUniversity), savings, CDs and IRAs, personal and car loans, residential mortgages, private banking and trusts, and business checking, and its Open Banking division provides banking-as-a-service to fintech partners. In June 2024 the Federal Reserve and the Arkansas State Bank Department issued a cease-and-desist order over deficiencies in its anti-money-laundering, risk management and consumer compliance programs; it was also a partner bank of Synapse, whose 2024 collapse froze funds of more than 100,000 consumers, and fintechs such as Mercury have moved away from it. No crypto services for its own customers were found.",
+  "fullName": "Evolve Bank & Trust",
+  "website": "https://www.getevolved.com",
+  "founded": 1925,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits"
+  ],
+  "na": [
+   "Authorities"
+  ],
+  "regulators": [
+   "FRB"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "mobile",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Full-service bank",
+    "Checking, loans, mortgages and trusts"
+   ],
+   [
+    "Free ATM network",
+    "Free MoneyPass ATM access"
+   ]
+  ],
+  "cons": [
+   [
+    "Regulatory order",
+    "Fed cease-and-desist over AML and compliance"
+   ],
+   [
+    "Synapse fallout",
+    "Partner bank in the Synapse collapse"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Federal Reserve: enforcement action against Evolve",
+   "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20240614a.htm"
+  ],
+  [
+   "American Banker: Fed order (founded 1925)",
+   "https://www.americanbanker.com/news/fed-hits-synapse-partner-evolve-bank-with-cease-and-desist-order"
+  ],
+  [
+   "Evolve: our story",
+   "https://getevolved.com/about/our-story/"
+  ],
+  [
+   "Evolve: personal checking",
+   "https://getevolved.com/personal-banking/checking/"
+  ],
+  [
+   "Evolve: retail products and services",
+   "https://getevolved.com/wp-content/uploads/2025/05/Retail-Bank-Products-and-Services.pdf"
+  ],
+  [
+   "PYMNTS: Synapse and Evolve",
+   "https://www.pymnts.com/personnel/2025/ex-fdic-exec-bob-hartheimer-is-new-ceo-evolve-bank-trust/"
+  ],
+  [
+   "Sacra: Mercury moved away from Evolve",
+   "https://sacra.com/chat/h/413fb0a4-aec2-473d-9787-59ec19e8ff79/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false,
+ "multi": false
+}

@@ -1,0 +1,108 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "crypto": false,
+ "id": 181,
+ "name": "GXS Bank",
+ "country": "Singapore",
+ "cur": [
+  "SGD"
+ ],
+ "detail": {
+  "desc": "GXS Bank is a Singapore digital bank backed by Grab and Singtel, one of the first to receive a digital full bank licence from the Monetary Authority of Singapore (2020), launched in August 2022. It offers the GXS Savings Account with Saving Pockets and daily interest, a Mastercard debit card with no foreign transaction fees, the GXS FlexiCard and a Visa credit card (2026), FlexiLoan personal loans, GXS Invest and, for SMEs, the GXS Biz Account and FlexiLoan Biz. Deposits are insured by SDIC up to S$100,000.",
+  "fullName": "GXS Bank Pte. Ltd.",
+  "founded": 2022,
+  "website": "https://www.gxs.com.sg",
+  "regulators": [
+   "MAS"
+  ],
+  "auth": [
+   "MAS"
+  ],
+  "cards": [
+   "Mastercard",
+   "Visa"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Trading accounts",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Asia": "Singapore"
+  },
+  "na": [
+   "International Transfers",
+   "Features"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Free card payments abroad",
+    "0% foreign transaction fee on the debit card"
+   ],
+   [
+    "Deposit insurance",
+    "SDIC cover up to S$100,000"
+   ]
+  ],
+  "cons": [
+   [
+    "No cash withdrawals",
+    "The debit card cannot be used at ATMs"
+   ],
+   [
+    "App only",
+    "No branches; everything in the GXS app"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "GXS Bank: home",
+   "https://www.gxs.com.sg/"
+  ],
+  [
+   "GXS: business banking (MAS digital full bank licence)",
+   "https://business.gxs.com.sg"
+  ],
+  [
+   "Aspire: GXS Bank review",
+   "https://aspireapp.com/en-sg/blog/gxs-bank-singapore-review"
+  ],
+  [
+   "GXS help: Mastercard exchange rates",
+   "https://help.gxs.com.sg/GXS_Debit_Card/Fees_and_Charges_of_GXS_Debit_Card/How_are_exchange_rates_determined_for_transactions_in_foreign_currencies_on_my_GXS_Debit_Card%3F"
+  ],
+  [
+   "The Asian Banker: GXS Visa credit card",
+   "https://www.theasianbanker.com/press-releases/gxs-bank-launches-the-gxs-credit-card-designed-in-collaboration-with-grab-and-singtel"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

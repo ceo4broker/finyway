@@ -1,0 +1,104 @@
+{
+ "id": 194,
+ "name": "Judo Bank",
+ "country": "Australia",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Bank",
+  "Lending Platform"
+ ],
+ "license": "Retail and Commercial Banks",
+ "crypto": false,
+ "comm": "Low",
+ "cur": [
+  "AUD"
+ ],
+ "detail": {
+  "desc": "Judo Bank is a Melbourne-based challenger bank founded in 2016 that specialises in relationship lending to Australian small and medium-sized businesses — business loans, lines of credit, equipment finance, home loans for SME owners and agribusiness — with a gross loan book of about A$14.7 billion. Lending is funded by personal, business and SMSF term deposits from a A$1,000 minimum with no set-up or account-keeping fees. Judo Bank Pty Ltd has been a fully licensed APRA-authorised deposit-taking institution since April 2019; deposits are covered by the Financial Claims Scheme up to A$250,000 per account holder. The holding company is listed on the ASX (JDO).",
+  "fullName": "Judo Bank Pty Ltd",
+  "website": "https://www.judo.bank",
+  "founded": 2016,
+  "mobile": [
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Personal Manager"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Time Deposits"
+  ],
+  "regulators": [
+   "APRA"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "na": [
+   "Authorities",
+   "Card Networks / Card Schemes",
+   "International Transfers"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "mobile"
+  ],
+  "pros": [
+   [
+    "SME specialist",
+    "Relationship bankers focused on business lending"
+   ],
+   [
+    "Competitive term deposits",
+    "Award-winning term deposit rates, no account fees"
+   ]
+  ],
+  "cons": [
+   [
+    "No everyday account",
+    "No transaction account or cards"
+   ],
+   [
+    "High lending minimum",
+    "Business lending starts from about A$250,000"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "APRA: ADI licence to Judo Bank",
+   "https://www.apra.gov.au/news-and-publications/apra-grants-new-authorised-deposit-taking-institution-licence-to-judo-bank"
+  ],
+  [
+   "Judo Bank: FY26 annual report (ASX)",
+   "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vq3nlytzs2k.pdf"
+  ],
+  [
+   "Mozo: Judo Bank term deposits",
+   "https://www.mozo.com.au/term-deposits/articles/judo-bank-the-bank-youve-never-heard-of-thats-hitting-term-deposits-out-of-the-park.html"
+  ],
+  [
+   "Savings.com.au: Judo Bank term deposits",
+   "https://www.savings.com.au/term-deposit-providers/judo-bank-term-deposits"
+  ],
+  [
+   "Aspire: Judo Bank review",
+   "https://aspireapp.com/en-au/blog/judo-bank-review"
+  ],
+  [
+   "Wikipedia: Judo Bank",
+   "https://en.wikipedia.org/wiki/Judo_Bank"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

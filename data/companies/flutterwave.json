@@ -1,0 +1,124 @@
+{
+  "id": 238,
+  "name": "Flutterwave",
+  "country": "Nigeria",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway",
+    "Cross-border Payments"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "crypto": false,
+  "comm": "Medium-High",
+  "cur": [
+    "NGN",
+    "USD",
+    "GHS",
+    "KES",
+    "ZAR",
+    "EUR",
+    "GBP"
+  ],
+  "detail": {
+    "desc": "Flutterwave, founded in 2016, is Africa's most valuable fintech, helping businesses accept and send local and cross-border payments across 35+ countries with 50+ licences and over $40 billion in lifetime payments. In January 2026 it bought open-banking startup Mono, and in April 2026 it secured a Nigerian microfinance banking licence, letting 2 million+ businesses open accounts, run payouts and payroll and use multi-currency features without relying on partner banks. In Nigeria local card payments cost 2.0% (raised from 1.4% in April 2025), with next-day settlement. Regulated in Nigeria by the CBN. No crypto services for customers were found.",
+    "fullName": "Flutterwave Inc.",
+    "website": "https://flutterwave.com",
+    "founded": 2016,
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "features": [
+      "Acquiring bank",
+      "International Transfers",
+      "Currency exchange"
+    ],
+    "na": [
+      "Authorities",
+      "Products"
+    ],
+    "regulators": [
+      "CBN"
+    ],
+    "area": {
+      "Africa": "Nigeria"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-High",
+    "unverified": [
+      "cards",
+      "languages",
+      "cur",
+      "crypto",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Pan-African reach",
+        "35+ countries and 50+ licences"
+      ],
+      [
+        "Own banking licence",
+        "Microfinance bank licence since April 2026"
+      ]
+    ],
+    "cons": [
+      [
+        "Higher local fees",
+        "Local card fee raised to 2.0% in 2025"
+      ],
+      [
+        "Past incidents",
+        "Security and compliance incidents in earlier years"
+      ]
+    ],
+    "transfers": [
+      "NIP (Nigeria)",
+      "M-Pesa"
+    ]
+  },
+  "refs": [
+    [
+      "TechCabal: Flutterwave banking licence",
+      "https://techcabal.com/2026/04/02/flutterwave-mfb/"
+    ],
+    [
+      "PR Newswire: Flutterwave acquires Mono",
+      "https://tools.prnewswire.com/en-us/live/20813/release/20260105EN55529"
+    ],
+    [
+      "Nairametrics: Flutterwave banking approval",
+      "https://nairametrics.com/2026/04/02/flutterwave-secures-approval-to-operate-banking-services-in-nigeria/"
+    ],
+    [
+      "Bolsamania/PRN: Flutterwave banking licence",
+      "https://www.bolsamania.com/nota-de-prensa_print/mercados/flutterwave-secures-nigerian-banking-license-to-accelerate-payment-efficiency--22233968.html"
+    ],
+    [
+      "Brands.ng: Flutterwave fees 2026",
+      "https://brands.ng/blog/interswitch-vs-paystack-vs-flutterwave-how-nigerias-top-payment-gateways-really-compare-in-2026/"
+    ],
+    [
+      "TechCabal: why Flutterwave bought Mono (founded 2016)",
+      "https://techcabal.com/2026/01/05/flutterwave-mono-acquisition/"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

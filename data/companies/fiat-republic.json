@@ -1,0 +1,111 @@
+{
+ "id": 463,
+ "name": "Fiat Republic",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service",
+  "Crypto"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "Crypto Infrastructure"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Fiat Republic is a London-founded (2021) B2B fiat infrastructure provider for the crypto sector, giving exchanges, wallets and other digital asset platforms virtual IBANs, fiat payment rails, safeguarding and compliance tooling through one API. It holds an e-money licence from the UK FCA (Fiat Republic Ltd) and from De Nederlandsche Bank (Fiat Republic Netherlands B.V.), and under MiCAR issues the e-money tokens ENEUR and ENGBP. In 2026 it became the first live client of ClearBank's SEPA Indirect service and partnered with ClearBank on MiCA safeguarding accounts. Licensed in two jurisdictions, so it is multi-jurisdiction.",
+  "fullName": "Fiat Republic Ltd / Fiat Republic Netherlands B.V.",
+  "website": "https://fiatrepublic.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT",
+   "Faster Payments"
+  ],
+  "features": [
+   "International Transfers",
+   "Cryptopayments"
+  ],
+  "regulators": [
+   "FCA",
+   "DNB"
+  ],
+  "area": {
+   "Europe": "United Kingdom, Netherlands"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "website"
+  ],
+  "pros": [
+   [
+    "Built for crypto",
+    "Fiat rails for crypto platforms"
+   ],
+   [
+    "UK + EU licences",
+    "EMI in the UK and the Netherlands"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto businesses only",
+    "Not for retail or general business"
+   ],
+   [
+    "Young company",
+    "Founded in 2021"
+   ]
+  ],
+  "founded": 2021,
+  "auth": [
+   "FCA"
+  ],
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Osborne Clarke: Fiat Republic Dutch EMI (FCA parent)",
+   "https://osborneclarke.com/news/osborne-clarke-assists-fiat-republic-acquiring-their-e-money-licence-netherlands-0"
+  ],
+  [
+   "FF News: ENEUR and ENGBP under MiCAR",
+   "https://ffnews.com/newsarticle/cryptocurrency/fiat-republic-launches-eneur-and-engbp-with-micar-approval-enusd-in-development"
+  ],
+  [
+   "ClearBank: Fiat Republic first SEPA Indirect client",
+   "https://clear.bank/learn/news/clearbank-enables-faster-euro-payments-as-fiat-republic-becomes-the-first-live-client-on-sepa-indirect"
+  ],
+  [
+   "FF News: Fiat Republic and ClearBank MiCA safeguarding",
+   "https://ffnews.com/news/news-fiat-republic-and-clearbank-partner-to-solve-mica-safeguarding-for-european-16830620"
+  ],
+  [
+   "Coincub: Fiat Republic (founded 2021, London)",
+   "https://coincub.com/cryptobanks/fiat-republic/"
+  ]
+ ],
+ "multi": true,
+ "checked": "2026-12-10",
+ "affp": null
+}

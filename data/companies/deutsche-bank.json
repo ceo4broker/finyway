@@ -1,0 +1,111 @@
+{
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "country": "Germany",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "id": 380,
+ "name": "Deutsche Bank",
+ "detail": {
+  "regulators": [
+   "BaFin",
+   "ECB"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Germany"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "desc": "Deutsche Bank AG is Germany's largest bank. For private clients it offers the AktivKonto (€6.90 a month) and the BestKonto (€13.90 a month, with a free Mastercard Gold, travel service with 6% cashback and cash insurance), both with the Deutsche Bank Card debit card with Mastercard function, plus savings, securities accounts, loans, mortgages and business banking through branches and the app. Card payments in foreign currency cost 1% (minimum €1.50). Supervised by BaFin and the ECB; Postbank is a branch of Deutsche Bank AG.",
+  "fullName": "Deutsche Bank AG",
+  "website": "https://www.deutsche-bank.de",
+  "cards": [
+   "Mastercard",
+   "Visa"
+  ],
+  "unverified": [
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Big bank backing",
+    "Germany's largest bank with branches and Cash Group ATMs"
+   ],
+   [
+    "Premium account perks",
+    "BestKonto includes Mastercard Gold and 6% travel cashback"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "No free account: €6.90 or €13.90 a month"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "1% (min €1.50) on foreign-currency payments; extra fees for ATM use abroad"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Deutsche Bank: price notice (account models)",
+   "https://www.deutsche-bank.de/content/dam/deutschebank/de/shared/pdf/kontakt-und-service/preisaushang.pdf"
+  ],
+  [
+   "Deutsche Bank: AktivKonto fee information",
+   "https://www.deutsche-bank.de/content/dam/deutschebank/de/shared/pdf/kontakt-und-service/entgeltinformation-aktivkonto-ag.pdf"
+  ],
+  [
+   "Deutsche Bank: compare accounts (Mastercard debit)",
+   "https://www.deutsche-bank.de/pk/konto-und-karte/konten-im-ueberblick/konten-im-vergleich.html?kid=e.9922.84.24"
+  ],
+  [
+   "Finanzfluss: Deutsche Bank current account",
+   "https://www.finanzfluss.de/vergleich/girokonto/deutsche-bank/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

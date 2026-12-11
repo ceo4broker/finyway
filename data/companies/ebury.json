@@ -1,0 +1,125 @@
+{
+ "id": 286,
+ "name": "Ebury",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "FX",
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "PI",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD",
+  "PLN",
+  "CZK",
+  "CHF",
+  "SEK"
+ ],
+ "detail": {
+  "desc": "Ebury is a London-based international payments and FX risk-management company for SMEs and mid-sized businesses, majority-owned by Santander (55%); in April 2026 it raised about £550 million led by Centerbridge Partners, and its revenue has grown over 30% a year since Santander invested in 2020. It offers multi-currency accounts, international payments, mass payouts and FX hedging. Ebury Partners UK Limited is an FCA-authorised e-money institution (900797), Ebury Mass Payments Limited an FCA payment institution and Ebury Partners Markets an FCA investment firm for FX forwards; in the EU Ebury Partners Belgium is a payment institution supervised by the National Bank of Belgium and passported across the EEA, with a further Lithuanian payment institution. No crypto services were found.",
+  "fullName": "Ebury Partners UK Limited",
+  "website": "https://ebury.com",
+  "founded": 2009,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Spanish",
+   "German",
+   "French",
+   "Polish"
+  ],
+  "transfers": [
+   "SWIFT",
+   "SEPA",
+   "Faster Payments"
+  ],
+  "features": [
+   "Currency exchange",
+   "International Transfers",
+   "Personal Manager"
+  ],
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "regulators": [
+   "FCA",
+   "NBB",
+   "BoL"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "founded",
+   "languages",
+   "transfers",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Backed by Santander",
+    "Majority owned by Santander"
+   ],
+   [
+    "FX hedging",
+    "Forwards and risk management for businesses"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "No personal accounts"
+   ],
+   [
+    "Quote-based pricing",
+    "FX margins agreed individually"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Ebury: group legal entities (FCA 900797)",
+   "https://ebury.com/group-legal-entities"
+  ],
+  [
+   "Ebury: privacy (NBB payment institution)",
+   "https://privacy.ebury.com/?p=11"
+  ],
+  [
+   "Santander: Ebury raises £550 million",
+   "https://www.santander.com/en/press-room/press-releases/2026/04/ebury-santanders-international-payments-fintech-secures-550-million-to-accelerate-growth-and-global-expansion"
+  ],
+  [
+   "Yahoo Finance: Ebury £550m (Santander 55%)",
+   "https://finance.yahoo.com/markets/currencies/articles/ebury-secures-around-550m-expand-055752767.html"
+  ],
+  [
+   "PaymentProviders: Ebury licences",
+   "https://paymentproviders.io/providers/ebury.md"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false
+}

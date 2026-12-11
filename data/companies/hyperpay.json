@@ -1,0 +1,107 @@
+{
+ "id": 309,
+ "name": "HyperPay",
+ "country": "Saudi Arabia",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "Payment Gateway",
+  "PSP"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "comm": "Medium-Low",
+ "cur": [
+  "SAR",
+  "AED",
+  "USD"
+ ],
+ "detail": {
+  "desc": "HyperPay (formerly Gate2Play) is a Riyadh-based payment gateway founded in 2010 by Muhannad Ebwini, serving e-commerce, hospitality, education, financial services, government and insurance merchants across online, mobile and point-of-sale channels in the Middle East. In early 2025 the Saudi Central Bank (SAMA) licensed HyperPay Inc. Saudi Arabia for Information Systems Technology to operate digital payment services via an electronic wallet, and in February 2026 SAMA granted it National Payment Gateway (NPG) certification. It supports mada and international cards, and pricing is by quote. No crypto services were found.",
+  "fullName": "HyperPay Inc. Saudi Arabia for Information Systems Technology",
+  "website": "https://www.hyperpay.com",
+  "founded": 2010,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "na": [
+   "Products",
+   "Features",
+   "International Transfers",
+   "Authorities"
+  ],
+  "regulators": [
+   "SAMA"
+  ],
+  "area": {
+   "Asia": "Saudi Arabia"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "cards",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "SAMA licensed",
+    "E-wallet licence and National Payment Gateway certification"
+   ],
+   [
+    "Omnichannel",
+    "Online, mobile and POS acceptance"
+   ]
+  ],
+  "cons": [
+   [
+    "Quote-based pricing",
+    "No public fee table"
+   ],
+   [
+    "Regional focus",
+    "Mainly Saudi Arabia and the Gulf"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "CB Insights: HyperPay (formerly Gate2Play, 2010)",
+   "https://www.cbinsights.com/company/gate2play"
+  ],
+  [
+   "FF News: HyperPay obtains SAMA licence",
+   "https://ffnews.com/newsarticle/paytech/hyperpay-obtains-license-from-the-saudi-central-bank-to-expand-digital-payment-services-in-the-kingdom/"
+  ],
+  [
+   "The Fintech Times: HyperPay SAMA licence",
+   "https://thefintechtimes.com/hyperpay-secures-licence-from-saudi-central-bank-in-aim-to-support-regional-digital-transformation/"
+  ],
+  [
+   "Zawya: HyperPay NPG certification",
+   "https://www.zawya.com/en/press-release/companies-news/hyperpay-achieves-sama-national-payment-gateway-certification-in-the-kingdom-l5dtxwxv"
+  ],
+  [
+   "Lucidity Insights: HyperPay NPG",
+   "https://lucidityinsights.com/news/hyperpay-secures-sama-npg-certification"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

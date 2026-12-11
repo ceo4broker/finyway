@@ -1,0 +1,96 @@
+{
+ "id": 552,
+ "name": "ING Australia",
+ "country": "Australia",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "AUD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "ING Australia is the business name of ING Bank (Australia) Limited, an authorised deposit-taking institution: the Orange Everyday transaction account with no monthly account fees and a Visa Platinum debit card, Savings Maximiser and Savings Accelerator savings accounts, term deposits, credit cards and home loans. Regulated by APRA; deposits are covered by the Financial Claims Scheme up to A$250,000.",
+  "fullName": "ING Bank (Australia) Limited",
+  "idn": "ABN 24 000 893 292; AFSL and Australian Credit Licence 229823",
+  "website": "https://www.ing.com.au",
+  "regulators": [
+   "APRA",
+   "ASIC"
+  ],
+  "auth": [
+   "ASIC"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Time Deposits",
+   "Loans - Mortgage loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "unverified": [
+   "crypto",
+   "mobile"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly account fees on Orange Everyday"
+   ],
+   [
+    "High Savings APY",
+    "Bonus rate on Savings Maximiser when eligibility criteria are met"
+   ]
+  ],
+  "cons": [
+   [
+    "Conditions for bonus rate",
+    "Highest savings rate only with an Orange Everyday and monthly criteria"
+   ]
+  ],
+  "na": [
+   "International Transfers"
+  ]
+ },
+ "refs": [
+  [
+   "ING Australia: Orange Everyday",
+   "https://www.ing.com.au/cashback"
+  ],
+  [
+   "ING Australia: notice to Orange Everyday customers (ABN, AFSL)",
+   "https://www.ing.com.au/pdf/OEnoticeofchange.pdf"
+  ],
+  [
+   "Finder: ING savings and bank accounts (APRA)",
+   "https://www.finder.com.au/bank-accounts/ing-savings-accounts"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

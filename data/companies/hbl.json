@@ -1,0 +1,114 @@
+{
+ "id": 530,
+ "name": "HBL",
+ "country": "Pakistan",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "PKR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "HBL (Habib Bank Limited) is Pakistan's largest bank, led by President and CEO Muhammad Nassir Salim, serving about 40 million customers through roughly 2,000 branches (including HBL Microfinance Bank, 609 Islamic branches) and over 140,000 touchpoints, with digital platforms used by more than 4.5 million customers a month. It earned a record Rs 148 billion before tax in 2025 and Rs 73 billion in the first half of 2026, has a branch in Beijing and other international offices, and was named Pakistan's best bank by Euromoney for the eighth time in ten years. No crypto services were found. It is supervised by the State Bank of Pakistan.",
+  "fullName": "Habib Bank Limited",
+  "website": "https://www.hbl.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Urdu"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SBP"
+  ],
+  "area": {
+   "Asia": "Pakistan, China"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest Pakistani bank",
+    "40 million customers"
+   ],
+   [
+    "Islamic banking",
+    "609 Islamic branches"
+   ]
+  ],
+  "cons": [
+   [
+    "Country risk",
+    "Pakistan is a higher-risk market"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "HBL: H1 2026 results (40 million customers, branches)",
+   "https://www.hbl.com/assets/documents/HBL_declares_H126_profit_before_tax_of_Rs_73.1_billion_.pdf"
+  ],
+  [
+   "HBL: 2025 results (CEO, digital users)",
+   "https://www.hbl.com/news-and-media/hbl-posts-2025-profit-before-tax-of-rs-148.1-billion-up-23-yoy-while-continuing-to-scale-with-profitability"
+  ],
+  [
+   "Business Recorder: HBL H1 2026",
+   "https://www.brecorder.com/news/amp/40433262"
+  ],
+  [
+   "ProPakistani: HBL Euromoney best bank",
+   "https://propakistani.pk/2026/08/04/hbl-declares-h126-profit-before-tax-of-rs-73-1-billion-reflecting-continued-client-focus-and-disciplined-execution-of-strategy/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

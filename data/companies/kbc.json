@@ -1,0 +1,126 @@
+{
+ "id": 464,
+ "name": "KBC",
+ "country": "Belgium",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "CZK",
+  "HUF",
+  "BGN"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "KBC Group is a Belgian integrated bank-insurance group for retail, private banking, SME and mid-cap clients, with core markets in Belgium, the Czech Republic (ČSOB), Bulgaria, Hungary and Slovakia, about 40,000 staff and the AI assistant Kate, used by 6.1 million customers. It earned €3,568 million in 2025 and €1,142 million in the third quarter of 2026, and in 2026 bought Business Lease in the Czech Republic and Slovakia. Since 16 February 2026 private investors can buy and sell bitcoin and ether on Bolero, KBC's online investment platform, with Crypto Finance (Deutsche Börse Group) as partner under a MiCA CASP notification — a first for a Belgian bank. KBC Bank is supervised by the ECB, the National Bank of Belgium and the FSMA.",
+  "fullName": "KBC Bank NV",
+  "website": "https://www.kbc.be",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Dutch",
+   "French",
+   "English",
+   "German"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "NBB",
+   "FSMA"
+  ],
+  "area": {
+   "Europe": "Belgium"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Crypto in the bank",
+    "Bitcoin and ether on Bolero"
+   ],
+   [
+    "AI assistant",
+    "Kate used by 6.1 million customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Only two coins",
+    "Only bitcoin and ether"
+   ],
+   [
+    "Execution only",
+    "No advice on crypto"
+   ]
+  ],
+  "auth": [
+   "FSMA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "KBC: crypto on Bolero from mid-February",
+   "https://www.kbc.com/content/dam/kbccom/doc/newsroom/pressreleases/2026/20260115_%20Crypto%20in%20Bolero_EN.pdf"
+  ],
+  [
+   "Crypto Finance: KBC launches crypto services",
+   "https://www.crypto-finance.com/?p=67913"
+  ],
+  [
+   "KBC: 1Q2026 results (Kate 6.1 million)",
+   "https://www.kbc.com/content/dam/kbccom/doc/newsroom/pressreleases/2026/1q2026-pb-en.pdf"
+  ],
+  [
+   "KBC: 4Q2025 results (2025 profit)",
+   "https://www.kbc.com/content/dam/kbccom/doc/newsroom/pressreleases/2026/4q2025-pb-en.pdf"
+  ],
+  [
+   "KBC: press release archive 2026",
+   "https://www.kbc.com/en/newsroom/press-release-archive/2026/alle-onderwerpen.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

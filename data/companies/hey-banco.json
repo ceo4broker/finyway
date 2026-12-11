@@ -1,0 +1,113 @@
+{
+ "id": 540,
+ "name": "Hey Banco",
+ "country": "Mexico",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "MXN"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Hey Banco is a Mexican digital bank created by Banregio, led by Manuel Rivero, that has operated as an independent bank with its own licence since 31 January 2026 while remaining part of Banregio Grupo Financiero. At mid-2026 it had about 438,000 individual and 19,000 business clients, 85% of them active monthly, offering fee-free accounts, debit and credit cards, investments, car and SME loans; it is profitable, rated AAA by HR Ratings and AA+ by Moody's (local scale). No crypto services were found. It is supervised by the CNBV.",
+  "fullName": "Hey Banco, S.A., Institución de Banca Múltiple, Banregio Grupo Financiero",
+  "website": "https://banco.hey.inc",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits"
+  ],
+  "regulators": [
+   "CNBV"
+  ],
+  "area": {
+   "North America": "Mexico"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Own banking licence",
+    "Independent since January 2026"
+   ],
+   [
+    "Highly engaged clients",
+    "85% active monthly"
+   ]
+  ],
+  "cons": [
+   [
+    "Small scale",
+    "Under 500,000 clients"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "DPL News: Hey Banco clients Q2 2026",
+   "https://dplnews.com/tapi-pago-servicios-hey-banco/"
+  ],
+  [
+   "Mexico Business News: independent from 31 Jan 2026",
+   "https://mexicobusiness.news/finance/news/hey-banco-operate-independently-after-banregio-split"
+  ],
+  [
+   "Expansión: CEO Manuel Rivero",
+   "https://expansion.mx/economia/2026/01/28/los-demas-bancos-estan-por-detras-hey-banco-formaliza-como-banco-independiente"
+  ],
+  [
+   "Cronista: Moody's AA+",
+   "https://www.cronista.com/mexico/finanzas-economia/hey-banco-arranca-con-alta-calificacion-crediticia-de-moodys/"
+  ],
+  [
+   "BMV: HR Ratings AAA",
+   "https://www.bmv.com.mx/docs-pub/eventoca/eventoca_1574358_2.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,101 @@
+{
+  "id": 149,
+  "name": "Kontist",
+  "country": "Germany",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Digital Bank"
+  ],
+  "license": "Money Services Business (MSB)",
+  "cur": [
+    "EUR"
+  ],
+  "comm": "Low",
+  "crypto": false,
+  "detail": {
+    "desc": "Kontist is a Berlin business account app for freelancers, the self-employed and small companies (GmbH, UG, GbR) in Germany that calculates and sets aside tax with every incoming payment. Plans: Free (€0), Start (€11) and Plus (€25 a month, plus VAT). Kontist has no banking licence of its own: accounts with a German IBAN and the Visa Business Debit card are provided by Solaris SE.",
+    "fullName": "Kontist GmbH",
+    "founded": 2016,
+    "website": "https://kontist.com",
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "SEPA",
+      "SEPA / SEPA Instant"
+    ],
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "German",
+      "English"
+    ],
+    "features": [
+      "Expense Management Tools",
+      "ATM support",
+      "Overdrafts"
+    ],
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "area": {
+      "Europe": "Germany"
+    },
+    "na": [
+      "Authorities",
+      "Products",
+      "Regulators"
+    ],
+    "unverified": [
+      "transfers",
+      "languages",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Automatic tax reserve",
+        "Tax calculated and set aside in real time"
+      ],
+      [
+        "Zero Account Maintenance Fees",
+        "Free plan available"
+      ]
+    ],
+    "cons": [
+      [
+        "Not a bank",
+        "Accounts held at partner bank Solaris SE"
+      ],
+      [
+        "No cash deposits",
+        "Cash cannot be paid into the account"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Experte.de: Kontist review",
+      "https://www.experte.de/geschaeftskonto/kontist"
+    ],
+    [
+      "Reisetopia: Kontist (Solaris, Visa Business Debit)",
+      "https://reisetopia.de/geschaeftskonto/kontist/amp/"
+    ],
+    [
+      "Vivid: Kontist business account costs",
+      "https://vivid.money/de-de/blog/kontist-geschaeftskonto/"
+    ],
+    [
+      "trusted.de: Kontist",
+      "https://trusted.de/kontist"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

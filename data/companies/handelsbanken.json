@@ -1,0 +1,122 @@
+{
+ "id": 402,
+ "name": "Handelsbanken",
+ "country": "Sweden",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "SEK",
+  "NOK",
+  "GBP",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Handelsbanken is a Swedish bank with a decentralised, branch-based model — 407 branches and meeting places in Sweden, Norway, the UK and the Netherlands — where local branches make credit decisions close to the customer; it presents itself as one of the world's safest banks, and Moody's rates its baseline credit assessment A1. It earned an operating profit of SEK 22.2 billion in the first nine months of 2026. Handelsbanken advises customers against direct crypto trading, offers no crypto services and in 2026 cut crypto broker Safello's access to Swish business payments. It is supervised by Finansinspektionen.",
+  "fullName": "Svenska Handelsbanken AB (publ)",
+  "website": "https://www.handelsbanken.se",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Swedish",
+   "English",
+   "Norwegian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FI"
+  ],
+  "area": {
+   "Europe": "Sweden"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Very safe bank",
+    "Among the highest-rated banks globally"
+   ],
+   [
+    "Local branches",
+    "Decisions made close to customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Anti-crypto stance",
+    "Advises against crypto trading"
+   ],
+   [
+    "Fewer digital extras",
+    "Traditional relationship model"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Handelsbanken: brief information 2026 (407 branches)",
+   "https://www.handelsbanken.com/tron/xgpu/info/contents/v1/document/72-275957"
+  ],
+  [
+   "Handelsbanken: interim report Jan–Sep 2026",
+   "https://mb.cision.com/Main/3555/4412599/4328910.pdf"
+  ],
+  [
+   "Quartr: Handelsbanken Q2 2026 (Moody's A1)",
+   "https://quartr.com/events/handelsbanken-shb-q2-2026_3gymJSae"
+  ],
+  [
+   "Handelsbanken: crypto and virtual assets",
+   "https://www.handelsbanken.se/sv/privat/spara/kryptovalutor-virtuellatillgangar"
+  ],
+  [
+   "Realtid: Handelsbanken ends Safello's Swish",
+   "https://www.realtid.se/handelsbanken-sager-upp-safellos-swish-handel-och-swish-foretag/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

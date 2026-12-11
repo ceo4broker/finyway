@@ -1,0 +1,124 @@
+{
+ "id": 479,
+ "name": "DSK Bank",
+ "country": "Bulgaria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "DSK Bank is Bulgaria's largest bank and retail banking leader, founded in 1951 as the state savings bank and now part of Hungary's OTP Group. It accounted for about 27% of the Bulgarian banking sector's profit in the first half of 2026 and earned a record €446 million in the first nine months of 2026. With Bulgaria joining the euro area on 1 January 2026, it switched all accounts, cards, ATMs and digital channels to the euro and keeps accepting lev cash deposits through 2027. It offers the DSK Mobile app, loans, mortgages, savings, investment plans and mutual funds. No crypto services were found. It is supervised by the ECB and the Bulgarian National Bank.",
+  "fullName": "DSK Bank AD",
+  "website": "https://dskbank.bg",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Bulgarian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BNB"
+  ],
+  "area": {
+   "Europe": "Bulgaria"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Bulgaria's largest bank",
+    "Retail banking leader"
+   ],
+   [
+    "Part of OTP Group",
+    "Backed by a large regional group"
+   ]
+  ],
+  "cons": [
+   [
+    "Euro switch disruptions",
+    "Digital channels paused around the euro changeover"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 1951,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Capital.bg: DSK record nine-month profit",
+   "https://www.capital.bg/en/banks_and_finance/2026/11/02/4975112_banking_profits_approaching_a_bitter_peak/"
+  ],
+  [
+   "FFBH: DSK 27% of sector profit",
+   "https://www.ffbh.bg/en/post/bulgarian-banking-sector-registers-the-most-profitable-quarter-in-history-with-q2-26-net-income-up-6-9-yoy-fueled-by-rise-of-net-interest-income-178574275619836"
+  ],
+  [
+   "DSK Bank: cards and ATMs in euros",
+   "https://dskbank.bg/en/news-and-promotions/details/2025/12/31/cards--atms--and-pos-terminals-now-operate-in-euros"
+  ],
+  [
+   "DSK Bank: lev deposits through 2027",
+   "https://dskbank.bg/en/news-and-promotions"
+  ],
+  [
+   "CB Insights: DSK founded 1951",
+   "https://www.cbinsights.com/company/dsk-bank"
+  ],
+  [
+   "BPC: DSK part of OTP, euro migration",
+   "https://www.bpcbt.com/en/press/dsk-bank-and-bpc-introduced-euro-ready-payments-across-all-banks-channels"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

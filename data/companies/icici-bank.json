@@ -1,0 +1,120 @@
+{
+ "id": 425,
+ "name": "ICICI Bank",
+ "country": "India",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "INR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "ICICI Bank is India's second-largest private-sector bank, serving retail, SME, rural and corporate customers with a network of 7,656 branches and 12,143 ATMs and cash recycling machines (September 2026). It earned a standalone net profit of ₹14,843 crore in the July–September 2026 quarter (+20.1%), with deposits up 27% and a net NPA ratio of 0.30%; group companies cover insurance, asset management and securities. Indian banks do not offer crypto services, and none were found at ICICI. It is regulated by the Reserve Bank of India (RBI).",
+  "fullName": "ICICI Bank Limited",
+  "website": "https://www.icicibank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Rupay",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "RBI"
+  ],
+  "area": {
+   "Asia": "India"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Huge network",
+    "7,656 branches and 12,000+ ATMs"
+   ],
+   [
+    "Strong growth",
+    "Profit up 20% in Q2 FY27"
+   ]
+  ],
+  "cons": [
+   [
+    "Higher minimum balance",
+    "Raised minimum balance for new customers"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "JM Financial: ICICI Q2 FY27 (branches, ATMs)",
+   "https://www.jmfinancialservices.in/market-news-and-insights/1737579"
+  ],
+  [
+   "Equitybulls: ICICI Q2 FY27 results",
+   "https://www.equitybulls.com/category.php?id=377171"
+  ],
+  [
+   "PSU Connect: ICICI Q2 FY27",
+   "https://www.psuconnect.in/financial/icici-bank-q2-results-2026-net-profit-rises-20-to-14843-cr"
+  ],
+  [
+   "Business Standard: second-largest private bank",
+   "https://www.business-standard.com/markets/capital-market-news/icici-bank-q2-pat-rises-5-yoy-to-rs-12-359-crore-125102000178_1.html"
+  ],
+  [
+   "IBTimes: minimum balance increase",
+   "https://www.ibtimes.co.in/icici-banks-q2-pat-rises-5-pc-yoy-rs-12359-crore-nii-7-4-pc-890946"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

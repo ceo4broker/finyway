@@ -1,0 +1,110 @@
+{
+ "id": 226,
+ "name": "ClearBank",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service"
+ ],
+ "ctype": [
+  "Bank",
+  "BaaS Provider"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP",
+  "EUR"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "ClearBank is a UK clearing and embedded banking provider founded in 2015, giving fintechs and financial institutions such as Tide, Chip, Coinbase, Raisin and TrueLayer agency banking, accounts and real-time payments through its own banking licence (PRA/FCA). In 2024 it obtained a separate credit institution licence from the ECB for ClearBank Europe N.V. in Amsterdam (supervised by DNB) for euro accounts, SEPA and TARGET2, and in April 2026 ClearBank Europe became the first Dutch credit institution to complete a MiCAR notification, letting clients convert between fiat and stablecoins such as EURC and USDC. Licensed in two jurisdictions, so it is multi-jurisdiction.",
+  "fullName": "ClearBank Limited",
+  "website": "https://clear.bank",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT",
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Cryptocurrency exchange"
+  ],
+  "regulators": [
+   "PRA",
+   "FCA",
+   "ECB",
+   "DNB"
+  ],
+  "area": {
+   "Europe": "United Kingdom, Netherlands"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards"
+  ],
+  "pros": [
+   [
+    "UK + EU bank licences",
+    "Banks in the UK and the Netherlands"
+   ],
+   [
+    "Stablecoin access",
+    "Fiat-to-stablecoin conversion in Europe"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "Serves institutions, not individuals"
+   ],
+   [
+    "Pricing on request",
+    "No public price list"
+   ]
+  ],
+  "founded": 2015,
+  "auth": [
+   "FCA"
+  ],
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "ClearBank: Dutch banking licence (clients)",
+   "https://clear.bank/learn/news/clearbank-secures-dutch-banking-licence-and-expands-to-europe"
+  ],
+  [
+   "ClearBank: first Dutch MiCAR notification",
+   "https://clear.bank/learn/news/clearbank-europe-becomes-the-first-dutch-credit-institution-to-complete-micar-notification-to-offer-digital-assets-services-in-europe"
+  ],
+  [
+   "FinTech Futures: ECB licence, DNB supervision",
+   "https://www.fintechfutures.com/bankingtech/clearbank-secures-new-credit-institution-licence-from-the-ecb-to-expand-into-europe"
+  ],
+  [
+   "PYMNTS: ClearBank MiCA (EURC, USDC)",
+   "https://www.pymnts.com/?p=3648395"
+  ]
+ ],
+ "multi": true,
+ "checked": "2026-12-10",
+ "affp": null
+}

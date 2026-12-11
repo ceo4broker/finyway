@@ -1,0 +1,125 @@
+{
+ "id": 448,
+ "name": "FNB",
+ "country": "South Africa",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ZAR",
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "FNB (First National Bank) is one of South Africa's largest banks and part of FirstRand, alongside RMB and WesBank; it has about 10 million retail customers, more than R1 trillion in deposits, 8.16 million digitally active customers and a strong private banking segment approaching 2 million clients, led by CEO Lytania Johnson. Since October 2026 customers can buy and sell bitcoin, ether, XRP, Solana and USDT with funds in their FNB accounts through the bank's share trading products, with crypto exchange VALR as partner; trading is kept within the FNB ecosystem. FirstRand exited its UK businesses in 2026. FirstRand Bank is regulated by the SARB's Prudential Authority and the FSCA.",
+  "fullName": "FirstRand Bank Limited (First National Bank)",
+  "website": "https://www.fnb.co.za",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SARB",
+   "FSCA"
+  ],
+  "area": {
+   "Africa": "South Africa"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products"
+  ],
+  "pros": [
+   [
+    "Crypto with bank funds",
+    "Trade five cryptocurrencies via FNB share trading"
+   ],
+   [
+    "Strong digital banking",
+    "8 million digitally active customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Limited coins",
+    "Only five crypto assets"
+   ],
+   [
+    "No crypto transfers out",
+    "Crypto ringfenced within FNB"
+   ]
+  ],
+  "auth": [
+   "FSCA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Bloomberg Tax: FNB to offer crypto via VALR",
+   "https://news.bloombergtax.com/crypto/firstrands-fnb-to-offer-crypto-assets-through-banking-platform"
+  ],
+  [
+   "BusinessTech: FNB crypto ringfenced",
+   "https://businesstech.co.za/news/banking/878462/good-news-for-fnb-customers-in-south-africa-5/"
+  ],
+  [
+   "ITWeb: FNB crypto trading products",
+   "https://www.itweb.co.za/article/fnb-brings-crypto-trading-to-banking-platform/KWEBbvyLeNeqmRjO"
+  ],
+  [
+   "BusinessDay: FNB deposits and customers",
+   "https://www.businessday.co.za/companies/2026-09-16-fnb-ceo-bullish-as-deposits-top-r1-trillion-and-private-banking-nears-2-million-clients/"
+  ],
+  [
+   "BusinessDay: FNB digital customers",
+   "https://www.businessday.co.za/business-times/2026-09-12-big-read-fnb-the-crown-jewel-in-firstrands-armour/"
+  ],
+  [
+   "EWN: FirstRand exits UK",
+   "https://www.ewn.co.za/2026/09/10/uk-woes-impact-firstrand-but-strong-performances-by-fnb-rmb-boost-earnings"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

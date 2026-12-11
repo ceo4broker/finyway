@@ -1,0 +1,119 @@
+{
+ "id": 417,
+ "name": "First Abu Dhabi Bank",
+ "country": "United Arab Emirates",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "AED",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "First Abu Dhabi Bank (FAB) is the UAE's largest lender by assets (about AED 1.40 trillion), serving more than 4 million customers through 140+ branches in 20+ markets, with corporate and investment banking and personal banking; its main shareholders are Mubadala (37.9%) and the Abu Dhabi ruling family (17.8%), and it is chaired by Sheikh Tahnoon bin Zayed Al Nahyan with Hana Al Rostamani as group CEO. It earned a record AED 21.11 billion in 2025 and AED 10.73 billion in the first half of 2026, and was named the safest commercial bank in the Middle East by Global Finance. In 2026 it became the first UAE bank to offer institutional-grade crypto custody, but it offers no crypto services to retail customers. It is regulated by the Central Bank of the UAE.",
+  "fullName": "First Abu Dhabi Bank PJSC",
+  "website": "https://www.bankfab.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBUAE"
+  ],
+  "area": {
+   "Asia": "United Arab Emirates"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest UAE bank",
+    "About AED 1.4 trillion in assets"
+   ],
+   [
+    "Very safe",
+    "Safest commercial bank in the Middle East"
+   ]
+  ],
+  "cons": [
+   [
+    "No retail crypto",
+    "Crypto custody only for institutions"
+   ],
+   [
+    "Corporate focus",
+    "Strongest in corporate banking"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "WAM: FAB 2025 profit",
+   "https://www.wam.ae/en/article/bygety4-fab-posts-aed2111-billion-profit-2025"
+  ],
+  [
+   "ADX: FAB annual report 2025 (customers, owners)",
+   "https://apigateway.adx.ae/adx/cdn/1.0/content/download/4726369"
+  ],
+  [
+   "FAB: 9M 2026 results",
+   "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-9m-2026-financial-results"
+  ],
+  [
+   "Khaleej Times: FAB Q1 2026 (crypto custody)",
+   "https://www.khaleejtimes.com/business/finance/first-abu-dhabi-bank-profit-tops-dh5b-as-assets-cross-400b-milestone?amp=1"
+  ],
+  [
+   "Zawya: FAB FY25 (assets AED 1.40 trillion)",
+   "https://www.zawya.com/en/press-release/companies-news/fab-delivers-24-year-on-year-growth-in-fy25-net-profit-to-aed-2111bln-driven-by-franchise-wide-execution-hwltdnpq"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

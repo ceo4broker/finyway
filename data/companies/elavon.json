@@ -1,0 +1,116 @@
+{
+ "id": 245,
+ "name": "Elavon",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "Payment Processor"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "PLN",
+  "SEK",
+  "NOK",
+  "DKK"
+ ],
+ "detail": {
+  "desc": "Elavon is the merchant payments division of U.S. Bank (U.S. Bancorp), processing more than $576 billion a year and ranked the fifth-largest US merchant acquirer in the 2025 Nilson Report; it serves eight of the ten largest airlines and seven of the ten largest US hotel brands. In Europe it is one of the largest acquirers, active in 30+ countries, owns the Opayo (formerly Sage Pay) gateway and in 2026 added direct Bancontact acquiring in Belgium. European services are provided by U.S. Bank Europe DAC, trading as Elavon Merchant Services, which is regulated by the Central Bank of Ireland. No crypto services were found.",
+  "fullName": "U.S. Bank Europe DAC (Elavon Merchant Services)",
+  "website": "https://www.elavon.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "German",
+   "Polish",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "Discover Financial Services",
+   "Japan Credit Bureau",
+   "UnionPay"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange"
+  ],
+  "na": [
+   "Authorities",
+   "Products",
+   "International Transfers"
+  ],
+  "regulators": [
+   "CBI"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Bank-owned",
+    "Part of U.S. Bank"
+   ],
+   [
+    "Travel and hospitality expertise",
+    "Serves most of the largest airlines and hotel brands"
+   ]
+  ],
+  "cons": [
+   [
+    "Enterprise pricing",
+    "Fees agreed individually"
+   ],
+   [
+    "Contract terms",
+    "Terminal and contract commitments for SMEs"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "U.S. Bank IR: Elavon in 2025 Nilson Report",
+   "https://ir.usbank.com/news-events/news/news-details/2025/U-S--Banks-Elavon-Jumps-Two-Spots-in-2025-Nilson-Report-Ratings/default.aspx"
+  ],
+  [
+   "Elavon: renews Sage partnership (CBI)",
+   "https://www.elavon.co.uk/insights/news/elavon-renews-partnership-with-sage.html"
+  ],
+  [
+   "Elavon: Bancontact licence 2026",
+   "https://www.elavon.co.uk/insights/news/elavon-and-bancontact-sign-bancontact-acquirer-license-agreement.html"
+  ],
+  [
+   "U.S. Bank: Elavon and Societe Generale",
+   "https://www.usbank.com/about-us-bank/company-blog/article-library/elavon-and-societe-generale-partner-for-pan-european-payment-services.html"
+  ],
+  [
+   "Lobbying.ie: U.S. Bank Europe DAC (Elavon, Opayo)",
+   "https://www.lobbying.ie/organisation/507/us-bank-europe-dac"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false
+}

@@ -1,0 +1,126 @@
+{
+ "id": 408,
+ "name": "Erste Group",
+ "country": "Austria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "CZK",
+  "HUF",
+  "RON",
+  "PLN"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Erste Group is a Vienna-based banking group and one of the leading banks in Central and Eastern Europe, serving more than 23 million customers in eight core markets with about 55,000 employees, led by CEO Peter Bosek. Its digital platform George is one of the most widely used banking platforms in Europe, and in Austria it holds about 22% of the domestic asset management market. In 2026 it hired Bitpanda's CEO to lead a new group-wide asset management and digital investing role from 2027. Direct crypto trading for its customers could not be confirmed from sources. The group is supervised within the ECB's banking supervision.",
+  "fullName": "Erste Group Bank AG",
+  "website": "https://www.erstegroup.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German",
+   "Czech",
+   "Slovak",
+   "Hungarian",
+   "Romanian",
+   "Croatian",
+   "Serbian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "FMA"
+  ],
+  "area": {
+   "Europe": "Austria"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Regional leader",
+    "23 million customers in eight countries"
+   ],
+   [
+    "George platform",
+    "Widely used digital banking app"
+   ]
+  ],
+  "cons": [
+   [
+    "Services vary by country",
+    "Different local banks and offers"
+   ],
+   [
+    "Crypto unclear",
+    "No confirmed direct crypto trading"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Börsen-Zeitung: Bitpanda CEO joins Erste (23M customers)",
+   "https://www.boersen-zeitung.de/personen/bitpanda-ceo-enzersdorfer-konrad-tritt-ueberraschend-ab"
+  ],
+  [
+   "Trending Topics: Erste and George",
+   "https://www.trendingtopics.eu/bitpanda-christian-trummer-returns-as-co-ceo-as-enzersdorfer-konrad-leaves-for-erste-group/"
+  ],
+  [
+   "Trend: Erste eight core markets",
+   "https://www.trend.at/unternehmen/bitpanda-ceo-wechselt-zur-erste-group"
+  ],
+  [
+   "Erste Group: annual report 2025 (Austria)",
+   "https://www.erstegroup.com/en/investors/annualreport2025/coremarkets"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

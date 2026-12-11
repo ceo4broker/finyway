@@ -1,0 +1,101 @@
+{
+  "id": 349,
+  "name": "iwoca",
+  "country": "United Kingdom",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Lending"
+  ],
+  "ctype": [
+    "Lending Platform"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "High",
+  "cur": [
+    "GBP",
+    "EUR"
+  ],
+  "detail": {
+    "desc": "iwoca is a London-based small business lender launched in 2012 and one of Europe's largest SME lenders, offering flexible business loans of up to £1 million for one day to 24 months with no early repayment fees, plus a business credit card launched in 2026 and lending in Germany; its loans are also distributed through partners such as Starling. In 2025 it lent about £1.3–1.5 billion across roughly 58,000–100,000 loans, with revenue up 56% to £366 million and profit of £85.1 million, and it has funded 96,000 SMEs since 2012. In July 2026 it closed a £250 million facility with a UK bank and Waterfall Asset Management. Its regulator could not be confirmed from sources. No crypto services were found.",
+    "fullName": "iwoca Ltd",
+    "website": "https://www.iwoca.co.uk",
+    "founded": 2012,
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English",
+      "German"
+    ],
+    "products": [
+      "Loans - Consumer loans"
+    ],
+    "na": [
+      "Features",
+      "International Transfers",
+      "Authorities",
+      "Card Networks / Card Schemes",
+      "Regulators"
+    ],
+    "area": {
+      "Europe": "United Kingdom"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "products",
+      "license",
+      "comm",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Fast, flexible loans",
+        "Up to £1 million, repay early with no fees"
+      ],
+      [
+        "Fast-growing",
+        "Lending up about 60% in 2025"
+      ]
+    ],
+    "cons": [
+      [
+        "Costly credit",
+        "Short-term SME loans carry high rates"
+      ],
+      [
+        "Business only",
+        "No personal accounts"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "iwoca: £250m funding structure",
+      "https://www.iwoca.co.uk/news/iwoca-closes-250m-funding-structure-with-a-leading-uk-bank"
+    ],
+    [
+      "Alternative Credit Investor: iwoca 2025 results",
+      "https://alternativecreditinvestor.com/2026/09/28/iwoca-lends-1-5bn-to-smes-in-2025/"
+    ],
+    [
+      "CFOtech: iwoca facility (96,000 SMEs)",
+      "https://cfotech.co.uk/story/iwoca-secures-gbp-250-million-facility-for-sme-lending"
+    ],
+    [
+      "iwoca: SMEs that access finance",
+      "https://www.iwoca.co.uk/news/smes-that-access-finance-are-70-more-likely-to-succeed"
+    ],
+    [
+      "The Paypers: iwoca facility",
+      "https://thepaypers.com/fintech/news/iwoca-secures-gbp-250-million-funding-facility-with-uk-bank-and-waterfall"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

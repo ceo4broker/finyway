@@ -1,0 +1,120 @@
+{
+ "id": 426,
+ "name": "HDFC Bank",
+ "country": "India",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "INR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "HDFC Bank is India's largest private-sector bank, which merged with its mortgage-lending parent HDFC Ltd, and has 9,706 branches and 20,881 ATMs across 4,177 cities and towns, more than half in semi-urban and rural areas, plus about 14,000 business correspondents (September 2026). It reported a standalone net profit of about ₹19,510 crore for the July–September 2026 quarter (+4.7%), with deposits of ₹33.3 trillion (+18.8%) and total assets of ₹45.8 trillion; CEO is Sashidhar Jagdishan. No crypto services were found. It is regulated by the Reserve Bank of India (RBI).",
+  "fullName": "HDFC Bank Limited",
+  "website": "https://www.hdfcbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Rupay",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "RBI"
+  ],
+  "area": {
+   "Asia": "India"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest private bank",
+    "Huge branch and ATM network"
+   ],
+   [
+    "Strong asset quality",
+    "Gross NPA about 1.1%"
+   ]
+  ],
+  "cons": [
+   [
+    "Slow profit growth",
+    "Profit up only about 5% in Q2 FY27"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Goodreturns: HDFC Bank Q2 FY27",
+   "https://www.goodreturns.in/news/hdfc-bank-q2-results-good-or-bad-largest-indian-bank-earns-rs-19-510-crore-profit-nii-up-10-yoy-1542241.html"
+  ],
+  [
+   "Indian Television: HDFC Bank branches and ATMs",
+   "https://indiantelevision.com/mam/hdfc-bank-q2-profit-rises-4-7-per-cent-to-rs-19510-crore-as-net-interest-income-grows"
+  ],
+  [
+   "PSU Connect: HDFC Bank deposits Q2 FY27",
+   "https://www.psuconnect.in/financial/hdfc-bank-q2-fy27-period-end-advances-cross-33-lakh-crore"
+  ],
+  [
+   "Investywise: HDFC Bank total assets",
+   "https://www.investywise.com/hdfc-bank-approves-unaudited-financial-results/"
+  ],
+  [
+   "Multibagg: HDFC Bank Q2 FY27 call",
+   "https://www.multibagg.ai/market-pulse/articles/hdfc-bank-q2-fy27-results-cmvl8pdbv00072jpawkcjr0qm"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}
