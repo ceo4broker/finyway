@@ -1,0 +1,282 @@
+{
+ "1": {
+  "desc": "Revolut Bank UAB es una entidad de crédito europea con licencia que opera en Lituania y ofrece banca digital, cuentas multidivisa, transferencias internacionales, tarjetas de pago, ahorro, inversiones y servicios financieros para empresas."
+ },
+ "2": {
+  "desc": "Revolut es una superapp financiera global con sede en Londres. En el Reino Unido opera como banco con licencia y ofrece cuentas multidivisa, tarjetas, ahorro, inversión, cripto y cuentas de empresa."
+ },
+ "12": {
+  "desc": "N26 es un banco digital alemán con licencia bancaria completa que ofrece cuentas corrientes móviles, tarjetas de débito, ahorro e inversión a clientes de todo el EEE."
+ },
+ "21": {
+  "desc": "Vivid Money es una empresa de tecnología financiera con sede en Luxemburgo que ofrece banca digital, subcuentas multidivisa, cashback e inversión para particulares y empresas en todo el EEE."
+ },
+ "26": {
+  "desc": "Swissquote CH es un destacado grupo bancario suizo especializado en servicios financieros en línea, trading, forex, gestión automatizada (robo-advisor), cuentas multidivisa y servicios de criptomonedas."
+ },
+ "25": {
+  "desc": "Dukascopy Bank es un banco suizo innovador en línea con sede en Ginebra que ofrece trading por internet y móvil, servicios bancarios y otros servicios financieros mediante tecnología propia."
+ },
+ "29": {
+  "desc": "Lunar es un banco digital nórdico que ofrece cuentas personales y de empresa pensadas para el móvil, préstamos, inversiones y compraventa de criptomonedas, sin sucursales físicas."
+ },
+ "24": {
+  "desc": "ZEN.COM es una billetera digital y pasarela de pago europea que ofrece cuentas personales y de empresa, funciones multidivisa, cambio de divisas sin comisión y cashback inmediato en las compras."
+ },
+ "20": {
+  "desc": "Bunq es un neobanco digital neerlandés que ofrece cuentas personales y de empresa pensadas para el móvil, ahorro de alta rentabilidad y funciones de banca sostenible en todo el Espacio Económico Europeo."
+ },
+ "11": {
+  "desc": "Wise es un proveedor global de transferencias de dinero y cuentas multidivisa que permite a particulares y empresas mantener, cambiar y enviar más de 40 divisas al tipo de cambio medio del mercado."
+ },
+ "35": {
+  "desc": "Starling Bank es un banco digital del Reino Unido con licencia completa que ofrece cuentas personales, conjuntas y de empresa, además de préstamos, descubiertos y pagos en el extranjero sin comisiones."
+ },
+ "36": {
+  "desc": "First Direct es un banco minorista telefónico y por internet que funciona como división de HSBC UK Bank plc y atiende principalmente a clientes del Reino Unido."
+ },
+ "34": {
+  "desc": "Monzo es un banco exclusivamente digital líder con sede en el Reino Unido que ofrece cuentas personales, conjuntas y de empresa desde una app."
+ },
+ "30": {
+  "desc": "Tomorrow es un neobanco sostenible alemán que ofrece cuentas corrientes y tarjetas de débito pensadas para el móvil y destina los depósitos de sus clientes exclusivamente a financiar proyectos de protección del clima y sostenibilidad."
+ },
+ "32": {
+  "desc": "Neon es una app bancaria móvil suiza independiente que ofrece cuentas diarias sin comisiones, una Mastercard y funciones de inversión, en colaboración con Hypothekarbank Lenzburg, que custodia los depósitos."
+ },
+ "40": {
+  "desc": "Santander UK es un destacado proveedor de servicios financieros del Reino Unido que ofrece una amplia gama de productos para particulares y empresas, como cuentas corrientes, hipotecas y banca corporativa."
+ },
+ "31": {
+  "desc": "Yuh es una app financiera suiza todo en uno creada por Swissquote y PostFinance que ofrece banca diaria, cuentas multidivisa, ahorro, previsión del pilar 3a e inversión fraccionada."
+ },
+ "33": {
+  "desc": "Kroo es un banco social digital del Reino Unido con licencia completa que ofrece una cuenta corriente personal sin comisiones con intereses altos integrados, sin cargos en el extranjero y con compromiso con causas sociales."
+ },
+ "28": {
+  "desc": "Blackcatcard es una solución de neobanca internacional emitida por Papaya Ltd que ofrece banca móvil y en línea, IBAN europeos gratuitos, tarjetas Mastercard y servicios cripto integrados para particulares y empresas."
+ },
+ "23": {
+  "desc": "Tide es una plataforma líder de banca digital para empresas en el Reino Unido que ofrece cuentas corrientes, facturación, contabilidad y gestión de gastos pensadas para pymes, autónomos y empresarios individuales."
+ },
+ "22": {
+  "desc": "Qonto es una solución europea líder de finanzas para empresas, pensada exclusivamente para pymes y autónomos, que combina cuentas de empresa, facturación, contabilidad y gestión de gastos."
+ },
+ "27": {
+  "desc": "Plutus es una app financiera Web3 que renueva los programas de fidelidad al combinar funciones bancarias tradicionales con tecnología blockchain, con una tarjeta de débito Visa y cashback en cripto."
+ },
+ "100": {
+  "desc": "Chime es una empresa estadounidense de tecnología financiera, no un banco: sus cuentas corrientes y de ahorro están en The Bancorp Bank, N.A. y Stride Bank, N.A., miembros de la FDIC, y ofrece una tarjeta de débito Visa y la tarjeta de crédito garantizada Secured Chime Visa.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Sin cuotas mensuales obligatorias"
+   ]
+  ],
+  "cons": [
+   [
+    "Transferencias internacionales caras",
+    "Cuentas solo para EE. UU.; sin transferencias internacionales"
+   ]
+  ]
+ },
+ "101": {
+  "desc": "Varo Bank es un banco nacional estadounidense basado en una app: cuenta corriente sin cuota mensual ni comisión por descubierto, cuenta de ahorro de alta rentabilidad, anticipos Varo Advance, la línea de crédito Varo Line of Credit y la tarjeta garantizada Varo Believe para construir historial crediticio. En 2020 Varo fue la primera fintech de consumo de EE. UU. en obtener de la OCC una licencia de banco nacional completo; los depósitos están asegurados por la FDIC.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Sin cuota mensual, ni por descubierto ni por saldo mínimo"
+   ],
+   [
+    "Alta rentabilidad del ahorro",
+    "Hasta un 3,75% en ahorro con nómina domiciliada que cumpla los requisitos"
+   ]
+  ],
+  "cons": [
+   [
+    "Comisiones por anticipos",
+    "Varo Advance y la línea de crédito cobran una tarifa fija por anticipo"
+   ]
+  ]
+ },
+ "102": {
+  "desc": "SoFi Bank, N.A. es un banco nacional estadounidense, miembro de la FDIC. SoFi Checking and Savings no tiene cuotas mensuales; SoFi también ofrece inversión (incluidas criptomonedas), tarjetas de crédito, refinanciación de préstamos personales y de estudios, hipotecas y seguros.",
+  "pros": [
+   [
+    "Alta rentabilidad del ahorro",
+    "Tipo de ahorro con nómina domiciliada, sin cuotas mensuales"
+   ],
+   [
+    "Sin comisiones de mantenimiento",
+    "Sin cuotas mensuales en SoFi Checking and Savings"
+   ]
+  ],
+  "cons": [
+   [
+    "Transferencias internacionales caras",
+    "Comisiones por transferencias salientes, transferencias instantáneas y envíos internacionales"
+   ]
+  ]
+ },
+ "103": {
+  "desc": "Current es una app bancaria estadounidense de una empresa de tecnología financiera (no un banco): cuenta de gastos con tarjeta de débito Visa, descubierto sin comisión, Savings Pods, adelanto de nómina de hasta 1.000 $, la tarjeta de crédito garantizada Build y compraventa de cripto. Las cuentas y tarjetas las proporciona Cross River Bank, miembro de la FDIC; el adelanto de nómina lo ofrece Finco Advance LLC; las criptomonedas funcionan con Zero Hash.",
+  "pros": [
+   [
+    "Descubierto sin comisión",
+    "Descubierto sin coste para los miembros que cumplan los requisitos"
+   ],
+   [
+    "Cripto en la misma app",
+    "Compra y venta de cripto sin comisión adicional aparte del diferencial"
+   ]
+  ],
+  "cons": [
+   [
+    "No es un banco",
+    "Los depósitos están en Cross River Bank; cobertura FDIC indirecta solo si se cumplen las condiciones"
+   ]
+  ]
+ },
+ "104": {
+  "desc": "Mercury es una fintech estadounidense para startups y empresas, no un banco: los depósitos están en Choice Financial Group y Column N.A., miembros de la FDIC. El plan básico es gratuito; Plus cuesta 29,90 $ y Pro 299 $ al mes. Las transferencias nacionales y las internacionales en USD son gratuitas; las transferencias en otras divisas tienen una comisión de conversión del 1%.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Plan básico gratuito con transferencias nacionales gratis"
+   ],
+   [
+    "Transferencias internacionales rápidas",
+    "Transferencias internacionales en USD gratuitas"
+   ]
+  ],
+  "cons": [
+   [
+    "Transferencias internacionales caras",
+    "Comisión de conversión del 1% en transferencias que no son en USD"
+   ]
+  ]
+ },
+ "105": {
+  "desc": "Novo es una plataforma bancaria estadounidense para pequeñas empresas, no un banco: las cuentas las proporciona Middlesex Federal Savings, F.A., miembro de la FDIC, con tarjeta de débito Mastercard y sin cuotas mensuales.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Sin cuotas mensuales"
+   ]
+  ]
+ },
+ "106": {
+  "desc": "Relay es una plataforma bancaria estadounidense para pequeñas empresas: hasta 20 cuentas corrientes (50 en Scale), tarjetas de débito y crédito Visa, facturación, pago de facturas e integraciones contables. Planes: Starter (0 $), Grow (30 $ al mes) y Scale (90 $ al mes). Los servicios bancarios los presta Thread Bank, miembro de la FDIC, con cobertura FDIC de hasta 3 millones de $ mediante una red de bancos; los pagos internacionales pasan por Community Federal Savings Bank y Nium.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "El plan Starter no tiene cuota mensual"
+   ],
+   [
+    "Transferencias internacionales rápidas",
+    "Transferencias internacionales por redes locales desde 1,50 $ en Scale"
+   ]
+  ],
+  "cons": [
+   [
+    "Comisiones ocultas",
+    "Las transferencias SWIFT cuestan 20–25 $ según el plan"
+   ]
+  ]
+ },
+ "107": {
+  "desc": "Found es una app bancaria estadounidense para propietarios de pequeñas empresas —autónomos, LLC, S-Corp y C-Corp— con contabilidad, estimación de impuestos y facturación integradas. El plan básico no tiene cuota mensual; Found Plus cuesta 35 $ al mes y Found Pro 80 $ al mes. Los servicios bancarios los presta Lead Bank, miembro de la FDIC, que también emite la tarjeta de débito Mastercard Business.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "El plan básico no tiene cuota mensual"
+   ],
+   [
+    "Gestión de gastos",
+    "Contabilidad, estimación de impuestos y facturación en una sola app"
+   ]
+  ],
+  "cons": [
+   [
+    "No es un banco",
+    "Los depósitos están en Lead Bank"
+   ]
+  ]
+ },
+ "108": {
+  "desc": "Bluevine es una plataforma estadounidense de cuentas y crédito para pequeñas empresas, autónomos y despachos contables: planes Standard (sin cuota mensual), Plus y Premier con intereses sobre el saldo, tarjeta Business Debit Mastercard, pago de facturas, pagos internacionales y una línea de crédito de hasta 250.000 $ emitida por Celtic Bank. Los servicios bancarios los presta Coastal Community Bank, miembro de la FDIC, con cobertura FDIC de hasta 3 millones de $ mediante bancos del programa.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "El plan Standard no tiene cuota mensual"
+   ],
+   [
+    "Alta rentabilidad del ahorro",
+    "Hasta un 3,3% TAE en Plus y Premier"
+   ]
+  ],
+  "cons": [
+   [
+    "Pagos internacionales limitados",
+    "Pagos internacionales solo para empresas registradas en EE. UU. con propietarios en determinados países"
+   ]
+  ]
+ },
+ "109": {
+  "desc": "Lili es una app bancaria estadounidense para propietarios de pequeñas empresas: cuenta corriente con tarjeta de débito Visa, ahorro con intereses, contabilidad inteligente, herramientas fiscales y facturación (en los planes Smart y Premium), Express ACH, transferencias nacionales e internacionales para LLC, sociedades y partnerships. Planes: Core (gratis), Pro (15 $), Smart (35 $) y Premium (55 $) al mes. Los servicios bancarios los presta Sunrise Banks, N.A., miembro de la FDIC; las transferencias pasan por Column Bank.",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "El plan Core no tiene cuota mensual"
+   ],
+   [
+    "Alta rentabilidad del ahorro",
+    "Hasta un 4,00% en saldos altos"
+   ]
+  ],
+  "cons": [
+   [
+    "Planes de pago para herramientas fiscales",
+    "La preparación de impuestos y la facturación requieren Smart o Premium"
+   ]
+  ]
+ },
+ "110": {
+  "desc": "Brex es una plataforma estadounidense de gastos para startups, medianas y grandes empresas: tarjetas corporativas, banca para empresas, gestión de gastos, pago de facturas, viajes y pagos globales en más de 120 países. Brex es una empresa de tecnología financiera, no un banco: la cuenta corriente la ofrece Column N.A., la gestión de tesorería Brex Treasury LLC (miembro de FINRA/SIPC) y la tarjeta de crédito corporativa Brex Mastercard la emiten Emigrant Bank, Fifth Third Bank o Airwallex (Netherlands) B.V. Brex pertenece ahora a Capital One.",
+  "pros": [
+   [
+    "Cobertura FDIC de hasta 6 M$",
+    "Seguro FDIC adicional mediante bancos del programa"
+   ],
+   [
+    "Gasto global",
+    "Disponible en más de 120 países"
+   ]
+  ],
+  "cons": [
+   [
+    "No es un banco",
+    "Las cuentas y tarjetas dependen de bancos asociados"
+   ]
+  ]
+ },
+ "111": {
+  "desc": "Ramp es una plataforma estadounidense de automatización financiera para startups, pequeñas, medianas y grandes empresas: tarjetas corporativas Visa con cashback, gestión de gastos, pago de facturas, compras y viajes. Planes: Free (0 $), Plus (15 $ por usuario al mes) y Enterprise. Ramp no es un banco: la tarjeta corporativa la emiten Celtic Bank y Column N.A., la tarjeta comercial Sutton Bank; los depósitos están en First Internet Bank of Indiana (FDIC).",
+  "pros": [
+   [
+    "Sin comisiones de mantenimiento",
+    "Plan gratuito con tarjetas ilimitadas"
+   ],
+   [
+    "Cashback y recompensas",
+    "Cashback por los gastos con tarjeta"
+   ]
+  ],
+  "cons": [
+   [
+    "Plan de pago por usuario",
+    "Plus cuesta 15 $ por usuario al mes"
+   ]
+  ]
+ }
+}

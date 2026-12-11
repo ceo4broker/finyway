@@ -30,6 +30,7 @@
    "bioLong": "Leo works on the **Finyway team**. He writes about where a company can open an account and what it really costs.\n\n## What he covers\n\n- Business accounts at EMIs, neobanks and banks in the EU, the UK and the UAE\n- Side-by-side comparisons: Wise Business, Revolut Business, Airwallex and others\n- Why onboarding (KYB) fails and how to prepare\n- How customer money is protected at payment and e-money firms",
    "disclosure": "Leo is a Finyway employee. Finyway may earn a commission from some providers listed on the site; this never changes ratings, which come from one published formula.",
    "joined": "Dec 2026",
+   "avatar": "/authors/leo-taylor.jpg",
    "notes": "Work email: leo.taylor@finyway.com"
   },
   {
@@ -60,6 +61,7 @@
    ],
    "bioLong": "Daniel writes about **how money moves** — and what each step costs.\n\n## What he covers\n\n- International transfer fees, SEPA and SWIFT\n- Choosing a payment provider (PSP) for an online shop\n- Card acquiring offers and how to read them\n- New EU payment rules and what they change for merchants and customers",
    "joined": "Dec 2026",
+   "avatar": "/authors/daniel-schmid.jpg",
    "notes": "Work email: daniel.schmid@finyway.com"
   },
   {
@@ -88,6 +90,7 @@
    ],
    "bioLong": "Said reviews **centralised crypto exchanges** the way a careful customer would.\n\n## What he covers\n\n- Exchange reviews and comparisons\n- MiCA licences and what they mean for EU customers\n- Liquidity, spreads and the real cost of a trade\n- Proof of Reserves and how to read it\n- Why an exchange's Finyway score moves",
    "joined": "Dec 2026",
+   "avatar": "/authors/said-al-zaabi.jpg",
    "notes": "Work email: said.alzaabi@finyway.com"
   },
   {
@@ -114,6 +117,7 @@
    ],
    "bioLong": "Noa explains **how DeFi protocols actually work** — and where they break.\n\n## What she covers\n\n- Decentralised exchanges and on-chain perpetuals: Hyperliquid, GMX, Velocity and others\n- Risks for users: liquidations, oracles, admin keys\n- Hack post-mortems in plain language\n- How to read a smart-contract audit",
    "joined": "Dec 2026",
+   "avatar": "/authors/noa-brown.jpg",
    "notes": "Work email: noa.brown@finyway.com"
   },
   {
@@ -142,6 +146,7 @@
    ],
    "bioLong": "Lucas writes about **paying with crypto** in everyday life.\n\n## What he covers\n\n- USDT, USDC, EURC: issuers, reserves and what MiCA allows\n- Which networks are cheaper for sending stablecoins\n- Crypto cards: cashback, limits, conversion fees\n- Debit and credit cards abroad: FX fees and ATM charges\n- Why transfers get frozen and how to avoid it",
    "joined": "Dec 2026",
+   "avatar": "/authors/lucas-wong.jpg",
    "notes": "Work email: lucas.wong@finyway.com"
   },
   {
@@ -169,6 +174,7 @@
    ],
    "bioLong": "Maria explains **compliance from the customer's side of the desk**.\n\n## What she covers\n\n- What new AML rules change for clients\n- How to pass a bank's or exchange's checks\n- Why accounts get blocked and what to do\n- Crypto rules: MiCA and the Travel Rule\n- Grey lists and high-risk countries",
    "joined": "Dec 2026",
+   "avatar": "/authors/maria-kac.jpg",
    "notes": "Work email: maria.kac@finyway.com"
   },
   {
@@ -199,6 +205,7 @@
    ],
    "bioLong": "Olivia translates **regulators' decisions into plain language**.\n\n## What she covers\n\n- ECB, FCA, ESMA and national supervisors\n- Asian regulators: Hong Kong, Singapore and others\n- How to check a licence in official registers\n- Licence withdrawals and warnings about unauthorised firms",
    "joined": "Dec 2026",
+   "avatar": "/authors/olivia-williams.jpg",
    "notes": "Work email: olivia.williams@finyway.com"
   },
   {
@@ -224,6 +231,7 @@
    ],
    "bioLong": "Sergey writes about **who attacks financial services and how to defend yourself**.\n\n## What he covers\n\n- Attacks on exchanges and DeFi: who was behind them, how they unfolded, what customers should do\n- State-linked groups such as Lazarus, and ransomware crews targeting fintechs\n- Phishing, fake banking and exchange apps, wallet drainers\n- Data leaks at fintechs and exchanges\n- Checklists for protecting accounts and wallets",
    "joined": "Dec 2026",
+   "avatar": "/authors/sergey-kotlov.jpg",
    "notes": "Work email: sergey.kotlov@finyway.com"
   },
   {
@@ -249,6 +257,7 @@
    ],
    "bioLong": "Marat looks at **the numbers behind the headlines**.\n\n## What he covers\n\n- Monthly figures: exchange volumes, stablecoin supply, TVL, rating changes\n- How to tell real volume from inflated volume\n- Why data providers disagree\n- How to read the Finyway rating",
    "joined": "Dec 2026",
+   "avatar": "/authors/marat-ahmetov.jpg",
    "notes": "Work email: marat.ahmetov@finyway.com"
   },
   {
@@ -278,6 +287,7 @@
    ],
    "bioLong": "Alex explains **what runs underneath a bank or fintech app**.\n\n## What he covers\n\n- How neobanks are built\n- Banking-as-a-Service partners and their risks\n- Why banking apps go down\n- DORA for IT teams\n- Core banking migrations",
    "joined": "Dec 2026",
+   "avatar": "/authors/alex-ruchko.jpg",
    "notes": "Work email: alex.ruchko@finyway.com"
   },
   {
@@ -314,6 +324,7 @@
     "website": "https://ipin.one"
    },
    "joined": "Dec 2026",
+   "avatar": "/authors/natalia.jpg",
    "notes": "Work email: natalia@finyway.com"
   },
   {
@@ -342,6 +353,7 @@
    ],
    "bioLong": "Boris writes for **people who build fintech products on blockchains**: CTOs, product managers and developers.\n\n## What he covers\n\n- Issuing a stablecoin and tokenising real-world assets: how it works, what it costs, what MiCA requires\n- Smart contracts for payments: escrow, scheduled payouts, B2B settlement\n- Customer wallets: MPC, account abstraction (ERC-4337), recovery\n- Infrastructure through APIs: custody, nodes, blockchain analytics, Travel Rule\n- Connecting a bank or EMI to blockchains, choosing a network, secure development",
    "joined": "Dec 2026",
+   "avatar": "/authors/boris-levin.jpg",
    "notes": "Work email: boris.levin@finyway.com"
   }
  ],
@@ -367,7 +379,7 @@
     "https://www.revolut.com/en-BE/business/business-account-plans/",
     "https://wise.com/help/articles/2977969/fees-for-using-wise-business"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -392,7 +404,7 @@
     "https://www.revolut.com/en-GB/business/business-account-plans/",
     "https://www.airwallex.com/en-nl/pricing"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -415,7 +427,7 @@
     "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html",
     "https://www.hsfkramer.com/zh/notes/fsrandcorpcrime/2026-posts/whats-done-whats-due-the-aml-countdown"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -440,7 +452,7 @@
     "https://www.mayerbrown.com/en/insights/publications/2025/09/new-safeguarding-rules-for-uk-payment-firms-what-banks-and-insolvency-practitioners-need-to-know",
     "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/04/impact-of-psd3-are-you-ready.pdf"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -465,7 +477,7 @@
     "https://avyanco.com/how-to-open-business-bank-account-uae/",
     "https://diac.ae/blog/corporate-bank-account-opening-in-dubai/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -489,7 +501,7 @@
     "https://wise.com/help/articles/2977969/fees-for-using-wise-business",
     "https://www.airwallex.com/en-nl/pricing"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -514,7 +526,7 @@
     "https://legal.pwc.de/en/news/articles/verification-of-payee-requirements-vop-under-the-eus-instant-payments-regulation-ipr",
     "https://taylorwessing.com/en/insights-and-events/insights/2025/10/instant-payments-regulation"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -538,7 +550,7 @@
     "https://support.stripe.com/questions/pricing-updates-for-businesses-based-in-the-european-economic-area-(eea)",
     "https://stripe.com/es-fi/pricing"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -562,7 +574,7 @@
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_19_2311",
     "https://stripe.com/es-fi/pricing"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -588,7 +600,7 @@
     "https://worldline.com/en/home/main-navigation/resources/blogs/2026/the-scope-and-timeline-are-locked-in-for-psd3-and-psr-what-should-psps-know",
     "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/financial-regulation/financial-regulation-in-the-know-payments-september-2026/psd3-new-era-eu-payment-services-regulation/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -614,7 +626,7 @@
     "https://cointelegraph.com/news/binance-eu-service-limits-july-1-mica-effect",
     "https://assets.kpmg.com/content/dam/kpmgsites/cy/pdf/2026/CASPs-Grandfathering-Period-June-2026.pdf.coredownload.inline.pdf"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -637,7 +649,7 @@
     "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf",
     "https://www.coingecko.com/learn/october-10-crypto-crash-explained"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -660,7 +672,7 @@
     "https://www.coingecko.com/learn/october-10-crypto-crash-explained",
     "https://cryptonews.com/news/tron-votes-to-slash-network-fees-60-to-defend-stablecoin-dominance/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -683,7 +695,7 @@
     "https://www.coingecko.com/learn/october-10-crypto-crash-explained",
     "https://www.fticonsulting.com/united-arab-emirates/insights/articles/crypto-crash-october-2025-leverage-met-liquidity"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -707,7 +719,7 @@
     "https://finance.yahoo.com/news/record-19bn-crypto-crash-exposes-194741410.html",
     "https://www.fticonsulting.com/united-arab-emirates/insights/articles/crypto-crash-october-2025-leverage-met-liquidity"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -733,7 +745,7 @@
     "https://cryptobriefing.com/hyperliquid-record-9-percent-perp-open-interest/",
     "https://coinmetrics.substack.com/p/state-of-the-network-issue-368"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -758,7 +770,7 @@
     "https://sherlock.xyz/post/gmx-exchange-hack-explained",
     "https://www.dlnews.com/articles/defi/gmx-hacker-returns-stolen-crypto-after-hack"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -785,7 +797,7 @@
     "https://thedefiant.io/news/defi/drift-protocol-rebrands-to-velocity-dex-ahead-of-relaunch",
     "https://cointelegraph.com/news/solana-dex-velocity-halts-transactions-over-bug-coming-2-months-after-relaunch"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -808,7 +820,7 @@
     "https://www.halborn.com/blog/post/explained-the-gmx-hack-july-2025",
     "https://www.theblock.co/post/396361"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -833,7 +845,7 @@
     "https://www.halborn.com/blog/post/explained-the-gmx-hack-july-2025",
     "https://cryptoslate.com/weekend-crypto-black-friday-liquidation-cascade-what-actually-happened/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -859,7 +871,7 @@
     "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html",
     "https://legal.pwc.de/content/services/regcore-client-alert/pwc-legal-client-alert-micar-2-0-examining-the-ecb-and-escb-responses-september-2026.pdf"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -883,7 +895,7 @@
     "https://support.token.im/hc/en-us/articles/50231046636697-Cheaper-TRON-Transfers",
     "https://cryptobriefing.com/tron-network-fees-halved-energy-price-cut/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -908,7 +920,7 @@
     "https://cointelegraph.com/news/crypto-card-monthly-volume-surge-230-one-year",
     "https://insights4vc.substack.com/p/the-state-of-stablecoin-cards"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -933,7 +945,7 @@
     "https://decrypt.co/365278/tether-freezes-344-million-usdt-stablecoins-flagged-illicit-activity",
     "https://www.theblock.co/news/markets/2026-01-12-tether-freezes-182-million-usdt-385051"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -955,7 +967,7 @@
    "sources": [
     "https://eur-lex.europa.eu/eli/reg/2021/1230/oj"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -981,7 +993,7 @@
     "https://www.aoshearman.com/en/insights/amlctf-playbook-eu-edition-2-the-eu-antimoney-laundering-authority",
     "https://www.ey.com/en_it/insights/financial-services/how-can-eu-leaders-get-ahead-as-amla-and-amlr-transform-supervision"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1004,7 +1016,7 @@
     "https://www.hsfkramer.com/zh/notes/fsrandcorpcrime/2026-posts/whats-done-whats-due-the-aml-countdown",
     "https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1027,7 +1039,7 @@
     "https://www.hsfkramer.com/zh/notes/fsrandcorpcrime/2026-posts/whats-done-whats-due-the-aml-countdown",
     "https://www.ey.com/en_it/insights/financial-services/how-can-eu-leaders-get-ahead-as-amla-and-amlr-transform-supervision"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1050,7 +1062,7 @@
     "https://eur-lex.europa.eu/eli/reg/2023/1113/oj",
     "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1075,7 +1087,7 @@
     "https://www.finanssivalvonta.fi/en/prevention-of-money-laundering-and-terrorist-financing/international-cooperation/fatfin-yleis--ja-tyoryhmakokoukset-2026/",
     "https://www.dia.govt.nz/AML-CFT-Jurisdictions-under-increased-monitoring-June-2026"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1101,7 +1113,7 @@
     "https://www.eba.europa.eu/regulation-and-policy/asset-referenced-and-e-money-tokens-MiCA",
     "https://www.hkma.gov.hk/eng/news-and-media/insight/2026/04/20260410/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1126,7 +1138,7 @@
     "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf",
     "https://www.eba.europa.eu/regulation-and-policy/asset-referenced-and-e-money-tokens-MiCA"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1151,7 +1163,7 @@
     "https://www.fca.org.uk/consumers/warning-list-unauthorised-firms",
     "https://thepaypers.com/fraud-and-fincrime/news/belgium-flags-six-unauthorised-crypto-providers-post-mica-deadline"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1176,7 +1188,7 @@
     "https://thepaypers.com/crypto-web3-and-cbdc/news/hong-kong-issues-stablecoin-licences-to-hsbc-and-anchorpoint-financial",
     "https://www.mas.gov.sg/news/media-releases/2025/mas-clarifies-regulatory-regime-for-digital-token-service-providers"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1201,7 +1213,7 @@
     "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf",
     "https://cms.law/en/lux/legal-updates/end-of-the-micar-transitional-regime-on-1-july-2026-practical-impacts-for-vasps-and-their-customers"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1227,7 +1239,7 @@
     "https://www.theblock.co/post/343530/lazarus-appears-to-compromise-safe-developer-machine-in-lead-up-to-1-5-billion-bybit-hack-report",
     "https://thehackernews.com/2025/02/bybit-hack-traced-to-safewallet-supply.html"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1251,7 +1263,7 @@
     "https://cointelegraph.com/news/crypto-phishing-losses-fell-83-percent-2025-wallet-drainers",
     "https://decrypt.co/357450/signature-phishing-up-200-as-january-losses-pass-6m"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1274,7 +1286,7 @@
     "https://www.fca.org.uk/consumers/clone-firms-individuals",
     "https://www.techrepublic.com/article/news-coinbase-data-breach/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1299,7 +1311,7 @@
     "https://www.securityweek.com/coinbase-rejects-20m-ransom-after-rogue-contractors-bribed-to-leak-customer-data/",
     "https://www.foxbusiness.com/markets/coinbase-estimates-cyberattack-could-cost-crypto-exchange-up-to-400-million"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1322,7 +1334,7 @@
     "https://fidoalliance.org/passkeys/",
     "https://www.techrepublic.com/article/news-coinbase-data-breach/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1344,7 +1356,7 @@
    "sources": [
     "https://www.finyway.com/en/pages/how-we-rate"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1372,7 +1384,7 @@
     "https://cointelegraph.com/news/solana-dex-velocity-halts-transactions-over-bug-coming-2-months-after-relaunch",
     "https://www.coinperps.com/learn/stablecoin-statistics"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1397,7 +1409,7 @@
     "https://www.coingecko.com/learn/october-10-crypto-crash-explained",
     "https://www.kucoin.com/blog/ae-hyperliquid-redefining-decentralized-derivatives-surging-tvl-hypercore-architecture-and-the-hype-deflationary-endgame"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1421,7 +1433,7 @@
     "https://techflowpost.com/en-US/article/33361",
     "https://defillama.com/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1445,7 +1457,7 @@
     "https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-30/",
     "https://www.datawallet.com/de/crypto/hyperliquid-statistics"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1469,7 +1481,7 @@
     "https://www.eba.europa.eu/publications-and-media/press-releases/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital%5C",
     "https://news.bloomberglaw.com/bankruptcy-law/andreessen-backed-fintechs-meltdown-shows-bank-middlemen-risks"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1495,7 +1507,7 @@
     "https://natlawreview.com/article/who-owns-compliance-failure-bank-fintech-liability-allocation-banking-service-baas?amp",
     "https://files.consumerfinance.gov/f/documents/cfpb_synapse-fin-tech_stipulated-final-judgment-order_2025-09.pdf"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1520,7 +1532,7 @@
     "https://www.finextra.com/newsarticle/45612/uk-banks-hit-a-month-of-outages-in-the-last-two-years-barclays-to-pay-out-millions-for-it-downtime",
     "https://committees.parliament.uk/publications/46937/documents/242221/default/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1545,7 +1557,7 @@
     "https://internet.cnmv.es/DocPortal/Ciberseguridad/Com_proveedores_2025_en.pdf",
     "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1570,7 +1582,7 @@
     "https://www.bankofengland.co.uk/news/2022/december/tsb-fined-for-operational-resilience-failings",
     "https://www.computerweekly.com/news/366620352/Big-bank-systems-down-for-over-800-hours-in-last-two-years-due-to-IT-outages"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1595,7 +1607,7 @@
     "https://www.scl.org/council-of-the-eu-approves-ai-omnibus-reforms/",
     "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1619,7 +1631,7 @@
     "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
     "https://www.esma.europa.eu/press-news/esma-news/european-supervisory-authorities-designate-critical-ict-third-party-providers"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1643,7 +1655,7 @@
     "https://ipin.one/blog/canary-markers.html",
     "https://ipin.one/blog/ai-agent-maps-saas-product.html"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1668,7 +1680,7 @@
     "https://ipin.one/blog/ai-act-article-53-copyright.html",
     "https://eur-lex.europa.eu/eli/dir/2019/790/oj"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1694,7 +1706,7 @@
     "https://ipin.one/blog/mas-ai-inventory-materiality.html",
     "https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1719,7 +1731,7 @@
     "https://legal.pwc.de/content/services/regcore-client-alert/pwc-legal-client-alert-micar-2-0-examining-the-ecb-and-escb-responses-september-2026.pdf",
     "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/mica-under-the-microscope-what-the-eba-and-the-ecb-told-brussels-about-the-revie-102o3sd"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1744,7 +1756,7 @@
     "https://drops.scamsniffer.io/scam-sniffer-2025-crypto-phishing-losses-fall-83-to-84-million/",
     "https://www.bleepingcomputer.com/news/security/lazarus-hacked-bybit-via-breached-safe-wallet-developer-machine/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1768,7 +1780,7 @@
     "https://eur-lex.europa.eu/eli/reg/2023/1113/oj",
     "https://stablecoininsider.org/stablecoin-supply-snapshot-2026-11-30/"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1793,7 +1805,7 @@
     "https://www.theblock.co/post/396361",
     "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
    "lang": "en"
   },
   {
@@ -1818,7 +1830,549 @@
     "https://cointelegraph.com/news/tether-freezes-over-500m-usdt-30-days-blocksec-data-show",
     "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/04/impact-of-psd3-are-you-ready.pdf"
    ],
-   "aiAssisted": true,
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "mas-ai-risk-board-accountability",
+   "kind": "blog",
+   "title": "Who answers for AI risk at a Singapore financial institution: the specialists or the board?",
+   "author": "Natalia",
+   "date": "14 December 2026",
+   "publishAt": "2026-12-14T10:40:00Z",
+   "read": "3 min",
+   "art": [
+    "reg",
+    3,
+    3
+   ],
+   "tag": "RegTech",
+   "lead": "Appointing a head of AI does not move responsibility away from the board. The MAS guidelines say who approves, who runs and who must be able to prove oversight.",
+   "body": "*Adapted for Finyway readers from an article on the [IPIN.ONE blog](https://ipin.one/blog/mas-ai-risk-board-accountability.html).*\n\nA familiar pattern: a bank or fintech appoints a head of AI, or hands all AI questions to the data science lead, and the board considers the topic covered. Then a scoring model treats a customer group unfairly, or a chat assistant leaks client data — and the supervisor's first questions are not about technology. They are about **who knew, who had authority and what the board decided**.\n\n## What the MAS guidelines say\n\nThe Monetary Authority of Singapore issued its **Guidelines on Artificial Intelligence Risk Management** on **7 October 2026**. They apply to all financial institutions and all forms of AI, including generative AI and agents.\n\n- **The board approves and oversees** the AI risk management framework; **senior management implements** it (paras 3.4 and 3.5).\n- **Naming an AI owner does not delegate** either duty.\n- **Singapore branches and subsidiaries** may rely on a group framework (para 1.5), but local senior management stays accountable and must be able to show MAS its own oversight (para 3.6).\n- **No separate AI committee is required** — existing structures are fine if they genuinely oversee AI.\n- **Timing:** oversight, identification, inventory and materiality (sections 3 and 4) apply from **7 October 2027**; life-cycle controls and capability (sections 5 and 6) by **7 October 2028**.\n\n## Four provisions to write into your policy\n\n1. **Who decides.** Name the senior roles that organise AI risk assessment, monitor risk levels and decide when a risk is material (3.4(c), 3.5(d)). Roles, not \"the AI team\".\n2. **Incidents and suspension.** Which AI incidents are reported, by whom, to whom and how fast — and who may switch a system off (3.5(e), (f)). Without written suspension authority, nobody holds it at 2 a.m.\n3. **Board reporting.** Frequency, content and out-of-cycle triggers, plus risk appetite measures — for example, how many material use cases depend on a single provider (3.4(a), (b), (e)).\n4. **Reviews.** Who can reopen an AI risk decision, and when: after an incident, a model change, a new provider or a supervisory finding (3.4(e), 3.5(b)).\n\n## Where it usually breaks\n\n- Committee minutes never mention a specific AI use case.\n- The Singapore entity relies on a head-office policy no local manager has read.\n- Vendor AI in scoring, KYC and chat is left out because \"it is the vendor's model\".\n- AI incidents go through the general IT process, so the board learns about them from the press.\n\nAfter an incident, an institution has to show that oversight worked: who held the information, who had authority and what was done in time. That record cannot be written retroactively.\n\n*Disclosure: Natalia represents IPIN.ONE, which provides AI regulatory readiness services. General information as of December 2026, not legal advice.*",
+   "sources": [
+    "https://ipin.one/blog/mas-ai-risk-board-accountability.html",
+    "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions",
+    "https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions",
+    "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "osfi-e-23-ai-model-risk-six-mistakes",
+   "kind": "blog",
+   "title": "OSFI E-23 and AI: six mistakes Canadian banks and insurers should fix before 1 May 2027",
+   "author": "Natalia",
+   "date": "17 December 2026",
+   "publishAt": "2026-12-17T10:40:00Z",
+   "read": "3 min",
+   "art": [
+    "reg",
+    3,
+    11
+   ],
+   "tag": "RegTech",
+   "lead": "Canada's new model risk guideline covers AI and machine learning directly and takes effect on 1 May 2027. These are the gaps a supervisor is most likely to find.",
+   "body": "*Adapted for Finyway readers from an article on the [IPIN.ONE blog](https://ipin.one/blog/osfi-e-23-ai-model-risk-mistakes.html).*\n\nOSFI published the final **Guideline E-23 – Model Risk Management** on **11 September 2025**. It takes effect on **1 May 2027** for all federally regulated financial institutions, including foreign bank branches, after an 18-month transition. Compared with the 2017 version, which covered only deposit-taking institutions, it now also covers **insurers** and speaks directly to **AI and machine learning**. Pension plans were left out of the final text.\n\nE-23 is principles-based and proportional. In practice that means a review will test whether the policy fits the institution's real risk — not merely whether a policy exists.\n\n## Six mistakes\n\n1. **An inventory copied from the model team.** Business-line generative AI tools, vendor scoring engines and spreadsheet models are missed. E-23 expects an enterprise-wide inventory.\n2. **One validation depth for everything.** E-23 links the intensity of risk management to a model risk rating. Without a rating method, trivial models are over-validated and material ones under-validated.\n3. **\"The vendor has validated it.\"** Third-party models fall under the principles of Guideline B-10, and the final E-23 added guidance on \"black box\" vendor models. That includes a vendor tool built on someone else's foundation model.\n4. **No exceptions policy.** A model can be used for limited purposes before validation is finished — but only under a documented exceptions policy. Without one, every urgent launch is a breach.\n5. **Vague senior management roles.** Consistent with OSFI's Corporate Governance Guideline, senior management must define model risk roles across the institution. \"Risk is responsible\" is not a definition.\n6. **Generative AI declared \"not a model\".** If an output feeds a business decision, treat the system as in scope. If you exclude it, document why.\n\n## A plan for the remaining months\n\n- **December–January:** gap assessment against E-23, B-10 and the current model risk policy.\n- **February:** enterprise-wide inventory and risk ratings, including vendor models.\n- **March:** exceptions policy, vendor contract clauses and a validation plan for material models.\n- **April:** board briefing and an evidence pack ready before 1 May.\n\nExperience from DORA and PCI DSS audits says the same thing: supervisors look for evidence, not intentions. Building E-23 on top of existing controls keeps it from becoming a parallel bureaucracy.\n\n*Disclosure: Natalia represents IPIN.ONE, which provides AI regulatory readiness services. General information as of December 2026, not legal advice.*",
+   "sources": [
+    "https://ipin.one/blog/osfi-e-23-ai-model-risk-mistakes.html",
+    "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/guideline-e-23-model-risk-management-2027",
+    "https://osfi-bsif.gc.ca/en/guidance/guidance-library/guideline-e-23-model-risk-management-2027-letter"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "cbuae-ai-guidance-note-licensed-financial-institutions",
+   "kind": "blog",
+   "title": "UAE: what the Central Bank's AI guidance note asks of banks, insurers and payment firms",
+   "author": "Natalia",
+   "date": "21 December 2026",
+   "publishAt": "2026-12-21T10:40:00Z",
+   "read": "3 min",
+   "art": [
+    "reg",
+    3,
+    12
+   ],
+   "tag": "RegTech",
+   "lead": "The CBUAE calls it guidance, but it points to standards that already bind licensed institutions. Five expectations, and the mistakes groups make when they import a European policy.",
+   "body": "*Adapted for Finyway readers from an article on the [IPIN.ONE blog](https://ipin.one/blog/cbuae-ai-guidance-note-financial-institutions.html).*\n\nThe Central Bank of the UAE published its **Guidance Note on Consumer Protection and the Responsible Adoption and Use of Artificial Intelligence and Machine Learning by Licensed Financial Institutions** on **11 February 2026** and announced it on **23 February 2026**. It applies to institutions the CBUAE licenses — banks, insurers, exchange houses, finance companies and payment service providers.\n\n## Five expectations\n\n1. **A documented AI governance framework**, proportionate to the institution's size, nature and complexity.\n2. **Accountability at the top.** The board and senior management answer for AI systems and their outcomes, with regular reporting on performance and risk. Do not use models you cannot control.\n3. **An AI model inventory** that includes third-party developed or hosted models, held to the same standards as in-house ones.\n4. **Extra care for high-impact decisions** — those that affect access to financial services, such as credit approvals, pricing and insurance claims.\n5. **Plain-language disclosure** of AI use to customers, in **Arabic and English**.\n\n## Why \"guidance\" is not optional\n\nThe note sits on top of instruments that already bind licensed institutions — the CBUAE **Model Management Standards**, the **Consumer Protection Regulation and Standards** and the **Outsourcing Regulation for Banks** — and builds on the CBUAE's 2021 guidelines on enabling technologies. Examiners can ask for evidence under any of them.\n\nFirms in the **DIFC** and **ADGM** also answer to their own regulators. In the DIFC, check **Data Protection Regulation 10**, which covers personal data processed by autonomous and semi-autonomous systems.\n\n## Common mistakes\n\n- Rolling out a group-wide European AI policy in Dubai **without Arabic disclosures** or local reporting lines.\n- Leaving **vendor chatbots and scoring tools** out of the AI inventory.\n- Having **no process to explain** a high-impact decision to the customer it affects.\n\n## A short checklist\n\n- Is every AI use — including vendor tools — in one inventory with an owner?\n- Which uses are high-impact, and who can explain each decision to a customer?\n- Are customer disclosures ready in both languages?\n- Can the board show it has seen AI risk reports, not just a policy?\n\n*Disclosure: Natalia represents IPIN.ONE, which provides AI regulatory readiness services. General information as of December 2026, not legal advice.*",
+   "sources": [
+    "https://ipin.one/blog/cbuae-ai-guidance-note-financial-institutions.html",
+    "https://www.centralbank.ae/media/mykn5fue/cbuae-issues-guidance-note-to-protect-consumers-and-ensure-responsible-use-of-artificial-intelligence-in-the-financial-sector-en.pdf",
+    "https://rulebook.centralbank.ae/en/rulebook/guidance-note-consumer-protection-and-responsible-adoption-and-use-artificial-intelligence",
+    "https://www.pinsentmasons.com/out-law/news/uae-central-bank-responsible-ai-guidance-financial-sector"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "mas-ai-inventory-materiality-assessment",
+   "kind": "blog",
+   "title": "MAS AI guidelines: the AI inventory and materiality assessment, and where they go wrong",
+   "author": "Natalia",
+   "date": "24 December 2026",
+   "publishAt": "2026-12-24T10:40:00Z",
+   "read": "3 min",
+   "art": [
+    "reg",
+    3,
+    13
+   ],
+   "tag": "RegTech",
+   "lead": "Phase 1 of Singapore's AI guidelines starts with two things: knowing every AI you use and rating how much its failure would matter. Most institutions get the first list wrong.",
+   "body": "*Adapted for Finyway readers from an article on the [IPIN.ONE blog](https://ipin.one/blog/mas-ai-inventory-materiality.html).*\n\nSingapore's **Guidelines on AI Risk Management** (MAS, 7 October 2026) arrive in two phases. From **7 October 2027**: oversight, identification, the **AI inventory** and the **risk materiality assessment**. By **7 October 2028**: life-cycle controls, capability and capacity. Phase 2 obligations scale with what the institution recorded in Phase 1 — so the inventory decides how much work follows.\n\n## What a usable inventory records\n\n1. The **use case** and its business owner.\n2. The **system and provider**: built in-house, bought from a vendor, or reached through a foundation-model API.\n3. The **data** used — especially customer data.\n4. The **degree of autonomy**: suggests, decides or acts.\n5. The **materiality rating** and the reasoning behind it.\n6. The **controls** applied and the date of the last review.\n\n## Materiality: how much would a failure matter?\n\nMAS expects controls proportionate to materiality. Assess:\n\n- impact on customers;\n- financial and operational impact;\n- regulatory and reputational impact;\n- complexity and autonomy of the system;\n- **dependence on a single provider** — MAS names the number of material use cases relying on one provider as a risk appetite measure.\n\n## Four typical errors\n\n1. **The list comes from data science.** It misses AI embedded in SaaS tools — CRM, the call centre, HR.\n2. **Copilots are rated low by default**, even though staff paste customer data into them every day.\n3. **Ratings are done once** and never revisited after a model, prompt or provider changes.\n4. **The board sees totals**, not the material use cases, so the inventory never informs a decision.\n\n## Third-party AI\n\nIf a third-party AI service cannot be brought within risk appetite, MAS expects the institution to **limit, suspend or replace** it. Exit plans belong in the file before the vendor problem, not after it.\n\n*Disclosure: Natalia represents IPIN.ONE, which provides AI regulatory readiness services. General information as of December 2026, not legal advice.*",
+   "sources": [
+    "https://ipin.one/blog/mas-ai-inventory-materiality.html",
+    "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions",
+    "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf",
+    "https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "osfi-generative-agentic-ai-bulletin-supervisor-questions",
+   "kind": "blog",
+   "title": "OSFI's bulletin on generative and agentic AI: the questions supervisors will ask",
+   "author": "Natalia",
+   "date": "28 December 2026",
+   "publishAt": "2026-12-28T10:40:00Z",
+   "read": "3 min",
+   "art": [
+    "cyber",
+    3,
+    12
+   ],
+   "tag": "RegTech",
+   "lead": "Canada's regulator did not write a new rule for copilots and AI agents. It mapped them onto existing guidelines — and undated principles become the benchmark at the next review.",
+   "body": "*Adapted for Finyway readers from an article on the [IPIN.ONE blog](https://ipin.one/blog/osfi-generative-agentic-ai-bulletin.html).*\n\nOn **13 July 2026** OSFI published a technology risk bulletin, **\"Generative and Agentic Artificial Intelligence: Implications for Technology, Cyber Security, and Operational Resilience\"**. It creates no new guideline. Instead it ties sound practices to three existing ones: **B-13** (technology and cyber risk), **E-21** (operational risk and resilience) and **B-10** (third-party risk). In October, OSFI's **2026 Semi-Annual Risk Outlook** came back to the theme, focusing on frontier AI.\n\nThere is no deadline — which is exactly the problem. Undated principles become the yardstick at the next supervisory review.\n\n## Six questions to be ready for\n\n1. **Where** is generative or agentic AI used, and **who** is accountable for each use?\n2. Are AI outputs treated as **decision inputs**, with a named human accountable for material decisions?\n3. What can agents do **on their own** — which systems, which data, which actions — and where are the limits?\n4. Can **AI-written code**, or code an agent deploys, reach production without review?\n5. Which **critical services depend on an AI provider**, and has an outage been tested with a manual fallback?\n6. Do **third parties disclose** how they use AI in the services they provide?\n\n## Gaps that are likely to show up\n\n- Agents hold **service accounts with broad permissions** granted \"for the pilot\" — and the pilot quietly became production.\n- Developers use code assistants, but **secure development rules predate them**.\n- **Business continuity plans** never mention the AI provider.\n\n## Where to start\n\nLook at each agent from an attacker's point of view: what can it see, and what can it do with the access it has? That exercise shows management where limits are missing faster than any policy review — and gives clear answers to questions 3 to 5 above.\n\n*Disclosure: Natalia represents IPIN.ONE, which provides AI regulatory readiness services. General information as of December 2026, not legal advice.*",
+   "sources": [
+    "https://ipin.one/blog/osfi-generative-agentic-ai-bulletin.html",
+    "https://www.osfi-bsif.gc.ca/en/risks/technology-cyber-risk-management/technology-risk-bulletin/generative-agentic-artificial-intelligence-implications-technology-cyber-security-operational",
+    "https://www.osfi-bsif.gc.ca/en/news/osfi-releases-fall-risk-update-focused-frontier-ai",
+    "https://www.mccarthy.ca/en/insights/blogs/techlex/managing-the-ai-risks-in-the-financial-sector-osfi-s-bulletin-on-generative-and-agentic-artificial-intelligence"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "ai-risk-score-to-protection-plan",
+   "kind": "blog",
+   "title": "\"High risk\" tells you almost nothing: turning an AI risk score into a protection plan",
+   "author": "Natalia",
+   "date": "31 December 2026",
+   "publishAt": "2026-12-31T10:40:00Z",
+   "read": "2 min",
+   "art": [
+    "data",
+    3,
+    13
+   ],
+   "tag": "RegTech",
+   "lead": "Two AI systems can both be rated high risk and need completely different controls. A useful assessment names the scenarios, the losses and the evidence — not just a label.",
+   "body": "*Adapted for Finyway readers from an article on the [IPIN.ONE blog](https://ipin.one/blog/ai-risk-score-to-protection-plan.html).*\n\nPicture a financial institution with two AI products, both rated **High Risk**. One could **leak client data**. The other could **miss suspicious transactions** in AML monitoring. The losses differ, the regulatory consequences differ and the controls differ. The label tells management almost nothing about what to do.\n\n## What MAS asks for\n\nSingapore's **Guidelines on AI Risk Management** (7 October 2026) say a risk assessment must weigh three components (para 4.12):\n\n- **Impact** — financial, operational, regulatory and reputational consequences;\n- **Complexity** — how complicated the technology is;\n- **Reliance** — how much the institution depends on the AI, how autonomous it is and how much human oversight remains.\n\nControls must then be **proportionate to the materiality** of the risks identified (para 5.2). A rating alone cannot show proportionality; the reasoning behind it can.\n\n## Four questions a useful assessment answers\n\n1. **Which specific scenarios** could cause harm?\n2. **What losses and regulatory consequences** would follow?\n3. **Which controls and technical tests** are needed?\n4. **What evidence** will show that the controls work?\n\n## Why it pays off\n\nWith those answers, management can set priorities in advance, spend where protection actually matters and keep a documented justification for the supervisor. Without them, budgets follow the loudest label — and the AML model that quietly misses alerts gets the same treatment as a marketing copy tool.\n\nThe same logic applies outside Singapore: the EU AI Act's risk classes, OSFI's model risk rating under E-23 and the CBUAE's \"high-impact decisions\" all need the same translation from label to plan.\n\n*Disclosure: Natalia represents IPIN.ONE, which provides AI regulatory readiness services. General information as of December 2026, not legal advice.*",
+   "sources": [
+    "https://ipin.one/blog/ai-risk-score-to-protection-plan.html",
+    "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions",
+    "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "mas-ai-risk-seven-documents-evidence",
+   "kind": "blog",
+   "title": "Seven documents that show MAS your AI risks are under control",
+   "author": "Natalia",
+   "date": "4 January 2027",
+   "publishAt": "2027-01-04T10:40:00Z",
+   "read": "3 min",
+   "art": [
+    "reg",
+    3,
+    15
+   ],
+   "tag": "RegTech",
+   "lead": "Singapore's AI guidelines expect evidence, not just controls. The point is a traceable chain from risk to proof — and it does not have to be seven separate files.",
+   "body": "*Adapted for Finyway readers from an article on the [IPIN.ONE blog](https://ipin.one/blog/mas-ai-risk-documentation-evidence.html).*\n\nMAS's **Guidelines on AI Risk Management** (7 October 2026) expect more than controls. They expect documented risk assessments, test results and monitoring — a **traceable chain** from each identified risk to evidence that its controls work.\n\n## The seven documents\n\n| # | Document | Guideline paragraphs | What it shows |\n|---|---|---|---|\n| 1 | **AI inventory** | 4.5–4.9 | Which AI products are used, and how |\n| 2 | **AI risk assessment report** | 4.10–4.13 | Why each risk level was chosen, and the possible consequences |\n| 3 | **AI protection plan** | 5.1–5.2 | Which controls apply, and why each is needed |\n| 4 | **Third-party AI assessment** | 5.10–5.11 | Checks on vendors, their contractual commitments and safeguards |\n| 5 | **Testing and validation report** | 5.14–5.22 | Technical tests, vulnerabilities found, proof that controls work |\n| 6 | **Residual risk assessment** | 4.11 | What risk remains and whether it fits risk appetite |\n| 7 | **Monitoring records** | 5.23–5.25 | Ongoing monitoring, incidents and reassessments |\n\n## Does everyone need all seven?\n\nNo. Under paras 2.1–2.5 the scope of documentation depends on how AI is used and how material the risks are. Institutions that meet the criteria in **para 2.3** can follow a **simplified regime**. Check this before building the full set.\n\nMAS also does **not** require seven separate files. The content can be one report with annexes, or folded into existing risk documentation.\n\n## What the supervisor wants to see\n\nThe quality of the reasoning matters more than the number of documents. The chain should show:\n\n- how the risks were identified;\n- why these particular controls were chosen;\n- how you know the controls work;\n- why the remaining risk is acceptable.\n\nRemember the dates: sections 3–4 apply from **7 October 2027**, sections 5–6 by **7 October 2028**. Documents 1, 2 and 6 belong to the first phase.\n\n*Disclosure: Natalia represents IPIN.ONE, which provides AI regulatory readiness services. General information as of December 2026, not legal advice.*",
+   "sources": [
+    "https://ipin.one/blog/mas-ai-risk-documentation-evidence.html",
+    "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions",
+    "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf",
+    "https://www.allenandgledhill.com/sg/publication/articles/34686/mas-publishes-ai-risk-management-guidelines-setting-out-supervisory-expectations-on-responsible-ai-adoption"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "ai-red-teaming-vendor-already-tested",
+   "kind": "blog",
+   "title": "Your AI vendor already tested its product. Do you still need your own red teaming?",
+   "author": "Natalia",
+   "date": "7 January 2027",
+   "publishAt": "2027-01-07T10:40:00Z",
+   "read": "2 min",
+   "art": [
+    "cyber",
+    3,
+    13
+   ],
+   "tag": "CyberTech",
+   "lead": "The same AI product can be low risk in one bank and high risk in another. A vendor's test covers its product in general — not your data, integrations and permissions.",
+   "body": "*Adapted for Finyway readers from an article on the [IPIN.ONE blog](https://ipin.one/blog/ai-red-teaming-vendor-tested-mas.html).*\n\nFinancial institutions often ask: why test a ready-made AI product when the vendor has already tested it? Because the risk depends on **how you use it**. The same tool drafting marketing copy in one bank is low risk; reading clients' financial documents in another, it is high risk. The technology is identical.\n\n## What MAS says\n\nSingapore's **Guidelines on AI Risk Management** (7 October 2026) explicitly provide for **red teaming** (para 5.22(b)), with the scope of controls **proportionate to the materiality** of the risks identified (para 5.2). For third-party AI, institutions must test it **in the context of their own use** (para 5.10) and run compensating checks where the vendor's information is not enough.\n\n## When red teaming matters most\n\n1. The AI can reach **confidential client data**.\n2. It is **integrated with internal or payment systems**.\n3. It **talks to customers directly**.\n4. It can **act on its own**, without a staff member confirming each action.\n\n## Why the vendor's test is not enough\n\nThe vendor tested in a generic setting. It does not know your data, your integrations or the permissions you granted the system — which is exactly where most real attacks land.\n\n## Decide before you pay for testing\n\nAnswer four questions first:\n\n1. Which attack scenarios are a **real threat** to you?\n2. What **financial, operational and regulatory** consequences could follow?\n3. Which risks are **already covered** by completed checks?\n4. Which **additional tests** are needed to prove the controls work?\n\nThe answers come from the inherent risk assessment MAS requires (paras 4.10–4.13). Let that assessment decide whether to test, how much and where — so you neither pay for unnecessary tests nor leave the material ones out.\n\n*Disclosure: Natalia represents IPIN.ONE, which provides AI regulatory readiness services. General information as of December 2026, not legal advice.*",
+   "sources": [
+    "https://ipin.one/blog/ai-red-teaming-vendor-tested-mas.html",
+    "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions",
+    "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "uk-safeguarding-rules-may-2026-emi-customers",
+   "kind": "blog",
+   "title": "The UK's new safeguarding rules for EMIs and payment firms: what changed for your business account",
+   "author": "Leo Taylor",
+   "date": "15 December 2026",
+   "publishAt": "2026-12-15T08:10:00Z",
+   "read": "3 min",
+   "art": [
+    "pay",
+    3,
+    5
+   ],
+   "tag": "PayTech",
+   "lead": "Since 7 May 2026, UK e-money and payment firms must check customer money daily, report monthly and keep a resolution pack. It does not turn an EMI account into a bank deposit.",
+   "body": "If your company banks with a UK e-money institution or payment institution, your money is not covered by the FSCS. It is **safeguarded**: kept apart from the firm's own money so it can be returned if the firm fails. In practice, failed firms have sometimes taken months to return funds. The FCA's answer is a tougher regime.\n\n## What changed on 7 May 2026\n\nThe FCA published **Policy Statement PS25/12** on 7 August 2025. Its \"Supplementary Regime\" took effect on **7 May 2026**, after a nine-month transition. The main points:\n\n- **Daily reconciliation.** Firms must check every business day that the right amount of customer money is safeguarded.\n- **Monthly reporting** to the FCA on safeguarding.\n- **A resolution pack** — a live set of records showing where customer funds are held, with current reconciliations, contracts and account details — so an administrator can return money faster.\n- **Annual safeguarding audits**, now written into the rules, with a threshold: firms holding less than **£100,000** of relevant funds do not need one.\n- **Separate treatment** of e-money and payment-services funds, and clearer rules on foreign exchange.\n\nThe FCA has said a second, \"post-repeal\" stage will follow after further consultation.\n\n## What it means for a business customer\n\n- **Faster recovery, not a guarantee.** The aim is quicker returns if a firm fails. Your balance is still not a bank deposit and there is no £120,000 FSCS cover.\n- **Better questions to ask.** When choosing an EMI, ask which banks hold safeguarded funds, whether the firm uses an insurance policy instead, and when its last safeguarding audit was.\n- **Spread large balances.** If you keep significant working capital, consider holding part of it at a bank with deposit protection.\n\n## A quick checklist\n\n1. Is the provider an EMI, a payment institution or a bank? Check the FCA register.\n2. How does it safeguard — segregated bank account or insurance?\n3. Does it publish anything about its safeguarding audit?\n4. How much of your cash do you really need at an EMI?\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://www.fca.org.uk/publications/policy-statements/ps25-12-changes-safeguarding-regime-payments-and-e-money-firms",
+    "https://www.fca.org.uk/news/press-releases/fca-sets-out-changes-payment-safeguarding-rules",
+    "https://cms.law/en/gbr/legal-updates/fca-strengthens-safeguarding-regime-for-payments-and-e-money-firms",
+    "https://financialregulation.linklaters.com/post/102kz9z/fca-confirms-tougher-safeguarding-rules-for-payments-and-e-money-but-delays-longe"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "iban-discrimination-eu-sepa-article-9",
+   "kind": "blog",
+   "title": "Your Lithuanian IBAN was refused? IBAN discrimination is illegal in SEPA — here is what to do",
+   "author": "Leo Taylor",
+   "date": "5 January 2027",
+   "publishAt": "2027-01-05T08:10:00Z",
+   "read": "2 min",
+   "art": [
+    "pay",
+    3,
+    7
+   ],
+   "tag": "PayTech",
+   "lead": "Many EU businesses and freelancers hold accounts at EMIs with a foreign IBAN. When an employer, a utility or a tax office refuses it, EU law is on your side.",
+   "body": "An account at a Lithuanian, Belgian or Irish fintech is often the fastest way for a company or freelancer to get an IBAN. Then a client, an employer or even a public body says: *we only accept local accounts*. That is called **IBAN discrimination**.\n\n## What the law says\n\n**Article 9 of the SEPA Regulation (EU) No 260/2012** says a payer or payee cannot specify the Member State in which the account to be debited or credited is located — as long as the account is reachable for SEPA euro credit transfers or direct debits. It has applied since 2014, yet complaints continue; the European Commission and the network of European Consumer Centres keep reporting cases.\n\n## What is and is not covered\n\n- **Covered:** refusing to pay a salary into, or collect a direct debit from, a euro account in another EU/EEA country.\n- **Not covered:** non-euro payments, and — according to the Dutch central bank's guidance — certain payment requests that are not SEPA credit transfers or direct debits.\n\n## What to do\n\n1. **Write to the company** and cite Article 9 of Regulation 260/2012. Many refusals are just old forms or software.\n2. **Ask for a written answer.** If they still refuse, you have evidence.\n3. **Complain to the national authority.** Each EU country has a body that enforces the SEPA Regulation; the European Commission publishes the full list. Where a bank or payment institution is the one refusing, the financial supervisor is often the right place.\n\n## For your own business\n\nIf you collect payments, accept any SEPA IBAN too. Refusing your customers' foreign IBANs exposes you to the same complaints.\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://finance.ec.europa.eu/consumer-finance-and-payments/payment-services/payment-services/iban-discrimination_en",
+    "https://dnb.nl/en/payments/electronic-payments/sepa-and-iban-discrimination",
+    "https://clientebancario.bde.es/pcb/en/blog/discriminacion-de-iban-que-es-y-como-actuar-si-me-ocurre.html",
+    "https://www.eccnet.eu/it/media/840/download"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "chargebacks-explained-merchants-visa-compelling-evidence",
+   "kind": "blog",
+   "title": "Chargebacks explained: timelines, friendly fraud and how merchants win disputes",
+   "author": "Daniel Schmid",
+   "date": "16 December 2026",
+   "publishAt": "2026-12-16T09:20:00Z",
+   "read": "3 min",
+   "art": [
+    "pay",
+    3,
+    9
+   ],
+   "tag": "PayTech",
+   "lead": "A chargeback reverses a card payment through the bank, not the merchant. Knowing the timelines and Visa's Compelling Evidence 3.0 rules decides whether you keep the money.",
+   "body": "A **chargeback** is a card payment reversed by the cardholder's bank. For the customer it is protection; for a merchant it means losing the sale, the goods and a fee — and too many chargebacks can put an acquiring account at risk.\n\n## How a dispute moves\n\n1. The cardholder complains to their bank (the issuer).\n2. The issuer files a dispute through the card scheme; funds are pulled from the merchant via the acquirer.\n3. The merchant can respond with evidence (representment). Response windows are short — often counted in days, not weeks — and are set by the scheme and your acquirer.\n4. The issuer decides; unresolved cases can go to pre-arbitration and arbitration.\n\nA customer typically has around **120 days** to file many types of dispute, so a sale is not really final for months.\n\n## Friendly fraud and Visa CE 3.0\n\nMany \"fraud\" disputes are **friendly fraud**: the real cardholder made the purchase but disputes it. Visa's **Compelling Evidence 3.0**, effective for disputes from **15 April 2023**, helps card-not-present merchants fight these. For fraud disputes (condition 10.4), the dispute is invalid if the merchant shows **two earlier undisputed transactions** on the same card, made **120 to 365 days** before the dispute, that match the disputed one on key data — and one of the matching elements must be the **IP address or device ID**. Liability then shifts to the issuer.\n\n## What merchants can do\n\n- **Clear descriptors.** A billing name customers recognise prevents \"I don't know this charge\".\n- **Keep the data.** Store IP, device ID, delivery address and login history for every order — CE 3.0 only works if you have them.\n- **Easy refunds.** A refund costs less than a chargeback.\n- **Pre-dispute tools.** Services such as Visa's Order Insight let you answer before a dispute is filed.\n- **Watch your ratio.** Card schemes run monitoring programmes for merchants with high dispute rates.\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://usa.review.visa.com/content/dam/VCOM/regional/na/us/Solutions/pps/evolution-of-compelling-evidence-acquirer-faq.pdf",
+    "https://help.adyen.com/knowledge/risk/dispute-management/faqs-visa-compelling-evidence-3",
+    "https://www.checkout.com/blog/visa-compelling-evidence-3-0",
+    "https://www.atlantafed.org/blogs/take-on-payments/2023/04/03/fighting-first-party-fraud"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "usdt-eu-exchanges-mica-non-compliant-stablecoins",
+   "kind": "blog",
+   "title": "Why EU exchanges stopped trading USDT — and what it means for you",
+   "author": "Said Al Zaabi",
+   "date": "18 December 2026",
+   "publishAt": "2026-12-18T10:30:00Z",
+   "read": "2 min",
+   "art": [
+    "chain",
+    3,
+    6
+   ],
+   "tag": "Blockchain & Cryptocurrencies",
+   "lead": "Under MiCA, an EU exchange may not offer stablecoins whose issuer is not authorised in the EU. ESMA gave platforms until the end of Q1 2025 to wind them down.",
+   "body": "If you trade from the EU you may have noticed that USDT pairs disappeared, or became \"sell only\", on many exchanges in early 2025. The reason is **MiCA**.\n\n## The rule\n\nMiCA treats most fiat-backed stablecoins as **e-money tokens (EMTs)** or **asset-referenced tokens (ARTs)**. Only issuers authorised in the EU may offer them to the public there. On **17 January 2025** ESMA, with the European Commission, set out what that means for crypto-asset service providers (CASPs):\n\n- platforms should **stop making non-compliant ARTs and EMTs available for trading**;\n- other services that amount to an offer to the public — such as reception and transmission of orders — should also stop;\n- restrictions were expected **by the end of January 2025**, with a **\"sell-only\"** window so clients could exit, and national supervisors were to ensure compliance **no later than the end of Q1 2025**.\n\nESMA did not name tokens, but USDT's issuer is not authorised in the EU, so exchanges treated it as non-compliant. Euro and dollar stablecoins from EU-authorised issuers — for example EURC and USDC — remained available.\n\n## What it means in practice\n\n- **Holding is not banned.** The rules restrict what EU-regulated platforms offer; they do not make it illegal to own USDT in a self-custody wallet.\n- **Check the pair, not the brand.** The same exchange may list USDT pairs for non-EU clients and MiCA-compliant pairs for you.\n- **Mind the bridge cost.** Converting between USDT and USDC adds spreads and fees; compare before you move large amounts.\n- **Since 1 July 2026** the MiCA transition is over, so every exchange serving you must be authorised. Check it in ESMA's register.\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://www.esma.europa.eu/press-news/esma-news/esma-and-european-commission-publish-guidance-non-mica-compliant-arts-and-emts",
+    "https://www.esma.europa.eu/document/statement-provision-certain-crypto-asset-services-relation-non-mica-compliant-arts-and",
+    "https://www.williamfry.com/?p=155092",
+    "https://www.mnb.hu/en/supervision/news/esma-calls-on-unauthorised-crypto-asset-service-providers-to-wind-down-orderly-while-also-safeguarding-clients-interests-as-mica-transitional-period-ends"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "cross-chain-bridges-why-they-get-hacked",
+   "kind": "blog",
+   "title": "Cross-chain bridges: why they are DeFi's favourite target, and how to use them more safely",
+   "author": "Noa Brown",
+   "date": "19 December 2026",
+   "publishAt": "2026-12-19T11:40:00Z",
+   "read": "3 min",
+   "art": [
+    "chain",
+    3,
+    7
+   ],
+   "tag": "Blockchain & Cryptocurrencies",
+   "lead": "Bridges hold large pools of locked assets behind a small set of keys or a single contract. In 2022 they accounted for most of the crypto stolen that year.",
+   "body": "A **bridge** moves value between blockchains. Usually it locks your tokens in a contract on chain A and mints a \"wrapped\" version on chain B. Whoever can convince the bridge that a deposit happened can mint — or release — tokens that are not backed. That makes bridges a single, very large target.\n\n## The record\n\nBy August 2022 Chainalysis estimated that about **$2 billion** had been stolen in **13 bridge hacks** that year — **69%** of all stolen crypto at the time. Three cases show three different weaknesses:\n\n| Bridge | Date | Loss (at the time) | What failed |\n|---|---|---|---|\n| **Ronin** | March 2022 | about $620 million | Attackers obtained enough validator keys to approve withdrawals; the theft went unnoticed for days |\n| **Wormhole** | February 2022 | about $325 million | A flaw in signature verification let the attacker mint 120,000 wrapped ETH with no backing |\n| **Nomad** | August 2022 | about $190 million | A faulty upgrade made any message look valid; hundreds of addresses copied the exploit |\n\n## Why bridges keep failing\n\n- **Concentrated keys.** A multisig with few signers is only as strong as its weakest operator.\n- **Complex verification** across two very different chains.\n- **Upgrades** that change trusted parameters.\n- **Huge honeypots** of locked assets.\n\n## How to use bridges more safely\n\n1. **Prefer native routes** — issuers' own transfer protocols or a regulated exchange that supports both networks.\n2. **Check the trust model.** How many signers or validators, and who are they?\n3. **Look for audits and a track record**, and how past incidents were handled.\n4. **Don't park funds** in wrapped assets longer than you need to.\n5. **Split large transfers** and send a small test first.\n\n*General information as of December 2026, not investment advice.*",
+   "sources": [
+    "https://cointelegraph.com/news/2b-in-crypto-stolen-from-cross-chain-bridges-this-year-chainalysis",
+    "https://www.theblock.co/post/196941/the-biggest-crypto-hacks-of-2022",
+    "https://www.elliptic.co/blog/analysis/the-top-crypto-hacks-of-2022",
+    "https://fortune.com/2022/12/30/5-biggest-crypto-hacks-2022/"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "genius-act-us-stablecoins-what-changes-2027",
+   "kind": "blog",
+   "title": "The GENIUS Act: what America's stablecoin law means for USDC, USDT and their users",
+   "author": "Lucas Wong",
+   "date": "22 December 2026",
+   "publishAt": "2026-12-22T12:00:00Z",
+   "read": "3 min",
+   "art": [
+    "chain",
+    3,
+    9
+   ],
+   "tag": "Blockchain & Cryptocurrencies",
+   "lead": "The first US federal stablecoin law takes full effect by 18 January 2027 at the latest. Full reserves, monthly disclosures, no interest — and priority for holders if an issuer fails.",
+   "body": "On **18 July 2025** the US enacted the **GENIUS Act** (Guiding and Establishing National Innovation for U.S. Stablecoins Act) — the first federal law for payment stablecoins.\n\n## When it applies\n\nThe Act becomes effective on the **earlier** of **18 months after enactment — 18 January 2027** — or **120 days after regulators finalise** the implementing rules. After that, only a **permitted payment stablecoin issuer** may issue a payment stablecoin in the US.\n\n## Who can issue\n\n- subsidiaries of insured banks;\n- federally licensed non-bank issuers supervised by the OCC;\n- state-qualified issuers under a state regime certified as substantially similar to the federal one;\n- foreign issuers that register with the OCC, meet comparable requirements and hold enough reserves in US institutions — and are not based in sanctioned countries.\n\n## The core rules\n\n- **1:1 reserves** in cash, deposits at insured institutions, short-term Treasuries and similar safe assets — not other crypto.\n- **Monthly reserve reports**, examined by an independent accountant.\n- **No interest** paid by the issuer to holders, and limits on re-using reserves.\n- **AML obligations** like any other financial institution, including the technical ability to freeze tokens on lawful orders.\n- **Priority in bankruptcy:** holders' claims on reserves come before other creditors.\n\n## What it means for users\n\n- **USD stablecoins become more bank-like** in the US: clearer backing and disclosures.\n- **Freezes stay part of the design** — the law expects issuers to be able to comply with orders.\n- **Yield products** built on top of stablecoins will be scrutinised, since the issuer itself cannot pay interest.\n- **Outside the US**, the EU's MiCA rules still decide which stablecoins EU platforms may offer.\n\nRegulators are still issuing implementing rules, so details — especially for foreign issuers — may change.\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://www.cov.com/en/news-and-insights/insights/2025/07/the-genius-act-becomes-law-key-provisions-from-the-federal-stablecoin-regulatory-framework",
+    "https://www.orrick.com/en/insights/2025/07/stablecoin-framework-signed-into-law",
+    "https://www.aoshearman.com/en/insights/ao-shearman-on-fintech-and-digital-assets/the-genius-act-transforming-us-stablecoin-regulation",
+    "https://insightplus.bakermckenzie.com/bm/banking-finance_1/united-states-the-genius-act-a-new-federal-framework-for-stablecoin-issuers-custodians-and-banks"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "pep-status-what-it-means-for-your-bank-account",
+   "kind": "blog",
+   "title": "You are a PEP. What that means for your bank account — and what it does not",
+   "author": "Maria Kac",
+   "date": "23 December 2026",
+   "publishAt": "2026-12-23T13:30:00Z",
+   "read": "3 min",
+   "art": [
+    "reg",
+    3,
+    4
+   ],
+   "tag": "RegTech",
+   "lead": "Being a politically exposed person is not an accusation. It means banks must apply enhanced due diligence. Knowing what they will ask makes onboarding faster.",
+   "body": "A **politically exposed person (PEP)** is someone who holds, or recently held, a prominent public function — a minister, a member of parliament, a senior judge, a central bank board member, an ambassador, a top officer of a state-owned company or an international organisation. Family members and close associates are treated in a similar way.\n\n## Why banks care\n\nThe FATF standards (**Recommendation 12**) and EU anti-money-laundering law require financial institutions to apply **enhanced due diligence** to PEPs. The reason is not suspicion of a person but the higher risk that public power can be abused for bribery or corruption — and that the proceeds pass through accounts.\n\n## What enhanced due diligence means in practice\n\n- **Senior management approval** to open or keep the relationship.\n- **Source of wealth** — how you built your overall assets — and **source of funds** for specific transactions.\n- **Ongoing monitoring** of the account, usually more frequent than for other clients.\n- Questions about **family members and business partners**.\n\n## What it does not mean\n\n- **It is not a ban.** Refusing all PEPs by default is not what the rules require; supervisors expect a risk-based decision.\n- **It is not permanent.** After you leave office, EU rules expect enhanced measures for at least **12 months**, and longer while a risk remains.\n- **It is not public shaming.** Screening lists are commercial databases; you can ask the bank to correct wrong data about you.\n\n## How to make onboarding easier\n\n1. **Say it upfront.** Hidden PEP status discovered later is a red flag.\n2. **Prepare a short wealth narrative** with documents: salary history, property sales, inheritance, business income.\n3. **Explain expected activity** — typical amounts, countries and counterparties.\n4. **Keep records** of large transfers; you will be asked again.\n\nThe EU's new single AML rulebook applies from **10 July 2027** and keeps the same logic, with more harmonised details across member states.\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html",
+    "https://eur-lex.europa.eu/eli/reg/2024/1624/oj",
+    "https://www.deloitte.com/mt/en/services/consulting/perspectives/the-eu-aml-package.html"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "amla-direct-supervision-2028-who-is-in-scope",
+   "kind": "blog",
+   "title": "AMLA's direct supervision from 2028: which banks and fintechs could be selected, and what changes",
+   "author": "Maria Kac",
+   "date": "6 January 2027",
+   "publishAt": "2027-01-06T13:30:00Z",
+   "read": "3 min",
+   "art": [
+    "reg",
+    3,
+    8
+   ],
+   "tag": "RegTech",
+   "lead": "The EU's new anti-money-laundering authority will pick about 40 cross-border financial groups in 2027 and supervise them directly from 2028. Everyone else is supervised to AMLA's standards.",
+   "body": "The EU **Anti-Money Laundering Authority (AMLA)**, based in Frankfurt, is moving from set-up to supervision. Two dates matter for banks, payment institutions and crypto firms.\n\n## 10 July 2027: one rulebook\n\nThe **AML Regulation** applies directly across the EU from **10 July 2027**, replacing most national AML rules. Most detailed technical standards were due from AMLA in 2026 and will be adopted by the Commission before then.\n\n## 2027 selection, 2028 supervision\n\n- AMLA will **select up to about 40** financial institutions or groups for **direct supervision**.\n- The **first selection** takes place in **2027**; direct supervision starts in **2028**.\n- Candidates are firms operating in **at least six Member States** that score as higher risk under AMLA's methodology.\n- National supervisors have already sent **reporting templates** to potentially eligible firms; AMLA published the package in May 2026.\n- The list is **reviewed every three years**.\n\n## What changes for selected firms\n\n- A **joint supervisory team** led by AMLA with national supervisors.\n- **Group-level** supervision: weaknesses in one subsidiary become a group finding.\n- **Direct sanctioning powers** for AMLA in its area.\n\n## What changes for everyone else\n\nMost firms stay with their national supervisor, but those supervisors work to **AMLA's standards and methodology**. Expect more consistent questions on risk assessments, customer due diligence and transaction monitoring across countries.\n\n## What customers may notice\n\n- **More consistent KYC requests** across EU providers.\n- **Group-wide reviews** if a provider's sister company had problems.\n- Fewer \"local\" exceptions in onboarding rules after July 2027.\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://www.amla.europa.eu/amla-takes-next-step-toward-2027-selection-entities-direct-supervision_en",
+    "https://www.hsfkramer.com/notes/fsrandcorpcrime/2026-posts/whats-done-whats-due-the-aml-countdown",
+    "https://www.jonesday.com/en/insights/2025/07/direct-supervisory-powers-of-the-new-european-antimoney-laundering-authority",
+    "https://www.mnb.hu/en/supervision/news/amla-finalises-standards-for-supervisory-cooperation-in-direct-supervision"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "mica-passport-how-one-licence-covers-the-eu",
+   "kind": "blog",
+   "title": "The MiCA passport: how one crypto licence covers the EU, and how to check it",
+   "author": "Olivia Williams",
+   "date": "29 December 2026",
+   "publishAt": "2026-12-29T14:50:00Z",
+   "read": "3 min",
+   "art": [
+    "reg",
+    3,
+    1
+   ],
+   "tag": "RegTech",
+   "lead": "A crypto-asset service provider authorised in one EU country can serve clients in others after a simple notification. ESMA's register shows where.",
+   "body": "Since the MiCA transitional period ended on **1 July 2026**, every crypto-asset service provider (CASP) serving EU clients needs an authorisation. One authorisation is enough for the whole EU — through the **passport**.\n\n## How the passport works\n\nUnder **Article 65 of MiCA**, an authorised CASP notifies its **home authority** of:\n\n- the Member States where it wants to provide services;\n- which services it will provide there;\n- the intended start date;\n- any other activities it carries out outside MiCA.\n\nThe home authority forwards the notice to the host countries, ESMA and the EBA. **No approval from the host country is needed**: the CASP can start once the home authority has passed on the notification, and at the latest from the fifteenth calendar day after it submitted the notice.\n\n## How to check a provider\n\n1. **Find the legal entity**, not just the brand. Large exchanges often have several EU companies.\n2. **Search ESMA's MiCA register** of authorised CASPs. It shows the home Member State, the authorised services and the host countries notified.\n3. **Check the non-compliant entities list** in the same register.\n4. **Compare services.** Authorisation is per service: custody, exchange, transfer or portfolio management may not all be included.\n\n## Where it gets complicated\n\n- **Home-country supervision.** Your complaints and the main supervision sit with the home authority, which may be in another language and country.\n- **Local rules still apply** for consumer protection, marketing and tax.\n- **Concentration.** ESMA's own figures show some Member States became large hubs for CASPs; supervisors are discussing stronger cross-border coordination in the MiCA review.\n\n## Bottom line\n\nA brand saying \"MiCA-licensed\" is not enough. Check the entity, the home country, the services and the host countries in ESMA's register before you deposit.\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-65-cross-border-provision-crypto",
+    "https://esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+    "https://www.mnb.hu/en/supervision/news/esma-calls-on-unauthorised-crypto-asset-service-providers-to-wind-down-orderly-while-also-safeguarding-clients-interests-as-mica-transitional-period-ends",
+    "https://www.springlex.eu/en/packages/mica/mica-regulation/article-65/"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "sim-swap-attacks-protect-bank-exchange-accounts",
+   "kind": "blog",
+   "title": "SIM swap attacks: how criminals take your phone number, and how to protect your accounts",
+   "author": "Sergey Kotlov",
+   "date": "30 December 2026",
+   "publishAt": "2026-12-30T15:30:00Z",
+   "read": "3 min",
+   "art": [
+    "cyber",
+    3,
+    4
+   ],
+   "tag": "CyberTech",
+   "lead": "If your bank or exchange sends login codes by SMS, your phone number is a key to your money. A SIM swap moves that key to an attacker.",
+   "body": "In a **SIM swap**, an attacker convinces your mobile operator to move your number to a SIM card they control — using stolen personal data, social engineering or an insider. In **port-out fraud** they move your number to another operator. Either way, your SMS codes and calls now go to them.\n\n## Why it matters for finance\n\nMany banks, wallets and exchanges still use **SMS for one-time codes** and account recovery. With your number, an attacker can reset passwords, approve logins and sometimes approve payments. Crypto accounts are a favourite target because transfers are fast and hard to reverse.\n\n## What regulators did\n\nIn the US, the FCC adopted rules in **November 2023** requiring wireless carriers to use **secure authentication** before a SIM change or port-out and to **notify customers immediately** when such a request is made. Carriers also have to train staff, handle failed authentication attempts and give customers ways to lock their accounts. Similar protections are spreading elsewhere, but they reduce the risk — they do not remove it.\n\n## Warning signs\n\n- Your phone suddenly shows **\"No service\"** or **\"SOS only\"** where it normally works.\n- You get an operator message about a **SIM change or port request** you did not make.\n- You stop receiving calls and SMS while others say they reached \"you\".\n\nAct immediately: call the operator from another phone and contact your bank and exchanges.\n\n## How to protect yourself\n\n1. **Move away from SMS codes.** Use passkeys, an authenticator app or a hardware key wherever possible.\n2. **Lock your number.** Ask your operator for a port-out PIN or SIM-change lock.\n3. **Hide the number.** Use a separate number for financial accounts and keep it off social media.\n4. **Withdrawal allowlists** on exchanges, so funds can only go to addresses you approved earlier, with a delay for new ones.\n5. **Check recovery options.** A strong password is useless if recovery is \"SMS to this number\".\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://www.fcc.gov/node/262577",
+    "https://www.federalregister.gov/documents/2023/12/08/2023-26338/protecting-consumers-from-sim-swap-and-port-out-fraud",
+    "https://www.dwt.com/blogs/broadband-advisor/2023/12/fcc-cpni-lnp-sim-swap-port-out-wireless-rules"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "address-poisoning-crypto-copy-paste-scam",
+   "kind": "blog",
+   "title": "Address poisoning: the copy-paste trick that cost one trader $68 million",
+   "author": "Sergey Kotlov",
+   "date": "8 January 2027",
+   "publishAt": "2027-01-08T15:30:00Z",
+   "read": "2 min",
+   "art": [
+    "cyber",
+    3,
+    3
+   ],
+   "tag": "CyberTech",
+   "lead": "Attackers plant look-alike addresses in your transaction history and wait for you to copy the wrong one. The defence is simple — but only if you know the trick.",
+   "body": "Crypto addresses are long strings that people rarely read in full. Wallets often shorten them to the first and last few characters. **Address poisoning** exploits exactly that.\n\n## How it works\n\n1. The attacker watches the chain and spots an address you send money to.\n2. They generate an address with the **same first and last characters**.\n3. They send you a tiny or zero-value transaction from that look-alike address, so it appears in **your transaction history**.\n4. Next time you pay, you copy the \"recent\" address from history — and send funds to the attacker.\n\n## A $68 million example\n\nOn **3 May 2024** a trader sent **1,155 wrapped bitcoin** — about **$68 million** — to a poisoned address after a fake small transfer had been planted in the history. In an unusual ending, the attacker returned nearly all of the funds after negotiations a week later. Most victims are not so lucky.\n\n## How to protect yourself\n\n- **Never copy addresses from transaction history.** Use a saved address book or the recipient's verified source.\n- **Check the whole address**, or at least characters in the middle, not just the start and end.\n- **Send a small test** before large transfers, and confirm receipt with the recipient through another channel.\n- **Use allowlists** on exchanges and in wallets that support them.\n- **Hide dust** and zero-value transfers if your wallet allows it, and treat unexpected tiny incoming transactions as a warning sign.\n- **For businesses:** require a second person to approve new addresses and large payouts.\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://www.coindesk.com/business/2024/05/03/exploiter-steals-68m-worth-of-crypto-through-address-poisoning",
+    "https://cointelegraph.com/news/wbtc-address-poisoner-all-funds-negotiations",
+    "https://www.halborn.com/blog/post/massive-68-million-address-poisoning-hack-underscores-ongoing-cyber-threat"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "risk-acceptance-level-how-finyway-scores-it",
+   "kind": "blog",
+   "title": "Risk Acceptance Level: what it measures on Finyway, and how we score it",
+   "author": "Marat Ahmetov",
+   "date": "2 January 2027",
+   "publishAt": "2027-01-02T16:00:00Z",
+   "read": "3 min",
+   "art": [
+    "data",
+    3,
+    14
+   ],
+   "tag": "Data & Analytics",
+   "lead": "The field answers one question: which clients is this company willing to take on? It is not a judgement of how safe the company itself is.",
+   "body": "Every bank and fintech profile on Finyway has a **Risk Acceptance Level** — Low, Medium or High. It powers the \"For High-Risk\" filter, so it has to mean one thing clearly.\n\n## What it measures\n\n**How risky a client the company is willing to accept.** A company with a High level openly serves clients that many others turn away; a Low level means narrow, conservative onboarding. It is **not** a measure of the company's own safety — country risk, fines or financial strength are shown separately, as cons with sources.\n\n## How we score it\n\nWe use only the company's **public documents**: terms of service, lists of prohibited or restricted businesses, lists of supported countries and onboarding rules. Each point links to a source.\n\n| Criterion | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| **A. Whose clients** | Residents of one country | Residents of a region (EEA, US…) | Non-residents from many countries | Openly accepts clients from higher-risk countries |\n| **B. Business activities** | Broad bans, including crypto | Crypto or high-chargeback e-commerce with enhanced checks | — | Openly serves gambling, forex and similar |\n| **C. Crypto businesses as clients** | Not accepted | — | Accepted (exchanges, VASPs) | — |\n| **D. Companies without local presence** | No | Yes | — | — |\n\n**Thresholds:** 0–2 points = **Low**, 3–5 = **Medium**, 6 or more = **High**.\n\nFor profiles that serve **only individuals**, criteria B–D do not apply: A of 0–1 is Low, 2 is Medium, 3 is High.\n\n## What we do not do\n\n- **No guessing.** If a criterion cannot be confirmed from documents, the field is marked \"not verified\".\n- **Licence type and country of registration do not change the score** on their own.\n- **Uncertainty does not move a company.** If missing data could push a score into another band, we keep the current value until we can confirm it.\n\n## Why it is useful\n\nIf you run a business that banks often reject — crypto, cross-border e-commerce, a company without local staff — this field shows where you are likely to be accepted, and the sources show you why.\n\n*Methodology as of December 2026. Values are being recalculated in batches; see each profile's sources.*",
+   "sources": [
+    "https://www.finyway.com/en/pages/how-we-rate",
+    "https://www.finyway.com/en/pages/editorial-policy"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "iso-20022-after-swift-migration-what-changed",
+   "kind": "blog",
+   "title": "ISO 20022 after the Swift switch: what changed for cross-border payments, and what is still coming",
+   "author": "Alex Ruchko",
+   "date": "7 January 2027",
+   "publishAt": "2027-01-07T09:10:00Z",
+   "read": "3 min",
+   "art": [
+    "infra",
+    3,
+    8
+   ],
+   "tag": "Infrastructure & Enterprise Software",
+   "lead": "The old MT format for cross-border payment instructions was retired on 22 November 2025. The next deadline — structured addresses — arrived in November 2026.",
+   "body": "For decades, cross-border bank payments travelled as **Swift MT messages** such as the MT103. Since **22 November 2025**, payment instructions between financial institutions run on **ISO 20022** (\"MX\") messages instead.\n\n## What happened\n\n- Swift started a **coexistence period** in **March 2023**, when banks could send either format.\n- Coexistence ended on **22 November 2025**. Swift reported a **97%** adoption rate after the switch weekend.\n- Remaining MT messages can still pass through Swift's **contingency translation**, but with stricter validation and, from November 2026, charges for some conversions. It is a fallback, not a strategy.\n\n## Why it matters\n\nISO 20022 carries **richer, structured data**: full names, structured addresses, purpose codes and longer remittance information. That means:\n\n- **fewer manual repairs** and faster straight-through processing;\n- **better sanctions and AML screening**, because fields are not crammed into free text;\n- **easier reconciliation** for businesses that receive many payments.\n\n## The address deadline\n\nFrom **14 November 2026**, fully **unstructured postal addresses** are no longer accepted in cross-border (CBPR+) payment messages. At minimum, **town and country** must sit in their own fields (\"hybrid\" format); fully structured addresses are the direction of travel. Swift has adjusted parts of the wider roadmap after industry feedback, so check the latest usage guidelines.\n\n## What it means for fintechs and their clients\n\n- **Collect structured addresses** at onboarding — street, number, postcode, town, country — instead of one free-text line.\n- **Expect more returns or queries** on payments with poor data.\n- **Pass data through.** If you sit between clients and a sponsor bank, do not truncate fields your bank now needs.\n- **Use the data.** Structured remittance information can automate invoice matching.\n\n*General information as of December 2026, not legal or financial advice.*",
+   "sources": [
+    "https://www.swift.com/about-us/media-centre/press-releases/global-financial-community-completes-switch-iso-20022-paving-way-new-levels-cross-border-payment-speed-and-innovation-around-world",
+    "https://www.swift.com/insights/news/iso-20022-bytes-payments-journey-continues",
+    "https://www.swift.com/standards/iso-20022/iso-20022-bytes/journey-continues",
+    "https://www.thoughtworks.com/en-de/insights/articles/becoming-ISO-native-navigating-end-of-coexistence-in-ISO-20022-migration-journey"
+   ],
+   "aiAssisted": false,
+   "lang": "en"
+  },
+  {
+   "slug": "tokenised-deposits-vs-stablecoins-for-fintechs",
+   "kind": "blog",
+   "title": "Tokenised deposits or stablecoins? A practical comparison for fintech builders",
+   "author": "Boris Levin",
+   "date": "9 January 2027",
+   "publishAt": "2027-01-09T17:30:00Z",
+   "read": "3 min",
+   "art": [
+    "chain",
+    3,
+    10
+   ],
+   "tag": "Blockchain & Cryptocurrencies",
+   "lead": "Both put money on a ledger. One is a bank deposit in token form; the other is a claim on a separate issuer's reserves. The difference decides regulation, risk and reach.",
+   "body": "If you are building on-chain payments, sooner or later you choose what the \"money\" on your rails is. The two main candidates are **stablecoins** and **tokenised deposits**.\n\n## The difference in one line\n\n- A **stablecoin** is a token issued by a specialised issuer and backed by a pool of reserves — under MiCA an e-money token, under the US GENIUS Act a payment stablecoin.\n- A **tokenised deposit** is an ordinary **bank deposit** recorded as a token: the bank's liability, on the bank's balance sheet, with the usual regulation — and, where it applies, deposit insurance.\n\n## How they compare\n\n| | Stablecoin | Tokenised deposit |\n|---|---|---|\n| **Issuer** | Stablecoin issuer (EMI, trust or bank subsidiary) | Commercial bank |\n| **Backing** | Reserve assets held separately | The bank's balance sheet |\n| **Interest to holders** | Banned for issuers under MiCA EMTs and the GENIUS Act | Possible, like any deposit |\n| **Reach** | Public blockchains, any wallet | Usually permissioned networks and bank clients |\n| **KYC** | At on/off-ramps; self-custody wallets are hard to screen | Every holder is a bank client |\n| **Interoperability** | High across crypto apps | Limited today; work is under way between banks |\n\n## The policy view\n\nThe **BIS** argued in its 2025 Annual Economic Report that stablecoins fall short of the three tests of sound money — **singleness, elasticity and integrity** — and returned to the theme in its 2026 report, pointing to deviations from par and integrity risks. It sees a future \"unified ledger\" combining tokenised central bank reserves, tokenised deposits and tokenised assets.\n\n## How to choose\n\n- **Need global reach and crypto-native users?** Regulated stablecoins are the practical choice today — pick issuers authorised where your users are.\n- **Serving corporates inside a banking relationship?** Tokenised deposits keep money inside the bank perimeter and can pay interest.\n- **Design for both.** Abstract the settlement asset in your architecture; the market is moving fast.\n\n*General information as of December 2026, not investment advice.*",
+   "sources": [
+    "https://www.bis.org/publ/arpdf/ar2025e3.htm",
+    "https://www.bis.org/press/p250624.htm",
+    "https://www.bis.org/publ/arpdf/ar2026e3.htm",
+    "https://www.bis.org/speeches/sp260828_slides.pdf"
+   ],
+   "aiAssisted": false,
    "lang": "en"
   }
  ],

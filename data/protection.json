@@ -1,0 +1,243 @@
+{
+  "schemes": {
+    "EU": {
+      "name": "EU deposit guarantee scheme of the bank's home country",
+      "limit": "€100,000",
+      "per": "per depositor per bank",
+      "local": true,
+      "src": [
+        "European Commission — Deposit guarantee schemes",
+        "https://finance.ec.europa.eu/banking/banking-regulation/deposit-guarantee-schemes_en"
+      ]
+    },
+    "NO": {
+      "name": "Norwegian Banks' Guarantee Fund (Bankenes sikringsfond)",
+      "limit": "NOK 2,000,000",
+      "per": "per depositor per bank",
+      "src": [
+        "Bankenes sikringsfond — How much is covered?",
+        "https://bankenessikringsfond.no/how-much/category953.html"
+      ]
+    },
+    "UK": {
+      "name": "Financial Services Compensation Scheme (FSCS)",
+      "limit": "£120,000",
+      "per": "per person per authorised bank",
+      "src": [
+        "Bank of England — FSCS deposit limit £120,000 from 1 December 2025",
+        "https://www.bankofengland.co.uk/news/2025/november/pra-confirms-fscs-deposit-limit-to-be-increased-to-120000-from-1-december"
+      ]
+    },
+    "US": {
+      "name": "Federal Deposit Insurance Corporation (FDIC)",
+      "limit": "$250,000",
+      "per": "per depositor per insured bank, for each account ownership category",
+      "src": [
+        "FDIC — Your insured deposits",
+        "https://fdic.gov/resources/deposit-insurance/brochures/insured-deposits"
+      ]
+    },
+    "CH": {
+      "name": "esisuisse (Swiss deposit insurance)",
+      "limit": "CHF 100,000",
+      "per": "per client per bank",
+      "src": [
+        "FINMA — Depositor protection",
+        "https://www.finma.ch/supervision/banks-and-securities-firms/depositor-protection"
+      ]
+    },
+    "AU": {
+      "name": "Financial Claims Scheme (FCS)",
+      "limit": "A$250,000",
+      "per": "per account holder per authorised deposit-taking institution",
+      "src": [
+        "APRA — Financial Claims Scheme",
+        "https://www.apra.gov.au/financial-claims-scheme-fcs"
+      ]
+    },
+    "CA": {
+      "name": "Canada Deposit Insurance Corporation (CDIC)",
+      "limit": "C$100,000",
+      "per": "per depositor per insured category per member institution",
+      "src": [
+        "CDIC — How deposit insurance works",
+        "https://www.cdic.ca/your-coverage/how-deposit-insurance-works/"
+      ]
+    },
+    "SG": {
+      "name": "Singapore Deposit Insurance Corporation (SDIC)",
+      "limit": "S$100,000",
+      "per": "per depositor per Scheme member",
+      "note": "Only Singapore-dollar deposits are covered. Foreign-currency deposits are not.",
+      "src": [
+        "MoneySense (Singapore Government) — Understanding deposit insurance",
+        "https://www.moneysense.gov.sg/understanding-deposit-insurance/"
+      ]
+    },
+    "HK": {
+      "name": "Hong Kong Deposit Protection Scheme (DPS)",
+      "limit": "HK$800,000",
+      "per": "per depositor per bank",
+      "note": "Only licensed banks are members. Deposits placed with a bank's offices outside Hong Kong are not protected.",
+      "src": [
+        "HKMA — Deposit Protection Scheme",
+        "https://www.hkma.gov.hk/eng/smart-consumers/deposits/"
+      ]
+    },
+    "IN": {
+      "name": "Deposit Insurance and Credit Guarantee Corporation (DICGC)",
+      "limit": "₹500,000 (₹5 lakh)",
+      "per": "per depositor per bank, principal and interest",
+      "src": [
+        "DICGC — A guide to deposit insurance",
+        "https://www.dicgc.org.in/node/120"
+      ]
+    },
+    "JP": {
+      "name": "Deposit Insurance Corporation of Japan (DICJ)",
+      "limit": "¥10 million plus interest",
+      "per": "per depositor per bank",
+      "note": "Non-interest-bearing deposits used for payments and settlement are protected in full. Foreign-currency deposits are not covered.",
+      "src": [
+        "Financial Services Agency (Japan) — Deposit insurance FAQ",
+        "https://www.fsa.go.jp/en/faq/banks/banks_c.html"
+      ]
+    },
+    "BR": {
+      "name": "Fundo Garantidor de Créditos (FGC)",
+      "limit": "R$250,000",
+      "per": "per CPF or CNPJ per financial institution or conglomerate",
+      "note": "There is also an overall cap of R$1 million per depositor every four years.",
+      "src": [
+        "FGC — Regulation of the Credit Guarantee Fund",
+        "https://fgc.org.br/documents/d/asset-library-52554/regulamento-fgc"
+      ]
+    },
+    "ZA": {
+      "name": "Corporation for Deposit Insurance (CODI)",
+      "limit": "R100,000",
+      "per": "per qualifying depositor per bank, principal and interest",
+      "src": [
+        "South African Reserve Bank — CODI frequently asked questions",
+        "https://www.resbank.co.za/en/home/what-we-do/Deposit-insurance/CODI-Frequently-Asked-Questions"
+      ]
+    }
+  },
+  "emoney": {
+    "EU": [
+      "European Commission — only banks join deposit guarantee schemes",
+      "https://finance.ec.europa.eu/banking/banking-regulation/deposit-guarantee-schemes_en"
+    ],
+    "UK": [
+      "FCA — payment and e-money firms are not covered by the FSCS",
+      "https://fca.org.uk/news/press-releases/proposed-new-rules-better-protect-customers-payments-firms"
+    ]
+  },
+  "countries": {
+    "Austria": "EU",
+    "Belgium": "EU",
+    "Bulgaria": "EU",
+    "Croatia": "EU",
+    "Cyprus": "EU",
+    "Czech Republic": "EU",
+    "Denmark": "EU",
+    "Estonia": "EU",
+    "Finland": "EU",
+    "France": "EU",
+    "Germany": "EU",
+    "Greece": "EU",
+    "Hungary": "EU",
+    "Ireland": "EU",
+    "Italy": "EU",
+    "Latvia": "EU",
+    "Lithuania": "EU",
+    "Luxembourg": "EU",
+    "Malta": "EU",
+    "Netherlands": "EU",
+    "Poland": "EU",
+    "Portugal": "EU",
+    "Romania": "EU",
+    "Slovakia": "EU",
+    "Slovenia": "EU",
+    "Spain": "EU",
+    "Sweden": "EU",
+    "Iceland": "EU",
+    "Liechtenstein": "EU",
+    "Norway": "NO",
+    "United Kingdom": "UK",
+    "United States": "US",
+    "Switzerland": "CH",
+    "Australia": "AU",
+    "Canada": "CA",
+    "Singapore": "SG",
+    "Hong Kong": "HK",
+    "India": "IN",
+    "Japan": "JP",
+    "Brazil": "BR",
+    "South Africa": "ZA"
+  },
+  "euro": [
+    "Austria",
+    "Belgium",
+    "Croatia",
+    "Cyprus",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Netherlands",
+    "Portugal",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Bulgaria"
+  ],
+  "profiles": {
+    "2": {
+      "kind": "deposit",
+      "scheme": "UK",
+      "entity": "Revolut Bank UK Ltd",
+      "note": "Customers who joined before the UK bank launch may still hold an e-money account with Revolut Ltd, which is safeguarded but not covered by the FSCS.",
+      "src": [
+        "Revolut — Revolut launches UK bank (11 March 2026)",
+        "https://www.revolut.com/en-NL/news/revolut_launches_uk_bank/"
+      ]
+    },
+    "360": {
+      "kind": "passthrough",
+      "limit": "$250,000",
+      "entity": "Sutton Bank, The Bancorp Bank, N.A. and Wells Fargo Bank, N.A. (partner banks)",
+      "note": "Cash App is not a bank. With a Cash App Card or a sponsored account, the balance may be eligible for FDIC pass-through insurance through partner banks, subject to terms.",
+      "src": [
+        "Cash App — Is Cash App a bank?",
+        "https://cash.app/learn/getting-started/is-cash-app-a-bank"
+      ]
+    },
+    "121": {
+      "kind": "skip"
+    },
+    "317": {
+      "kind": "skip"
+    },
+    "187": {
+      "kind": "skip",
+      "why": "PicPay: wallet balance is a payment account — FGC coverage of the balance not verified"
+    },
+    "302": {
+      "kind": "skip",
+      "why": "PagBank: account balance coverage by FGC not verified"
+    },
+    "549": {
+      "kind": "skip",
+      "why": "Caixa Econômica Federal: FGC membership not verified"
+    }
+  },
+  "updated": "2026-12-11"
+}

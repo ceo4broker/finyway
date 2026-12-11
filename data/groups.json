@@ -1,0 +1,488 @@
+{
+ "revolut": {
+  "name": "Revolut",
+  "brands": [
+   "Revolut"
+  ],
+  "holding": {
+   "name": "Revolut Group Holdings Ltd",
+   "country": "United Kingdom",
+   "note": "Parent company, registered number 12743269",
+   "url": "https://www.revolut.com/news/",
+   "profiles": []
+  },
+  "members": [
+   {
+    "name": "Revolut Bank UAB",
+    "country": "Lithuania",
+    "lic": "Bank",
+    "regs": "ECB, Bank of Lithuania",
+    "profiles": [
+     1
+    ],
+    "brands": [
+     "Revolut"
+    ],
+    "url": "https://help.revolut.com/en-NL/"
+   },
+   {
+    "name": "Revolut Bank UK Ltd",
+    "country": "United Kingdom",
+    "lic": "Bank",
+    "regs": "PRA, FCA",
+    "profiles": [
+     2
+    ],
+    "brands": [
+     "Revolut"
+    ],
+    "note": "Left mobilisation and launched as a UK bank on 11 March 2026",
+    "url": "https://www.revolut.com/en-NL/news/revolut_launches_uk_bank/"
+   },
+   {
+    "name": "Revolut Ltd",
+    "country": "United Kingdom",
+    "lic": "EMI",
+    "regs": "FCA",
+    "profiles": [
+     562
+    ],
+    "brands": [
+     "Revolut"
+    ],
+    "note": "E-money institution, FCA firm reference 900562",
+    "url": "https://help.revolut.com/en-IE/help/"
+   },
+   {
+    "name": "Revolut Securities Europe UAB",
+    "country": "Lithuania",
+    "lic": "Investment firm",
+    "regs": "Bank of Lithuania",
+    "profiles": [],
+    "brands": [
+     "Revolut"
+    ],
+    "serves": [
+     [
+      1,
+      "Stocks and ETFs"
+     ]
+    ],
+    "url": "https://help.revolut.com/en-IE/help/"
+   },
+   {
+    "name": "Revolut Digital Assets Europe Ltd",
+    "country": "Cyprus",
+    "lic": "Crypto-asset service provider (MiCA)",
+    "regs": "CySEC",
+    "profiles": [],
+    "brands": [
+     "Revolut"
+    ],
+    "serves": [
+     [
+      1,
+      "Crypto buying and selling"
+     ]
+    ],
+    "url": "https://help.revolut.com/en-NL/"
+   },
+   {
+    "name": "Revolut Insurance Europe UAB",
+    "country": "Lithuania",
+    "lic": "Insurance",
+    "regs": "Bank of Lithuania",
+    "profiles": [],
+    "brands": [
+     "Revolut"
+    ],
+    "serves": [
+     [
+      1,
+      "Insurance"
+     ]
+    ],
+    "url": "https://help.revolut.com/en-NL/"
+   }
+  ],
+  "partners": [],
+  "sources": [
+   [
+    "Revolut Group Holdings Ltd — Annual Report 2025",
+    "https://assets.revolut.com/pdf/annualreport2025.pdf"
+   ],
+   [
+    "Revolut — Revolut launches UK bank (11 March 2026)",
+    "https://www.revolut.com/en-NL/news/revolut_launches_uk_bank/"
+   ],
+   [
+    "Revolut Help — legal entities in the EEA",
+    "https://help.revolut.com/en-NL/"
+   ],
+   [
+    "Revolut Help — investment and crypto providers",
+    "https://help.revolut.com/en-IE/help/"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ "block": {
+  "name": "Block",
+  "brands": [
+   "Cash App",
+   "Square",
+   "Afterpay"
+  ],
+  "holding": {
+   "name": "Block, Inc.",
+   "country": "United States",
+   "note": "Parent company; also operates Cash App and Square as a licensed money transmitter",
+   "url": "https://block.xyz/",
+   "profiles": [
+    360,
+    133
+   ]
+  },
+  "members": [
+   {
+    "name": "Afterpay Australia Pty Ltd",
+    "country": "Australia",
+    "lic": "Buy now, pay later",
+    "regs": "ASIC",
+    "profiles": [
+     229
+    ],
+    "brands": [
+     "Afterpay"
+    ],
+    "url": "https://www.afterpay.com/en-AU"
+   },
+   {
+    "name": "Square Financial Services, Inc.",
+    "country": "United States",
+    "lic": "Industrial bank (Utah)",
+    "regs": "FDIC",
+    "profiles": [],
+    "brands": [
+     "Cash App"
+    ],
+    "serves": [
+     [
+      360,
+      "Borrow loans"
+     ]
+    ],
+    "url": "https://cash.app/us/en/legal/sfs-borrow-loan-agreement"
+   },
+   {
+    "name": "Cash App Investing LLC",
+    "country": "United States",
+    "lic": "Broker-dealer",
+    "regs": "SEC, FINRA",
+    "profiles": [],
+    "brands": [
+     "Cash App"
+    ],
+    "serves": [
+     [
+      360,
+      "Stocks"
+     ]
+    ],
+    "url": "https://cash.app/legal/formcrs"
+   }
+  ],
+  "partners": [
+   {
+    "name": "Sutton Bank",
+    "role": "Card issuer",
+    "service": "Issues the Cash App Card (prepaid and Visa Debit Flex)",
+    "brands": [
+     "Cash App"
+    ],
+    "url": "https://cash.app/us/en/legal/affiliate"
+   },
+   {
+    "name": "The Bancorp Bank, N.A.",
+    "role": "Card issuer, balances",
+    "service": "Issues Visa Debit Flex cards; FDIC pass-through for balances",
+    "brands": [
+     "Cash App"
+    ],
+    "url": "https://cash.app/learn/getting-started/is-cash-app-a-bank"
+   },
+   {
+    "name": "Wells Fargo Bank, N.A.",
+    "role": "Balances",
+    "service": "Holds Cash App balances; FDIC pass-through insurance",
+    "brands": [
+     "Cash App"
+    ],
+    "url": "https://cash.app/learn/getting-started/is-cash-app-a-bank"
+   }
+  ],
+  "sources": [
+   [
+    "Cash App — Is Cash App a bank?",
+    "https://cash.app/learn/getting-started/is-cash-app-a-bank"
+   ],
+   [
+    "Cash App — disclosures (card issuers)",
+    "https://cash.app/us/en/legal/affiliate"
+   ],
+   [
+    "Cash App — Borrow loan agreement (Square Financial Services)",
+    "https://cash.app/us/en/legal/sfs-borrow-loan-agreement"
+   ],
+   [
+    "Cash App Investing — Form CRS",
+    "https://cash.app/legal/formcrs"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ "paypal": {
+  "name": "PayPal",
+  "brands": [
+   "PayPal",
+   "Venmo",
+   "Braintree"
+  ],
+  "holding": {
+   "name": "PayPal Holdings, Inc.",
+   "country": "United States",
+   "note": "Parent company",
+   "url": "https://about.pypl.com/",
+   "profiles": [
+    127
+   ]
+  },
+  "members": [
+   {
+    "name": "PayPal, Inc.",
+    "country": "United States",
+    "lic": "Money transmitter",
+    "regs": "US state regulators",
+    "profiles": [
+     359,
+     233
+    ],
+    "brands": [
+     "Venmo",
+     "Braintree",
+     "PayPal"
+    ],
+    "url": "https://venmo.com/legal/crypto-terms"
+   },
+   {
+    "name": "PayPal (Europe) S.à r.l. et Cie, S.C.A.",
+    "country": "Luxembourg",
+    "lic": "Bank",
+    "regs": "CSSF",
+    "profiles": [],
+    "brands": [
+     "PayPal"
+    ],
+    "note": "Credit institution; trade register R.C.S. Luxembourg B 118 349",
+    "url": "https://www.paypal.com/lu/webapps/mpp/about?locale.x=en_LU"
+   },
+   {
+    "name": "PayPal Digital, Inc.",
+    "country": "United States",
+    "lic": "Crypto services",
+    "regs": "",
+    "profiles": [],
+    "brands": [
+     "Venmo",
+     "PayPal"
+    ],
+    "serves": [
+     [
+      359,
+      "Crypto buying, selling and transfers (from 19 May 2026)"
+     ]
+    ],
+    "url": "https://help.venmo.com/cs/articles/cryptocurrency-faq-vhel141"
+   }
+  ],
+  "partners": [],
+  "sources": [
+   [
+    "PayPal Luxembourg — About us",
+    "https://www.paypal.com/lu/webapps/mpp/about?locale.x=en_LU"
+   ],
+   [
+    "Venmo — Cryptocurrency FAQ",
+    "https://help.venmo.com/cs/articles/cryptocurrency-faq-vhel141"
+   ],
+   [
+    "Venmo — Crypto terms",
+    "https://venmo.com/legal/crypto-terms"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ "capitalone": {
+  "name": "Capital One",
+  "brands": [
+   "Capital One",
+   "Discover",
+   "Brex"
+  ],
+  "holding": {
+   "name": "Capital One Financial Corporation",
+   "country": "United States",
+   "note": "Parent company; bought Discover (May 2025) and Brex (April 2026)",
+   "url": "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/",
+   "profiles": []
+  },
+  "members": [
+   {
+    "name": "Capital One, N.A.",
+    "country": "United States",
+    "lic": "National bank",
+    "regs": "OCC, FDIC",
+    "profiles": [
+     374,
+     251
+    ],
+    "brands": [
+     "Capital One",
+     "Discover"
+    ],
+    "note": "Discover Bank merged into Capital One, N.A. in May 2025",
+    "url": "https://www.discover.com/faqs/discover-online-banking-capital-one-discover-merger"
+   },
+   {
+    "name": "Brex Inc.",
+    "country": "United States",
+    "lic": "Fintech (not a bank)",
+    "regs": "",
+    "profiles": [
+     110
+    ],
+    "brands": [
+     "Brex"
+    ],
+    "note": "Acquired by Capital One on 7 April 2026",
+    "url": "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/"
+   }
+  ],
+  "partners": [],
+  "sources": [
+   [
+    "Capital One — Capital One completes acquisition of Brex (7 April 2026)",
+    "https://www.capitalone.com/about/newsroom/capital-one-completes-acquisition-of-brex/"
+   ],
+   [
+    "Capital One Financial Corp — Form 10-Q, Q3 2026",
+    "https://www.sec.gov/Archives/edgar/data/0000927628/000092762826000152/cof-20260930.htm"
+   ],
+   [
+    "Discover — Capital One and Discover merger FAQ",
+    "https://www.discover.com/faqs/discover-online-banking-capital-one-discover-merger"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ "wirex": {
+  "name": "Wirex",
+  "brands": [
+   "Wirex"
+  ],
+  "holding": {
+   "name": "Wirex Limited",
+   "country": "United Kingdom",
+   "note": "Licensed e-money institution (FCA); runs both the personal and the business profile",
+   "url": "https://wirexapp.com",
+   "profiles": [
+    142,
+    574
+   ]
+  },
+  "members": [],
+  "partners": [],
+  "sources": [
+   [
+    "Wirex — official website",
+    "https://wirexapp.com"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ "paysera": {
+  "name": "Paysera",
+  "brands": [
+   "Paysera"
+  ],
+  "holding": {
+   "name": "Paysera LT, UAB",
+   "country": "Lithuania",
+   "note": "Licensed e-money institution (Bank of Lithuania); runs both the personal and the business profile",
+   "url": "https://www.paysera.com",
+   "profiles": [
+    124,
+    575
+   ]
+  },
+  "members": [],
+  "partners": [],
+  "sources": [
+   [
+    "Paysera — official website",
+    "https://www.paysera.com"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ "genome": {
+  "name": "Genome",
+  "brands": [
+   "Genome"
+  ],
+  "holding": {
+   "name": "UAB Maneuver LT",
+   "country": "Lithuania",
+   "note": "Licensed e-money institution (Bank of Lithuania); runs both the personal and the business profile",
+   "url": "https://genome.eu",
+   "profiles": [
+    139,
+    576
+   ]
+  },
+  "members": [],
+  "partners": [],
+  "sources": [
+   [
+    "Genome — official website",
+    "https://genome.eu"
+   ]
+  ],
+  "updated": "2026-12-10"
+ },
+ "satchel": {
+  "name": "Satchel",
+  "brands": [
+   "Satchel"
+  ],
+  "holding": {
+   "name": "UAB SatchelPay",
+   "country": "Lithuania",
+   "note": "Licensed e-money institution (Bank of Lithuania); runs both the personal and the business profile",
+   "url": "https://satchel.eu",
+   "profiles": [
+    141,
+    577
+   ]
+  },
+  "members": [],
+  "partners": [],
+  "sources": [
+   [
+    "Satchel — official website",
+    "https://satchel.eu"
+   ]
+  ],
+  "updated": "2026-12-10"
+ }
+}
