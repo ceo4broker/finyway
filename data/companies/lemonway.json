@@ -1,0 +1,117 @@
+{
+ "id": 287,
+ "name": "Lemonway",
+ "country": "France",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing"
+ ],
+ "ctype": [
+  "PI"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "detail": {
+  "desc": "Lemonway is a Paris-based pan-European payment institution, authorised by the ACPR since 2012 (number 16568) and passported to 29 countries, serving 400+ marketplaces and crowdfunding platforms such as Decathlon's marketplaces and SNCF Connect with pay-ins, segregated e-wallets for sellers, KYC and payouts. In 2025 it bought PayGreen's e-commerce business and is expanding into e-commerce and cards. Its website states that, under Bank of Italy directives, it cannot currently take on new Italian partners or offer new products in Italy. No crypto services were found.",
+  "fullName": "Lemonway SAS",
+  "website": "https://www.lemonway.com",
+  "founded": 2007,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "French",
+   "English",
+   "German",
+   "Italian"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes",
+   "International Transfers"
+  ],
+  "regulators": [
+   "ACPR"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "area": {
+   "Europe": "France"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "transfers",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Marketplace specialist",
+    "Wallets, KYC and split payouts for platforms"
+   ],
+   [
+    "EU passport",
+    "Licensed by the ACPR and passported to 29 countries"
+   ]
+  ],
+  "cons": [
+   [
+    "Italy restriction",
+    "Cannot onboard new Italian partners under Bank of Italy directives"
+   ],
+   [
+    "Quote-based pricing",
+    "Fees agreed individually"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Lemonway: clients (ACPR 16568)",
+   "https://www.lemonway.com/en/clients"
+  ],
+  [
+   "Lemonway: about (Italy restriction)",
+   "https://lemonway.com/en/about-lemonway"
+  ],
+  [
+   "Lemonway: acquires PayGreen",
+   "https://lemonway.com/en/press/PayGreens-Business-Acquisition"
+  ],
+  [
+   "Lemonway: new chapter 2026",
+   "https://www.lemonway.com/en/press/Lemonway-kyc-ai-cards-new-chapter"
+  ],
+  [
+   "European Purpose: Lemonway",
+   "https://europeanpurpose.com/tool/lemonway"
+  ],
+  [
+   "La Fabrique du Net: Lemonway 2026",
+   "https://www.lafabriquedunet.fr/logiciel/lemonway"
+  ],
+  [
+   "Lemonway — prohibited activities",
+   "https://support.lemonway.com/hc/en-us/articles/360020013757-What-activities-are-Prohibited-at-Lemonway"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false
+}

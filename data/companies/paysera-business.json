@@ -1,0 +1,121 @@
+{
+  "id": 575,
+  "name": "Paysera Business",
+  "country": "Lithuania",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "EMI",
+    "Payment Gateway"
+  ],
+  "license": "E-Money Institutions (EMIs)",
+  "comm": "Low",
+  "cur": [
+    "EUR",
+    "USD",
+    "GBP",
+    "PLN"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Paysera Business is the business account of Paysera LT, Lithuania's first licensed electronic money institution (licence No. 1, 2012), used by tens of thousands of businesses in the Baltics and beyond. Companies get a multi-currency IBAN account in 20+ currencies, instant SEPA transfers 24/7, international transfers to 180+ countries, Visa cards, currency exchange and online payment collection for e-shops (payment initiation and card acceptance). Account opening is free for companies registered in SEPA countries (€10 for others) with a €5 monthly fee; opening takes a few business days because of KYC checks. No crypto services were found. It is supervised by the Bank of Lithuania.",
+    "fullName": "Paysera LT, UAB",
+    "website": "https://www.paysera.lt/v2/en-LT/business-solutions",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English",
+      "Lithuanian",
+      "Russian",
+      "Polish"
+    ],
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "SEPA / SEPA Instant",
+      "SWIFT"
+    ],
+    "features": [
+      "Currency exchange",
+      "International Transfers",
+      "Acquiring bank"
+    ],
+    "products": [],
+    "regulators": [
+      "BoL"
+    ],
+    "area": {
+      "Global": "100+ countries"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Low fees",
+        "€5 a month for EU companies"
+      ],
+      [
+        "Payment collection",
+        "Accept payments for online shops"
+      ]
+    ],
+    "cons": [
+      [
+        "KYC takes days",
+        "Account opening not instant"
+      ],
+      [
+        "No crypto",
+        "No crypto services"
+      ]
+    ],
+    "na": [
+      "Products",
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Paysera: business fees (opening, €5 monthly)",
+      "https://paysera.lt/v2/en-LT/fees/account-management-and-identification-business"
+    ],
+    [
+      "Paysera: Paysera vs banks 2026",
+      "https://www.paysera.lt/v2/en-LT/blog/business-account-lithuania-paysera-vs-banks-2026"
+    ],
+    [
+      "Paysera: home (180 countries, SEPA Instant)",
+      "https://paysera.lt/v2/en-LT/index"
+    ],
+    [
+      "Bank of Lithuania: Paysera LT e-money licence No. 1",
+      "https://www.lb.lt/en/frd/view_license?id=251"
+    ],
+    [
+      "Statrys: Paysera review (20+ currencies)",
+      "https://statrys.com/reviews/business-bank-accounts/paysera-review"
+    ],
+    [
+      "Paysera — business accounts for SEPA, non-SEPA and international companies",
+      "https://paysera.lt/v2/en-LT/fees/account-management-and-identification-business"
+    ],
+    [
+      "Paysera — services in more than 100 countries",
+      "https://www.paysera.lt/v2/en-LT/about"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

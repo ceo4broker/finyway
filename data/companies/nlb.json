@@ -1,0 +1,119 @@
+{
+ "id": 482,
+ "name": "NLB",
+ "country": "Slovenia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "NLB (Nova Ljubljanska Banka) is the largest banking and financial group in Slovenia and the largest group headquartered in Southeast Europe, led by CEO Blaž Brodnjak, with seven banks in Slovenia, Bosnia and Herzegovina, Montenegro, Kosovo, North Macedonia, Serbia and Croatia. It has earned more than half a billion euros a year for three years running and €412 million in the first nine months of 2026; over 60% of its clients use digital channels and 36% of core products are sold digitally. NLB d.d. is listed in Ljubljana and London. No crypto services were found. It is supervised by the ECB and Banka Slovenije.",
+  "fullName": "Nova Ljubljanska Banka d.d., Ljubljana",
+  "website": "https://www.nlb.si",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Slovenian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BS"
+  ],
+  "area": {
+   "Europe": "Slovenia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Regional leader",
+    "Banks in seven SEE countries"
+   ],
+   [
+    "Digital growth",
+    "Over 60% of clients digital"
+   ]
+  ],
+  "cons": [
+   [
+    "Slovenia focus",
+    "Retail mainly for local residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "NLB: investor relations (largest in Slovenia, 9M 2026)",
+   "https://www.nlbgroup.com/int-en/investor-relations"
+  ],
+  [
+   "NLB: FY2025 results (CEO)",
+   "https://www.nlbgroup.com/int-en/media-center/press-releases/2026/press-release-12-02-2026"
+  ],
+  [
+   "Investegate: NLB digital penetration",
+   "https://www.investegate.co.uk/announcement/rns/nova-ljubljanska-banka-d-d-ljubljana--nlb/results-at-15-rote-confirm-resilience-/9428220"
+  ],
+  [
+   "Svet24: NLB half a billion profit third year",
+   "https://svet24.si/novice/gospodarstvo/nlb-poslovanje-dobicek-pol-milijarde-1879845"
+  ],
+  [
+   "Investegate: NLB H1 2026",
+   "https://www.investegate.co.uk/announcement/rns/nova-ljubljanska-banka-d-d-ljubljana--nlb/half-year-financial-report/9708730"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

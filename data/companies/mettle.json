@@ -1,0 +1,86 @@
+{
+ "id": 121,
+ "name": "Mettle",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Mettle is a free business account from NatWest for UK sole traders and limited companies with up to two owners, with FreeAgent accounting included; Mettle+ costs £4 a month. Bank accounts are provided by National Westminster Bank plc (FSCS-protected); some e-money accounts by PPS (Prepay Technologies Ltd).",
+  "fullName": "National Westminster Bank plc (trading as Mettle)",
+  "idn": "00929027",
+  "website": "https://www.mettle.co.uk",
+  "regulators": [
+   "PRA",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "crypto",
+   "mobile",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free business account with accounting software"
+   ]
+  ],
+  "cons": [
+   [
+    "No Remote Onboarding",
+    "Only UK-based businesses with UK tax-resident owners"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Mettle",
+   "https://www.mettle.co.uk/"
+  ],
+  [
+   "Companies House 00929027 (NatWest)",
+   "https://find-and-update.company-information.service.gov.uk/company/00929027"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

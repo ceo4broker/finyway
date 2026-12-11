@@ -1,0 +1,120 @@
+{
+ "id": 520,
+ "name": "Maybank",
+ "country": "Malaysia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "MYR",
+  "SGD",
+  "IDR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Maybank (Malayan Banking Berhad) is Malaysia's largest bank and a leading ASEAN group, led by President and Group CEO Datuk Seri Khairussaleh Ramli, with major operations in Malaysia, Singapore and Indonesia. Its MAE app — Malaysia's number-one mobile banking app with about 10.7 million users and over RM4 trillion processed since 2020 — offers Global Access multi-currency accounts in 18 currencies with zero conversion fees; an upgraded MAE is rolling out first in Indonesia. It earned about RM10.5 billion in 2025 with ROE of 11.7% and is starting its ROAR30 strategy. No crypto services were found. It is supervised by Bank Negara Malaysia.",
+  "fullName": "Malayan Banking Berhad",
+  "website": "https://www.maybank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Malay",
+   "English",
+   "Chinese"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BNM"
+  ],
+  "area": {
+   "Asia": "Malaysia, Singapore, Indonesia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Malaysia's top app",
+    "MAE with 10.7 million users"
+   ],
+   [
+    "Multi-currency",
+    "Global Access in 18 currencies"
+   ]
+  ],
+  "cons": [
+   [
+    "Lower growth",
+    "Profit growth around 4%"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Says: MAE 10.7 million users, RM4 trillion",
+   "https://says.com/my/tech/tech-news/maybank-4-trillion-digital-transactions"
+  ],
+  [
+   "Maybank: 2025 report (Global Access, 18 currencies)",
+   "https://www.jpx.co.jp/equities/products/tpbm/announcement/detail/nlsgeu000002bk1b-att/t13vrt0000016tkj.pdf"
+  ],
+  [
+   "The Asian Banker: Maybank ROE, ROAR30",
+   "https://www.theasianbanker.com/updates-and-articles/maybank-hits-11-7-roe-as-corridor-banking-and-deposit-repricing-reshape-earnings"
+  ],
+  [
+   "Lowyat: MAE upgrade (CEO Khairussaleh Ramli)",
+   "https://www.lowyat.net/2026/379195/maybank-not-replacing-mae/"
+  ],
+  [
+   "Quartr: Maybank 2025 net profit",
+   "https://quartr.com/events/malayan-banking-berhad-maybank-q1-2026_F9PpRgaB"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

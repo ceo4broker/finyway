@@ -1,0 +1,115 @@
+{
+ "id": 244,
+ "name": "Nexi",
+ "country": "Italy",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "Payment Processor"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "DKK",
+  "NOK",
+  "SEK",
+  "PLN",
+  "CHF"
+ ],
+ "detail": {
+  "desc": "Nexi S.p.A. is a Milan-based European paytech listed on Euronext Milan since 2019 and, after merging with Nets and SIA, Europe's biggest payments group by transactions. It serves merchants (acquiring, POS and SmartPOS, e-commerce, Tap to Pay), banks (card issuing and processing) and digital banking and instant-payment infrastructure, and supports Wero, pagoPA and the digital euro. FY2025 revenue was about €3.59 billion, with Merchant Solutions roughly 57%; CDP Equity is its largest shareholder. Italian payment services are provided by Nexi Payments S.p.A. under Bank of Italy supervision. No crypto services were found.",
+  "fullName": "Nexi S.p.A.",
+  "website": "https://www.nexigroup.com",
+  "founded": 2017,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Italian",
+   "English",
+   "German",
+   "Danish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Authorities",
+   "Products",
+   "International Transfers"
+  ],
+  "regulators": [
+   "BdI"
+  ],
+  "area": {
+   "Europe": "Italy"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "founded",
+   "languages",
+   "cards",
+   "regulators",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "European scale",
+    "Biggest payments group in Europe by transactions"
+   ],
+   [
+    "Banks and merchants",
+    "Acquiring, issuing processing and instant payments"
+   ]
+  ],
+  "cons": [
+   [
+    "Slow growth",
+    "Merchant revenue under pressure from bank partner losses"
+   ],
+   [
+    "Enterprise pricing",
+    "Fees agreed individually or via partner banks"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Nexi: FY2025 results",
+   "https://www.emarketstorage.it/sites/default/files/comunicati/2026-03/20260305_178185.pdf"
+  ],
+  [
+   "Nexi: interim report H1 2026",
+   "https://www.nexigroup.com/content/dam/corp/downloads/investors/financial-results/2026/jul-29/12-08-26-Consolidated%20Interim%20Financial%20Report%20as%20at%2030%20June%202026.pdf"
+  ],
+  [
+   "Euronext/Reuters: Nexi confirms 2026 outlook",
+   "https://live.euronext.com/it/node/12901553"
+  ],
+  [
+   "Finance Magnates: Nexi H1 2026",
+   "https://www.financemagnates.com/fintech/payments/nexi-merchant-transactions-rise-56-as-segment-revenue-falls/"
+  ],
+  [
+   "Nexi: media relations (digital euro, Wero)",
+   "https://www.nexigroup.com/en/media-relations/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false
+}

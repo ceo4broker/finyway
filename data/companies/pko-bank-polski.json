@@ -1,0 +1,120 @@
+{
+ "id": 406,
+ "name": "PKO Bank Polski",
+ "country": "Poland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "PLN",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "PKO Bank Polski is Poland's largest bank, with 12.5 million customers, assets of more than PLN 620 billion and branches within 5 km of 75% of Poles; its IKO mobile app handles about a million transfers a day and lets customers open personal and business accounts remotely via mObywatel, and it won six categories in the 2026 'Instytucja Roku' ranking including best mobile app. It earned PLN 10.7 billion in 2025 and PLN 8.22 billion in the first nine months of 2026, growing financing by double digits, and offers PKO Allegro KLIK payments on Allegro. No crypto services were found.",
+  "fullName": "Powszechna Kasa Oszczędności Bank Polski S.A.",
+  "website": "https://www.pkobp.pl",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Polish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "KNF"
+  ],
+  "area": {
+   "Europe": "Poland"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Market leader",
+    "Largest bank in Poland"
+   ],
+   [
+    "Top mobile app",
+    "IKO voted best mobile app"
+   ]
+  ],
+  "cons": [
+   [
+    "CHF loan legacy",
+    "Still provisions for Swiss franc loan risk"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "PKO BP: 12.5 million customers, awards",
+   "https://www.pkobp.pl/media/aktualnosci/informacje-o-banku/pko-bank-polski-z-rekordowym-wynikiem-w-11-edycji-rankingu-instytucja-roku"
+  ],
+  [
+   "PKO BP: 2025 results",
+   "https://www.pkobp.pl/en/investor-relations/financial-reports/2025-annual-report"
+  ],
+  [
+   "PKO BP: Q3 2026 market share",
+   "https://www.pkobp.pl/media/aktualnosci/wyniki-finansowe/pko-bank-polski-zwieksza-udzialy-w-rynku-szymon-midera-konsekwentnie-rosniemy-i-patrzymy-dalej-z-optymizmem"
+  ],
+  [
+   "PKO BP: Q3 2026 results",
+   "https://www.pkobp.pl/relacje-inwestorskie/wyniki-finansowe/raport-okresowy-za-iii-kwartal-2026-r"
+  ],
+  [
+   "PKO BP: IKO app (Złoty Bankier)",
+   "https://www.pkobp.pl/media/aktualnosci/informacje-o-banku/pko-bank-polski-na-podium-zlotego-bankiera"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

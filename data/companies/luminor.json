@@ -1,0 +1,121 @@
+{
+ "id": 405,
+ "name": "Luminor",
+ "country": "Estonia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Luminor is the third-largest banking group in the Baltics, headquartered in Tallinn and serving individuals, families and companies in Estonia, Latvia and Lithuania; it was created in 2017 by merging the Baltic operations of Nordea and DNB and has been majority-owned by Blackstone-managed funds (about 80%) with DNB holding about 20%. In July 2026 Hungary's OTP Bank agreed to buy 100% of Luminor, subject to regulatory approval. It reported 2025 net profit of about $184 million and total assets of about €16 billion, and in the first half of 2026 its consumer lending doubled and mortgage sales rose 10%. Luminor is supervised by the European Central Bank. No crypto services were found.",
+  "fullName": "Luminor Bank AS",
+  "website": "https://www.luminor.ee",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Estonian",
+   "Latvian",
+   "Lithuanian",
+   "English",
+   "Russian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB"
+  ],
+  "area": {
+   "Europe": "Estonia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Pan-Baltic bank",
+    "Top three in the Baltic region"
+   ],
+   [
+    "New strategic owner",
+    "OTP Bank acquisition agreed"
+   ]
+  ],
+  "cons": [
+   [
+    "Ownership change",
+    "Sale to OTP pending approval"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "OTP Bank: to acquire Luminor",
+   "https://en.otpbank.com.ua/about/news/536110/"
+  ],
+  [
+   "Fintech Futures: OTP to buy Luminor (history)",
+   "https://www.fintechfutures.com/m-a/otp-bank-to-acquire-luminor"
+  ],
+  [
+   "IBS Intelligence: Luminor (ECB, 2025 profit)",
+   "https://ibsintelligence.com/?p=575267"
+  ],
+  [
+   "Finance Latvia: Luminor Q2 2026",
+   "https://www.financelatvia.eu/?p=37080"
+  ],
+  [
+   "Wikipedia: Luminor Bank (owners, assets)",
+   "https://en.wikipedia.org/wiki/Luminor_Bank"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

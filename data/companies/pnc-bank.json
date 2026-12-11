@@ -1,0 +1,115 @@
+{
+ "id": 534,
+ "name": "PNC Bank",
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "PNC is one of the largest diversified US financial services companies, headquartered in Pittsburgh and led by Chairman and CEO Bill Demchak, with a coast-to-coast retail branch network plus corporate, institutional and asset-management businesses and offices in four countries outside the US. In January 2026 it acquired FirstBank (Colorado and Arizona, $26 billion in assets) and in June 2026 converted about 780,000 customers and 95 branches into PNC Bank. It earned $7.0 billion in 2025 and $2.1 billion in Q2 2026. No crypto services for customers were found. PNC Bank, National Association, is supervised by the OCC; deposits are FDIC-insured.",
+  "fullName": "PNC Bank, National Association",
+  "website": "https://www.pnc.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OCC",
+   "FDIC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Coast-to-coast branches",
+    "National retail network"
+   ],
+   [
+    "Strong growth",
+    "FirstBank added in 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "US only",
+    "Retail accounts for US residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "SEC: PNC Q3 2026 financial supplement (business, FirstBank)",
+   "https://www.sec.gov/Archives/edgar/data/0000713676/000162828026065936/q32026financialsupplement.htm"
+  ],
+  [
+   "SEC: PNC 10-Q Q3 2026 (FirstBank conversion)",
+   "https://www.sec.gov/Archives/edgar/data/0000713676/000162828026069377/pnc-20260930.htm"
+  ],
+  [
+   "SEC: PNC Q2 2026 highlights (Bill Demchak)",
+   "https://www.sec.gov/Archives/edgar/data/0000713676/000162828026048244/q22026financialhighlightsa.htm"
+  ],
+  [
+   "SEC: PNC full year 2025",
+   "https://www.sec.gov/Archives/edgar/data/713676/000071367626000006/q42025financialhighlightsa.htm"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,108 @@
+{
+  "id": 204,
+  "name": "M-Pesa",
+  "country": "Kenya",
+  "seg": [
+    "Individuals",
+    "Legal Entities"
+  ],
+  "focus": [
+    "Cross-border Payments"
+  ],
+  "ctype": [
+    "Digital Wallet",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "crypto": false,
+  "comm": "Medium-High",
+  "cur": [
+    "KES"
+  ],
+  "detail": {
+    "desc": "M-Pesa is Safaricom's mobile money service, launched in Kenya in 2007 and now used by over 40 million customers; in the year to March 2026 it processed 46.4 billion transactions worth KSh41.7 trillion. Customers send money, pay bills and merchants (Lipa na M-PESA, Pochi la Biashara), withdraw cash at agents and use the Fuliza overdraft (1% access fee plus a daily maintenance fee), savings and investment products such as Ziidi MMF; M-Pesa Global and a PayPal integration handle international payments. Transfers up to KSh100 are free, larger ones carry tiered fees, which the Central Bank of Kenya is pushing to cut. M-Pesa is regulated by the Central Bank of Kenya. No crypto services were found.",
+    "fullName": "Safaricom PLC",
+    "website": "https://www.safaricom.co.ke",
+    "founded": 2007,
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "features": [
+      "Overdrafts",
+      "International Transfers"
+    ],
+    "na": [
+      "Authorities",
+      "Card Networks / Card Schemes",
+      "Products"
+    ],
+    "regulators": [
+      "CBK KE"
+    ],
+    "area": {
+      "Africa": "Kenya"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-High",
+    "unverified": [
+      "languages",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Ubiquitous",
+        "Used by most Kenyan adults; huge agent network"
+      ],
+      [
+        "Free small transfers",
+        "No fee on transfers up to KSh100"
+      ]
+    ],
+    "cons": [
+      [
+        "Hidden Fees & Commissions",
+        "Tiered transfer and withdrawal fees; Fuliza daily charges"
+      ],
+      [
+        "Kenya focus",
+        "Built for Kenya; limited use abroad"
+      ]
+    ],
+    "transfers": [
+      "M-Pesa"
+    ]
+  },
+  "refs": [
+    [
+      "Standard: M-PESA 46.41 billion transactions",
+      "https://www.standardmedia.co.ke/business/article/2001562463/kenya-s-digital-payments-industry-evolves-as-new-players-enter-market"
+    ],
+    [
+      "WeeTracker: M-Pesa 40 million customers",
+      "https://weetracker.com/2026/11/10/m-pesas-dominance-in-kenyas-digital-payments-landscape/"
+    ],
+    [
+      "Citizen Digital: CBK moves to cut M-Pesa charges",
+      "https://www.citizen.digital/business/cbk-moves-to-slash-m-pesa-airtel-money-transfer-charges-n370577"
+    ],
+    [
+      "Kenya Times: Fuliza charges",
+      "https://thekenyatimes.com/business/m-pesa-fuliza-charges-across-all-loan-bands/"
+    ],
+    [
+      "HapaKenya: M-Pesa charges 2026 (international payments)",
+      "https://hapakenya.com/2026/01/28/safaricom-m-pesa-charges-2026-everything-you-need-to-know"
+    ],
+    [
+      "Standard: Safaricom halves merchant fees (CBK)",
+      "https://www.standardmedia.co.ke/business/article/2001554316/safaricom-halves-m-pesa-merchant-fees-in-cbk-led-move"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

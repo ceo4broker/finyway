@@ -1,0 +1,132 @@
+{
+ "id": 136,
+ "name": "Nuvei",
+ "country": "Canada",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing"
+ ],
+ "ctype": [
+  "PSP",
+  "Payment Processor"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "crypto": true,
+ "comm": "Medium-Low",
+ "cur": [
+  "USD",
+  "CAD",
+  "EUR",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "Nuvei is a Montreal-based global payments platform founded in 2003 (formerly Pivotal Payments), operating in 200+ markets for e-commerce, gaming, financial services and travel merchants, with acceptance, payouts, card issuing and risk tools. It was taken private by Advent International in November 2024 in a $6.3 billion deal. Through its Simplex acquisition it supports crypto payment acceptance, and in December 2025 Nuvei Liquidity received a MiCA crypto-asset service provider licence from the Bank of Lithuania, plus a payment institution licence for e-money tokens such as USDC. UAB Nuvei is an e-money institution licensed by the Bank of Lithuania, Nuvei Limited by the Central Bank of Cyprus, and Nuvei Financial Services Limited by the FCA (994233); in the US it holds state money transmitter licences.",
+  "fullName": "Nuvei Corporation",
+  "website": "https://nuvei.com",
+  "founded": 2003,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT",
+   "ACH Transfers"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Cryptopayments",
+   "Currency exchange"
+  ],
+  "na": [
+   "Products"
+  ],
+  "regulators": [
+   "BoL",
+   "CBC",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "North America": "Canada"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "comm"
+  ],
+  "pros": [
+   [
+    "Crypto and stablecoins",
+    "MiCA-licensed crypto services and crypto payment acceptance"
+   ],
+   [
+    "Global coverage",
+    "Licensed in the EU, UK and US; 200+ markets"
+   ]
+  ],
+  "cons": [
+   [
+    "High-risk verticals",
+    "Strong focus on gaming and other high-risk sectors"
+   ],
+   [
+    "Enterprise focus",
+    "Pricing negotiated individually"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Nuvei: licences and certifications",
+   "https://nuvei.com/legal/licences-and-certifications"
+  ],
+  [
+   "Bank of Lithuania: UAB Nuvei EMI licence",
+   "https://www.lb.lt/en/licences-1/view_license?id=1873"
+  ],
+  [
+   "Bank of Lithuania: Nuvei Liquidity CASP licence",
+   "https://www.lb.lt/en/licences-1/view_license?id=2287"
+  ],
+  [
+   "Sorainen: Nuvei Liquidity MiCA licence",
+   "https://www.sorainen.com/?p=116047"
+  ],
+  [
+   "Lexpert: Advent acquired Nuvei (Nov 2024)",
+   "https://www.lexpert.ca/big-deals/nuvei-goes-private-with-advent-international/392566"
+  ],
+  [
+   "FXC Intelligence: Nuvei and Simplex",
+   "https://www.fxcintel.com/research/reports/ct-nuvei-advent-international-deal"
+  ],
+  [
+   "CB Insights: Nuvei founded 2003",
+   "https://www.cbinsights.com/company/pivotal-payments"
+  ],
+  [
+   "Nuvei — online gaming payments",
+   "https://www.nuvei.com/industries/online-gaming"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

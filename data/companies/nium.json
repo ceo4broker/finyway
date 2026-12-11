@@ -1,0 +1,130 @@
+{
+ "id": 179,
+ "name": "Nium",
+ "country": "Singapore",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service",
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "PSP"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "SGD",
+  "AUD",
+  "CAD",
+  "BRL",
+  "INR"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Nium is a Singapore-founded global payments infrastructure company, led by founder and CEO Prajit Nanu, that gives banks, fintechs, travel companies, payroll providers and platforms an API for real-time cross-border payouts, collections, multi-currency accounts, FX and card issuing. It holds 40+ licences, authorisations and registrations in about 40 countries — including an EMI licence in the UK, a payment institution licence from the Central Bank of Brazil (2025), a Canadian PSP registration and an Indonesian licence — pays out to 190+ countries and processes more than $50–60 billion a year. In 2026 it launched a stablecoin card issuance platform on Visa and Mastercard. It is supervised in Singapore by the MAS.",
+  "fullName": "Nium Pte. Ltd.",
+  "website": "https://www.nium.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "SWIFT",
+   "SEPA",
+   "Faster Payments",
+   "ACH Transfers"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Cryptopayments"
+  ],
+  "regulators": [
+   "MAS",
+   "FCA",
+   "BCB"
+  ],
+  "area": {
+   "Asia": "Singapore, India, Indonesia, Japan, Malaysia",
+   "Europe": "United Kingdom, Lithuania",
+   "North America": "United States, Canada",
+   "South America": "Brazil"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "area",
+   "founded"
+  ],
+  "pros": [
+   [
+    "40+ licences",
+    "Licensed in about 40 countries"
+   ],
+   [
+    "Global payouts",
+    "190+ countries, many in real time"
+   ]
+  ],
+  "cons": [
+   [
+    "Enterprise focus",
+    "Built for businesses, not individuals"
+   ],
+   [
+    "Pricing on request",
+    "No public price list"
+   ]
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "auth": [
+   "MAS",
+   "FCA"
+  ],
+  "na": [
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Nium: global licences (40+ in 40 countries)",
+   "https://jp.nium.com/licenses"
+  ],
+  [
+   "Nium: regulatory disclosures",
+   "https://www.nium.com/regulatory-disclosures"
+  ],
+  [
+   "Nium: Brazil PI licence",
+   "https://www.nium.com/newsroom/nium-secures-payment-institution-license-brazil"
+  ],
+  [
+   "Nium: about us (CEO, volume)",
+   "https://www.nium.com/about-us"
+  ],
+  [
+   "Bolsamania/PRNewswire: Nium stablecoin card platform",
+   "https://www.bolsamania.com/nota-de-prensa/mercados/nium-launches-dual-network-stablecoin-card-issuance-platform-enabling-businesses-to-spend-digital-dollars-at-hundreds-of-millions-of-merchant-locations-worldwide--22210579.html"
+  ],
+  [
+   "PaymentsJournal: Nium UK EMI licence",
+   "https://www.paymentsjournal.com/global-fintech-platform-nium-receives-emi-licence-in-uk/"
+  ]
+ ],
+ "multi": true,
+ "checked": "2026-12-10",
+ "affp": null
+}

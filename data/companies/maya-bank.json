@@ -1,0 +1,112 @@
+{
+  "id": 528,
+  "name": "Maya Bank",
+  "country": "Philippines",
+  "seg": [
+    "Individuals",
+    "Legal Entities"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Bank",
+    "Digital Bank"
+  ],
+  "license": "Retail and Commercial Banks",
+  "comm": "Medium-Low",
+  "cur": [
+    "PHP"
+  ],
+  "crypto": true,
+  "detail": {
+    "desc": "Maya Bank is one of the Philippines' leading digital banks, co-founded by Maya Group CEO Orlando Vea and backed by the PLDT/Voyager group, with Angelo Madrid as bank President. It works inside the Maya app together with its sister company Maya Philippines, the e-wallet and payments processor. By end-2025 it had about 10.7 million bank customers and ₱68 billion in deposits (+72%), had disbursed ₱256 billion in loans since 2022, and the Maya group posted its first full-year profit (₱1.7 billion). It offers high-yield savings, time deposits, goal savings, personal loans, credit lines and credit cards, plus business deposits and loans. Customers can buy and sell crypto, stocks and funds in the same Maya app; this is provided by sister company Maya Philippines. It is licensed by the Bangko Sentral ng Pilipinas; deposits are insured by PDIC.",
+    "fullName": "Maya Bank, Inc.",
+    "website": "https://www.mayabank.ph",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "transfers": [
+      "SWIFT"
+    ],
+    "features": [
+      "International Transfers",
+      "Cryptocurrency exchange"
+    ],
+    "products": [
+      "Loans - Consumer loans",
+      "Time Deposits"
+    ],
+    "regulators": [
+      "BSP"
+    ],
+    "area": {
+      "Asia": "Philippines"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "products"
+    ],
+    "pros": [
+      [
+        "Large digital bank",
+        "10.7 million bank customers"
+      ],
+      [
+        "High-yield savings",
+        "Goal savings and term deposits"
+      ]
+    ],
+    "cons": [
+      [
+        "Philippines only",
+        "For Philippine residents"
+      ],
+      [
+        "Crypto via sister firm",
+        "Crypto in the app is run by Maya Philippines"
+      ]
+    ],
+    "founded": 2022,
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Maya: Forbes and The Asian Banker (10.7 million, ₱68 billion)",
+      "https://www.maya.ph/stories/maya-recognized-by-forbes-the-asian-banker"
+    ],
+    [
+      "Insider PH: Maya profitable 2025",
+      "https://insiderph.com/winning-maya-scales-profitably-as-digital-bank-growth-accelerates"
+    ],
+    [
+      "Maya Bank: annual report 2025 (Angelo Madrid, Orlando Vea)",
+      "https://www.mayabank.ph/wp-content/uploads/2026/07/Maya%20Annual%20Report%202025.pdf"
+    ],
+    [
+      "Maya Bank: products (crypto with Maya Philippines)",
+      "https://www.mayabank.ph/?p=5507"
+    ],
+    [
+      "Maya: wallet with crypto trading (Maya Philippines)",
+      "https://www.maya.ph/stories/maya-bank-leads-digital-banks-as-it-crosses-1m-customer-base-in-five-months-3"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

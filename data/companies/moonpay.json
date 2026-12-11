@@ -1,0 +1,132 @@
+{
+ "id": 333,
+ "name": "MoonPay",
+ "country": "United States",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "Crypto Infrastructure",
+  "PSP"
+ ],
+ "license": "Virtual Asset Service Providers (VASPs)",
+ "comm": "High",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "AUD",
+  "CAD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "MoonPay is a Miami-headquartered crypto payments company founded in 2019 that lets people buy, sell and swap crypto with cards, Apple Pay, Google Pay, PayPal, Venmo and bank transfers, either in its own app or embedded in 300+ wallets and exchanges such as MetaMask and Trust Wallet; it reports 30+ million users in 180 countries. Fees are up to 4.5% for cards and Apple/Google Pay and about 1% for bank transfers (minimum around $3.99/€3.99), plus network fees and spread, while buys from a pre-funded MoonPay Balance carry no MoonPay fee. It also offers stablecoin infrastructure and has made several acquisitions (Helio, Iron, DFlow). MoonPay Europe B.V. is a MiCA crypto-asset service provider authorised by the Dutch AFM; MoonPay (UK) Limited is FCA-registered (FRN 944716); MoonPay USA LLC holds New York's BitLicense and money transmitter licences covering all 50 states; its Australian entity is registered with AUSTRAC.",
+  "fullName": "MoonPay USA LLC",
+  "website": "https://www.moonpay.com",
+  "founded": 2019,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Dutch",
+   "German",
+   "French",
+   "Spanish",
+   "Italian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SEPA",
+   "Faster Payments"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "Cryptopayments"
+  ],
+  "na": [
+   "Products"
+  ],
+  "regulators": [
+   "AFM",
+   "FCA",
+   "NYDFS",
+   "AUSTRAC"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "cards"
+  ],
+  "pros": [
+   [
+    "Widely embedded",
+    "Built into 300+ wallets and exchanges"
+   ],
+   [
+    "Strong licensing",
+    "MiCA, FCA, BitLicense and AUSTRAC"
+   ]
+  ],
+  "cons": [
+   [
+    "High card fees",
+    "Up to 4.5% plus spread and network fees"
+   ],
+   [
+    "Partner markups",
+    "Extra margin when used through partners"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "MoonPay: MiCA in 2026 (AFM, FCA, NMLS)",
+   "https://www.moonpay.com/en-gb/newsroom/mica-in2026"
+  ],
+  [
+   "MoonPay: MiCA deadline (AFM authorisation 2024)",
+   "https://www.moonpay.com/fr/newsroom/mica-what-it-means-for-eu-crypto-holders"
+  ],
+  [
+   "MoonPay: New York BitLicense",
+   "https://www.moonpay.com/pl/newsroom/ny-bitlicense"
+  ],
+  [
+   "The Block: MoonPay BitLicense",
+   "https://www.theblock.co/amp/post/356949/moonpay-bitlicense"
+  ],
+  [
+   "KuCoin: MoonPay review 2026 (fees, users)",
+   "https://www.kucoin.com/blog/th-moonpay-review-2026"
+  ],
+  [
+   "Coincub: MoonPay (300+ apps, acquisitions)",
+   "https://coincub.com/cryptobanks/moonpay/"
+  ],
+  [
+   "MoonPay: pricing disclosure",
+   "https://www.moonpay.com/cs/legal/pricing_disclosure"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

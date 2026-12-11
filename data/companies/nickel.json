@@ -1,0 +1,99 @@
+{
+ "id": 157,
+ "name": "Nickel",
+ "country": "France",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "PI",
+  "Digital Bank"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Nickel is a payment account with a French IBAN and a Mastercard, opened in five minutes at tobacconists (buralistes) or online, with no income conditions and no overdraft, for €25 a year; Chrome and Metal cards cost more. It is offered by Financière des Paiements Électroniques, a payment institution (REGAFI 54167) controlled by BNP Paribas since 2017, and is also available in Spain, Belgium, Portugal and Germany.",
+  "fullName": "Financière des Paiements Électroniques",
+  "idn": "REGAFI 54167",
+  "founded": 2014,
+  "website": "https://nickel.eu",
+  "regulators": [
+   "ACPR"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "French"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "France, Spain, Belgium, Portugal, Germany"
+  },
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Account for everyone",
+    "No income conditions; open at a tobacconist in minutes"
+   ],
+   [
+    "BNP Paribas group",
+    "Controlled by BNP Paribas"
+   ]
+  ],
+  "cons": [
+   [
+    "Annual fee",
+    "€25 a year; no overdraft"
+   ],
+   [
+    "Not a bank",
+    "Payment institution, not a credit institution"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "La finance pour tous: the Nickel account",
+   "https://www.lafinancepourtous.com/pratique/banque/nouveaux-comptes-et-nouvelles-banques/le-compte-nickel-un-compte-chez-les-bura"
+  ],
+  [
+   "Moneyvox: Nickel account",
+   "https://moneyvox.fr/epargne/financiere-des-paiements-electroniques/compte-nickel"
+  ],
+  [
+   "Bourse des crédits: Nickel guide (countries)",
+   "https://www.boursedescredits.com/guide-compte-nickel-1002.php"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

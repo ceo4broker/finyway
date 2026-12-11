@@ -1,0 +1,109 @@
+{
+ "id": 168,
+ "name": "LHV Bank",
+ "country": "Estonia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "LHV Pank is an Estonian bank serving private and business clients through its app and internet bank; it is the only bank in Estonia that offers all its clients European payments free of charge. Cards are Mastercard debit and credit cards (Private, Gold, Premium) with a 1% conversion fee on foreign-currency transactions, plus investing, micro-investing with card payments, loans and private banking. The group's UK bank, LHV Bank Limited, is a separate entity offering UK retail accounts, SME lending and banking services for fintechs.",
+  "fullName": "AS LHV Pank",
+  "website": "https://www.lhv.ee",
+  "regulators": [
+   "EFSA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Estonian",
+   "English",
+   "Russian"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Estonia"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "regulators",
+   "transfers",
+   "mobile",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Free European payments",
+    "All European payments free for every client"
+   ],
+   [
+    "Invest with every card payment",
+    "Micro-investing into a growth account"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "1% conversion fee on foreign-currency card payments"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "LHV: debit card fees",
+   "https://www.lhv.ee/en/debit-card"
+  ],
+  [
+   "LHV: daily banking",
+   "https://www.lhv.ee/en/daily-banking"
+  ],
+  [
+   "LHV: bank cards FAQ (Mastercard)",
+   "https://www.lhv.ee/en/faq/cards"
+  ],
+  [
+   "LHV: FAQ on LHV Bank UK",
+   "https://www.lhv.ee/en/faq/other-topics"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

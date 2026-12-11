@@ -1,0 +1,105 @@
+{
+ "id": 203,
+ "name": "Moniepoint",
+ "country": "Nigeria",
+ "seg": [
+  "Legal Entities",
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Payment Processing"
+ ],
+ "ctype": [
+  "Digital Bank",
+  "PSP"
+ ],
+ "license": "Retail and Commercial Banks",
+ "crypto": false,
+ "comm": "Low",
+ "cur": [
+  "NGN"
+ ],
+ "detail": {
+  "desc": "Moniepoint is Nigeria's largest POS and business-banking platform, serving over 2 million businesses and handling roughly half of the country's POS transactions, with business and personal accounts, POS acquiring, agency banking, transfers and business loans; in 2025 it processed about ₦412 trillion in transactions and disbursed around ₦1 trillion in loans. Moniepoint Microfinance Bank is licensed by the Central Bank of Nigeria and in January 2026 was confirmed among the institutions upgraded to national microfinance-bank status, allowing it to operate across all states. Deposits are NDIC-insured. No crypto services were found.",
+  "fullName": "Moniepoint Microfinance Bank Ltd",
+  "website": "https://moniepoint.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Acquiring bank",
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Microloans"
+  ],
+  "na": [
+   "Authorities",
+   "Card Networks / Card Schemes",
+   "International Transfers"
+  ],
+  "regulators": [
+   "CBN"
+  ],
+  "area": {
+   "Africa": "Nigeria"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "features",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "POS leader",
+    "About half of Nigeria's POS transaction volume"
+   ],
+   [
+    "National licence",
+    "Microfinance bank licence upgraded to national status in 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Nigeria only",
+    "Domestic service only"
+   ],
+   [
+    "Support delays",
+    "Users report slow resolution of complex disputes"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Nairametrics: CBN upgrades Moniepoint to national status",
+   "https://nairametrics.com/2026/01/26/cbn-upgrades-opay-moniepoint-other-major-fintechs-mfbs-to-national-status"
+  ],
+  [
+   "AllAfrica: CBN upgrades Opay, Moniepoint",
+   "https://allafrica.com/stories/202601270102.html"
+  ],
+  [
+   "Nairametrics: Moniepoint 2025 transactions and loans",
+   "https://nairametrics.com/2026/01/30/moniepoint-mfb-processes-n412trn-transactions-in-2025-disburses-n1trn-loans"
+  ],
+  [
+   "Brands.ng: Moniepoint review 2026",
+   "https://brands.ng/moniepoint-review-2026-hidden-truth-nigerians-should-know/"
+  ],
+  [
+   "TechCabal: Moniepoint PoS and credit",
+   "https://techcabal.com/?p=180023"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,100 @@
+{
+ "id": 231,
+ "name": "LendingClub",
+ "country": "United States",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Lending",
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Lending Platform"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "LendingClub is a US digital marketplace bank: personal loans, LevelUp Checking with 1% cash back on qualified debit purchases and 2% for on-time loan payments, LevelUp Savings (up to 4.00% APY with $250+ monthly deposits), CDs and business banking. Credit and deposit products are provided by LendingClub Bank, N.A., Member FDIC, a subsidiary of LendingClub Corporation (NYSE: LC); deposits are insured up to $250,000.",
+  "fullName": "LendingClub Bank, N.A.",
+  "idn": "NMLS ID 167439 (LendingClub Corporation)",
+  "website": "https://www.lendingclub.com",
+  "regulators": [
+   "OCC",
+   "FDIC"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "cards",
+   "crypto",
+   "mobile",
+   "regulators",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "High Savings APY",
+    "Up to 4.00% APY with $250+ monthly deposits"
+   ],
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly or overdraft fees on LevelUp Checking"
+   ]
+  ],
+  "cons": [
+   [
+    "Conditions for top rate",
+    "Lower rate in months without $250 of deposits"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "LendingClub: personal banking",
+   "https://www.lendingclub.com/personal-banking"
+  ],
+  [
+   "LendingClub: member benefits",
+   "https://www.lendingclub.com/member-benefits"
+  ],
+  [
+   "Yahoo Finance: LendingClub Bank review",
+   "https://finance.yahoo.com/personal-finance/banking/review/lendingclub-bank-review-230320850.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

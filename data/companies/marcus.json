@@ -1,0 +1,97 @@
+{
+ "country": "United States",
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "seg": [
+  "Individuals"
+ ],
+ "id": 378,
+ "name": "Marcus by Goldman Sachs",
+ "detail": {
+  "regulators": [
+   "FDIC",
+   "CFPB"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities",
+   "Card Networks / Card Schemes",
+   "Features"
+  ],
+  "desc": "Marcus by Goldman Sachs is the online consumer deposit brand of Goldman Sachs Bank USA, launched in 2016. It offers a high-yield Online Savings Account with no fees and no minimum deposit, and certificates of deposit; deposit products are issued by Goldman Sachs Bank USA, Salt Lake City Branch, and are FDIC-insured up to $250,000. There is no checking account, debit card or ATM access, and no branches; Marcus ranked first in J.D. Power's 2026 Direct Banking Satisfaction Study among online-only banks offering savings.",
+  "fullName": "Goldman Sachs Bank USA",
+  "founded": 2016,
+  "website": "https://www.marcus.com",
+  "products": [
+   "Time Deposits"
+  ],
+  "unverified": [
+   "regulators",
+   "mobile",
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No fees and no minimum deposit on savings"
+   ],
+   [
+    "Customer satisfaction",
+    "Ranked first in J.D. Power 2026 for online savings banks"
+   ]
+  ],
+  "cons": [
+   [
+    "Savings only",
+    "No checking account, debit card or ATM access"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Marcus: brand of Goldman Sachs Bank USA",
+   "https://www.marcus.com/us/en/small-business/apay"
+  ],
+  [
+   "Bankrate: Marcus review 2026",
+   "https://www.bankrate.com/banks/goldman-sachs-bank-usa/2182786/"
+  ],
+  [
+   "Fortune: Marcus review",
+   "https://www.fortune.com/article/marcus-by-goldman-sachs-review"
+  ],
+  [
+   "The Motley Fool: Marcus vs Capital One",
+   "https://www.fool.com/the-ascent/banks/marcus-vs-capital-one/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

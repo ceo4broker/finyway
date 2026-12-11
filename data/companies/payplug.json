@@ -1,0 +1,110 @@
+{
+ "id": 290,
+ "name": "PayPlug",
+ "country": "France",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "PI",
+  "Payment Gateway"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-High",
+ "cur": [
+  "EUR"
+ ],
+ "detail": {
+  "desc": "PayPlug is a French omnichannel card payment solution for small and medium merchants, founded in 2012 and majority-owned by Natixis (Groupe BPCE) since April 2017; it is sold through Banque Populaire and Caisse d'Epargne and is part of BPCE's payments business. It offers online checkout, payment links, Tap to Pay on iPhone, terminals and local methods such as Bancontact, iDEAL and Satispay, with Oney instalments in higher plans. Plans include a monthly subscription on top of transaction fees from the Starter plan. PayPlug is a payment institution authorised by the ACPR (CIB 16778). No crypto services were found.",
+  "fullName": "Payplug Enterprise SAS",
+  "website": "https://www.payplug.com",
+  "founded": 2012,
+  "mobile": [
+   "iOS",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "French",
+   "English",
+   "Italian",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Products",
+   "International Transfers"
+  ],
+  "regulators": [
+   "ACPR"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "area": {
+   "Europe": "France"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Bank-backed",
+    "Part of Groupe BPCE"
+   ],
+   [
+    "Omnichannel",
+    "Online, links, Tap to Pay and terminals"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "Subscription required on every plan"
+   ],
+   [
+    "France focus",
+    "Mainly for French merchants"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Banque Populaire: PayPlug (ACPR CIB 16778)",
+   "https://www.banquepopulaire.fr/portailinternet/Editorial/Informations/Pages/payplug-solution-de-paiement-en-ligne.aspx"
+  ],
+  [
+   "Groupe BPCE: PayPlug",
+   "https://groupebpce.com/en/company-directory/payplug"
+  ],
+  [
+   "PayPlug: about (founded 2012, Natixis)",
+   "https://www.payplug.com/about"
+  ],
+  [
+   "Leptidigital: PayPlug 2026",
+   "https://www.leptidigital.fr/logiciels/payplug/"
+  ],
+  [
+   "Caisse d'Epargne: PayPlug payment methods",
+   "https://www.caisse-epargne.fr/professionnels/encaisser-client/payplug/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false
+}

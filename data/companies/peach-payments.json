@@ -1,0 +1,112 @@
+{
+  "id": 299,
+  "name": "Peach Payments",
+  "country": "South Africa",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "ZAR",
+    "KES",
+    "MUR"
+  ],
+  "detail": {
+    "desc": "Peach Payments is a Cape Town payment gateway founded in 2012 by Rahul Jain and Andreas Demleitner, described as South Africa's second-largest online gateway. It expanded to Kenya (2018), Mauritius (2021) and Eswatini (2024), and its agreed purchase of Senegal's PayDunya takes it into Francophone West Africa and 12 African countries. It offers online checkout, payment links, recurring billing and local payment methods, and Apple Pay in Mauritius, serving merchants from SMEs to retail groups such as Shoprite and Pepkor. In 2023 it raised about US$30–31 million in a Series A led by Apis Partners; the contracting entity is Baobab Payments GmbH. No regulator or licence could be confirmed from sources. No crypto services were found.",
+    "fullName": "Baobab Payments GmbH (Peach Payments)",
+    "website": "https://www.peachpayments.com",
+    "founded": 2012,
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "American Express"
+    ],
+    "na": [
+      "Authorities",
+      "Products",
+      "Features",
+      "Regulators"
+    ],
+    "area": {
+      "Africa": "South Africa"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "comm",
+      "license",
+      "crypto",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Pan-African reach",
+        "South Africa, Kenya, Mauritius and West Africa"
+      ],
+      [
+        "Enterprise clients",
+        "Used by large retail groups"
+      ]
+    ],
+    "cons": [
+      [
+        "Licence unclear",
+        "No public regulator information found"
+      ],
+      [
+        "Mostly Africa",
+        "Limited reach outside its markets"
+      ]
+    ],
+    "transfers": [
+      "EFT Transfers"
+    ]
+  },
+  "refs": [
+    [
+      "Peach Payments: Apis Partners Series A",
+      "https://www.peachpayments.com/scale/apis-partners-leads-29m-us31m-series-a-funding-for-african-fintech-peach-payments/"
+    ],
+    [
+      "FF News: Peach Payments Series A",
+      "https://ffnews.com/newsarticle/apis-partners-leads-e29m-us31m-series-a-funding-for-peach-payments/"
+    ],
+    [
+      "ITWeb: Baobab Payments GmbH trading as Peach Payments",
+      "https://www.itweb.co.za/article/peach-payments-targets-african-expansion-after-us30m-deal/mYZRX79gR6oqOgA8"
+    ],
+    [
+      "Peach Payments: acquires PayDunya",
+      "https://www.peachpayments.com/scale/peach-payments-acquires-west-african-payments-gateway-paydunya/"
+    ],
+    [
+      "AllAfrica: Peach to acquire PayDunya",
+      "https://allafrica.com/stories/202504070705.html"
+    ],
+    [
+      "Dealroom: Peach Payments",
+      "https://app.dealroom.co/companies/peach_payments"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

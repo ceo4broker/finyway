@@ -1,0 +1,117 @@
+{
+ "id": 501,
+ "name": "Nedbank",
+ "country": "South Africa",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ZAR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Nedbank is one of South Africa's big four banks, JSE-listed and led by CEO Jason Quinn, with 7.6 million personal and private banking clients, 3.5 million of them digitally active, and the Nedbank Money app used by about 3 million people. It earned R8.4 billion in headline earnings in the first half of 2026, bought fintech iKhokha and a majority stake in Kenya's NCBA to grow in East Africa. In March 2026 it partnered with Crypto.com to explore blockchain payment and settlement in rand and USDC, subject to regulation, but no retail crypto account was confirmed. It is supervised by the Prudential Authority of the SARB.",
+  "fullName": "Nedbank Limited",
+  "website": "https://www.nedbank.co.za",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Afrikaans"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SARB",
+   "FSCA"
+  ],
+  "area": {
+   "Africa": "South Africa"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products"
+  ],
+  "pros": [
+   [
+    "Big-four SA bank",
+    "7.6 million retail clients"
+   ],
+   [
+    "Digital growth",
+    "3.5 million digitally active clients"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto still exploratory",
+    "Crypto.com partnership not yet a retail product"
+   ],
+   [
+    "SA focus",
+    "Retail mainly for South African residents"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Nedbank: H1 2026 results",
+   "https://group.nedbank.co.za/news-and-insights/press/2026/nedbank-group-strengthens-focus-on-growth.html"
+  ],
+  [
+   "TechFinancials: 3.5 million digital clients",
+   "https://techfinancials.co.za/2026/08/04/nedbank-reports-strong-h1-2026-results-as-digital-banking-surge-drives-3-5-million-active-clients/"
+  ],
+  [
+   "Nedbank: Crypto.com partnership",
+   "https://group.nedbank.co.za/news-and-insights/press/2026/nedbank-partners-with-crypto-com-to-drive-blockchain-based-innovation-across-africa.html"
+  ],
+  [
+   "ITWeb: Nedbank Money app 3m users (CEO Jason Quinn)",
+   "https://www.itweb.co.za/article/nedbank-money-app-notches-up-3m-users/WnpNgM21n4L7VrGd"
+  ],
+  [
+   "Nedbank Group: iKhokha and NCBA",
+   "https://group.nedbank.co.za/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

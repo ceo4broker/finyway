@@ -1,0 +1,85 @@
+{
+ "id": 105,
+ "name": "Novo",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Digital Bank"
+ ],
+ "license": "Money Services Business (MSB)",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Novo is a US business banking platform for small businesses, not a bank: accounts are provided by Middlesex Federal Savings, F.A., Member FDIC, with a Mastercard debit card and no monthly fees.",
+  "fullName": "Novo Platform Inc.",
+  "website": "https://www.novo.co",
+  "founded": 2016,
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "products": [],
+  "regulators": [
+   "FDIC"
+  ],
+  "auth": [],
+  "na": [
+   "Authorities",
+   "Products"
+  ],
+  "risk": "Low risk",
+  "area": {
+   "North America": "United States"
+  },
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly fees"
+   ]
+  ],
+  "cons": [],
+  "unverified": [
+   "crypto",
+   "features",
+   "founded",
+   "transfers"
+  ],
+  "aml": "Medium-Low"
+ },
+ "refs": [
+  [
+   "Novo legal",
+   "https://www.novo.co/legal"
+  ],
+  [
+   "Novo",
+   "https://www.novo.co"
+  ],
+  [
+   "Novo — business types that can't apply",
+   "https://www.novo.co/help/are-there-any-business-types-that-cant-apply-for-a-novo-account"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

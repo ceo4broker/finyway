@@ -1,0 +1,120 @@
+{
+ "id": 418,
+ "name": "Mashreq",
+ "country": "United Arab Emirates",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "AED",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Mashreq is a Dubai-based bank, one of the oldest in the UAE, operating in markets including the UAE, Egypt, Türkiye, India, Kuwait, the US and Pakistan, where it launched a cloud-native, Islamic-first digital bank in 2025. Its Mashreq NEO platform covers retail (NEO and NEO PLUS, which attracted more than 140,000 customers in 2025), SME (NEO BIZ) and corporate (NEO CORP) banking, and Euromoney named it the Middle East's best bank and best digital bank for 2026. It earned a record AED 4.8 billion pre-tax profit in the first half of 2026 with a 21% return on equity. Mashreq holds reserves for the UAE dollar stablecoin USDU, but retail crypto trading at the bank could not be confirmed. It is regulated by the Central Bank of the UAE.",
+  "fullName": "Mashreq Bank PSC",
+  "website": "https://www.mashreq.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBUAE"
+  ],
+  "area": {
+   "Asia": "United Arab Emirates"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Digital leader",
+    "Euromoney best digital bank 2026"
+   ],
+   [
+    "Strong growth",
+    "Record profit and 21% return on equity"
+   ]
+  ],
+  "cons": [
+   [
+    "Mixed digital and branch offers",
+    "Products differ between NEO and branches"
+   ],
+   [
+    "No confirmed crypto",
+    "Retail crypto not confirmed"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Euromoney: Middle East's best digital bank 2026",
+   "https://www.euromoney.com/article/3z5t8aoyi9wkss4o4gs48ws8s/banking/middle-easts-best-digital-bank-2026-mashreq/"
+  ],
+  [
+   "Euromoney: Middle East's best bank 2026",
+   "https://www.euromoney.com/article/n6bf1z5xcg044ckg048w0o0s/banking/middle-easts-best-bank-2026-mashreq/"
+  ],
+  [
+   "Mashreq: H1 2026 results",
+   "https://www.mashreq.com/en/uae/news/2026/july/mashreq-financial-results-h1-2026/"
+  ],
+  [
+   "Mashreq: NEO in Pakistan",
+   "https://www.mashreq.com/en/uae/news/2025/november/mashreq-pakistan-launch-neo/"
+  ],
+  [
+   "Tbreak: USDU reserves at Mashreq",
+   "https://tbreak.com/liv-usdu-stablecoin-uae/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

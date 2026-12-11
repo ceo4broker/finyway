@@ -1,0 +1,115 @@
+{
+ "id": 216,
+ "name": "Moss",
+ "country": "Germany",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Issuing"
+ ],
+ "ctype": [
+  "Card Issuer Processor",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "crypto": false,
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "Moss is a Berlin-based spend management platform founded in 2019 (formerly Vanta) for small and mid-sized European companies, serving 7,000+ businesses mainly in Germany, Austria, the UK and the Netherlands. It combines Mastercard corporate cards — Moss Credit with a credit line and Moss Debit funded from a wallet, with unlimited virtual cards — with invoice processing, reimbursements, procurement and accounting/ERP sync (DATEV, Xero and others). A free Starter plan covers up to three users and 20 invoices a month; Professional starts from €99 a month. Moss GmbH is an e-money institution authorised and supervised by BaFin and a direct Mastercard issuer. No crypto services were found.",
+  "fullName": "Moss GmbH",
+  "website": "https://www.getmoss.com",
+  "founded": 2019,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German",
+   "English",
+   "Dutch"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "regulators": [
+   "BaFin"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "area": {
+   "Europe": "Germany"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Credit cards for SMEs",
+    "Corporate cards with a credit line"
+   ],
+   [
+    "Free starter plan",
+    "Free for up to three users"
+   ]
+  ],
+  "cons": [
+   [
+    "Paid features",
+    "Professional plan from €99 a month"
+   ],
+   [
+    "Limited countries",
+    "Focus on Germany, Austria, UK and Netherlands"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Vivid: Moss alternatives 2026 (pricing, BaFin)",
+   "https://vivid.money/en-de/blog/moss-alternatives/"
+  ],
+  [
+   "Spendesk: Spendesk vs Moss (7,000+ businesses)",
+   "https://www.spendesk.com/blog/spendesk-vs-moss/"
+  ],
+  [
+   "Moss: e-money licence",
+   "https://www.getmoss.com/magazine/moss-gmbh-receives-license-as-e-money-institute"
+  ],
+  [
+   "PaymentProviders: Moss (BaFin licence)",
+   "https://paymentproviders.io/providers/moss"
+  ],
+  [
+   "Wikipedia: Moss (company)",
+   "https://en.wikipedia.org/wiki/Moss_(company)"
+  ],
+  [
+   "CB Insights: Moss founded 2019",
+   "https://www.cbinsights.com/investor/nufin"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

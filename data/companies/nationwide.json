@@ -1,0 +1,109 @@
+{
+ "country": "United Kingdom",
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "seg": [
+  "Individuals"
+ ],
+ "id": 366,
+ "name": "Nationwide",
+ "detail": {
+  "regulators": [
+   "FCA",
+   "PRA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "desc": "Nationwide is Britain's biggest building society, a mutual owned by its members, and since October 2024 the owner of Virgin Money. Its current accounts come with a Visa debit card: FlexAccount (no monthly fee, £50 interest-free overdraft), FlexDirect (no monthly fee, 5% interest on balances up to £1,500 and cashback for the first 12 months) and the packaged FlexPlus (£18 a month) with family travel, mobile and breakdown insurance and no Nationwide fees abroad. Current account members get exclusive savings; business accounts are offered through Virgin Money.",
+  "fullName": "Nationwide Building Society",
+  "website": "https://www.nationwide.co.uk",
+  "cards": [
+   "Visa"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "unverified": [
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "FlexAccount and FlexDirect have no monthly fee"
+   ],
+   [
+    "Mutual",
+    "Owned by its members; top for customer satisfaction (UKCSI, Jan 2026)"
+   ]
+  ],
+  "cons": [
+   [
+    "Fee-free abroad costs extra",
+    "No Nationwide fees abroad only on FlexPlus (£18 a month)"
+   ],
+   [
+    "Expensive overdraft",
+    "Arranged overdraft around 39.9% EAR"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Nationwide: why bank with us (account range)",
+   "https://www.nationwide.co.uk/about-us/why-bank-with-us"
+  ],
+  [
+   "Nationwide: FlexDirect upgrade (Sep 2026)",
+   "https://www.nationwide.co.uk/media/news/nationwide-upgrades-popular-flexdirect-current-account-offering-gbp-295-of-value-in-first-year"
+  ],
+  [
+   "Finder UK: Nationwide current accounts (Visa)",
+   "https://www.finder.com/uk/current-accounts/nationwide-current-accounts"
+  ],
+  [
+   "Pocketwise: Nationwide fees 2026",
+   "https://pocketwise.co.uk/banking/nationwide/nationwide-fees/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

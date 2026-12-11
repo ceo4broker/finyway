@@ -1,0 +1,120 @@
+{
+ "id": 429,
+ "name": "Mizuho Bank",
+ "country": "Japan",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "JPY",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Mizuho Bank is the core bank of Mizuho Financial Group, one of Japan's three megabanks, tracing its history to 1873 when a predecessor became Japan's first bank. It serves more than 20 million retail customers (about a fifth of Japan's adults) and about 70% of companies listed on the Tokyo Stock Exchange, and is the only commercial bank with branches in all 47 prefectures (468 locations in Japan as of June 2026), plus over 100 offices abroad. President and CEO is Masahiko Kato. Its Mizuho Direct app and co-branded Mizuho Rakuten Card drive retail growth, and it is working with MUFG and SMBC on a jointly issued stablecoin. No crypto services for retail customers were found. It is supervised by Japan's Financial Services Agency (JFSA).",
+  "fullName": "Mizuho Bank, Ltd.",
+  "website": "https://www.mizuhobank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Japanese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "JFSA"
+  ],
+  "area": {
+   "Asia": "Japan"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Nationwide network",
+    "Branches in all 47 prefectures"
+   ],
+   [
+    "Large retail base",
+    "More than 20 million retail customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Japan focus",
+    "Retail products mainly for Japan residents"
+   ],
+   [
+    "No retail crypto",
+    "No crypto services for individuals"
+   ]
+  ],
+  "founded": 1873,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Mizuho: our strengths (20 million customers, 47 prefectures)",
+   "https://mizuhogroup.com/who-we-are/our-strengths"
+  ],
+  [
+   "Mizuho Bank: corporate profile (network, CEO)",
+   "https://www.mizuhogroup.com/bank/who-we-are/corporate-information/profile"
+  ],
+  [
+   "Mizuho: shareholders' meeting (Rakuten card, app)",
+   "https://library.mizuhogroup.com/asset/d12bf679-7eb4-4484-9b8f-5bcc407b8a40/fg-meeting24_1_eng.pdf"
+  ],
+  [
+   "MUFG Bank: three-bank stablecoin",
+   "https://www.bk.mufg.jp/global/newsroom/news2026/pdf/newse0610.pdf"
+  ],
+  [
+   "Mizuho Bank: overseas network",
+   "https://mizuhogroup.com/bank"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

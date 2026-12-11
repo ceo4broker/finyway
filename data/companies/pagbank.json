@@ -1,0 +1,115 @@
+{
+ "id": 302,
+ "name": "PagBank",
+ "country": "Brazil",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway",
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Payment Gateway",
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "BRL"
+ ],
+ "detail": {
+  "desc": "PagBank (PagSeguro Digital, NYSE: PAGS) is one of Brazil's largest digital banks, specialising in entrepreneurs and small businesses, combining card acceptance (POS terminals, online checkout) with digital accounts, cards, credit, investments and insurance. It had about 34 million clients in 2026, processed around R$133 billion in payment volume per quarter, held about R$42–43 billion in deposits and reported recurring net income of about R$611 million in Q3 2026; its credit book, including payroll lending, is growing about 30% a year. PagSeguro Internet Instituição de Pagamento S.A. is regulated by the Central Bank of Brazil as a payment institution, e-money issuer and acquirer. Crypto exposure is limited to investment funds, so it is not marked crypto-friendly.",
+  "fullName": "PagSeguro Digital Ltd. (PagBank)",
+  "website": "https://pagbank.com.br",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Portuguese"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits"
+  ],
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "regulators": [
+   "BCB"
+  ],
+  "area": {
+   "South America": "Brazil"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "cards",
+   "products",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "All-in-one for small businesses",
+    "Card acceptance plus digital bank"
+   ],
+   [
+    "Profitable and listed",
+    "Steady profits, NYSE listed"
+   ]
+  ],
+  "cons": [
+   [
+    "Brazil only",
+    "No services outside Brazil"
+   ],
+   [
+    "Pressure on fees",
+    "Take rates squeezed by competition"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "SEC 6-K: PagBank Q4 2025 results",
+   "https://www.sec.gov/Archives/edgar/data/1712807/000155485526000187/MainDocument.htm"
+  ],
+  [
+   "PR Newswire: PagBank 1Q26 (Central Bank of Brazil)",
+   "https://persportaal.anp.nl/artikel/CSN-130526110/pagbank-reports-recurring-net-income-of-r-575-million-in-1q26-driven-by-revenue-growth-and-efficiency-gains"
+  ],
+  [
+   "Finviz/PR Newswire: PagBank 3Q26",
+   "https://finviz.com/news/423758/pagbank-maintains-consistent-performance-in-3q26-with-net-income-of-r-611-million"
+  ],
+  [
+   "BP Money: PagBank 2Q26",
+   "https://bpmoney.com.br/?p=416371"
+  ],
+  [
+   "Safra: PagBank 2Q26 analysis",
+   "https://oespecialista.safra.com.br/analise/pagbank-resultados-segundo-trimestre-2026-lucro/"
+  ],
+  [
+   "Mercado: PagBank 1Q26 deposits",
+   "https://mercado.com.ar/finanzas/pagbank-gano-r-575-millones-en-el-1t26-y-subio-depositos-23"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

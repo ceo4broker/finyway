@@ -1,0 +1,118 @@
+{
+ "id": 494,
+ "name": "One Zero",
+ "country": "Israel",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ILS",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "One Zero is Israel's first independent digital bank and the country's first new bank in nearly 50 years, founded in 2019 and controlled by Professor Amnon Shashua (Mobileye) through Fin-Digit; it received a full banking licence in January 2022 and works without branches, with the AI banker 'Ella' handling about 80% of customer requests. Under CEO Eyal Gafni it offers accounts without overdraft or card fees, a One+ track with free FX and securities trading for customers transferring NIS 10,000 a month, and claims one in three new bank accounts in Israel. It holds about 85% of deposits at the Bank of Israel; an earlier expansion to Italy failed and Isracard has reportedly held takeover talks. No crypto services were found. It is supervised by the Bank of Israel.",
+  "fullName": "One Zero Digital Bank Ltd.",
+  "website": "https://www.onezerobank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Hebrew",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "Currency exchange",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BoI"
+  ],
+  "area": {
+   "Asia": "Israel"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Low fees",
+    "No overdraft or card fees"
+   ],
+   [
+    "AI banker",
+    "Ella resolves most requests"
+   ]
+  ],
+  "cons": [
+   [
+    "Loss-making history",
+    "Large losses and failed Italy expansion"
+   ],
+   [
+    "Israel only",
+    "For Israeli residents"
+   ]
+  ],
+  "founded": 2019,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "One Zero: 2025 financial statements (founded 2019, Shashua)",
+   "https://www.onezerobank.com/warehouse/userUploadFiles/Image/One%20Zero%202025%20FS%20-%20Translated.pdf"
+  ],
+  [
+   "Globes: One Zero fee exemptions",
+   "https://en.globes.co.il/en/article-1001496952"
+  ],
+  [
+   "Globes: One in three new accounts",
+   "https://en.globes.co.il/en/article-one-zero-ceo-bank-account-abuse-is-easily-solved-1001505728"
+  ],
+  [
+   "Calcalist: liquid deposits at Bank of Israel",
+   "https://calcalistech.com/ctechnews/article/xz0sjsjrt"
+  ],
+  [
+   "The Paypers: Isracard talks",
+   "https://thepaypers.com/mergers-aquisitions-and-investments/news/isracard-reportedly-in-talks-to-acquire-israeli-digital-bank-one-zero"
+  ],
+  [
+   "Globes: executives replaced, Italy",
+   "https://en.globes.co.il/en/article-1001521656"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

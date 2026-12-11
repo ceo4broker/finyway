@@ -1,0 +1,121 @@
+{
+ "id": 396,
+ "name": "PostFinance",
+ "country": "Switzerland",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CHF",
+  "EUR"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "PostFinance is the financial services arm of Swiss Post and one of Switzerland's systemically important banks, serving about 2.5 million customers with accounts, payments, savings, investing and the PostFinance App. Since early 2024 it has offered regulated crypto trading and custody through Sygnum Bank, directly in e-finance and the app with no separate wallet: customers can trade 22 cryptocurrencies around the clock from their private or savings account (minimum about $50, spread around 1.8%) and stake Ethereum, but cannot send crypto in or out. From May 2026 the service was opened to corporate customers and joint accounts. PostFinance is supervised by FINMA.",
+  "fullName": "PostFinance AG",
+  "website": "https://www.postfinance.ch",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German",
+   "French",
+   "Italian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FINMA"
+  ],
+  "area": {
+   "Europe": "Switzerland"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products"
+  ],
+  "pros": [
+   [
+    "Crypto in the bank app",
+    "22 cryptocurrencies and ETH staking"
+   ],
+   [
+    "State-owned",
+    "Owned by Swiss Post"
+   ]
+  ],
+  "cons": [
+   [
+    "No crypto transfers",
+    "Cannot send crypto in or out"
+   ],
+   [
+    "Crypto spread",
+    "About 1.8% per trade"
+   ]
+  ],
+  "auth": [
+   "FINMA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "PostFinance: crypto for corporate customers",
+   "https://www.postfinance.ch/en/about-us/media/newsroom/postfinance-opens-crypto-service-to-corporate-customers.html"
+  ],
+  [
+   "PostFinance: launches crypto offering",
+   "https://www.postfinance.ch/de/ueber-uns/medien/newsroom/postfinance-lanciert-kryptoangebot.html"
+  ],
+  [
+   "BTC-ECHO: PostFinance and Sygnum (2.5 million customers)",
+   "https://www.btc-echo.de/schlagzeilen/schweizer-postbank-bietet-handel-mit-bitcoin-und-ethereum-an-162182/"
+  ],
+  [
+   "Datawallet: PostFinance crypto fees and limits",
+   "https://www.datawallet.com/de/crypto/buy-crypto-postfinance"
+  ],
+  [
+   "Cryptonews: systemically important bank",
+   "https://cryptonews.com/news/switzerlands-postfinance-starts-offering-crypto-in-partnership-with-sygnum/"
+  ],
+  [
+   "finews: PostFinance crypto expansion",
+   "https://www.finews.ch/news/banken/72234-postfinance-kryptoangebot-kryptowaehrungen-firmenkunden-partnerkonten-ethereum-staking-digitalassets"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

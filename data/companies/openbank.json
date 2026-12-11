@@ -1,0 +1,104 @@
+{
+ "id": 158,
+ "name": "Openbank",
+ "country": "Spain",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": true,
+ "detail": {
+  "desc": "Openbank is Santander Group's digital bank: current and interest-bearing accounts, fixed-term deposits, Visa and Mastercard debit, credit and prepaid cards with Travel+, shares and ETFs for €1 per trade, crypto, funds, a robo-advisor and mortgages. Open Bank, S.A. is registered with the Bank of Spain; deposits are covered by Spain's Deposit Guarantee Fund up to €100,000. It also operates in Germany, the Netherlands, Portugal, Mexico, Argentina and the US.",
+  "fullName": "Open Bank, S.A.",
+  "idn": "A28122570",
+  "address": "Boadilla del Monte, Madrid, Spain",
+  "founded": 1995,
+  "website": "https://www.openbank.es",
+  "regulators": [
+   "BdE"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Time Deposits",
+   "Loans - Mortgage loans",
+   "Trading accounts",
+   "Payment Cards - Travel"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "Spain, Germany, Netherlands, Portugal",
+   "North America": "Mexico, United States",
+   "South America": "Argentina"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "transfers",
+   "area"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "€0 account and card fees"
+   ],
+   [
+    "Santander group",
+    "Backed by Santander; deposits guaranteed up to €100,000"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Foreign exchange fees may apply to transfers in other currencies"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Openbank",
+   "https://www.openbank.es/en"
+  ],
+  [
+   "Santander: Openbank launches in Argentina",
+   "https://www.santander.com/en/press-room/press-releases/2022/01/openbank-begins-operations-in-argentina"
+  ],
+  [
+   "Santander: Openbank launches in Mexico",
+   "https://www.santander.com/en/press-room/press-releases/2025/02/openbank-launches-in-mexico"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

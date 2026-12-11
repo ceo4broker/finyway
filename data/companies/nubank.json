@@ -1,0 +1,93 @@
+{
+ "id": 184,
+ "name": "Nubank",
+ "country": "Brazil",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Lending"
+ ],
+ "ctype": [
+  "Digital Bank",
+  "Lending Platform"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "cur": [
+  "BRL"
+ ],
+ "comm": "Low",
+ "crypto": true,
+ "detail": {
+  "desc": "Nubank is Brazil's largest digital financial services app, with about 130 million customers: a free digital account, the no-annual-fee Nubank credit card (and Ultravioleta), personal loans, Caixinhas savings and investments, and crypto trading. The Brazilian entity is Nu Pagamentos S.A., a payment institution operating under Central Bank of Brazil rules; Nu also operates in Mexico and Colombia.",
+  "fullName": "Nu Pagamentos S.A.",
+  "idn": "CNPJ 18.236.120/0001-58",
+  "website": "https://nubank.com.br",
+  "regulators": [
+   "BCB"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Portuguese",
+   "Spanish"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "South America": "Brazil, Colombia",
+   "North America": "Mexico"
+  },
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "unverified": [
+   "cards",
+   "mobile",
+   "languages",
+   "products"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No annual fee on the Nubank card"
+   ],
+   [
+    "Crypto in the same app",
+    "Buy and sell crypto in the Nubank app"
+   ]
+  ],
+  "cons": []
+ },
+ "refs": [
+  [
+   "Nubank",
+   "https://nubank.com.br/en/"
+  ],
+  [
+   "Nubank: open data (Nu Pagamentos S.A., CNPJ)",
+   "https://nubank.com.br/dados-abertos"
+  ],
+  [
+   "Nubank: credit card terms (Central Bank of Brazil rules)",
+   "https://nubank.com.br/contratos/termos-e-condicoes-cartao-nubank"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

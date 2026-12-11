@@ -1,0 +1,103 @@
+{
+  "id": 344,
+  "name": "Prosper",
+  "country": "United States",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Lending"
+  ],
+  "ctype": [
+    "Lending Platform"
+  ],
+  "license": "Money Services Business (MSB)",
+  "comm": "High",
+  "cur": [
+    "USD"
+  ],
+  "detail": {
+    "desc": "Prosper, launched in 2005 as the first US peer-to-peer lending marketplace, offers unsecured personal loans of $2,000–$50,000 with fixed APRs of 8.99%–35.99%, terms of two to five or six years and an origination fee of 1%–9.99% deducted from the loan; loans are funded by investors, and it accepts fair-credit borrowers (minimum score around 560) and joint applications. It has facilitated more than $28 billion in loans to over two million borrowers. All personal loans are made by WebBank, a Utah-chartered industrial bank (Member FDIC), while Prosper Marketplace, Inc. (NMLS 111473) services them; the Prosper Credit Card is issued by Coastal Community Bank. Its own regulator could not be confirmed from sources. No crypto services were found.",
+    "fullName": "Prosper Marketplace, Inc.",
+    "website": "https://www.prosper.com",
+    "founded": 2005,
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Mastercard"
+    ],
+    "products": [
+      "Loans - Consumer loans"
+    ],
+    "na": [
+      "Features",
+      "International Transfers",
+      "Authorities",
+      "Regulators"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "mobile",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Fair-credit friendly",
+        "Accepts scores from about 560"
+      ],
+      [
+        "Joint loans",
+        "Co-applicants allowed"
+      ]
+    ],
+    "cons": [
+      [
+        "Origination fee",
+        "1%–9.99% deducted from the loan"
+      ],
+      [
+        "High maximum APR",
+        "Up to 35.99%"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Prosper: help centre (APR and fees)",
+      "https://help.prosper.com/hc/en-us"
+    ],
+    [
+      "Prosper: legal compliance (WebBank)",
+      "https://www.prosper.com/legal/compliance"
+    ],
+    [
+      "NerdWallet: Prosper review 2026",
+      "https://www.nerdwallet.com/blog/loans/prosper-personal-loans-review/"
+    ],
+    [
+      "MoneyLion: Prosper review",
+      "https://www.moneylion.com/learn/personal-loans/reviews/prosper-personal-loans"
+    ],
+    [
+      "Inquirer: Prosper ($28 billion)",
+      "https://usa.inquirer.net/196500/about:blank"
+    ],
+    [
+      "Prosper: home (credit card issuer)",
+      "https://www.prosper.com/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

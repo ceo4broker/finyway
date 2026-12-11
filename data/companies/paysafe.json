@@ -1,0 +1,126 @@
+{
+ "id": 137,
+ "name": "Paysafe",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing"
+ ],
+ "ctype": [
+  "PSP",
+  "Digital Wallet"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "crypto": true,
+ "comm": "Medium-High",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "CAD"
+ ],
+ "detail": {
+  "desc": "Paysafe Limited (NYSE: PSFE) is a London-headquartered payments group with two segments: Merchant Solutions (acquiring, online and in-store payments, POS and merchant financing, strong in iGaming and online gambling) and Digital Wallets — Skrill, NETELLER, paysafecard and Paysafecash, plus Rapid Transfer pay-by-bank and the new Paysafe Wallet. Its wallets already operate under e-money licences, and in April 2026 Paysafe obtained a MiCA crypto-asset service provider licence from the Central Bank of Ireland, letting Skrill and NETELLER offer regulated crypto services across the EEA, including Germany. 2026 revenue guidance is about $1.8 billion.",
+  "fullName": "Paysafe Limited",
+  "website": "https://www.paysafe.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "German",
+   "Spanish",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SEPA",
+   "Faster Payments",
+   "ACH Transfers"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Cryptocurrency exchange",
+   "Currency exchange"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "regulators": [
+   "CBI",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "comm",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Wallets and acquiring",
+    "Merchant processing plus Skrill, NETELLER and paysafecard"
+   ],
+   [
+    "Regulated crypto",
+    "MiCA licence for crypto services across the EEA"
+   ]
+  ],
+  "cons": [
+   [
+    "High-risk verticals",
+    "Heavy focus on iGaming and gambling merchants"
+   ],
+   [
+    "Enterprise pricing",
+    "Merchant fees agreed individually"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Paysafe: Skrill and NETELLER MiCA licence",
+   "https://www.paysafe.com/en/resource-center/skrill-neteller-expand-regulated-crypto-services-germany/"
+  ],
+  [
+   "FF News: Paysafe MiCA licence",
+   "https://ffnews.com/newsarticle/paysafes-skrill-and-neteller-expand-regulated-crypto-services-to-germany/"
+  ],
+  [
+   "Paysafe: FY2025 results and 2026 guidance",
+   "https://ir.paysafe.com/financial-info-and-filings/sec-filings/content/0001193125-26-086617/psfe-ex99_1.htm"
+  ],
+  [
+   "Yahoo Finance: Paysafe segments",
+   "https://finance.yahoo.com/quote/psfe"
+  ],
+  [
+   "AOL: Paysafe Q4 2025 earnings call (Paysafe Wallet)",
+   "https://www.aol.com/articles/paysafe-psfe-q4-2025-earnings-162526568.html"
+  ],
+  [
+   "Paysafe — iGaming payments in Brazil",
+   "https://www.paysafe.com/ca-en/paysafegroup/news/detail/paysafe-expands-payment-options-business-to-brazil/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

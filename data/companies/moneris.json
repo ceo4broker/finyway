@@ -1,0 +1,111 @@
+{
+ "id": 343,
+ "name": "Moneris",
+ "country": "Canada",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "Payment Processor"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "comm": "Medium-Low",
+ "cur": [
+  "CAD",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Moneris Solutions is Canada's largest merchant payments processor, handling about one in three Canadian card transactions, with in-store payments, ecommerce and Moneris Checkout, POS hardware and software, and in 2026 Konek pay-by-bank. It was created in 2000 and has been owned 50/50 by RBC and BMO; in August 2026 they agreed to sell it to US private equity firm Francisco Partners for about C$2 billion, with both banks keeping exclusive long-term referral agreements and former Global Payments CEO Jeff Sloan joining as chairman. Closing is expected in the banks' first fiscal quarter of 2027, subject to approval under the Retail Payment Activities Act (supervised by the Bank of Canada) and the Competition Act. No crypto services were found.",
+  "fullName": "Moneris Solutions Corporation",
+  "website": "https://www.moneris.com",
+  "founded": 2000,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "Discover Financial Services",
+   "UnionPay"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Products",
+   "International Transfers",
+   "Authorities"
+  ],
+  "regulators": [
+   "BoC"
+  ],
+  "area": {
+   "North America": "Canada"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "mobile",
+   "cards",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Market leader",
+    "Processes one in three Canadian transactions"
+   ],
+   [
+    "Bank distribution",
+    "Exclusive referrals from RBC and BMO"
+   ]
+  ],
+  "cons": [
+   [
+    "Ownership change",
+    "Sale to Francisco Partners pending"
+   ],
+   [
+    "Contract terms",
+    "Terminal and contract commitments for SMEs"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Moneris: acquisition by Francisco Partners",
+   "https://www.moneris.com/en/media-room/news/moneris-announces-acquisition-by-francisco-partners"
+  ],
+  [
+   "Torys: Moneris deal (RPAA approval)",
+   "https://www.torys.com/work/2026/08/d9c1628f-9989-4925-9e34-40a2bfc8a8cf"
+  ],
+  [
+   "The Logic: Moneris sovereignty debate",
+   "https://thelogic.co/news/private-equity-us-moneris-sovereignty/"
+  ],
+  [
+   "NCFA Canada: Moneris sale (Konek, 2000)",
+   "https://ncfacanada.org/banks-retreat-from-payments-as-moneris-sale-looms/"
+  ],
+  [
+   "Wealth Professional: RBC, BMO sell Moneris",
+   "https://www.wealthprofessional.ca/news/industry-news/rbc-bmo-sell-payment-processor-moneris-in-2-billion-pe-deal/393245"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

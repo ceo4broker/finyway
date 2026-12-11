@@ -1,0 +1,119 @@
+{
+ "id": 428,
+ "name": "MUFG Bank",
+ "country": "Japan",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "JPY",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "MUFG Bank is Japan's largest bank and the core banking company of Mitsubishi UFJ Financial Group (MUFG), with a global corporate and investment banking network; its President and CEO is Masakazu Osawa. In 2026 it worked with Mizuho Bank and SMBC on a jointly issued yen stablecoin under the Financial Services Agency's FinTech PoC Hub, with live transactions planned for fiscal 2026, and joined 21 international banks to set up a company issuing a USD stablecoin; these are institutional projects. No crypto services for retail customers were found. It is supervised by Japan's Financial Services Agency (JFSA).",
+  "fullName": "MUFG Bank, Ltd.",
+  "website": "https://www.bk.mufg.jp",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Japanese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "JFSA"
+  ],
+  "area": {
+   "Asia": "Japan"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest Japanese bank",
+    "Strong and stable group"
+   ],
+   [
+    "Stablecoin work",
+    "Joint yen and USD stablecoin projects"
+   ]
+  ],
+  "cons": [
+   [
+    "Japan focus",
+    "Retail products mainly in Japan"
+   ],
+   [
+    "No retail crypto",
+    "Stablecoin projects are institutional"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "MUFG Bank: three-bank stablecoin",
+   "https://www.bk.mufg.jp/global/newsroom/news2026/pdf/newse0610.pdf"
+  ],
+  [
+   "MUFG Bank: joint stablecoin PoC (FSA)",
+   "https://www.bk.mufg.jp/global/newsroom/news2026/pdf/newse1016_1.pdf"
+  ],
+  [
+   "MUFG Bank: 21 banks stablecoin company",
+   "https://www.bk.mufg.jp/global/newsroom/news2026/pdf/newse0902.pdf"
+  ],
+  [
+   "MUFG: on-chain JGB repo PoC",
+   "https://www.mufg.jp/dam/pressrelease/2026/pdf/news-20260813-002_en.pdf"
+  ],
+  [
+   "MUFG Bank: newsroom",
+   "https://www.bk.mufg.jp/global/newsroom/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,141 @@
+{
+ "id": 127,
+ "name": "PayPal",
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Merchant Payments",
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "PSP",
+  "Digital Wallet",
+  "Payment Gateway"
+ ],
+ "license": "Money Services Business (MSB)",
+ "crypto": true,
+ "comm": "Medium-High",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "CAD",
+  "AUD",
+  "JPY"
+ ],
+ "detail": {
+  "desc": "PayPal is a global digital wallet and online payments network for consumers and merchants in around 200 markets, covering checkout, person-to-person payments, invoicing and merchant processing (including Braintree and Venmo in the US). In the US, PayPal, Inc. is a licensed money transmitter (NMLS 910457); since May 2026 crypto services are provided by PayPal Digital, Inc., letting personal-account holders buy, sell, hold and transfer crypto and the PYUSD stablecoin to external wallets (up to $25,000 a week). In Europe, PayPal (Europe) S.à r.l. et Cie, S.C.A. is a Luxembourg bank supervised by the CSSF; PayPal UK Ltd is an FCA-authorised e-money institution.",
+  "fullName": "PayPal Holdings, Inc.",
+  "website": "https://www.paypal.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Spanish",
+   "French",
+   "German",
+   "Chinese"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SEPA",
+   "Faster Payments"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange",
+   "Cryptopayments"
+  ],
+  "products": [
+   "Loans - Consumer loans"
+  ],
+  "regulators": [
+   "CSSF",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Global": "200+ countries and regions"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "cards",
+   "transfers",
+   "languages",
+   "cur",
+   "products",
+   "comm"
+  ],
+  "pros": [
+   [
+    "Global Reach",
+    "Accepted by millions of merchants in about 200 markets"
+   ],
+   [
+    "Crypto in the wallet",
+    "Buy, sell, hold and send crypto and PYUSD (US)"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Currency conversion and merchant fees are relatively high"
+   ],
+   [
+    "Account holds",
+    "Accounts and funds can be limited or held during reviews"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "PayPal: what can I do with crypto",
+   "https://www.paypal.com/us/cshelp/article/what-can-i-do-with-crypto-on-paypal-help893"
+  ],
+  [
+   "PayPal: crypto FAQ (PayPal Digital from May 2026)",
+   "https://www.paypal.com/us/cshelp/article/HELP565"
+  ],
+  [
+   "PayPal: state licenses (NMLS 910457)",
+   "https://www.paypal.com/us/webapps/mpp/licenses"
+  ],
+  [
+   "PayPal Luxembourg: about (CSSF)",
+   "https://www.paypal.com/lu/webapps/mpp/about?locale.x=en_LU"
+  ],
+  [
+   "PayPal: Braintree licenses, PayPal UK FCA 994790",
+   "https://www.paypal.com/uk/legalhub/braintree/us_licenses"
+  ],
+  [
+   "CoinGeek: PayPal UK authorised by FCA",
+   "https://coingeek.com/?p=551077"
+  ],
+  [
+   "PayPal — Acceptable Use Policy",
+   "https://www.paypal.com/us/legalhub/acceptableuse-full"
+  ],
+  [
+   "PayPal — available in more than 200 countries/regions",
+   "https://www.paypal.com/us/webapps/mpp/country-worldwide"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

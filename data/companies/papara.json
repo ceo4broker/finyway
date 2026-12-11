@@ -1,0 +1,104 @@
+{
+ "id": 361,
+ "name": "Papara",
+ "country": "Turkey",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Wallet"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Low",
+ "cur": [
+  "TRY"
+ ],
+ "detail": {
+  "desc": "Papara is a Turkish e-money app (Papara Elektronik Para A.Ş.) offering accounts, cards and payments. In May 2025 its owner and others were detained in an illegal-betting and money-laundering investigation, and the Savings Deposit Insurance Fund (TMSF) was appointed trustee of Papara and its holding company PPR Holding; its e-money operating licence was cancelled, but the Official Gazette of 21 January 2026 reversed that cancellation. TMSF put the Papara group up for sale with a starting price of 4.27 billion lira, and in April 2026 the tender was won by Türkiye Emlak Katılım Bankası, with the CMB approving the transfer of Papara Menkul Değerler. No crypto services were found.",
+  "fullName": "Papara Elektronik Para A.Ş.",
+  "website": "https://www.papara.com",
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "na": [
+   "Products",
+   "Features",
+   "Authorities"
+  ],
+  "regulators": [
+   "CBRT"
+  ],
+  "area": {
+   "Europe": "Turkey"
+  },
+  "risk": "High risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "cards",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "New bank owner",
+    "Bought by state-owned Emlak Katılım Bankası"
+   ],
+   [
+    "Licence restored",
+    "Licence cancellation reversed in January 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Money-laundering probe",
+    "Seized in an illegal-betting investigation"
+   ],
+   [
+    "Ownership change",
+    "Operating under trustee and transfer process"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Forbes Türkiye: TMSF sells Papara (licence cancellation reversed)",
+   "https://www.forbes.com.tr/para-yatirim/tmsf-papara-nin-bagli-oldugu-ppr-holding-i-satisa-cikariyor"
+  ],
+  [
+   "Milliyet: Papara's new owner",
+   "https://uzmanpara.milliyet.com.tr/uzmanpara/paparanin-yeni-sahibi-belli-oldu-7572962"
+  ],
+  [
+   "Paratic: Emlak Katılım Bankası buys Papara",
+   "https://paratic.com/paparanin-yeni-sahibi-emlak-katilim-bankasi-oldu/"
+  ],
+  [
+   "NTV: Papara licence cancelled (trustee)",
+   "https://www.ntv.com.tr/ekonomi/paparanin-faaliyet-izni-iptal-edildi,iaPpViiu1UuihGLrL20ELw"
+  ],
+  [
+   "Bloomberg HT: Papara put up for sale",
+   "https://www.bloomberght.com/papara-satisa-cikarildi-3767002"
+  ],
+  [
+   "Forbes Türkiye: CMB approves transfer",
+   "https://www.forbes.com.tr/para-yatirim/spk-dan-onay-cikti-papara-nin-yeni-sahibi-turkiye-emlak-katilim-bankasi-oldu"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

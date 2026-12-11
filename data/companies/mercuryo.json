@@ -1,0 +1,101 @@
+{
+  "id": 337,
+  "name": "Mercuryo",
+  "country": "United Kingdom",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Cross-border Payments"
+  ],
+  "ctype": [
+    "Crypto Infrastructure",
+    "PSP"
+  ],
+  "license": "Virtual Asset Service Providers (VASPs)",
+  "comm": "Medium-High",
+  "cur": [
+    "EUR",
+    "USD",
+    "GBP"
+  ],
+  "crypto": true,
+  "detail": {
+    "desc": "Mercuryo is a crypto payments infrastructure platform launched in 2018 as a wallet for buying crypto with a bank card, operating through MRCR Holdings Ltd. and regional subsidiaries. It offers on-ramps in 25+ fiat currencies and off-ramps in EUR and USD (including payouts to Visa cards via Visa Direct, announced in January 2026), cross-chain swaps, embedded card issuance, merchant checkout and business wallets. Its Spend product in Europe is a virtual Mastercard linked to a non-custodial wallet, usable with Apple Pay and Google Pay and supporting 40 cryptocurrencies. Its current licences and regulators could not be confirmed from sources.",
+    "fullName": "MRCR Holdings Ltd.",
+    "website": "https://mercuryo.io",
+    "founded": 2018,
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "features": [
+      "Cryptocurrency exchange",
+      "Cryptopayments"
+    ],
+    "products": [
+      "Payment Cards - Crypto"
+    ],
+    "na": [
+      "International Transfers",
+      "Authorities",
+      "Regulators"
+    ],
+    "area": {
+      "Europe": "United Kingdom"
+    },
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "mobile",
+      "cur",
+      "comm"
+    ],
+    "pros": [
+      [
+        "Crypto card",
+        "Virtual Mastercard spending from a non-custodial wallet"
+      ],
+      [
+        "Card off-ramp",
+        "Sell crypto to a Visa card via Visa Direct"
+      ]
+    ],
+    "cons": [
+      [
+        "Licence unclear",
+        "No public regulator information found"
+      ],
+      [
+        "Limited off-ramp currencies",
+        "Off-ramp mainly in EUR and USD"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "CryptoSlate: Mercuryo company profile",
+      "https://cryptoslate.com/companies/mercuryo/"
+    ],
+    [
+      "PR Newswire: Mercuryo and Visa Direct",
+      "https://tools.prnewswire.com/en-us/live/20813/release/20260122EN68261"
+    ],
+    [
+      "The Block: Mercuryo Spend virtual Mastercard",
+      "https://www.theblock.co/amp/post/314873/mercuryo-launches-spend-a-virtual-mastercard-that-lets-users-pay-with-non-custodial-crypto"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

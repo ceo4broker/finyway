@@ -1,0 +1,102 @@
+{
+ "id": 143,
+ "name": "Nexo",
+ "country": "Switzerland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Lending",
+  "Crypto"
+ ],
+ "ctype": [
+  "Crypto Infrastructure",
+  "Lending Platform"
+ ],
+ "license": "Virtual Asset Service Providers (VASPs)",
+ "cur": [
+  "USD",
+  "EUR"
+ ],
+ "comm": "Medium-Low",
+ "crypto": true,
+ "detail": {
+  "desc": "Nexo is a crypto wealth platform: interest on digital assets, crypto-backed credit lines, an exchange for 100+ assets, futures and the Nexo Card with up to 2% cashback. It operates through entities and registrations in several jurisdictions rather than one licence; Nexo Capital Inc. is a Cayman Islands company. In 2023 Nexo paid $45 million to the SEC and US states over its Earn Interest Product.",
+  "fullName": "Nexo Capital Inc.",
+  "website": "https://nexo.com",
+  "regulators": [
+   "VARA",
+   "California DFPI"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "Cryptopayments"
+  ],
+  "products": [
+   "Payment Cards - Crypto",
+   "Loans - Consumer loans"
+  ],
+  "risk": "High risk",
+  "aml": "Medium-High",
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "unverified": [
+   "regulators",
+   "cards",
+   "cur"
+  ],
+  "pros": [
+   [
+    "Crypto-backed credit",
+    "Borrow against crypto without selling it"
+   ]
+  ],
+  "cons": [
+   [
+    "Regulatory settlement",
+    "In January 2023 Nexo agreed to pay $45 million to the SEC and US state regulators over its unregistered Earn Interest Product"
+   ],
+   [
+    "Offshore structure",
+    "Key entity incorporated in the Cayman Islands"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Nexo",
+   "https://www.nexo.com/"
+  ],
+  [
+   "SEC: Nexo agrees to pay $45 million in penalties",
+   "https://www.sec.gov/news/press-release/2023-11"
+  ],
+  [
+   "NASAA: settlement with Nexo Capital",
+   "https://www.nasaa.org/67039/nasaa-and-sec-announce-45-million-settlement-with-nexo-capital-over-interest-bearing-account/"
+  ],
+  [
+   "Business Wire: Nexo Dubai entity receives initial VARA approval",
+   "https://www.businesswire.com/news/home/20240305750827/en/Nexos-Dubai-Entity-Receives-Initial-Approval-from-Dubais-Virtual-Assets-Regulatory-Authority-VARA"
+  ],
+  [
+   "Business Wire: Nexo awarded California Finance Lender License",
+   "https://www.businesswire.com/news/home/20210325005756/en"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

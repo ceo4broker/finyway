@@ -1,0 +1,107 @@
+{
+ "id": 348,
+ "name": "Mintos",
+ "country": "Latvia",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Lending Platform"
+ ],
+ "license": "Investment Advisor License",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "detail": {
+  "desc": "Mintos is a Riga-based multi-asset investment platform that began in 2015 as Europe's largest marketplace for investing in loans and now offers loans (as Notes), bonds, ETFs, real estate, crypto ETPs and Smart Cash. It ended 2025 with €795 million in assets under management and 664,000 registered users, with revenue up 16% to €14.47 million, and in February 2026 started pursuing an ECB banking licence. AS Mintos Marketplace has been a MiFID II investment firm licensed and supervised by Latvijas Banka since August 2021, and the group also holds an e-money institution licence; investors are covered by the investor compensation scheme up to €20,000 if Mintos fails to return assets, but not for loan losses. No crypto trading beyond ETPs was found.",
+  "fullName": "AS Mintos Marketplace",
+  "website": "https://www.mintos.com",
+  "founded": 2015,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "German",
+   "Latvian",
+   "Spanish",
+   "Polish"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "products": [
+   "Trading accounts"
+  ],
+  "na": [
+   "Features",
+   "Card Networks / Card Schemes",
+   "Authorities"
+  ],
+  "regulators": [
+   "LB"
+  ],
+  "area": {
+   "Europe": "Latvia"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "transfers",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Regulated platform",
+    "MiFID II investment firm since 2021"
+   ],
+   [
+    "Diversification",
+    "Loans, bonds, ETFs and real estate"
+   ]
+  ],
+  "cons": [
+   [
+    "Loan risk",
+    "Compensation does not cover loan losses"
+   ],
+   [
+    "Not a bank yet",
+    "Banking licence still in progress"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Mintos: licences (Latvijas Banka)",
+   "https://help.mintos.com/hc/en-us/articles/10729056395409-Is-Mintos-licensed-by-any-financial-authority"
+  ],
+  [
+   "Mintos: annual report 2025",
+   "https://assets.mintos.com/330050B6-FFC4-8B33-5941-4A4C685CFD7F.pdf"
+  ],
+  [
+   "Mintos: investor protection",
+   "https://www.mintos.com/security/investor-protection"
+  ],
+  [
+   "PR Newswire: Mintos pursues ECB banking licence",
+   "https://www.bolsamania.com/nota-de-prensa/mercados/mintos-pursues-ecb-banking-licence--21739836.html"
+  ],
+  [
+   "EU Personal Finance: Mintos review 2026",
+   "https://www.eupersonalfinance.eu/articles/mintos-review"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

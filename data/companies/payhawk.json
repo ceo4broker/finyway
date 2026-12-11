@@ -1,0 +1,108 @@
+{
+ "id": 212,
+ "name": "Payhawk",
+ "country": "Bulgaria",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Issuing"
+ ],
+ "ctype": [
+  "Card Issuer Processor",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "EUR",
+  "GBP",
+  "USD",
+  "RON",
+  "PLN",
+  "DKK",
+  "CHF"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Payhawk is a spend management platform combining Visa corporate debit and credit cards, expenses, accounts payable and IBAN currency accounts in EUR, GBP, USD, RON, PLN, DKK and CHF. Payhawk Financial Services UAB holds e-money institution licence No. 95 from the Bank of Lithuania (2023); in the UK Payhawk has an FCA e-money licence (2024). Payhawk is a principal member of Visa.",
+  "fullName": "Payhawk Financial Services UAB",
+  "idn": "306068630",
+  "website": "https://payhawk.com",
+  "regulators": [
+   "BoL",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Expense Management Tools",
+   "Currency exchange"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "European Economic Area, United Kingdom",
+   "North America": "United States"
+  },
+  "unverified": [
+   "transfers",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Multi-currency account",
+    "Accounts and cards in 7 currencies"
+   ],
+   [
+    "Own Visa membership",
+    "Issues Visa cards directly"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "1.99% FX mark-up for other currencies"
+   ],
+   [
+    "No deposit guarantee",
+    "E-money accounts are not covered by deposit guarantee schemes"
+   ]
+  ],
+  "na": [
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Bank of Lithuania: Payhawk e-money licence No. 95",
+   "https://www.lb.lt/en/licences-1/view_license?id=2169"
+  ],
+  [
+   "Payhawk help: FAQ (FCA licence, currencies)",
+   "https://payhawk.com/help/faq-on-payhawk-and-its-spend-management-solution"
+  ],
+  [
+   "Ellex: Bank of Lithuania issued EMI licence to Payhawk",
+   "https://ellex.legal/project/the-bank-of-lithuania-issued-the-emi-licence-to-payhawk/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

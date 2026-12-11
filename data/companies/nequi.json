@@ -1,0 +1,109 @@
+{
+ "id": 545,
+ "name": "Nequi",
+ "country": "Colombia",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Digital Wallet",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "COP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Nequi is Colombia's most used digital wallet and neobank, with over 27 million users and close to 30 million expected by end-2026, letting people send and receive money, pay by PSE, top up, save and get loans from the app. Created by Bancolombia, it became a separate financing company, Nequi S.A. Compañía de Financiamiento, on 1 September 2026, part of Grupo Cibest (formerly Grupo Bancolombia), with its own licence; users can still use Bancolombia ATMs and correspondents. No crypto services were found. It is supervised by the Financial Superintendence of Colombia (SFC); balances are covered by Fogafín deposit insurance.",
+  "fullName": "Nequi S.A. Compañía de Financiamiento",
+  "website": "https://www.nequi.com.co",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Loans - Microloans"
+  ],
+  "regulators": [
+   "SFC CO"
+  ],
+  "area": {
+   "South America": "Colombia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Colombia's top wallet",
+    "Over 27 million users"
+   ],
+   [
+    "Own licence",
+    "Financing company since September 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Colombia only",
+    "For Colombian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "El Tiempo: Nequi independent from 1 Sept 2026 (27 million users)",
+   "https://www.eltiempo.com/economia/finanzas-personales/nequi-asumira-su-idependencia-el-1-de-septiembre-asi-seguira-funcionando-la-app-tras-separarse-de-bancolombia-3575822"
+  ],
+  [
+   "La FM: SFC supervision and Fogafín",
+   "https://www.lafm.com.co/economia/nequi-se-separa-de-bancolombia-406528"
+  ],
+  [
+   "El Colombiano: Nequi financing company, SFC",
+   "https://www.elcolombiano.com/inicio/nequi-se-idependiza-de-bancolombia-HL39454047"
+  ],
+  [
+   "Valora Analitik: close to 30 million users",
+   "https://www.valoraanalitik.com/?p=625812"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

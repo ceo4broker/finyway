@@ -1,0 +1,121 @@
+{
+ "id": 288,
+ "name": "Mangopay",
+ "country": "Luxembourg",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Embedded Finance",
+  "Payment Processing"
+ ],
+ "ctype": [
+  "EMI",
+  "BaaS Provider"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Mangopay is a Luxembourg-based payment infrastructure provider for marketplaces and platforms, founded in 2013 and owned by Advent International since 2022, used by platforms such as Vinted and Malt. It provides e-wallets, virtual IBANs, split payments, payouts, identity checks and fraud prevention (via its Nethone acquisition) and FX; pricing is custom and no longer published. Mangopay S.A. is an e-money institution authorised by the CSSF and passported across the EEA; Mangopay UK Limited has been an FCA-authorised e-money institution (984753) since November 2023. No crypto services were found.",
+  "fullName": "Mangopay S.A.",
+  "website": "https://mangopay.com",
+  "founded": 2013,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT",
+   "Faster Payments"
+  ],
+  "features": [
+   "Currency exchange"
+  ],
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "regulators": [
+   "CSSF",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "Luxembourg"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "transfers",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Marketplace wallets",
+    "Unlimited wallets and virtual IBANs"
+   ],
+   [
+    "Licensed in EU and UK",
+    "CSSF and FCA e-money licences"
+   ]
+  ],
+  "cons": [
+   [
+    "No public pricing",
+    "Custom pricing only"
+   ],
+   [
+    "Platform-only",
+    "Not for individual merchants"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Mangopay: legal notice (CSSF)",
+   "https://mangopay.com/legal-notice"
+  ],
+  [
+   "Mangopay UK: legal notice (FCA 984753)",
+   "https://mangopay.com/en-gb/legal-notice"
+  ],
+  [
+   "Mangopay: T&Cs 30 June 2026",
+   "https://mangopay.com/terms/payment-services/2026/Terms and conditions for Mangopay Payment Services version of 30 June 2026_English.pdf"
+  ],
+  [
+   "Wikipedia: Mangopay (founded 2013, Advent)",
+   "https://en.wikipedia.org/wiki/Mangopay"
+  ],
+  [
+   "European Purpose: Mangopay",
+   "https://europeanpurpose.com/tool/mangopay"
+  ],
+  [
+   "CB Insights: Mangopay customers",
+   "https://cbinsights.com/company/mangopay"
+  ],
+  [
+   "Mangopay — prohibited businesses (accepted activities guidelines)",
+   "https://mangopay.com/prohibited-businesses"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false,
+ "multi": true
+}

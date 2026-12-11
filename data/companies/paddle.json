@@ -1,0 +1,120 @@
+{
+  "id": 134,
+  "name": "Paddle",
+  "country": "United Kingdom",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Processing"
+  ],
+  "ctype": [
+    "PSP"
+  ],
+  "license": "Payment Institutions (PIs)",
+  "crypto": false,
+  "comm": "High",
+  "cur": [
+    "USD",
+    "EUR",
+    "GBP"
+  ],
+  "detail": {
+    "desc": "Paddle is a London-based merchant of record for software, SaaS, app and digital-product businesses. As the legal reseller of each sale it handles checkout, subscriptions and billing, card and alternative payments, sales tax and VAT collection and filing in 270+ tax jurisdictions, fraud, chargebacks and buyer support. Pricing is all-in at 5% + 50¢ per checkout transaction with no monthly fees, plus separate fees for invoices, small transactions and chargebacks; payouts are monthly. Sales are made by Paddle.com Market Limited (England, company 08172165), Paddle Payments Ltd in Ireland and Paddle.com Inc. in the US. In June 2025 Paddle agreed to pay $5 million to settle FTC allegations over processing for deceptive tech-support schemes. No crypto services were found.",
+    "fullName": "Paddle.com Market Limited",
+    "website": "https://www.paddle.com",
+    "founded": 2012,
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "American Express"
+    ],
+    "transfers": [
+      "SWIFT",
+      "SEPA",
+      "ACH Transfers"
+    ],
+    "features": [
+      "Currency exchange"
+    ],
+    "na": [
+      "Authorities",
+      "Products",
+      "Regulators"
+    ],
+    "area": {
+      "Europe": "United Kingdom"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-High",
+    "unverified": [
+      "languages",
+      "cards",
+      "transfers",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Merchant of record",
+        "Paddle handles global sales tax, VAT, fraud and chargebacks"
+      ],
+      [
+        "All-in pricing",
+        "5% + 50¢ with no monthly fees"
+      ]
+    ],
+    "cons": [
+      [
+        "Expensive",
+        "5% + 50¢ is far above plain payment processors"
+      ],
+      [
+        "Regulatory settlement",
+        "$5 million FTC settlement in 2025"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Paddle: introduction (5% + 50¢)",
+      "https://www.paddle.com/paddle-101"
+    ],
+    [
+      "Paddle: compare with Stripe (270+ tax jurisdictions)",
+      "https://paddle.com/compare/stripe"
+    ],
+    [
+      "Paddle: legal entities",
+      "https://www.paddle.com/legal"
+    ],
+    [
+      "Checkout Page: Paddle pricing 2026",
+      "https://checkoutpage.com/blog/paddle-pricing"
+    ],
+    [
+      "PYMNTS: FTC settlement with Paddle",
+      "https://www.pymnts.com/trends/paddle"
+    ],
+    [
+      "Insurance Journal: FTC fines Paddle $5 million",
+      "https://www.insurancejournal.com/topics/paddle/"
+    ],
+    [
+      "Endole: Paddle.com Market Limited incorporated 2012",
+      "https://open.endole.co.uk/insight/company/08172165-paddle-com-market-limited"
+    ],
+    [
+      "Paddle — Acceptable Use Policy (software only; virtual currency prohibited)",
+      "https://paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

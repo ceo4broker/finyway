@@ -1,0 +1,102 @@
+{
+ "id": 202,
+ "name": "OPay",
+ "country": "Nigeria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Digital Wallet",
+  "PSP"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "crypto": false,
+ "comm": "Low",
+ "cur": [
+  "NGN"
+ ],
+ "detail": {
+  "desc": "OPay is one of Nigeria's largest mobile money platforms, with over 30 million registered users, offering free transfers, bill and airtime payments, savings, the OPay card, QR payments and a large agent and POS network. OPay is licensed by the Central Bank of Nigeria as a mobile money operator and in January 2026 was upgraded to a national operating licence covering all 36 states and the FCT. Customer funds are insured by the NDIC up to ₦5 million per subscriber. Transfers of ₦10,000 and above carry the ₦50 stamp duty from January 2026. In 2024 the CBN fined OPay for KYC failings. No crypto services were found.",
+  "fullName": "OPay Digital Services Limited",
+  "website": "https://www.opayweb.com",
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "Acquiring bank"
+  ],
+  "na": [
+   "Authorities",
+   "Card Networks / Card Schemes",
+   "International Transfers",
+   "Products"
+  ],
+  "regulators": [
+   "CBN"
+  ],
+  "area": {
+   "Africa": "Nigeria"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "features",
+   "mobile",
+   "crypto",
+   "fullName"
+  ],
+  "pros": [
+   [
+    "Deposit insurance",
+    "NDIC pass-through cover up to ₦5 million"
+   ],
+   [
+    "Agent network",
+    "Large POS and agent network across Nigeria"
+   ]
+  ],
+  "cons": [
+   [
+    "Nigeria only",
+    "Domestic service only"
+   ],
+   [
+    "Regulatory fine",
+    "Fined by the CBN in 2024 over KYC"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Nairametrics: OPay funds insured up to ₦5m by NDIC",
+   "https://nairametrics.com/2024/07/08/user-funds-are-now-insured-up-to-5m-under-ndic-opay/"
+  ],
+  [
+   "Legit.ng: CBN grants OPay national licence",
+   "https://www.legit.ng/business-economy/technology/1694323-cbn-grants-national-licence-opay-moniepoint-major-fintech-boost"
+  ],
+  [
+   "Nairametrics: CBN upgrades OPay to national status",
+   "https://nairametrics.com/2026/01/26/cbn-upgrades-opay-moniepoint-other-major-fintechs-mfbs-to-national-status"
+  ],
+  [
+   "Brands.ng: OPay review 2026",
+   "https://brands.ng/opay-review-in-nigeria-2026-is-it-safe-legit-and-worth-using/"
+  ],
+  [
+   "Nairametrics: OPay licensed by CBN for mobile money",
+   "https://nairametrics.com/2023/04/05/how-opay-is-driving-financial-inclusion-in-nigeria/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

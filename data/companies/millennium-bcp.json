@@ -1,0 +1,121 @@
+{
+ "id": 467,
+ "name": "Millennium bcp",
+ "country": "Portugal",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "PLN"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Millennium bcp (Banco Comercial Português) is Portugal's largest private bank, led by CEO Miguel Maya, which also owns 50.1% of Bank Millennium in Poland and operates in Mozambique. It earned €1,018.6 million in 2025 and a record €565.8 million in the first half of 2026, with customer funds of €116.7 billion; mobile users make up about 75% of its customer base and its app leads app-store ratings. Results in Poland are still weighed by legal provisions on Swiss-franc mortgages, though these are falling. No crypto services were found. It is supervised by the ECB and Banco de Portugal.",
+  "fullName": "Banco Comercial Português, S.A.",
+  "website": "https://www.millenniumbcp.pt",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese",
+   "English",
+   "Polish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BdP"
+  ],
+  "area": {
+   "Europe": "Portugal, Poland"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Top-rated app",
+    "Millennium app leads ratings"
+   ],
+   [
+    "Strong profits",
+    "Record first half of 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Swiss-franc mortgage costs",
+    "Legal provisions in Poland"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Millennium bcp: FY25 results",
+   "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/02/25/cpr01_notified_Resultados%20Millennium%20bcp%20FY25_f.pdf"
+  ],
+  [
+   "Dinheiro Vivo: BCP H1 2026 profit",
+   "https://dinheirovivo.dn.pt/lucros-do-bcp-sobem-12-para-5658-milhes-no-primeiro-semestre-do-ano"
+  ],
+  [
+   "Millennium bcp: 1S26 results (customer funds)",
+   "https://ind.millenniumbcp.pt/pt/Institucional/investidores/Documents/ApresentacaoResultados/2026/20260729_Resultados_Millennium_BCP_1S26.pdf"
+  ],
+  [
+   "Millennium bcp: 1Q26 presentation (app ratings, CHF)",
+   "https://ind.millenniumbcp.pt/pt/Institucional/investidores/Documents/ApresentacaoResultados/2026/AprResultados_03M26_06052026.pdf"
+  ],
+  [
+   "ECO: Bank Millennium 50.1% stake",
+   "https://eco.sapo.pt/2026/10/27/banco-do-bcp-na-polonia-aumenta-lucros-em-30-ate-setembro/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

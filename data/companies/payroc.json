@@ -1,0 +1,106 @@
+{
+  "id": 341,
+  "name": "Payroc",
+  "country": "United States",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Processing"
+  ],
+  "ctype": [
+    "Payment Processor"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "USD",
+    "CAD",
+    "GBP",
+    "EUR"
+  ],
+  "detail": {
+    "desc": "Payroc is a merchant acquirer, processor and payment integrations provider headquartered in Tinley Park, Illinois, ranked among the top merchant acquirers in North America (12th in the US by Nilson at the end of 2024). It processes more than $120–125 billion a year for roughly 185,000 merchants across about 50 regions, including the US, Canada, the Caribbean, the UK and the EU, and has made almost 30 acquisitions in eight years — including i3 Verticals' merchant business, PayIQ (LedgerPay), which gave it direct network connections as a full-stack acquirer, and payment orchestrator BlueSnap (October 2025). Pricing is by quote. Its own regulator could not be confirmed from sources. No crypto services were found.",
+    "fullName": "Payroc WorldAccess, LLC",
+    "website": "https://www.payroc.com",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "American Express",
+      "Discover Financial Services"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "na": [
+      "Products",
+      "International Transfers",
+      "Authorities",
+      "Regulators"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cur",
+      "cards",
+      "comm",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Full-stack acquirer",
+        "Direct connections to card networks"
+      ],
+      [
+        "Broad reach",
+        "Merchants in about 50 regions"
+      ]
+    ],
+    "cons": [
+      [
+        "Acquisition-driven",
+        "Integration risk from many acquisitions"
+      ],
+      [
+        "Quote-based pricing",
+        "No public fee table"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Business Wire: Payroc completes BlueSnap acquisition",
+      "https://www.businesswire.com/news/home/20251009842648/en/Payroc-Completes-Acquisition-of-BlueSnap"
+    ],
+    [
+      "CB Insights: Payroc",
+      "https://www.cbinsights.com/company/payroc"
+    ],
+    [
+      "Nilson Report: Payroc acquisitions",
+      "https://nilsonreport.com/articles/payroc-expands-capabilities-via-strategic-acquisitions/"
+    ],
+    [
+      "Digital Transactions: Payroc strategy 2026",
+      "https://www.digitaltransactions.net/?p=1331510"
+    ],
+    [
+      "PYMNTS: Payroc acquires PayIQ",
+      "https://www.pymnts.com/?p=2848547"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

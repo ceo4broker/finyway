@@ -1,0 +1,110 @@
+{
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "country": "Germany",
+ "seg": [
+  "Individuals"
+ ],
+ "id": 382,
+ "name": "Postbank",
+ "detail": {
+  "regulators": [
+   "BaFin",
+   "ECB"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Germany"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "desc": "Postbank is a branch (Niederlassung) of Deutsche Bank AG headquartered in Bonn, serving private clients through its branches, Deutsche Post outlets and app. Accounts: Giro pur (free from €900 of monthly incoming payments), Giro plus (€5.90 a month, €6.90 below €1,000 of incoming payments), Giro extra plus (€11.90 a month since April 2026, free from €3,000, with a free Postbank Mastercard) and Giro start direkt for young people. The Postbank Card debit card works with Mastercard acceptance abroad; credit cards are Mastercard. Supervised by BaFin and the ECB as part of Deutsche Bank.",
+  "fullName": "Postbank – a branch of Deutsche Bank AG",
+  "address": "Bundeskanzlerplatz 6, 53113 Bonn, Germany",
+  "website": "https://www.postbank.de",
+  "cards": [
+   "Mastercard"
+  ],
+  "unverified": [
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Large network",
+    "Branches plus Deutsche Post outlets and Cash Group ATMs"
+   ],
+   [
+    "Free with income",
+    "Giro pur free from €900 of monthly incoming payments"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "Giro plus €5.90–6.90; Giro extra plus raised to €11.90 in April 2026"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "1% (min €5.99) for foreign-currency withdrawals plus 0.5% conversion"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Postbank: Giro extra plus product information (2026)",
+   "https://www.postbank.de/dam/postbank/pdf/privatkunden/konten/Postbank-Giro-extra-plus-Produktinformationsblatt-20260715.pdf"
+  ],
+  [
+   "Postbank: price notice (2026)",
+   "https://www.postbank.de/dam/postbank/pdf/allgemein/Postbank-Preisaushang-678-147-007-0926.pdf"
+  ],
+  [
+   "biallo: Giro extra plus price rise",
+   "https://www.biallo.de/girokonto/news/postbank-giro-extra-plus-wird-teurer-was-kunden-jetzt-wissen-muessen/"
+  ],
+  [
+   "reisetopia: Postbank account fees",
+   "https://reisetopia.de/guides/hochziehen-artikel-240/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

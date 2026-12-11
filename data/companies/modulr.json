@@ -1,0 +1,112 @@
+{
+ "id": 225,
+ "name": "Modulr",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service",
+  "Payment Processing"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Modulr is a UK payments automation and Payments-as-a-Service platform, founded by CEO Myles Stephenson, that gives businesses and platforms accounts with sort codes and euro IBANs, real-time payouts, collections and card issuing via API. It is an authorised e-money institution in the UK (FCA) and in the Netherlands (De Nederlandsche Bank), which it uses for the EU, and in August 2026 became the only non-bank PSP directly connected to all three UK schemes — Faster Payments, Bacs and CHAPS. It entered the US in 2026 through partnerships with FIS and Cogent Bank. Licensed in two jurisdictions, so it is multi-jurisdiction. No crypto services were found.",
+  "fullName": "Modulr FS Limited",
+  "website": "https://www.modulrfinance.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Dutch"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT",
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "FCA",
+   "DNB"
+  ],
+  "area": {
+   "Europe": "United Kingdom, Netherlands, Ireland, France, Spain",
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards"
+  ],
+  "pros": [
+   [
+    "Direct UK scheme access",
+    "Faster Payments, Bacs and CHAPS"
+   ],
+   [
+    "UK + EU licences",
+    "EMI in the UK and Netherlands"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "No accounts for individuals"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Modulr: leadership and licences (FCA, DNB)",
+   "https://www.modulrfinance.com/newsroom/modulr-leadership-european-growth"
+  ],
+  [
+   "Modulr: direct CHAPS participant",
+   "https://www.modulrfinance.com/newsroom/modulr-chaps-direct-participant"
+  ],
+  [
+   "Modulr: US launch with FIS",
+   "https://www.modulrfinance.com/newsroom/modulr-expands-to-u.s.-with-fis-partnership-to-power-real-time-payments-for-banks"
+  ],
+  [
+   "Invest in Holland: Modulr DNB EMI",
+   "https://investinholland.com/?p=47547"
+  ],
+  [
+   "FF News: Modulr in Spain and France",
+   "https://ffnews.com/newsarticle/paytech/modulr-launches-in-spain-and-france-unlocking-opportunities-for-businesses-with-embedded-payments/"
+  ]
+ ],
+ "multi": true,
+ "checked": "2026-12-10",
+ "affp": null
+}

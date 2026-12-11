@@ -1,0 +1,130 @@
+{
+ "id": 131,
+ "name": "Mollie",
+ "country": "Netherlands",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "PSP",
+  "Payment Gateway",
+  "EMI"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "crypto": false,
+ "comm": "Medium-High",
+ "cur": [
+  "EUR",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "Mollie is an Amsterdam-based payment service provider for European small and medium businesses, founded in 2004. It offers online, in-person and recurring payments, payment links, invoicing, business accounts with cards and Mollie Capital financing, with one blended fee per successful transaction and no setup, monthly or lock-in fees — e.g. 1.80% + €0.25 for EEA consumer cards; volume pricing including IC++ is available above about €100,000 a month. Mollie B.V. is licensed by De Nederlandsche Bank as a payment institution and, since January 2024, an e-money institution (F0038); Mollie UK Ltd is an FCA-authorised payment institution (977968). No crypto services were found.",
+  "fullName": "Mollie B.V.",
+  "website": "https://www.mollie.com",
+  "founded": 2004,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Dutch",
+   "German",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Expense Management Tools"
+  ],
+  "regulators": [
+   "DNB",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "Austria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom",
+   "Asia": "Cyprus"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Transparent pricing",
+    "Published per-method fees, no monthly fee"
+   ],
+   [
+    "Local payment methods",
+    "iDEAL, Bancontact, SEPA and Klarna in one integration"
+   ]
+  ],
+  "cons": [
+   [
+    "Refund fees",
+    "Transaction fee not returned on refunds, plus €0.25 per refund"
+   ],
+   [
+    "Europe focus",
+    "Built for European merchants"
+   ]
+  ],
+  "na": [
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Mollie: pricing",
+   "https://mollie.com/pricing"
+  ],
+  [
+   "Mollie: UK pricing",
+   "https://mollie.com/uk/pricing"
+  ],
+  [
+   "Mollie: resources (DNB F0038, FCA 977968)",
+   "https://www.mollie.com/resources/overview"
+  ],
+  [
+   "European Alternatives: Mollie licences",
+   "https://europe-alternatives.pages.dev/en/company/mollie/"
+  ],
+  [
+   "Business Expert: Mollie review 2026",
+   "https://www.businessexpert.co.uk/payment-processing/mollie-review/"
+  ],
+  [
+   "Usage Pricing: Mollie 2026",
+   "https://www.usagepricing.com/blueprint/mollie"
+  ],
+  [
+   "Mollie — products and services Mollie does not accept",
+   "https://help.mollie.com/hc/en-us/articles/115000939369-Which-products-and-services-does-Mollie-not-accept"
+  ],
+  [
+   "Mollie — companies based in the EEA, Switzerland or the UK",
+   "https://help.mollie.com/hc/en-us/articles/115002116105"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

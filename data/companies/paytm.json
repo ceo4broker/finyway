@@ -1,0 +1,111 @@
+{
+  "id": 356,
+  "name": "Paytm",
+  "country": "India",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Merchant Payments"
+  ],
+  "ctype": [
+    "Digital Wallet",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Low",
+  "cur": [
+    "INR"
+  ],
+  "detail": {
+    "desc": "Paytm (One 97 Communications, listed on NSE/BSE) is an Indian payments and financial services app with about 8 crore (80 million) monthly transacting users in mid-2026, UPI payments, a gateway for online merchants, Soundbox and card machines for 1.57 crore subscribed merchants, and distribution of loans and investments through partners. It reached its first full-year profit in FY2026 (₹552 crore on revenue of ₹8,437 crore). After the RBI barred Paytm Payments Bank in 2024 and cancelled its licence in April 2026, Paytm moved UPI to partner banks; its unit Paytm Payments Services received RBI authorisation as an online, offline and cross-border payment aggregator, and in July 2026 Paytm Europe Payments S.A. got a payment institution licence in Luxembourg. No crypto services were found.",
+    "fullName": "One 97 Communications Limited",
+    "website": "https://paytm.com",
+    "founded": 2010,
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "Rupay"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "products": [
+      "Loans - Consumer loans"
+    ],
+    "na": [
+      "Authorities"
+    ],
+    "regulators": [
+      "RBI"
+    ],
+    "area": {
+      "Asia": "India"
+    },
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "founded",
+      "languages",
+      "cards",
+      "products",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Profitable again",
+        "First full-year profit in FY2026"
+      ],
+      [
+        "Merchant network",
+        "Soundbox and card machines for millions of merchants"
+      ]
+    ],
+    "cons": [
+      [
+        "Regulatory history",
+        "Payments bank licence cancelled in 2026"
+      ],
+      [
+        "UPI market share",
+        "Much smaller than PhonePe and Google Pay"
+      ]
+    ],
+    "transfers": [
+      "UPI"
+    ]
+  },
+  "refs": [
+    [
+      "Paytm: FY2026 results",
+      "https://paytm.com/support/investor-relations/paytm-fy-2026-results-full-year-profitability-with-pat-at-552-cr-revenue-grows-to-8437-cr"
+    ],
+    [
+      "Paytm: Q3 FY26 (RBI PA authorisation)",
+      "https://paytm.com/blog/investor-relations/paytm-delivers-third-straight-profitable-quarter-as-pat-rises-to-rs-225-crore-in-q3/"
+    ],
+    [
+      "Paytm: Q1 FY27 datapack",
+      "https://paytm.com/document/ir/financial-results/fy2026-27/Paytm_Q1_FY27_Agent_Datapack.md"
+    ],
+    [
+      "Outlook Business: Paytm Payments Bank licence cancelled",
+      "https://www.outlookbusiness.com/corporate/paytm-shuts-door-on-nbfc-licence-after-payments-bank-blow"
+    ],
+    [
+      "TechCrunch: Paytm payment aggregator approval",
+      "https://techcrunch.com/2025/08/12/indian-fintech-paytm-wins-a-major-regulatory-battle-days-after-key-investor-exit"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

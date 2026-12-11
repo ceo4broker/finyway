@@ -1,0 +1,113 @@
+{
+ "id": 124,
+ "name": "Paysera",
+ "country": "Lithuania",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Merchant Payments"
+ ],
+ "ctype": [
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Paysera is a Lithuanian electronic money institution offering personal and business accounts with IBAN, payment cards, currency exchange, money transfers and payment collection for online shops. Paysera LT, UAB received e-money institution licence No. 1 from the Bank of Lithuania in 2012 and may provide payment services across the EU.",
+  "fullName": "Paysera LT, UAB",
+  "idn": "300060819",
+  "address": "Pilaitės pr. 16, LT-04352 Vilnius, Lithuania",
+  "website": "https://www.paysera.com",
+  "regulators": [
+   "BoL"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "Lithuanian"
+  ],
+  "features": [
+   "Currency exchange",
+   "International Transfers",
+   "Acquiring bank"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Global": "100+ countries"
+  },
+  "na": [
+   "Authorities",
+   "Products"
+  ],
+  "unverified": [
+   "cards",
+   "crypto",
+   "cur",
+   "languages",
+   "mobile",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Business & Personal Accounts",
+    "IBAN accounts for individuals and companies"
+   ],
+   [
+    "Licensed since 2012",
+    "The first e-money licence issued in Lithuania"
+   ]
+  ],
+  "cons": [
+   [
+    "Regulator fine",
+    "In 2025 the Bank of Lithuania fined Paysera LT €362,000 for not carrying out its binding instructions in time"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Bank of Lithuania: Paysera LT e-money licence No. 1",
+   "https://www.lb.lt/en/frd/view_license?id=251"
+  ],
+  [
+   "Bank of Lithuania: Paysera LT supervisory record",
+   "https://www.lb.lt/en/sfi-financial-market-participants/paysera-lt-uab"
+  ],
+  [
+   "Paysera: PIS rules (legal entity data)",
+   "https://www.paysera.lt/v2/en-LT/legal/pis-rules?output=pdf"
+  ],
+  [
+   "Paysera: safety",
+   "https://paysera.lt/v2/en-LT/safety"
+  ],
+  [
+   "Paysera — business accounts for SEPA, non-SEPA and international companies",
+   "https://paysera.lt/v2/en-LT/fees/account-management-and-identification-business"
+  ],
+  [
+   "Paysera — services in more than 100 countries",
+   "https://www.paysera.lt/v2/en-LT/about"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

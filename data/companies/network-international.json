@@ -1,0 +1,114 @@
+{
+ "id": 342,
+ "name": "Network International",
+ "country": "United Arab Emirates",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "Payment Processor"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "comm": "Medium-Low",
+ "cur": [
+  "AED",
+  "SAR",
+  "EGP",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Network International is a Dubai-based payments company serving 250+ financial institutions and 240,000+ merchants with merchant acquiring, card issuing processing, fraud prevention, SME lending and data services across 50+ markets in the Middle East and Africa. A Brookfield-led consortium with First Abu Dhabi Bank took it private from the London Stock Exchange in 2024 for about $2.8 billion, and in 2025 it merged with FAB's payments arm Magnati, keeping the Network International LLC name. In March 2026 it completed taking over RAKBANK's merchant acquiring business after approval by the Central Bank of the UAE, which also granted it a stored value facility licence. In South Africa it owns the Payfast gateway. No crypto services were found.",
+  "fullName": "Network International LLC",
+  "website": "https://www.network.ae",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "UnionPay"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Products",
+   "International Transfers",
+   "Authorities"
+  ],
+  "regulators": [
+   "CBUAE"
+  ],
+  "area": {
+   "Asia": "United Arab Emirates"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "cards",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Regional leader",
+    "Largest payments group in the Middle East and Africa"
+   ],
+   [
+    "Bank-backed",
+    "Owned with First Abu Dhabi Bank"
+   ]
+  ],
+  "cons": [
+   [
+    "Enterprise focus",
+    "Mainly banks and large merchants"
+   ],
+   [
+    "Private company",
+    "No public reporting since delisting"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Network International: merger with Magnati",
+   "https://www.network.ae/en/about-us/press-and-media/news/network-international-and-magnati-merge-to-create-the-leading-fintech-across-the-middle-east-africa"
+  ],
+  [
+   "Enterprise AM: Brookfield takeover and merger",
+   "https://enterpriseam.com/uae/?p=108077"
+  ],
+  [
+   "Network International: RAKBANK acquiring transaction",
+   "https://network.ae/en/about-us/press-and-media/news/rakbank-and-network-international-complete-merchant-acquiring-transaction-in-the-uae"
+  ],
+  [
+   "FF News: RAKBANK and Network (CBUAE approval)",
+   "https://ffnews.com/news/rakbank-and-network-international-complete-merchant-acquiring-transaction-in-the-1cc41099"
+  ],
+  [
+   "Unlock Blockchain: Network SVF licence",
+   "https://www.unlock-bc.com/en/network-international-secures-svf-license-from-central-bank-of-uae"
+  ],
+  [
+   "Gulf News: Network and Magnati",
+   "https://gulfnews.com/technology/fin-tech/dubais-network-international-abu-dhabis-magnati-get-key-nod-to-merge-form-payment-processing-giant-1.500193829"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

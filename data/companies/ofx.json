@@ -1,0 +1,131 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "FX",
+  "Cross-border Payments"
+ ],
+ "crypto": false,
+ "comm": "Medium-Low",
+ "id": 175,
+ "name": "OFX",
+ "country": "Australia",
+ "ctype": [
+  "PSP"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "cur": [
+  "AUD",
+  "USD",
+  "GBP",
+  "EUR",
+  "NZD",
+  "CAD",
+  "SGD",
+  "HKD"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "features": [
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "aml": "Medium-Low",
+  "desc": "OFX (formerly OzForex, founded in Australia in 1998 and listed on the ASX) is an international money transfer and FX specialist for individuals and businesses. It charges no transfer fees and earns on an exchange rate margin of roughly 0.4–2% above mid-market; minimum transfers start around $150 or £100, with no maximum. It offers 24/7 phone support, limit orders and forward contracts up to 12 months. OzForex Limited holds Australian Financial Services Licence 226484 from ASIC and is registered with AUSTRAC; UKForex Limited is an FCA-authorised e-money institution (FRN 902028). It is also licensed in Canada, the US, Singapore, Hong Kong, New Zealand and Ireland.",
+  "fullName": "OFX Group Limited",
+  "website": "https://www.ofx.com",
+  "founded": 1998,
+  "transfers": [
+   "SWIFT",
+   "Faster Payments",
+   "SEPA",
+   "ACH Transfers"
+  ],
+  "languages": [
+   "English"
+  ],
+  "regulators": [
+   "ASIC",
+   "AUSTRAC",
+   "FCA",
+   "FINTRAC",
+   "FinCEN",
+   "MAS",
+   "CBI"
+  ],
+  "auth": [
+   "ASIC",
+   "FCA",
+   "MAS"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "unverified": [
+   "transfers",
+   "languages",
+   "cur",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No transfer fees",
+    "Cost is only the exchange rate margin"
+   ],
+   [
+    "24/7 support",
+    "Human support around the clock"
+   ]
+  ],
+  "cons": [
+   [
+    "Minimum transfer",
+    "Minimum around $150 / £100"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "Margin of about 0.4–2% built into the rate"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Wise: OFX vs Wise (AFSL 226484)",
+   "https://wise.com/au/blog/ofx-wise-transferwise"
+  ],
+  [
+   "Business Expert: OFX review 2026 (FCA 902028)",
+   "https://www.businessexpert.co.uk/money-transfer/ofx-review/"
+  ],
+  [
+   "Migratio: OFX Australia review",
+   "https://migratio.com.au/blog/ofx-australia-review-fees-limits"
+  ],
+  [
+   "Pound Sterling Live: OFX",
+   "https://www.poundsterlinglive.com/best-exchange-rates/providers/ofx"
+  ],
+  [
+   "TopMoneyCompare: OFX regulation",
+   "https://www.topmoneycompare.co.uk/reviews/ofx"
+  ],
+  [
+   "Wise: OFX UK review (limits)",
+   "https://wise.com/gb/blog/ofx-money-transfer"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

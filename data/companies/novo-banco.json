@@ -1,0 +1,120 @@
+{
+ "id": 468,
+ "name": "Novo Banco",
+ "country": "Portugal",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Novo Banco (novobanco) is a Portuguese bank created in 2014 from the good assets of the collapsed Banco Espírito Santo, sold to Lone Star in 2017 and turned around under CEO Mark Bourke. On 30 April 2026 France's Groupe BPCE completed its purchase of 100% of the bank for €6.7 billion, giving BPCE its second large retail market outside France; Novo Banco earned €828 million in 2025. It offers retail, SME and corporate banking, mortgages, loans and investments. No crypto services were found. It is supervised by the ECB and Banco de Portugal.",
+  "fullName": "Novo Banco, S.A.",
+  "website": "https://www.novobanco.pt",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BdP"
+  ],
+  "area": {
+   "Europe": "Portugal"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Backed by BPCE",
+    "Now part of a large French group"
+   ],
+   [
+    "Recovered bank",
+    "Strong profits after turnaround"
+   ]
+  ],
+  "cons": [
+   [
+    "Ownership change",
+    "Integration into BPCE underway"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 2014,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "BPCE: finalises acquisition of novobanco",
+   "https://newsroom-en.groupebpce.fr/news/bpce-finalizes-the-acquisition-of-novobanco-and-takes-a-decisive-step-in-its-european-strategy-49ef4-53927.html"
+  ],
+  [
+   "Portuguese Government: sale of novobanco concluded",
+   "https://portugal.gov.pt/en/gc25/communication/news/sale-of-novobanco-is-now-concluded"
+  ],
+  [
+   "ECO: BPCE buys Novobanco for €6.7 billion",
+   "https://eco.sapo.pt/2026/04/30/oficial-bpce-compra-novobanco-por-67-mil-milhoes-de-euros-mais-200-milhoes-do-que-o-estimado/"
+  ],
+  [
+   "Euronews: Novo Banco from BES",
+   "https://www.euronews.com/business/2025/06/13/french-lender-bpce-to-buy-portugals-novo-banco-in-major-merger-deal"
+  ],
+  [
+   "Yahoo/Reuters: second retail market for BPCE",
+   "https://finance.yahoo.com/news/lone-star-agrees-sell-portugals-072221086.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

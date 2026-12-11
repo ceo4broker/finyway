@@ -1,0 +1,110 @@
+{
+ "id": 557,
+ "name": "norisbank",
+ "country": "Germany",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "norisbank is a German direct bank and part of the Deutsche Bank Group, available 24/7 online and by phone. It offers a current account with worldwide benefits, overnight savings (Top-Zinskonto, with a 4% promotional rate for new customers in 2026), and its individual 'Top-Kredit' consumer loan, and it regularly wins German customer-fairness and price comparisons. Deposits are protected as a German regulated bank. No crypto services were found. norisbank GmbH is supervised by BaFin.",
+  "fullName": "norisbank GmbH",
+  "website": "https://www.norisbank.de",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BaFin"
+  ],
+  "area": {
+   "Europe": "Germany"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Deutsche Bank group",
+    "Backed by Germany's largest bank"
+   ],
+   [
+    "Award-winning",
+    "Rated very good for fairness and prices"
+   ]
+  ],
+  "cons": [
+   [
+    "Germany only",
+    "For German residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "norisbank: press release June 2026 (offer, Deutsche Bank group)",
+   "https://www.norisbank.de/dam/norisbank/de/shared/files/2026/PMI_norisbank_schnuert_neues_attraktives_Gesamtpaket.pdf"
+  ],
+  [
+   "norisbank: press release July 2026 (direct bank 24/7)",
+   "https://www.norisbank.de/dam/norisbank/de/shared/files/2026/PMI_norisbank_Kostentransparenz%20beim%20Bezahlen%20wichtig.pdf"
+  ],
+  [
+   "Deutsche Bank: PSD2 KPI report norisbank GmbH",
+   "https://www.deutsche-bank.de/dam/deutschebank/de/shared/pdf/rechtliche-hinweise/report-kpi/KPI_REPORT_DE_NORIS_2026_Q1.pdf"
+  ],
+  [
+   "ServiceValue: fairness of banks 2026",
+   "https://servicevalue.de/app/uploads/2026/03/Studienflyer_Kundenurteil_Fairness_von_Banken_2026.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

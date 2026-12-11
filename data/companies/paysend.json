@@ -1,0 +1,118 @@
+{
+ "id": 169,
+ "name": "Paysend",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "crypto": false,
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD",
+  "CAD"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "features": [
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "aml": "Medium-High",
+  "desc": "Paysend is a London-based money transfer app for card-to-card transfers to Visa, Mastercard and UnionPay cards and to bank accounts in 170+ countries; most card-to-card transfers arrive within minutes. Fees are low and fixed — often from £1 or $1.99 — plus an exchange rate markup, and transfer limits are relatively low. Paysend plc is authorised by the FCA as an electronic money institution (FRN 900004) with client funds safeguarded; in the EU it operates under the Central Bank of Ireland and it also holds licences in the US and Canada. No crypto services were found.",
+  "fullName": "Paysend plc",
+  "website": "https://paysend.com",
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "UnionPay"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "SEPA"
+  ],
+  "languages": [
+   "English",
+   "Russian",
+   "Spanish"
+  ],
+  "regulators": [
+   "FCA",
+   "CBI"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "transfers",
+   "languages",
+   "cur",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Card-to-card transfers",
+    "Send straight to a Visa, Mastercard or UnionPay card"
+   ],
+   [
+    "Fast International Transfers",
+    "Most card transfers arrive within minutes"
+   ]
+  ],
+  "cons": [
+   [
+    "Low limits",
+    "Relatively low transfer limits"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "Exchange rate markup on top of the fixed fee"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "App Store: Paysend (FCA 900004)",
+   "https://apps.apple.com/GB/app/id1140130413?mt=8"
+  ],
+  [
+   "Paysend: licensed entities (FCA, Central Bank of Ireland)",
+   "https://paysend.com/en-ax/personal"
+  ],
+  [
+   "Paysend: fees guide",
+   "https://paysend.com/tl-ee/blog/paysend-guide-fees-bonuses-faqs"
+  ],
+  [
+   "Wise: is Paysend safe",
+   "https://wise.com/us/blog/is-paysend-safe"
+  ],
+  [
+   "BestMoney: Paysend review",
+   "https://www.bestmoney.com/money-transfer/reviews/paysend"
+  ],
+  [
+   "Paysend — send money from 49 countries, receive in 170+",
+   "https://paysend.com/en-us/help/category/5092697897501/section/20452308049181/article/20452304793629"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,118 @@
+{
+  "id": 237,
+  "name": "Paystack",
+  "country": "Nigeria",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "crypto": false,
+  "comm": "Medium-Low",
+  "cur": [
+    "NGN",
+    "GHS",
+    "KES",
+    "ZAR",
+    "USD"
+  ],
+  "detail": {
+    "desc": "Paystack is a Lagos-founded payment gateway owned by Stripe since its roughly $200 million acquisition in 2020, serving about 300,000 Nigerian businesses and also operating in Ghana, Kenya and South Africa. In Nigeria local cards, bank transfers and USSD cost 1.5% + ₦100 (the ₦100 is waived under ₦2,500, fees capped at ₦2,000) and international cards 3.9% + ₦100, with next-day settlement. Paystack holds a CBN switching and processing licence (since April 2022); in 2025 the CBN fined it ₦250 million over its Zap consumer app, which was later approved, and in January 2026 it acquired Ladder Microfinance Bank, now Paystack MFB, which will lend to businesses. No crypto services were found.",
+    "fullName": "Paystack Payments Limited",
+    "website": "https://paystack.com",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "products": [
+      "Loans - Microloans"
+    ],
+    "na": [
+      "Authorities"
+    ],
+    "regulators": [
+      "CBN"
+    ],
+    "area": {
+      "Africa": "Nigeria"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "cards",
+      "languages",
+      "products",
+      "crypto",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Backed by Stripe",
+        "Owned by Stripe since 2020"
+      ],
+      [
+        "Fee cap",
+        "Local fees capped at ₦2,000"
+      ]
+    ],
+    "cons": [
+      [
+        "Regulatory fine",
+        "₦250 million CBN fine in 2025 over Zap"
+      ],
+      [
+        "Africa only",
+        "Nigeria, Ghana, Kenya and South Africa"
+      ]
+    ],
+    "transfers": [
+      "NIP (Nigeria)"
+    ]
+  },
+  "refs": [
+    [
+      "TechCabal: CBN fines Paystack over Zap",
+      "https://techcabal.com/2025/04/30/cbn-fines-paystack/"
+    ],
+    [
+      "TechPoint: Paystack switching and processing licence",
+      "https://techpoint.africa/news/paystack-switching-processing-license/"
+    ],
+    [
+      "LaunchBase Africa: Paystack MFB",
+      "https://launchbaseafrica.com/2026/01/14/a-bank-of-its-own-will-paystacks-mfb-licence-solve-its-growth-ceiling/"
+    ],
+    [
+      "Brands.ng: Paystack vs Flutterwave 2026",
+      "https://brands.ng/blog/interswitch-vs-paystack-vs-flutterwave-how-nigerias-top-payment-gateways-really-compare-in-2026/"
+    ],
+    [
+      "Startupik: Nigerian gateway pricing",
+      "https://startupik.com/?p=34532"
+    ],
+    [
+      "Dodo Payments: Paystack alternatives 2026",
+      "https://dodopayments.com/blogs/paystack-alternatives"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

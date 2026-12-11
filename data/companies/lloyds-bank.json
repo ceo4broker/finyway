@@ -1,0 +1,110 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "id": 364,
+ "name": "Lloyds Bank",
+ "detail": {
+  "regulators": [
+   "FCA",
+   "PRA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "desc": "Lloyds Bank is one of the UK's largest high-street banks, part of Lloyds Banking Group. The Classic account has no monthly fee and a contactless Visa debit card, with cashback offers and Save the Change in the app; Club Lloyds (£5 a month, refunded when £2,000 is paid in) adds monthly interest, an annual lifestyle benefit and no Lloyds fees on debit card spending abroad, while Classic customers pay a 2.99% non-sterling fee. It also offers packaged accounts, savings, credit cards, loans and mortgages, with more than 1,000 branches.",
+  "fullName": "Lloyds Bank plc",
+  "website": "https://www.lloydsbank.com",
+  "cards": [
+   "Visa"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "unverified": [
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Classic account has no monthly fee"
+   ],
+   [
+    "Fee-free abroad on Club Lloyds",
+    "No Lloyds debit card fees overseas on Club Lloyds"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "2.99% non-sterling fee on the Classic account"
+   ],
+   [
+    "Expensive overdraft",
+    "Arranged overdraft around 39.9% EAR"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Lloyds Bank: current accounts service information",
+   "https://www.lloydsbank.com/current-accounts/service-information.html"
+  ],
+  [
+   "Which?: Club Lloyds fee rises to £5",
+   "https://www.which.co.uk/news/article/lloyds-bank-to-increase-current-account-fee-should-you-switch-ajjmz7K06tGv"
+  ],
+  [
+   "BankingGeek: Lloyds Classic Account review",
+   "https://bankinggeek.com/en/lloyds-classic-account-review/"
+  ],
+  [
+   "Pocketwise: Lloyds Bank fees 2026",
+   "https://pocketwise.co.uk/banking/lloyds/lloyds-fees/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "country": "United Kingdom"
+}

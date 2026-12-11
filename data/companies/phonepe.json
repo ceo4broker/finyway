@@ -1,0 +1,111 @@
+{
+  "id": 357,
+  "name": "PhonePe",
+  "country": "India",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Merchant Payments"
+  ],
+  "ctype": [
+    "Digital Wallet",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Low",
+  "cur": [
+    "INR"
+  ],
+  "detail": {
+    "desc": "PhonePe is India's largest UPI app, founded in 2015 and majority-owned by Walmart, with more than 700 million registered users (735 million by October 2026) and about 45% of UPI transaction volume — around 11.4 billion transactions a month. Beyond UPI payments it offers bill payments, insurance, lending distribution, the Share.market broking app and the Indus Appstore. It received SEBI approval for an IPO in early 2026, paused it in March 2026 and resumed plans later in the year; it reported a loss of ₹1,444 crore in the first half of FY2026, and NPCI's proposed 30% cap on any single UPI app's share remains a regulatory risk. No crypto services were found.",
+    "fullName": "PhonePe Limited",
+    "website": "https://www.phonepe.com",
+    "founded": 2015,
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "Rupay"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "products": [
+      "Trading accounts"
+    ],
+    "na": [
+      "Authorities"
+    ],
+    "regulators": [
+      "RBI"
+    ],
+    "area": {
+      "Asia": "India"
+    },
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "features",
+      "regulators",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "UPI leader",
+        "About 45% of UPI volume"
+      ],
+      [
+        "Huge user base",
+        "700+ million registered users"
+      ]
+    ],
+    "cons": [
+      [
+        "Loss-making",
+        "Losses in FY2026"
+      ],
+      [
+        "Market-share cap",
+        "NPCI 30% cap could limit growth"
+      ]
+    ],
+    "transfers": [
+      "UPI"
+    ]
+  },
+  "refs": [
+    [
+      "INDmoney: PhonePe revives IPO plans",
+      "https://www.indmoney.com/blog/ipo/phonepe-revives-15-billion-ipo-plans"
+    ],
+    [
+      "Business Standard: PhonePe 700 million users",
+      "https://www.business-standard.com/companies/news/phonepe-hits-700-million-users-growth-digital-payments-india-126042900895_1.html"
+    ],
+    [
+      "Business Standard: PhonePe SEBI approval (founded 2015)",
+      "https://www.business-standard.com/markets/ipo/phonepe-gets-sebi-approval-for-ipo-listing-drhp-size-126012000783_1.html"
+    ],
+    [
+      "Hans India: PhonePe losses and UPI cap",
+      "https://www.thehansindia.com/business/the-moat-of-ubiquity-why-phonepes-scale-is-emerging-as-a-powerful-financial-engine-1045613"
+    ],
+    [
+      "Kotak Neo: PhonePe IPO details",
+      "https://www.kotakneo.com/ipo/phone-pe-ltd-ipo/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

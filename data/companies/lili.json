@@ -1,0 +1,94 @@
+{
+  "id": 109,
+  "name": "Lili",
+  "country": "United States",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Digital Bank"
+  ],
+  "license": "Money Services Business (MSB)",
+  "cur": [
+    "USD"
+  ],
+  "comm": "Low",
+  "crypto": false,
+  "detail": {
+    "desc": "Lili is a US business banking app for small business owners: a checking account with a Visa debit card, savings with interest, smart bookkeeping, tax tools and invoicing (on Smart and Premium plans), Express ACH, domestic wires and international wires for LLCs, corporations and partnerships. Plans: Core (free), Pro ($15), Smart ($35) and Premium ($55) a month. Banking is provided by Sunrise Banks, N.A., Member FDIC; wires go through Column Bank.",
+    "fullName": "Lili App Inc.",
+    "website": "https://lili.co",
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "ACH Transfers",
+      "SWIFT"
+    ],
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English"
+    ],
+    "features": [
+      "ATM support",
+      "International Transfers",
+      "Expense Management Tools"
+    ],
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "area": {
+      "North America": "United States"
+    },
+    "na": [
+      "Authorities",
+      "Products",
+      "Regulators"
+    ],
+    "unverified": [
+      "transfers",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Zero Account Maintenance Fees",
+        "Core plan has no monthly fee"
+      ],
+      [
+        "High Savings APY",
+        "Up to 4.00% on large balances"
+      ]
+    ],
+    "cons": [
+      [
+        "Paid plans for tax tools",
+        "Tax preparation and invoicing need Smart or Premium"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Lili",
+      "https://lili.co/"
+    ],
+    [
+      "NerdWallet: Lili review",
+      "https://www.nerdwallet.com/reviews/small-business/lili-bank-account"
+    ],
+    [
+      "Merchant Maverick: Lili review",
+      "https://www.merchantmaverick.com/reviews/lili-bank-review/"
+    ],
+    [
+      "Lili — business types not supported",
+      "https://support.lili.co/hc/en-us/articles/5275894032026-What-business-types-are-not-supported-by-Lili"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

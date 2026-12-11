@@ -1,0 +1,97 @@
+{
+ "id": 104,
+ "name": "Mercury",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "Digital Bank"
+ ],
+ "license": "Money Services Business (MSB)",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": true,
+ "detail": {
+  "desc": "Mercury is a US fintech for startups and companies, not a bank: deposits are held at Choice Financial Group and Column N.A., Members FDIC. The base plan is free; Plus costs $29.90 and Pro $299 a month. Domestic wires and USD international wires are free; non-USD wires carry a 1% conversion fee.",
+  "website": "https://mercury.com",
+  "founded": 2017,
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Expense Management Tools"
+  ],
+  "products": [],
+  "regulators": [
+   "FinCEN"
+  ],
+  "auth": [],
+  "na": [
+   "Authorities",
+   "Products"
+  ],
+  "risk": "Medium risk",
+  "area": {
+   "North America": "United States"
+  },
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free base plan with free domestic wires"
+   ],
+   [
+    "Fast International Transfers",
+    "Free USD international wires"
+   ]
+  ],
+  "cons": [
+   [
+    "Expensive International Wire Transfers",
+    "1% conversion fee on non-USD wires"
+   ]
+  ],
+  "unverified": [
+   "mobile",
+   "transfers",
+   "features",
+   "founded",
+   "regulators"
+  ],
+  "aml": "Medium-High"
+ },
+ "refs": [
+  [
+   "Mercury pricing",
+   "https://mercury.com/pricing"
+  ],
+  [
+   "Mercury",
+   "https://mercury.com"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

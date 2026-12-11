@@ -1,0 +1,110 @@
+{
+  "id": 304,
+  "name": "Midtrans",
+  "country": "Indonesia",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "IDR"
+  ],
+  "detail": {
+    "desc": "Midtrans is an Indonesian payment gateway that became part of Gojek and, after the Gojek–Tokopedia merger, part of GoTo Financial. It offers about 25 payment methods, including GoPay, QRIS, bank transfers via virtual accounts, cards, e-wallets such as OVO and DANA, and GoPay PayLater, plus static QRIS for all merchants since 2025. Published fees include Rp 4,000 per bank transfer, 2% for GoPay, 0.7% for QRIS (the rate set by Bank Indonesia) and 2.9% + Rp 2,000 per card, with no setup fee or monthly minimum; it processes only Indonesian rupiah. Midtrans is licensed by Bank Indonesia. No crypto services were found.",
+    "fullName": "PT Midtrans (GoTo Financial)",
+    "website": "https://midtrans.com",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "Indonesian",
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "Japan Credit Bureau",
+      "American Express"
+    ],
+    "na": [
+      "Authorities",
+      "Products",
+      "Features"
+    ],
+    "regulators": [
+      "BI"
+    ],
+    "area": {
+      "Asia": "Indonesia"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "fullName",
+      "languages",
+      "cards",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Many local methods",
+        "QRIS, GoPay, virtual accounts and e-wallets"
+      ],
+      [
+        "No fixed fees",
+        "No setup fee or monthly minimum"
+      ]
+    ],
+    "cons": [
+      [
+        "Rupiah only",
+        "Cannot process foreign currencies"
+      ],
+      [
+        "Not Merchant of Record",
+        "Tax compliance stays with the merchant"
+      ]
+    ],
+    "transfers": [
+      "QRIS"
+    ]
+  },
+  "refs": [
+    [
+      "Midtrans: official site (Bank Indonesia)",
+      "https://midtrans.com"
+    ],
+    [
+      "Midtrans: online payment (licensed by Bank Indonesia)",
+      "https://midtrans.com/product/online-payment"
+    ],
+    [
+      "CheckoutFlow: Midtrans pricing 2026",
+      "https://checkoutflow.pages.dev/id-en/best-payment-gateway-ecommerce/midtrans-pricing/"
+    ],
+    [
+      "Dodo Payments: Midtrans alternatives (IDR only)",
+      "https://dodopayments.com/blogs/midtrans-alternatives"
+    ],
+    [
+      "Teknologi.id: Midtrans and GoTo Financial",
+      "https://teknologi.id/amp/fintech/wuzhen-xiong-dan-midtrans-mengendalikan-kompleksitas-jutaan-transaksi-digital"
+    ],
+    [
+      "Bisnis.com: Midtrans static QRIS",
+      "https://finansial.bisnis.com/read/20250528/563/1880774/midtrans-hadirkan-static-qris-tambahkan-opsi-pembayaran-bagi-merchant"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

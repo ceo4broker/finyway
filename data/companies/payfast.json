@@ -1,0 +1,106 @@
+{
+  "id": 298,
+  "name": "Payfast",
+  "country": "South Africa",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-High",
+  "cur": [
+    "ZAR"
+  ],
+  "detail": {
+    "desc": "Payfast is a South African online payment gateway running since 2007, now part of Network International (which bought its parent DPO Group in 2021) and trading as Payfast by Network; it merged with PayGate and SiD. Merchants can enable 18+ payment methods, including cards, Instant EFT, Capitec Pay, scan-to-pay apps, Apple Pay and Google Pay, as well as POS devices for in-person sales. Published aggregation fees are 3.2% + R2 for credit and cheque cards and 2% + R2 for Instant EFT, with no monthly fee, while each payout to a bank account costs R8.70 (instant payouts 0.8%, minimum R14). Larger businesses can get custom gateway pricing. No crypto services were found.",
+    "fullName": "Payfast by Network",
+    "website": "https://payfast.io",
+    "founded": 2007,
+    "mobile": [
+      "iOS",
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "transfers": [
+      "EFT Transfers"
+    ],
+    "na": [
+      "Authorities",
+      "Products",
+      "Features",
+      "Regulators"
+    ],
+    "area": {
+      "Africa": "South Africa"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Many payment methods",
+        "18+ methods including Instant EFT and wallets"
+      ],
+      [
+        "No monthly fee",
+        "Pay only per transaction"
+      ]
+    ],
+    "cons": [
+      [
+        "High card fees",
+        "3.2% + R2 per card payment"
+      ],
+      [
+        "Payout fees",
+        "R8.70 per payout to a bank account"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Payfast: about (Network International)",
+      "https://payfast.io/about-us/"
+    ],
+    [
+      "Payfast: fees",
+      "https://payfast.io/fees"
+    ],
+    [
+      "Mctaba: Payfast fees and settlement",
+      "https://mctaba.com/learn/payments/south-africa/gateways/payfast"
+    ],
+    [
+      "Dodo Payments: Payfast alternatives (since 2007, payouts)",
+      "https://dodopayments.com/blogs/payfast-alternatives"
+    ],
+    [
+      "App Store: Payfast by Network",
+      "https://apps.apple.com/za/app/payfast-by-network/id6550918014"
+    ],
+    [
+      "IOL: Payfast POS devices",
+      "https://iol.co.za/business/always-open-smarter-payments-for-small-business-growth/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

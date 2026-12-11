@@ -1,0 +1,111 @@
+{
+  "id": 532,
+  "name": "Navy Federal Credit Union",
+  "country": "United States",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Bank"
+  ],
+  "license": "Credit Unions",
+  "comm": "Medium-Low",
+  "cur": [
+    "USD"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Navy Federal Credit Union is the world's largest credit union, a member-owned not-for-profit serving about 15.4 million members — US military personnel, veterans, Department of Defense employees and their families — with around 25,500 employees. It had $204 billion in assets, $174 billion in deposits and $150 billion in loans in September 2026, offering checking, savings, certificates, mortgages including VA loans, auto loans and credit cards. In 2024 the CFPB ordered it to pay $95 million over overdraft fees; the order was terminated in 2025. No crypto services were found. It is federally chartered and supervised by the NCUA, which insures deposits.",
+    "fullName": "Navy Federal Credit Union",
+    "website": "https://www.navyfederal.org",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "transfers": [
+      "ACH Transfers",
+      "SWIFT"
+    ],
+    "features": [
+      "ATM support",
+      "Currency exchange",
+      "International Transfers",
+      "Overdrafts"
+    ],
+    "products": [
+      "Loans - Mortgage loans",
+      "Loans - Consumer loans",
+      "Loans - Car loans",
+      "Time Deposits"
+    ],
+    "regulators": [
+      "NCUA"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "products",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Largest credit union",
+        "15.4 million members"
+      ],
+      [
+        "Military focus",
+        "VA loans and member benefits"
+      ]
+    ],
+    "cons": [
+      [
+        "Membership limited",
+        "Military, veterans, DoD and families only"
+      ],
+      [
+        "Overdraft case",
+        "CFPB order in 2024, terminated 2025"
+      ]
+    ],
+    "founded": 1933,
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Navy Federal: fact sheet Nov 2026",
+      "https://www.navyfederal.org/content/dam/nfculibs/pdfs/fact-sheet/FactSheet-11-2026.pdf"
+    ],
+    [
+      "Navy Federal: Q3 2026 statement of financial condition",
+      "https://www.navyfederal.org/content/dam/nfculibs/pdfs/financial-reports/Q3_SFC_26.pdf"
+    ],
+    [
+      "Navy Federal: 2025 annual report",
+      "https://www.navyfederal.org/content/dam/nfculibs/pdfs/financial-reports/2025-annual-report.pdf"
+    ],
+    [
+      "WTOP: CFPB dismisses overdraft case",
+      "https://wtop.com/virginia/2025/07/consumer-financial-protection-bureau-dismisses-95m-overdraft-case-vs-navy-federal-credit-union/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

@@ -1,0 +1,103 @@
+{
+ "id": 112,
+ "name": "Monese",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Bank"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "GBP",
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Monese is a mobile money account for residents of the UK and 31 EEA countries: personal, joint and business accounts with a Mastercard debit card, savings pots, money transfers to over 30 countries and a £50 cash advance. Monese Ltd is regulated by the FCA in the UK; EEA accounts are provided by PPS EU SA under the National Bank of Belgium. Monese was acquired by Pockit in 2024.",
+  "fullName": "Monese Ltd",
+  "website": "https://monese.com",
+  "regulators": [
+   "FCA",
+   "NBB"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "products": [
+   "Loans - Microloans",
+   "Payment Cards - Travel"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "United Kingdom, European Economic Area"
+  },
+  "unverified": [
+   "transfers",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Plans start at £0 a month"
+   ],
+   [
+    "Fast International Transfers",
+    "Transfers to over 30 countries"
+   ]
+  ],
+  "cons": [
+   [
+    "Partner outages",
+    "In December 2026 a banner warned of a banking partner's technical problems affecting logins, card payments and transfers"
+   ],
+   [
+    "Change of owner",
+    "Acquired by Pockit in 2024 after heavy losses"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Monese",
+   "https://monese.com/"
+  ],
+  [
+   "Finextra: Pockit to buy Monese",
+   "https://www.finextra.com/newsarticle/44853/pockit-to-buy-monese"
+  ],
+  [
+   "City AM: Monese losses in delayed accounts",
+   "https://www.cityam.com/?p=2429662"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

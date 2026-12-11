@@ -1,0 +1,119 @@
+{
+  "id": 235,
+  "name": "PayU",
+  "country": "Netherlands",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "crypto": false,
+  "comm": "Medium-Low",
+  "cur": [
+    "INR",
+    "TRY"
+  ],
+  "detail": {
+    "desc": "PayU, founded in 2002, is the payments and digital lending arm of the Dutch technology investor Prosus. In 2023 it sold its Global Payments Organisation — the European, Latin American and African payment businesses — to Rapyd for $610 million; India, Turkey and Southeast Asia stayed with PayU, and India is now its core market. PayU Payments Pvt. Ltd. received final RBI authorisation as an online payment aggregator in May 2025, as a physical payment aggregator, and in November 2025 an integrated authorisation covering online, offline and cross-border (inward and outward) payments. PayU India's revenue grew to about $397 million in H1 FY26 and it turned adjusted-EBITDA positive in FY26. No crypto services were found.",
+    "fullName": "PayU Payments Private Limited",
+    "website": "https://payu.in",
+    "founded": 2002,
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "Rupay",
+      "American Express"
+    ],
+    "features": [
+      "Acquiring bank",
+      "International Transfers"
+    ],
+    "products": [
+      "Loans - Consumer loans"
+    ],
+    "na": [
+      "Authorities"
+    ],
+    "regulators": [
+      "RBI"
+    ],
+    "area": {
+      "Asia": "India"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "cards",
+      "languages",
+      "products",
+      "comm",
+      "crypto",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Full RBI authorisation",
+        "Online, offline and cross-border payment aggregator"
+      ],
+      [
+        "Backed by Prosus",
+        "Payments and lending arm of Prosus"
+      ]
+    ],
+    "cons": [
+      [
+        "Mostly India",
+        "European and LatAm businesses sold to Rapyd"
+      ],
+      [
+        "Regulatory history",
+        "RBI made it reapply for its licence in 2023"
+      ]
+    ],
+    "transfers": [
+      "UPI",
+      "IMPS / NEFT"
+    ]
+  },
+  "refs": [
+    [
+      "Business Standard: PayU final RBI approval",
+      "https://www.business-standard.com/finance/news/payu-secures-final-rbi-approval-as-online-payment-aggregator-125051301470_1.html"
+    ],
+    [
+      "Inc42: PayU integrated RBI authorisation",
+      "https://inc42.com/?p=538807"
+    ],
+    [
+      "Inc42: PayU India FY26 (founded 2002)",
+      "https://inc42.com/?p=562834"
+    ],
+    [
+      "Entrackr: PayU India H1 FY26 revenue",
+      "https://entrackr.com/fintrackr/payu-india-clocks-397-mn-revenue-in-h1-fy26-10807937"
+    ],
+    [
+      "TechCentral: PayU sells GPO to Rapyd",
+      "https://techcentral.co.za/payu-to-offload-payments-business/229168"
+    ],
+    [
+      "Business Standard: PayU physical PA licence",
+      "https://www.business-standard.com/topic/payu"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

@@ -1,0 +1,104 @@
+{
+ "id": 456,
+ "name": "MultiSafepay",
+ "country": "Netherlands",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "PI",
+  "Payment Gateway"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "detail": {
+  "desc": "MultiSafepay is an Amsterdam-based payment service provider founded in 1999, which powered the first online sales of Dutch webshops and now serves more than 20,000 merchants across Europe with 40+ payment methods, online and in-person. It is licensed as a payment institution by De Nederlandsche Bank and is an acquirer for Visa, Mastercard and Bancontact, running the full payment flow itself; it has integrated technology from Ant International's Antom. It serves businesses only.",
+  "fullName": "MultiSafepay B.V.",
+  "website": "https://www.multisafepay.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Dutch",
+   "English",
+   "German",
+   "French",
+   "Italian",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Products",
+   "International Transfers",
+   "Authorities"
+  ],
+  "regulators": [
+   "DNB"
+  ],
+  "auth": [],
+  "area": {
+   "Europe": "Netherlands, European Union"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "fullName",
+   "languages"
+  ],
+  "pros": [
+   [
+    "Acquirer and processor",
+    "Full payment flow in-house"
+   ],
+   [
+    "Long track record",
+    "In payments since 1999"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "No services for consumers"
+   ],
+   [
+    "Europe only",
+    "Serves European merchants"
+   ]
+  ],
+  "founded": 1999
+ },
+ "refs": [
+  [
+   "MultiSafepay: certifications (DNB licence)",
+   "https://www.multisafepay.com/company/certifications"
+  ],
+  [
+   "MultiSafepay: glossary (acquirer)",
+   "https://docs.multisafepay.com/docs/glossary"
+  ],
+  [
+   "MultiSafepay: Valk Solutions (20,000 merchants)",
+   "https://www.multisafepay.com/blog/multisafepay-partners-with-valk-solutions"
+  ],
+  [
+   "DutchNews: MultiSafepay and Antom",
+   "https://www.dutchnews.nl/businesswire/multisafepay-supporting-20000-smes-to-scale-through-payment-integration-and-digitisation-with-antom-technology-engine/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

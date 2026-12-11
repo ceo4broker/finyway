@@ -1,0 +1,105 @@
+{
+  "id": 307,
+  "name": "PayTabs",
+  "country": "Saudi Arabia",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "SAR",
+    "AED",
+    "EGP",
+    "USD"
+  ],
+  "detail": {
+    "desc": "PayTabs is a Middle East payments company that processed its first live gateway transaction in 2014 and now offers a payment gateway, merchant dashboard, card issuance, a merchant super-app, EFT switching and payment orchestration, including platforms for Saudi government projects. It bought Turkish social-commerce platform Paymes in 2022 and received payment gateway certification from Saudi Payments in 2023. Its Paymes plan in Saudi Arabia costs SAR 49 a month, with mada at 1% and credit cards at 2.25% + SAR 1; the published gateway agreement lists a SAR 999 setup fee, SAR 199 per month and SAR 1 per transaction. Its regulator and licence could not be confirmed from sources. No crypto services were found.",
+    "fullName": "PayTabs",
+    "website": "https://site.paytabs.com",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "American Express"
+    ],
+    "na": [
+      "Products",
+      "Features",
+      "International Transfers",
+      "Authorities",
+      "Regulators"
+    ],
+    "area": {
+      "Asia": "Saudi Arabia"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cur",
+      "cards",
+      "license",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Low published card rates",
+        "Paymes: 2.25% + SAR 1 on cards, 1% on mada"
+      ],
+      [
+        "Government-grade platform",
+        "Orchestration for Saudi public-sector projects"
+      ]
+    ],
+    "cons": [
+      [
+        "Fixed fees",
+        "Setup and monthly fees on gateway plans"
+      ],
+      [
+        "Licence unclear",
+        "No public regulator information found"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Zawya: PayTabs payment orchestration platform",
+      "https://www.zawya.com/en/press-release/companies-news/paytabs-completes-its-payment-orchestration-platform-with-key-national-payment-integrations-to-fortify-processing-for-government-projects-535580"
+    ],
+    [
+      "The Paypers: PayTabs KSA public sector",
+      "https://thepaypers.com/payments/news/paytabs-augments-ksa-public-sector-payment-solutions"
+    ],
+    [
+      "Startupik: Saudi gateway fees 2026",
+      "https://startupik.com/?p=33622"
+    ],
+    [
+      "CS-Cart: payment gateways in Saudi Arabia",
+      "https://www.cs-cart.com/blog/payment-gateways-in-saudi-arabia/"
+    ],
+    [
+      "NOWPayments: payment gateways Saudi Arabia",
+      "https://nowpayments.io/blog/payment-gateway-saudi-arabia"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

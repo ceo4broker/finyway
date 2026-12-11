@@ -1,0 +1,115 @@
+{
+ "id": 435,
+ "name": "Macquarie Bank",
+ "country": "Australia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "AUD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Macquarie Bank is the banking arm of Australia's Macquarie Group. Its Banking and Financial Services division offers digital-first personal banking, business banking and wealth management in Australia, serving about 2.4 million clients with A$236 billion of deposits (including offset accounts) and a A$218 billion loan book of home loans, business loans, credit cards and car loans (September 2026). It is known for fast online account opening, competitive savings rates, fee-free business banking and its Macquarie Authenticator app for approving payments. No crypto services were found. It is regulated by APRA and ASIC.",
+  "fullName": "Macquarie Bank Limited",
+  "website": "https://www.macquarie.com.au",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "APRA",
+   "ASIC"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Digital-first banking",
+    "Open an account in about a minute"
+   ],
+   [
+    "Strong security",
+    "Macquarie Authenticator app"
+   ]
+  ],
+  "cons": [
+   [
+    "Few branches",
+    "Mainly online banking"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "auth": [
+   "ASIC"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Macquarie: Banking and Financial Services (Sept 2026)",
+   "https://www.macquarie.com/jp/en/about/company/banking-and-financial-services.html"
+  ],
+  [
+   "Macquarie Bank: FY26 annual report",
+   "https://www.macquarie.com/assets/macq/investor/reports/2026/macquarie-bank-fy26-annual-report.pdf"
+  ],
+  [
+   "Macquarie: BFS (Authenticator)",
+   "https://www.macquarie.com/hk/en/about/company/banking-and-financial-services.html"
+  ],
+  [
+   "Macquarie: BFS (account opening)",
+   "https://www.macquarie.com/kr/en/about/company/banking-and-financial-services.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

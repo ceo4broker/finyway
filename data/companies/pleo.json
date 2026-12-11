@@ -1,0 +1,105 @@
+{
+ "id": 213,
+ "name": "Pleo",
+ "country": "Denmark",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Issuing"
+ ],
+ "ctype": [
+  "Card Issuer Processor",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "EUR",
+  "DKK",
+  "GBP"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Pleo is a spend management platform for companies in the EEA and UK: prepaid Pleo Commercial Mastercard cards, expense tracking, receipts, reimbursements and accounting integrations, with plans from Starter to Business. Pleo Financial Services A/S is an e-money institution authorised by the Danish Financial Supervisory Authority; in the UK, Pleo Financial Services UK Ltd is authorised by the FCA (FRN 1020730).",
+  "fullName": "Pleo Financial Services A/S",
+  "idn": "CVR 39155435",
+  "address": "Ravnsborg Tværgade 5 C, 4., 2200 Copenhagen N, Denmark",
+  "website": "https://www.pleo.io",
+  "regulators": [
+   "DFSA",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "Danish",
+   "German",
+   "French",
+   "Spanish"
+  ],
+  "features": [
+   "Expense Management Tools",
+   "ATM support"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "European Economic Area, United Kingdom"
+  },
+  "unverified": [
+   "transfers",
+   "mobile",
+   "languages",
+   "cur",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Expense Management Tools",
+    "Receipts and reimbursements in one app"
+   ]
+  ],
+  "cons": [
+   [
+    "Paid per user",
+    "Plans charge per user; Starter allows max 3 users"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Pleo: pricing (licence text)",
+   "https://www.pleo.io/fi/pricing"
+  ],
+  [
+   "Pleo: master service agreement (EEA/EU)",
+   "https://www.pleo.io/legal-documents/pleo-master-service-agreement-eea-eu.pdf"
+  ],
+  [
+   "Pleo: UK entity FCA FRN 1020730",
+   "https://embedded.pleo.io/demo"
+  ],
+  [
+   "Finantsinspektsioon: Pleo Financial Services A/S",
+   "https://subjektid.fi.ee/view/19020/PROVIDERS_OF_CROSS_BORDER_E_MONEY_SERVICES?lang=en"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

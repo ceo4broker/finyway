@@ -1,0 +1,118 @@
+{
+ "id": 484,
+ "name": "PrivatBank",
+ "country": "Ukraine",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "UAH",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "PrivatBank is Ukraine's largest bank, 100% owned by the state since its 2016 nationalisation, serving more than 18 million clients through about 1,100 branches and the Privat24 app, with a market share of about 23%. It earned UAH 29.1 billion in 2025, is the largest taxpayer among Ukrainian banks, made UAH 24.6 billion in the first half of 2026 (about 45% of the sector's profit) and was named Ukraine's best bank of 2026 by Global Finance. It has kept services running during the full-scale war and expanded corporate lending. No crypto services were found. It is supervised by the National Bank of Ukraine.",
+  "fullName": "JSC CB PrivatBank",
+  "website": "https://privatbank.ua",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Ukrainian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "NBU"
+  ],
+  "area": {
+   "Europe": "Ukraine"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest Ukrainian bank",
+    "18 million clients"
+   ],
+   [
+    "State-owned",
+    "Backed by the state"
+   ]
+  ],
+  "cons": [
+   [
+    "War-related risk",
+    "Operates in a country at war"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "PrivatBank: Global Finance best bank 2026 (18 million clients)",
+   "https://privatbank.ua/en/news/2026/5/18/privatbank-recognized-as-the-best-bank-in-ukraine-in-2026-by-global-finance"
+  ],
+  [
+   "Interfax-Ukraine: H1 2026 bank earnings",
+   "https://en.interfax.com.ua/news/economic/1193318-amp.html"
+  ],
+  [
+   "Ministry of Finance: PrivatBank state share 100%",
+   "https://www.mof.gov.ua/storage/files/01.04.2025/bank/Privat-en_01_04_2026.pdf"
+  ],
+  [
+   "PrivatBank: Q1 2026 results",
+   "https://privatbank.ua/en/news/2026/4/29/privatbank-in-q1-2026-largest-tax-payment-and-stable-financial-results"
+  ],
+  [
+   "Kyiv Post: corporate lending since nationalisation",
+   "https://www.kyivpost.com/amp/post/58147"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

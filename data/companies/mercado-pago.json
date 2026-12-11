@@ -1,0 +1,99 @@
+{
+ "id": 188,
+ "name": "Mercado Pago",
+ "country": "Argentina",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Merchant Payments"
+ ],
+ "ctype": [
+  "PSP",
+  "Digital Wallet"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "cur": [
+  "ARS"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Mercado Pago is Mercado Libre's digital account and payments platform in Argentina: a free account with daily returns on pesos, a free Mastercard credit card launched in 2025, personal loans, buy-now-pay-later instalments and Point card readers for merchants. It operates as a payment service provider registered with the BCRA, and in December 2026 received BCRA approval for a banking licence.",
+  "website": "https://www.mercadopago.com.ar",
+  "regulators": [
+   "BCRA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "South America": "Argentina"
+  },
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "unverified": [
+   "mobile",
+   "products"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free digital account"
+   ],
+   [
+    "Business & Personal Accounts",
+    "Payments for people and merchants"
+   ]
+  ],
+  "cons": [
+   [
+    "Not a bank yet",
+    "Wallet balances are not bank deposits until the bank starts operating"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Mercado Pago: account",
+   "https://www.mercadopago.com.ar/cuenta"
+  ],
+  [
+   "La Capital: Mercado Pago obtains BCRA banking licence",
+   "https://www.lacapitalmdp.com/mercado-pago-obtuvo-la-licencia-bancaria-del-bcra-y-podra-pagar-salarios-y-jubilaciones/"
+  ],
+  [
+   "ITSitio: Mercado Pago banking licence",
+   "https://www.itsitio.com/ar/?p=191488"
+  ],
+  [
+   "DolarHoy: BCRA keeps Mercado Pago closed to bitcoin in Argentina",
+   "https://dolarhoy.com/bitcoins/mercado-pago-ya-es-banco-pero-el-bcra-le-mantiene-cerrada-la-puerta-a-bitcoin-202612215160"
+  ],
+  [
+   "iProfesional: can Argentines buy Mercado Pago crypto",
+   "https://www.iprofesional.com/finanzas/412001-revelan-si-argentinos-pueden-comprar-criptomoneda-mercado-pago-brasil"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

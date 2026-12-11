@@ -1,0 +1,125 @@
+{
+  "id": 305,
+  "name": "Omise",
+  "country": "Thailand",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-High",
+  "cur": [
+    "THB",
+    "JPY",
+    "SGD",
+    "MYR",
+    "USD"
+  ],
+  "detail": {
+    "desc": "Omise is a Bangkok-based payment gateway founded in 2013 by Jun Hasegawa and Ezra Don Harinsut, operating in Thailand, Singapore, Malaysia, Japan and the USA; it traded as Opn for about two years before returning to the Omise name. It offers online card payments, PromptPay QR, mobile and internet banking, global and local e-wallets and BNPL, white-label wallets and Visa network tokenisation, and has become a direct Visa and Mastercard acquirer in Thailand. Standard Thai fees are 3.65% per card transaction (1.65% for PromptPay) plus 7% VAT, with 30 THB per transfer to a bank account and no monthly minimum. Its Singapore entity Omise Payment SG holds a Major Payment Institution licence from MAS; in Thailand it works under Bank of Thailand oversight. No crypto services were found.",
+    "fullName": "Omise Co., Ltd.",
+    "website": "https://www.omise.co",
+    "founded": 2013,
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English",
+      "Thai",
+      "Japanese"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "Japan Credit Bureau",
+      "UnionPay"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "na": [
+      "Products"
+    ],
+    "regulators": [
+      "BOT",
+      "MAS"
+    ],
+    "auth": [
+      "MAS"
+    ],
+    "area": {
+      "Asia": "Thailand"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cur",
+      "regulators",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Direct acquirer",
+        "Visa and Mastercard acquiring in Thailand"
+      ],
+      [
+        "Local methods",
+        "PromptPay, mobile banking and wallets"
+      ]
+    ],
+    "cons": [
+      [
+        "Card fees",
+        "3.65% plus VAT per card payment"
+      ],
+      [
+        "Transfer fees",
+        "30 THB per payout to a bank account"
+      ]
+    ],
+    "transfers": [
+      "PromptPay"
+    ]
+  },
+  "refs": [
+    [
+      "Omise: about (founded 2013)",
+      "https://omise.co/about"
+    ],
+    [
+      "Omise: Thailand pricing",
+      "https://www.omise.co/pricing/thailand"
+    ],
+    [
+      "Omise docs: how much does Omise cost",
+      "https://docs.omise.co/how-much-does-omise-cost"
+    ],
+    [
+      "The Paypers: Omise direct Visa and Mastercard acquirer",
+      "https://thepaypers.com/payments/news/omise-becomes-direct-visa-and-mastercard-acquirer-in-thailand"
+    ],
+    [
+      "Omise: MPI licence from MAS",
+      "https://www.omise.co/th/post/opn-receives-mpi-licence-from-mas-en"
+    ],
+    [
+      "Bangkok Post: Omise rebrand",
+      "https://bangkokpost.com/business/general/2986941/omise-preps-suite-of-ai-powered-products"
+    ],
+    [
+      "Bangkok Post (2018): Bank of Thailand as regulator",
+      "https://www.pressreader.com/thailand/bangkok-post/20181211/281938839000357"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

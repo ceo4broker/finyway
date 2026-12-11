@@ -1,0 +1,112 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 200,
+ "name": "Mox Bank",
+ "country": "Hong Kong",
+ "cur": [
+  "HKD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Mox Bank Limited is a Hong Kong virtual bank created by Standard Chartered with HKT, PCCW and Trip.com and launched in September 2020; it is a subsidiary of Standard Chartered Bank (Hong Kong). The free Mox Account comes with the numberless Mox Card (Mastercard) that flips between debit and Mox Credit, plus savings, Mox Invest for stocks, ETFs and funds, insurance and, since January 2026, regulated crypto trading powered by HashKey Exchange. Deposits are protected up to HKD 800,000.",
+  "fullName": "Mox Bank Limited",
+  "address": "39/F Oxford House, Taikoo Place, 979 King's Road, Quarry Bay, Hong Kong",
+  "founded": 2020,
+  "website": "https://mox.com",
+  "regulators": [
+   "HKMA"
+  ],
+  "auth": [
+   "HKMA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "Chinese"
+  ],
+  "features": [
+   "ATM support",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Asia": "Hong Kong"
+  },
+  "unverified": [
+   "transfers",
+   "mobile",
+   "cur"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free account with no minimum balance"
+   ],
+   [
+    "Crypto in a bank app",
+    "Regulated crypto trading in Mox Invest"
+   ]
+  ],
+  "cons": [
+   [
+    "Residents only",
+    "Needs a Hong Kong ID and address"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "1.95% foreign-exchange handling fee on card spending"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Mox: at a glance (Standard Chartered subsidiary)",
+   "https://mox.com/features"
+  ],
+  [
+   "Mox: regulated crypto trading",
+   "https://mox.com/media/mox-introduces-a-regulated-crypto-trading-platform-and-provides-a-bank-grade/"
+  ],
+  [
+   "Mastercard: Mox Card Flip",
+   "https://www.mastercard.com/news/ap/en-hk/newsroom/press-releases/en-hk/2021/june/mox-and-mastercard-launch-groundbreaking-feature-to-flip-between-debit-and-credit-spending-on-the-all-in-one-mox-card"
+  ],
+  [
+   "Standard Chartered: Mox launch",
+   "https://www.sc.com/en/press-release/weve-officially-launched-a-new-virtual-bank-mox-in-hong-kong/"
+  ],
+  [
+   "Wise: Mox Bank review (fees)",
+   "https://wise.com/hk/blog/mox-bank-review"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

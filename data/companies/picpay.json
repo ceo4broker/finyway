@@ -1,0 +1,115 @@
+{
+ "id": 187,
+ "name": "PicPay",
+ "country": "Brazil",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Wallet"
+ ],
+ "license": "Retail and Commercial Banks",
+ "crypto": true,
+ "comm": "Low",
+ "cur": [
+  "BRL"
+ ],
+ "detail": {
+  "desc": "PicPay is Brazil's second-largest digital bank by customers, with about 68 million accounts, controlled by the Batista family's J&F group and listed on Nasdaq since January 2026 (PICS). It began as a payments wallet and since 2022 holds a multiple-bank licence, now PicPay Bank – Banco Múltiplo S.A., which took over Banco Original's retail customers; the group also includes a payment institution and a peer-to-peer lender. The app offers a free account, Pix, cards, credit, investments and insurance, and lets customers buy, sell and hold Bitcoin, Ether, USDC and other crypto-assets from R$1.",
+  "fullName": "PicPay Bank – Banco Múltiplo S.A.",
+  "website": "https://picpay.com",
+  "founded": 2012,
+  "cards": [
+   "Mastercard"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Portuguese"
+  ],
+  "features": [
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Trading accounts",
+   "Time Deposits"
+  ],
+  "regulators": [
+   "BCB"
+  ],
+  "area": {
+   "South America": "Brazil"
+  },
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "cards",
+   "mobile",
+   "products"
+  ],
+  "pros": [
+   [
+    "Crypto in a bank app",
+    "Buy, sell and hold Bitcoin, Ether, USDC and more from R$1"
+   ],
+   [
+    "Super app",
+    "Payments, Pix, credit, investments and insurance in one app"
+   ]
+  ],
+  "cons": [
+   [
+    "Brazil only",
+    "Accounts only for residents of Brazil"
+   ],
+   [
+    "No international transfers",
+    "No international transfers in the app"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Finsiders: PicPay becomes a multiple bank",
+   "https://finsidersbrasil.com.br/noticias-sobre-fintechs/picpay-se-torna-banco-multiplo-apos-reorganizacao-societaria"
+  ],
+  [
+   "Moody's Local: PicPay Bank – Banco Múltiplo S.A., Jul 2026",
+   "https://moodyslocal.com.br/wp-content/uploads/2026/07/Relatorio_PicPay_Jul26_MLBR.pdf"
+  ],
+  [
+   "Bloomberg Línea: PicPay IPO",
+   "https://www.bloomberglinea.com.br/2026/01/30/sonhamos-grande-sempre-mas-executamos-passo-a-passo-diz-ceo-do-picpay-apos-ipo/"
+  ],
+  [
+   "Business Wire: PicPay IPO launch",
+   "https://www.businesswire.com/news/home/20260120553480/en"
+  ],
+  [
+   "iDinheiro: buying crypto on PicPay",
+   "https://www.idinheiro.com.br/investimentos/criptomoedas/comprar-criptomoedas-no-picpay/"
+  ],
+  [
+   "Paxos: PicPay crypto exchange",
+   "https://paxos.com/tag/stablecoin/page/2/"
+  ],
+  [
+   "Investidor10: 68 million customers",
+   "https://investidor10.com.br/amp/noticias/picpay-pics-tem-o-aval-do-banco-central-para-comprar-ex-seguradora-do-banco-master-121622/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

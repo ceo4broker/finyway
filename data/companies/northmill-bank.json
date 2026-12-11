@@ -1,0 +1,125 @@
+{
+ "id": 166,
+ "name": "Northmill Bank",
+ "country": "Sweden",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Bank",
+  "Lending Platform"
+ ],
+ "license": "Retail and Commercial Banks",
+ "crypto": false,
+ "comm": "Low",
+ "cur": [
+  "SEK",
+  "EUR",
+  "NOK",
+  "PLN"
+ ],
+ "detail": {
+  "desc": "Northmill Bank AB is a Stockholm-based Nordic digital challenger bank supervised by Finansinspektionen, with branches in Finland and Poland. It offers consumer loans, mortgages, savings and fixed-term accounts, a fee-free debit card and, for businesses, cash-collateralised bank guarantees and payment solutions through sister company Northmill Flo; its savings are also sold across Europe via Raisin. Deposits are covered by the Swedish deposit guarantee scheme (Riksgälden). It was the first Swedish bank to send a payment through the Riksbank's RIX-INST instant payment system and appears in the FT1000 2026 list of Europe's fastest-growing companies.",
+  "fullName": "Northmill Bank AB (publ)",
+  "website": "https://www.northmill.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Swedish",
+   "English",
+   "Finnish",
+   "Norwegian"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans",
+   "Time Deposits"
+  ],
+  "regulators": [
+   "FI"
+  ],
+  "area": {
+   "Europe": "Sweden"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "cards",
+   "languages",
+   "transfers",
+   "cur",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Deposit guarantee",
+    "Savings protected by the Swedish deposit guarantee"
+   ],
+   [
+    "Fast-growing bank",
+    "FT1000 2026 fastest-growing companies"
+   ]
+  ],
+  "cons": [
+   [
+    "Lending focus",
+    "Mainly consumer lending; limited everyday banking"
+   ],
+   [
+    "Nordic focus",
+    "Most products only in the Nordics"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Northmill: governance and legal structure",
+   "https://www.northmill.com/se-en/about-us/corporate-governance/governance-and-legal-structure/"
+  ],
+  [
+   "Northmill Group: annual report 2025",
+   "https://www.northmill.com/media/vr5jrwqd/northmill-group-a-rsredovisning-2025.pdf"
+  ],
+  [
+   "Raisin: Northmill Bank deposit guarantee",
+   "https://www.raisin.com/en-ie/bank/northmill-bank-ab"
+  ],
+  [
+   "Riksgälden: Northmill Bank accounts covered",
+   "https://www.riksgalden.se/en/our-operations/deposit-insurance/search-for-member-institutions/account-types-covered-by-the-insurance/northmill-bank-ab/"
+  ],
+  [
+   "Northmill: bank guarantees for businesses",
+   "https://www.northmill.com/se-en/about-us/news/northmill-launches-bank-guarantees-for-businesses/"
+  ],
+  [
+   "Northmill: news (debit card, mortgages)",
+   "https://www.northmill.com/news/"
+  ],
+  [
+   "Northmill: FT1000 2026",
+   "https://www.northmill.com/se-en/about-us/news/northmill-ft1000-2026/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

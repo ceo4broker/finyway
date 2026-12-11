@@ -1,0 +1,119 @@
+{
+ "id": 470,
+ "name": "Piraeus Bank",
+ "country": "Greece",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Piraeus Bank is one of Greece's four systemic banks, led by CEO Christos Megalou, with the country's largest distribution network and 4.5 million active customers. It earned €1.1 billion in 2025, completed the acquisition of Ethniki Insurance, Greece's leading insurer, and runs the digital bank Snappi, which passed 100,000 customers; it holds the largest base of assets under management in Greece and reports a cost-to-income ratio of about 33%. No crypto services were found. It is supervised by the ECB and the Bank of Greece.",
+  "fullName": "Piraeus Bank S.A.",
+  "website": "https://www.piraeusbank.gr",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BoG"
+  ],
+  "area": {
+   "Europe": "Greece"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest network in Greece",
+    "4.5 million active customers"
+   ],
+   [
+    "Bank and insurer",
+    "Owns Ethniki Insurance"
+   ]
+  ],
+  "cons": [
+   [
+    "Greece focus",
+    "Retail mainly for Greek residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Piraeus: corporate profile (4.5 million customers)",
+   "https://www.piraeusgroup.gr/en/the-group/sxetika-me-emas"
+  ],
+  [
+   "Piraeus: Q1 2026 results (Snappi)",
+   "https://athens.euronext.com/sites/default/files/hermes_3/2026-04/en/daf4090d-4c6c-4e25-b409-0d4c6c4e25e4/63_2723_2026_English_2.pdf"
+  ],
+  [
+   "Barchart: Piraeus FY2025 results",
+   "https://www.barchart.com/story/news/435603/piraeus-bank-s-a-full-year-2025-financial-results"
+  ],
+  [
+   "Finanznachrichten: Piraeus 9M 2026",
+   "https://www.finanznachrichten.de/nachrichten-2026-10/69988176-piraeus-bank-s-a-nine-month-2026-financial-results-004.htm"
+  ],
+  [
+   "Cyprus Mail: Piraeus 2025 profit and AuM",
+   "https://cyprus-mail.com/2026/02/26/piraeus-bank-posts-e1-1-billion-profit-for-2025"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}
