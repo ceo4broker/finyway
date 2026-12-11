@@ -1,0 +1,114 @@
+{
+  "id": 296,
+  "name": "Vipps MobilePay",
+  "country": "Norway",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Merchant Payments"
+  ],
+  "ctype": [
+    "PI",
+    "Digital Wallet"
+  ],
+  "license": "Payment Institutions (PIs)",
+  "comm": "Medium-Low",
+  "cur": [
+    "NOK",
+    "DKK",
+    "EUR",
+    "SEK"
+  ],
+  "detail": {
+    "desc": "Vipps MobilePay is the Nordic mobile wallet formed in November 2022 by merging Norway's Vipps (launched by DNB in 2015) and Denmark's MobilePay, and owned by Nordic banks. By the end of 2025 it had 12.4 million users, about 580,000 merchant sales points and 1.44 billion transactions, with revenue of NOK 2.1 billion; it is used for person-to-person payments, in-store and online purchases, recurring payments and loyalty cards, and now offers card-based tap to pay. MobilePay is being renamed Vipps in Denmark, Finland and Greenland, and the wallet is joining the EPI interoperability hub with Wero, Bizum and others. Vipps MobilePay AS is supervised by Finanstilsynet (the Financial Supervisory Authority of Norway). No crypto services were found.",
+    "fullName": "Vipps MobilePay AS",
+    "website": "https://vippsmobilepay.com",
+    "founded": 2015,
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "Norwegian",
+      "Danish",
+      "Finnish",
+      "Swedish",
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "na": [
+      "Authorities",
+      "Products",
+      "Features",
+      "International Transfers"
+    ],
+    "regulators": [
+      "NFSA"
+    ],
+    "area": {
+      "Europe": "Norway"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cur",
+      "comm",
+      "license",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Nordic coverage",
+        "12.4 million users in four Nordic countries"
+      ],
+      [
+        "Bank-owned",
+        "Backed by major Nordic banks"
+      ]
+    ],
+    "cons": [
+      [
+        "Nordic only",
+        "Works only with Nordic bank accounts"
+      ],
+      [
+        "Merchant fees",
+        "Businesses pay per-transaction fees"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Vipps MobilePay: annual report 2025",
+      "https://www.sttinfo.fi/files/69821730/72035243/382370/fi"
+    ],
+    [
+      "Vipps MobilePay: close to profitability",
+      "https://vippsmobilepay.com/en-DK/news/vipps-mobilepay-close-to-profitability-after-strong-turnaround"
+    ],
+    [
+      "Finanstilsynet: inspection report Vipps MobilePay AS (2025)",
+      "https://www.finanstilsynet.no/contentassets/84248ab49d184e48b7fd3f43c6376397/tilsynsrapport-vipps-mobilepay-as.pdf"
+    ],
+    [
+      "Wikipedia: Vipps",
+      "https://Www.Wikipedia.org/wiki/Vipps"
+    ],
+    [
+      "Worldline: Vipps MobilePay at a glance (2026)",
+      "https://worldline.com/content/dam/worldline/global/documents/presentation/2026/session-1-vipps-wallet-interoperability-in-practice-proven-approaches-kim-fuglsang-kristoffersen.pdf"
+    ],
+    [
+      "Bank of Finland: MobilePay update",
+      "https://www.suomenpankki.fi/globalassets/bof/fi/raha-ja-maksaminen/maksuneuvosto/2025-10-10-maksuneuvoston-23.-kokous---maksamisen-ajankohtaiskatsaus-suomesta-ja-euroopasta---vipps-mobilepay.pdf"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

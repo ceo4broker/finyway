@@ -1,0 +1,107 @@
+{
+  "id": 310,
+  "name": "Unit",
+  "country": "United States",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Banking-as-a-Service"
+  ],
+  "ctype": [
+    "White-label BaaS Platform"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "USD"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Unit is a US embedded finance platform that lets software companies such as Wix and Wayflyer embed bank accounts, cards, payments, lending and bill pay into their products through APIs, white-label UI components and dashboards. Unit is a technology company, not a bank: banking services are provided by FDIC-member partner banks (such as Thread Bank), with which each client has a direct contract, while Unit acts as a registered service provider submitting payments to Fedwire and FedACH on the banks' behalf. It powered more than $3 billion in customer deposits across its partner banks by November 2026 and was named to CNBC's World's Top Fintech Companies 2026. It works only in the United States. No crypto services were found.",
+    "fullName": "Unit Finance Inc.",
+    "website": "https://www.unit.co",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "transfers": [
+      "ACH Transfers"
+    ],
+    "features": [
+      "Expense Management Tools"
+    ],
+    "regulators": [],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Medium risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "license",
+      "regulators",
+      "cards"
+    ],
+    "pros": [
+      [
+        "Multi-bank model",
+        "Clients can work with several partner banks"
+      ],
+      [
+        "Full toolkit",
+        "APIs, white-label UI and dashboards"
+      ]
+    ],
+    "cons": [
+      [
+        "Not a bank",
+        "Depends on partner banks"
+      ],
+      [
+        "US only",
+        "No coverage outside the United States"
+      ]
+    ],
+    "na": [
+      "International Transfers",
+      "Card Networks / Card Schemes",
+      "Products",
+      "Authorities",
+      "Regulators"
+    ]
+  },
+  "refs": [
+    [
+      "FF News: Unit $3bn deposits, direct bank relationships",
+      "https://ffnews.com/news/unit-surpasses-3-billion-in-customer-deposits-built-on-direct-connections-to-the-272eaed1"
+    ],
+    [
+      "Unit: deepening commitment to banks (white-label, dashboards)",
+      "https://unit.co/blog/deepening-our-commitment-to-banks"
+    ],
+    [
+      "Unit: Federal Reserve service provider",
+      "https://unit.co/guides/enterprise-grade-financial-infrastructure"
+    ],
+    [
+      "FF News: Unit and Thread Bank",
+      "https://ffnews.com/newsarticle/unit-partners-with-thread-bank-to-expand-banking-as-a-service-ecosystem/"
+    ],
+    [
+      "Unit: CNBC top fintech 2026",
+      "https://www.unit.co/blog/unit-named-to-cnbcs-worlds-top-fintech-companies-2026"
+    ],
+    [
+      "Unit — crypto is a prohibited business per bank agreements, exceptions by approval",
+      "https://unit.co/embedded-finance-101/does-unit-offer-crypto-accounts-or-transactions"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

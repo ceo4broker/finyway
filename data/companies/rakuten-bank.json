@@ -1,0 +1,121 @@
+{
+ "id": 430,
+ "name": "Rakuten Bank",
+ "country": "Japan",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "JPY",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Rakuten Bank is Japan's largest digital bank by accounts and deposits, part of the Rakuten ecosystem, launched as an internet bank in 2001. It passed 18 million accounts in March 2026 (18.4 million by mid-2026, with 5.9 million used as main accounts) and holds about ¥13 trillion in deposits. Its Money Bridge service links accounts with Rakuten Securities and passed 7 million accounts in August 2026; the bank also offers time deposits, securities-backed loans, a JCB debit card and preferential rates for Rakuten Mobile customers. No crypto services at the bank were found. It is supervised by Japan's Financial Services Agency (JFSA).",
+  "fullName": "Rakuten Bank, Ltd.",
+  "website": "https://www.rakuten-bank.co.jp",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Japanese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "JFSA"
+  ],
+  "area": {
+   "Asia": "Japan"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest digital bank in Japan",
+    "More than 18 million accounts"
+   ],
+   [
+    "Linked to Rakuten Securities",
+    "Money Bridge for investing"
+   ]
+  ],
+  "cons": [
+   [
+    "Japan residents only",
+    "Accounts for people in Japan"
+   ],
+   [
+    "No crypto",
+    "No crypto services at the bank"
+   ]
+  ],
+  "founded": 2001,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Rakuten: Rakuten Bank passes 18 million accounts",
+   "https://global.rakuten.com/corp/news/press/2026/0313_01.html"
+  ],
+  [
+   "Rakuten Bank: Money Bridge passes 7 million",
+   "https://www.rakuten-bank.co.jp/english/press/2026/260825.pdf"
+  ],
+  [
+   "Rakuten Bank: 1Q FY2026 results transcript",
+   "https://www.rakuten-bank.co.jp/corp/pdf/QA-260806_EN.pdf"
+  ],
+  [
+   "Rakuten Bank: CEO message (largest digital bank)",
+   "https://www.rakuten-bank.co.jp/corp/english/investors/policy/message.html"
+  ],
+  [
+   "Rakuten Bank: history (JCB debit card)",
+   "https://www.rakuten-bank.co.jp/corp/english/about/history.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

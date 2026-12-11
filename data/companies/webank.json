@@ -1,0 +1,109 @@
+{
+ "id": 198,
+ "name": "WeBank",
+ "country": "China",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "crypto": false,
+ "comm": "Medium-High",
+ "cur": [
+  "CNY"
+ ],
+ "detail": {
+  "desc": "WeBank (微众银行) is China's first private online-only bank, opened in Shenzhen in December 2014 with Tencent as its largest shareholder (about 30%). It has no branches and has served over 430 million retail customers and 6 million small businesses. Its flagship Weilidai unsecured consumer microloan is offered inside WeChat and partner platforms with instant automated credit decisions; Weiyedai lends to small businesses. It also runs the open-source FISCO BCOS blockchain platform. WeBank is a licensed private bank supervised by China's banking regulator (NFRA) and the People's Bank of China. No crypto services for customers were found.",
+  "fullName": "Shenzhen Qianhai WeBank Co., Ltd.",
+  "website": "https://www.webank.com",
+  "founded": 2014,
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Chinese"
+  ],
+  "products": [
+   "Loans - Microloans",
+   "Loans - Consumer loans",
+   "Time Deposits"
+  ],
+  "regulators": [
+   "NFRA",
+   "PBOC"
+  ],
+  "area": {
+   "Asia": "China"
+  },
+  "na": [
+   "Authorities",
+   "Card Networks / Card Schemes",
+   "International Transfers",
+   "Features"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "mobile",
+   "products",
+   "crypto",
+   "comm"
+  ],
+  "pros": [
+   [
+    "Huge scale",
+    "Hundreds of millions of customers via WeChat"
+   ],
+   [
+    "Instant credit",
+    "Weilidai loans approved in seconds"
+   ]
+  ],
+  "cons": [
+   [
+    "China only",
+    "Services only for mainland China residents"
+   ],
+   [
+    "High loan rates",
+    "Microloan rates have been around 18% a year"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Wikipedia: WeBank (China)",
+   "https://en.wikipedia.com/wiki/WeBank_(China)"
+  ],
+  [
+   "Finextra: Tencent launches China's first online-only bank",
+   "https://www.finextra.com/newsarticle/26849/tencent-launches-chinas-first-online-only-bank"
+  ],
+  [
+   "IMD: WeBank and Weilidai",
+   "https://www.imd.org/ibyimd/?p=5995"
+  ],
+  [
+   "Forrester: WeBank financial inclusion",
+   "https://www.forrester.com/blogs/webank-is-driving-financial-inclusion-at-scale-in-china"
+  ],
+  [
+   "Yahoo Finance: WeBank eyes Web3 in Hong Kong",
+   "https://finance.yahoo.com/news/tencent-backed-webank-eyes-web3-093000081.html"
+  ],
+  [
+   "Medium: WeBank, Chinese neobank unicorn",
+   "https://medium.com/tokyo-fintech/webank-chinese-neobank-unicorn-6d2ac5c7a4b4"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

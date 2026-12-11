@@ -1,0 +1,115 @@
+{
+ "id": 524,
+ "name": "SCB",
+ "country": "Thailand",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "THB",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Siam Commercial Bank (SCB) is Thailand's oldest bank and the banking arm of SCB X (SCBX), a financial technology group led by CEO Arthid Nanthawithaya that also owns consumer lender CardX, investment platform InnovestX, venture arm SCB 10X and Token X, and is preparing a virtual bank. SCBX earned THB 47.5 billion in 2025 and THB 32 billion in the first nine months of 2026, with the bank's NPL ratio improving to 2.95%. Retail customers bank through the SCB EASY app with wealth services growing strongly. Digital-asset products in the group are offered through separate companies such as InnovestX, not through the bank account. It is supervised by the Bank of Thailand.",
+  "fullName": "Siam Commercial Bank Public Company Limited",
+  "website": "https://www.scb.co.th",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BOT"
+  ],
+  "area": {
+   "Asia": "Thailand"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Tech-focused group",
+    "SCBX with fintech and venture arms"
+   ],
+   [
+    "Strong wealth business",
+    "Fee income growing"
+   ]
+  ],
+  "cons": [
+   [
+    "Profit pressure",
+    "9M 2026 profit down 14%"
+   ],
+   [
+    "Crypto only via group firms",
+    "Not in the bank account"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "SCB: SCBX 3Q26 results",
+   "https://www.scb.co.th/en/about-us/news/oct-2026/scbx-announced-net-profit-3q26"
+  ],
+  [
+   "SCBX: 2025 net profit",
+   "https://www.scbx.com/en/news/scbx-reports-2025-net-profit/"
+  ],
+  [
+   "SCBX investor relations (group structure)",
+   "https://investor.scbx.com/"
+  ],
+  [
+   "SCB: SCBX 2Q26 (wealth, CardX)",
+   "https://www.scb.co.th/en/about-us/news/jul-2026/scbx-announced-net-profit-2q26"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

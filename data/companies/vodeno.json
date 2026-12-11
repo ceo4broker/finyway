@@ -1,0 +1,103 @@
+{
+ "id": 461,
+ "name": "Vodeno",
+ "country": "Poland",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "PLN"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Vodeno is a Warsaw-based cloud-native core banking and Banking-as-a-Service platform that, together with sister company Aion Bank (a Belgian bank with an ECB licence and branches across Europe), offers accounts, deposits, payments and lending embedded into the journeys of retailers, marketplaces, fintechs and banks. UniCredit bought both companies for €376 million in March 2025 and plans to grow their BaaS offer in Germany and Poland. Vodeno itself is a technology company; the banking licence belongs to Aion Bank in Belgium, so it is not multi-jurisdiction. No crypto services were found.",
+  "fullName": "Vodeno Sp. z o.o. (with Aion Bank SA/NV)",
+  "website": "https://www.vodeno.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "ECB",
+   "NBB"
+  ],
+  "area": {
+   "Europe": "Poland, Belgium, Germany"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "website",
+   "cards",
+   "area"
+  ],
+  "pros": [
+   [
+    "Backed by UniCredit",
+    "Part of a large European bank group"
+   ],
+   [
+    "Bank licence in-house",
+    "Uses Aion Bank's ECB licence"
+   ]
+  ],
+  "cons": [
+   [
+    "Licence held by Aion",
+    "Vodeno itself is a tech company"
+   ],
+   [
+    "Business only",
+    "No direct retail accounts"
+   ]
+  ],
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products",
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "UniCredit: completes Aion Bank and Vodeno acquisition",
+   "https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2025/march/unicredit-completes-acquisition-of-aion-bank-and-vodeno--kicking.html"
+  ],
+  [
+   "FinTech Futures: Vodeno uses Aion's Belgian licence",
+   "https://www.fintechfutures.com/baas/unicredit-set-to-acquire-aion-bank-and-baas-provider-vodeno-for-370-million"
+  ],
+  [
+   "The Paypers: UniCredit concludes deal (Germany, Poland)",
+   "https://thepaypers.com/online-mobile-banking/unicredit-concludes-the-acquisition-of-aion-bank-and-vodeno--1272626"
+  ],
+  [
+   "Finextra: Vodeno and Aion",
+   "https://finextra.com/newsarticle/44494/unicredit-to-acquire-banking-as-a-service-venture-vodeno-and-belgian-digital-bank-aion"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}

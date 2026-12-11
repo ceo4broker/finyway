@@ -1,0 +1,114 @@
+{
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "id": 372,
+ "name": "Wells Fargo",
+ "detail": {
+  "regulators": [
+   "OCC",
+   "FDIC",
+   "CFPB"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "desc": "Wells Fargo is a large US bank with more than 5,600 branches. Everyday Checking, its most popular account, opens with $25 and costs $15 per fee period (raised from $10 for periods starting from late 2025), waived with $500 of qualifying electronic deposits, a $500 daily balance or an owner aged 17–24; Clear Access Banking, Prime and Premier Checking are also offered. Debit card purchases in foreign currency carry a 3% fee and overdrafts $35 per item. It also offers savings, CDs, credit cards, mortgages, auto loans, investing and business banking. Deposits are FDIC-insured.",
+  "fullName": "Wells Fargo Bank, N.A.",
+  "website": "https://www.wellsfargo.com",
+  "cards": [
+   "Visa"
+  ],
+  "unverified": [
+   "cards",
+   "regulators",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Branch network",
+    "More than 5,600 branches"
+   ],
+   [
+    "Fee waivers",
+    "Fee waived for 17–24-year-olds or with $500 of deposits"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "$15 per fee period on Everyday Checking unless waived"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "3% on foreign-currency purchases; $35 overdraft fee"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Wells Fargo: Everyday Checking fees",
+   "https://www.wellsfargo.com/checking/everyday/account-fees-summary/?collateral_code=HPPB"
+  ],
+  [
+   "Wells Fargo: Everyday Checking is changing ($15 fee)",
+   "https://update.wf.com/conversion/everydaycheckingchanges"
+  ],
+  [
+   "Wells Fargo: compare checking accounts",
+   "https://www.wellsfargo.com/checking/compare-checking-accounts/?highlight=monthly+ma"
+  ],
+  [
+   "Finder: Wells Fargo Everyday Checking",
+   "https://www.finder.com/banking/wells-fargo-everyday-checking"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

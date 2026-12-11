@@ -1,0 +1,101 @@
+{
+ "id": 153,
+ "name": "Shine",
+ "country": "France",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "PI",
+  "Digital Bank"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Shine is a French online business account for micro-entrepreneurs, freelancers, liberal professions and small companies, with a French IBAN, Mastercard cards, invoicing and pre-accounting; the Free plan costs €0 and Plus €25 a month. Shine France SAS is a payment institution licensed by the ACPR (no. 71758); client funds are safeguarded at Société Générale. Société Générale sold Shine to the Danish Ageras group in December 2024, which adopted the Shine brand in October 2025.",
+  "fullName": "Shine France SAS",
+  "idn": "RCS Paris 828 701 557",
+  "address": "122 rue Amelot, 75011 Paris, France",
+  "founded": 2017,
+  "website": "https://www.shine.fr",
+  "regulators": [
+   "ACPR"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "French"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "France"
+  },
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free plan available"
+   ],
+   [
+    "Expense Management Tools",
+    "Invoicing and pre-accounting built in"
+   ]
+  ],
+  "cons": [
+   [
+    "No overdraft or credit",
+    "As a payment institution Shine cannot grant overdrafts or loans"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "1.75% fee on payments outside the euro area on the Free plan"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Shine: legal notice",
+   "https://shine.fr/mentions-legales"
+  ],
+  [
+   "Clubic: Shine review (ACPR 71758, Ageras)",
+   "https://www.clubic.com/avis-507760-avis-shine-novembre-2023-que-vaut-cette-banque-en-ligne-pro.html"
+  ],
+  [
+   "JeChange: Shine cards and plans",
+   "https://www.jechange.fr/banques/banque-pro/shine"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,123 @@
+{
+ "id": 214,
+ "name": "Spendesk",
+ "country": "France",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Issuing"
+ ],
+ "ctype": [
+  "Card Issuer Processor",
+  "PI"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "crypto": false,
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Spendesk is a Paris-based spend management platform for European mid-sized companies, founded in 2016, combining physical, single-use and recurring virtual Visa cards, expense reports with receipt capture, accounts payable, procurement, budgets and approval workflows; it serves about 5,000 businesses. Cards are free with no monthly card fees; there is a free Starter plan for up to 4 users, while larger plans are priced on quote. Since November 2024 EEA payment services are provided by its own payment institution, Spendesk Financial Services SAS, licensed by the ACPR (CIB 17518) and passported across the EEA; GBP accounts are provided via Adyen and USD accounts via Sutton Bank. No crypto services were found.",
+  "fullName": "Spendesk SAS",
+  "website": "https://www.spendesk.com",
+  "founded": 2016,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "French",
+   "German",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "regulators": [
+   "ACPR"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "area": {
+   "Europe": "France"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "products",
+   "transfers",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Unlimited free cards",
+    "No card order or monthly card fees"
+   ],
+   [
+    "Own payment institution",
+    "ACPR-licensed and passported across the EEA"
+   ]
+  ],
+  "cons": [
+   [
+    "Quote-based pricing",
+    "Paid plans priced on request"
+   ],
+   [
+    "Setup cost",
+    "Onboarding and training can cost thousands of euros in year one"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Spendesk: Made in Europe (ACPR CIB 17518)",
+   "https://www.spendesk.com/blog/made-in-europe/"
+  ],
+  [
+   "Spendesk: launches its payment institution",
+   "https://www.spendesk.com/en/press/spendesk-officially-launches-its-own-payment-institution-:-spendesk-financial-services/"
+  ],
+  [
+   "Finextra: Spendesk payment institution",
+   "https://finextra.com/newsarticle/45133/spend-management-platform-spendesk-launches-payment-institution"
+  ],
+  [
+   "Electronic Payments International: Spendesk with Visa",
+   "https://www.electronicpaymentsinternational.com/news/spendesk-introduces-payment-institution"
+  ],
+  [
+   "Spendesk: pricing",
+   "https://www.spendesk.com/en-eu/pricing"
+  ],
+  [
+   "Hayot Expertise: Spendesk vs Qonto 2026",
+   "https://hayot-expertise.fr/en/blog/spendesk-vs-qonto-vs-memo-bank-expense-cards-france-2026"
+  ],
+  [
+   "Spendesk: customer terms (Adyen, Sutton Bank)",
+   "https://www.spendesk.com/en-eu/legals/terms/customers"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

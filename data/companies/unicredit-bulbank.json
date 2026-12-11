@@ -1,0 +1,123 @@
+{
+ "id": 480,
+ "name": "UniCredit Bulbank",
+ "country": "Bulgaria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "UniCredit Bulbank is one of Bulgaria's two largest banks and part of Italy's UniCredit group; it produced about 25% of the Bulgarian banking sector's profit in the first half of 2026 and was named Bulgaria's best bank and best international private bank by Euromoney for 2026. It reports in euros since Bulgaria adopted the euro on 1 January 2026, and is strongly digital: more than 95% of corporate clients use Bulbank Online and over 600,000 customers actively use Bulbank Mobile; it won six Global Finance digital banking awards in 2026 and is introducing Verification of Payee. No crypto services were found. It is supervised by the ECB and the Bulgarian National Bank.",
+  "fullName": "UniCredit Bulbank AD",
+  "website": "https://www.unicreditbulbank.bg",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Bulgarian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BNB"
+  ],
+  "area": {
+   "Europe": "Bulgaria"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Award-winning",
+    "Euromoney best bank in Bulgaria 2026"
+   ],
+   [
+    "Strong digital banking",
+    "Bulbank Mobile widely used"
+   ]
+  ],
+  "cons": [
+   [
+    "Bulgaria focus",
+    "Retail mainly for Bulgarian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Euromoney: Bulgaria best bank 2026",
+   "https://www.euromoney.com/article/cgp0c5uaj74scoow4cwwgc44c/banking/awards-for-excellence-national-winners-2026-bulgaria/"
+  ],
+  [
+   "Euromoney: Bulbank digital use",
+   "https://www.euromoney.com/article/cgp0c5uaj74scoow4cwwgc44c/awards-for-excellence-national-winners-2026-bulgaria/"
+  ],
+  [
+   "UniCredit Bulbank: news (Global Finance, VoP)",
+   "https://www.unicreditbulbank.bg/en/about-us/media/news/"
+  ],
+  [
+   "UniCredit Bulbank: 2025 disclosure (euro reporting)",
+   "https://www.unicreditbulbank.bg/media/filer_public/8d/11/8d11cf77-7bb6-4764-9704-035438c72357/2025-annual-disclosure-en.pdf"
+  ],
+  [
+   "FFBH: Bulbank share of sector profit",
+   "https://www.ffbh.bg/en/post/bulgarian-banking-sector-registers-the-most-profitable-quarter-in-history-with-q2-26-net-income-up-6-9-yoy-fueled-by-rise-of-net-interest-income-178574275619836"
+  ],
+  [
+   "UniCredit Bulbank: mobile users",
+   "https://www.unicreditbulbank.bg/en/about-us/media/news/?category=7"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

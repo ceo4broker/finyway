@@ -1,0 +1,119 @@
+{
+ "id": 574,
+ "name": "Wirex Business",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Crypto"
+ ],
+ "ctype": [
+  "EMI",
+  "Crypto Infrastructure"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Wirex Business is Wirex's corporate account for Web3 firms, crypto companies, fintechs and other businesses operating across borders: named USD, EUR and GBP IBAN accounts with SWIFT, SEPA and Faster Payments, 1:1 fiat-to-stablecoin conversion (USDC, EURC) without added FX spread, instant multi-chain transfers, physical and virtual Visa corporate and payroll cards usable at 80 million+ merchants, an API for treasury automation and on-chain stablecoin yield via Morpho vaults (2026). It uses a self-custody model for digital assets. Wirex Limited is an FCA-authorised electronic money institution; it withdrew its FCA cryptoasset registration application in 2022.",
+  "fullName": "Wirex Limited",
+  "website": "https://www.wirexapp.com/uk-business",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT",
+   "SEPA",
+   "Faster Payments"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "Cryptopayments",
+   "Currency exchange",
+   "International Transfers",
+   "Expense Management Tools"
+  ],
+  "products": [
+   "Payment Cards - Crypto"
+  ],
+  "regulators": [
+   "FCA"
+  ],
+  "area": {
+   "Global": "130+ countries"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Fiat and stablecoins",
+    "1:1 conversion, multi-chain transfers"
+   ],
+   [
+    "Corporate cards",
+    "Visa cards for teams and payroll"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto risk",
+    "Self-custody and on-chain yield"
+   ],
+   [
+    "No UK crypto registration",
+    "Withdrew FCA crypto application in 2022"
+   ]
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Wirex: UK business accounts",
+   "https://www.wirexapp.com/uk-business"
+  ],
+  [
+   "Wirex: corporate account (SWIFT, SEPA, Faster Payments, API)",
+   "https://www.wirexapp.com/corporate-account"
+  ],
+  [
+   "Qorus: Wirex Business launch (Visa cards, self-custody)",
+   "https://www.qorusglobal.com/content/29850-wirex-unveils-new-banking-platform-tailored-for-web3-and-crypto-businesses"
+  ],
+  [
+   "Mpost: Morpho vaults yield for business accounts",
+   "https://mpost.io/wirex-integrates-morpho-vaults-introducing-seamless-on-chain-stablecoin-yield-for-business-accounts/"
+  ],
+  [
+   "FCA register: Wirex Limited (902025)",
+   "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10531-902025"
+  ],
+  [
+   "Wirex — available in 130+ countries",
+   "https://www.wirexapp.com/personal"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,128 @@
+{
+ "id": 293,
+ "name": "Trustly",
+ "country": "Sweden",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Open Banking",
+  "Payment Processing"
+ ],
+ "ctype": [
+  "PI",
+  "Open Banking Provider"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "SEK",
+  "GBP",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Trustly is a Stockholm-based Pay by Bank provider founded in 2008, letting consumers pay and get paid directly from their bank accounts without cards across Europe, the UK and the US (after merging with PayWithMyBank and buying Ecospend); it passed 120 million users in 2026 and serves merchants in gaming, travel, telecoms and fintech. Trustly Group AB is a Swedish payment institution supervised by Finansinspektionen; it is regulated by the FCA in the UK and holds US state money transmitter licences. In 2026 it raised $60 million, while profits fell and it cut about a quarter of its staff. No crypto services were found.",
+  "fullName": "Trustly Group AB",
+  "website": "https://www.trustly.com",
+  "founded": 2008,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Swedish",
+   "Finnish",
+   "Dutch",
+   "German",
+   "French",
+   "Italian",
+   "Spanish"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "Faster Payments",
+   "ACH Transfers"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "regulators": [
+   "FI",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "Sweden"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "transfers",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No card needed",
+    "Pay directly from a bank account"
+   ],
+   [
+    "Large network",
+    "120 million users in Europe, UK and US"
+   ]
+  ],
+  "cons": [
+   [
+    "Gaming exposure",
+    "Large share of gambling merchants"
+   ],
+   [
+    "Cost cutting",
+    "Profit decline and layoffs in 2026"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Trustly: what is Trustly (FI, FCA, US)",
+   "https://www.trustly.com/what-is-trustly"
+  ],
+  [
+   "Trustly: legal (Finansinspektionen)",
+   "https://www.trustly.com/roi"
+  ],
+  [
+   "Partnerkin: Trustly review",
+   "https://partnerkin.com/en/b2b/review/trustly/"
+  ],
+  [
+   "FF News: Trustly 120 million users",
+   "https://ffnews.com/companies/trustly"
+  ],
+  [
+   "Fintech Global: Trustly $60m",
+   "https://fintech.global/2026/11/25/trustly-lands-60m-to-turn-payments-into-ai-intelligence/"
+  ],
+  [
+   "Wikipedia: Trustly (founded 2008)",
+   "https://Www.Wikipedia.org/wiki/Trustly"
+  ],
+  [
+   "Trustly — gaming vertical, Pay N Play for licensed operators",
+   "https://www.trustly.com/verticals/gaming"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false
+}

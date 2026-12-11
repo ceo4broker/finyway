@@ -1,0 +1,101 @@
+{
+  "id": 316,
+  "name": "Treasury Prime",
+  "country": "United States",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Banking-as-a-Service"
+  ],
+  "ctype": [
+    "White-label BaaS Platform"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "USD"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Treasury Prime is a San Francisco embedded banking software company founded in 2017 whose BankOS platform sits alongside a bank's core system, giving banks a side-core, payment gateways and tools to run and oversee fintech and corporate partner programmes, and giving fintechs access to its Bank Network. The network has more than 15 financial institutions, including KeyBank (2025), U.S. Bank's Connected Partnership Network and its first credit union, People Trust Community FCU. It is a software provider, not a bank, and does not hold customer funds. No crypto services were found.",
+    "fullName": "Treasury Prime, Inc.",
+    "website": "https://www.treasuryprime.com",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "transfers": [
+      "ACH Transfers"
+    ],
+    "features": [
+      "Expense Management Tools"
+    ],
+    "regulators": [],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Medium risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "license",
+      "regulators"
+    ],
+    "pros": [
+      [
+        "Large bank network",
+        "15+ banks including KeyBank"
+      ],
+      [
+        "Tools for banks",
+        "Oversight of partner programmes"
+      ]
+    ],
+    "cons": [
+      [
+        "Not a bank",
+        "Depends on partner banks"
+      ],
+      [
+        "US only",
+        "No coverage outside the United States"
+      ]
+    ],
+    "founded": 2017,
+    "na": [
+      "International Transfers",
+      "Card Networks / Card Schemes",
+      "Products",
+      "Authorities",
+      "Regulators"
+    ]
+  },
+  "refs": [
+    [
+      "LinkedIn: Treasury Prime (founded 2017)",
+      "https://linkedin.com/company/treasuryprime"
+    ],
+    [
+      "House testimony: Treasury Prime software layer",
+      "https://docs.house.gov/meetings/BA/BA21/20260520/119307/HHRG-119-BA21-Wstate-ParikhS-20260520.pdf"
+    ],
+    [
+      "FF News: KeyBank joins, 15+ institutions",
+      "https://ffnews.com/newsarticle/treasury-prime-expands-bank-network-with-keybank-driving-embedded-banking-innovation/"
+    ],
+    [
+      "Business Wire: first credit union partner",
+      "https://www.businesswire.com/news/home/20260122334370/en/"
+    ],
+    [
+      "FF News: U.S. Bank Connected Partnership Network",
+      "https://ffnews.com/newsarticle/fintech/treasury-prime-joins-u-s-bank-connected-partnership-network-to-expand-access-to-embedded-banking-technology/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

@@ -1,0 +1,120 @@
+{
+ "id": 512,
+ "name": "Shinhan Bank",
+ "country": "South Korea",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "KRW",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Shinhan Bank is one of South Korea's leading commercial banks and the core of Shinhan Financial Group, which earned a record ₩5 trillion in the first nine months of 2026. Led by CEO Jeong Sang-hyeok, it moved its customers to the group's integrated Shinhan Super SOL app in June 2026, combining banking, cards, securities and insurance, and offers SOL LINK hybrid accounts and SOL Travel debit cards (3.75 million issued). In 2026 it completed a stablecoin proof of concept for corporate overseas remittances on Solana and partnered with Visa on stablecoin infrastructure, but customers cannot buy or sell crypto through the bank. It is supervised by Korea's FSC and FSS.",
+  "fullName": "Shinhan Bank Co., Ltd.",
+  "website": "https://www.shinhan.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FSC KR",
+   "FSS"
+  ],
+  "area": {
+   "Asia": "South Korea"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "products"
+  ],
+  "pros": [
+   [
+    "Super SOL app",
+    "Banking, cards, securities and insurance in one app"
+   ],
+   [
+    "Travel cards",
+    "3.75 million SOL Travel cards"
+   ]
+  ],
+  "cons": [
+   [
+    "No crypto trading",
+    "Stablecoin work only in pilots"
+   ],
+   [
+    "Korea focus",
+    "Retail mainly for Korean residents"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Herald: Shinhan Financial record 9M 2026",
+   "https://mbiz.heraldcorp.com/article/10916338"
+  ],
+  [
+   "Korea Times: Shinhan Super SOL launch",
+   "https://www.koreatimes.co.kr/business/banking-finance/20260617/shinhan-launches-ai-powered-all-in-one-finance-app"
+  ],
+  [
+   "Herald: Shinhan stablecoin PoC",
+   "https://mbiz.heraldcorp.com/article/10889025"
+  ],
+  [
+   "Herald: SOL Travel cards 3.75 million",
+   "https://mbiz.heraldcorp.com/article/10954899"
+  ],
+  [
+   "Digital Today: CEO Jeong Sang-hyeok",
+   "https://www.digitaltoday.co.kr/en/view/78262/shinhan-bank-holds-second-half-strategy-meeting-to-speed-customer-base-expansion"
+  ],
+  [
+   "The Block: Shinhan and Visa stablecoin platform",
+   "https://theblock.co/news/web3/2026-08-26-south-koreas-shinhan-visa-stablecoin-412765"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

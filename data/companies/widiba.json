@@ -1,0 +1,110 @@
+{
+ "id": 560,
+ "name": "Widiba",
+ "country": "Italy",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Widiba (Banca Widiba, Wise Dialog Bank) is the online bank of the Monte dei Paschi di Siena group, combining a digital current account, deposits, mortgages and investments with a network of financial advisers; led by General Manager Marco Marazia, it was the first Italian bank to launch conversational AI ('DiAloga') in its app in 2026. As part of MPS's absorption of Mediobanca, the boards approved demergers involving Mediobanca Premier and Widiba in June 2026, and the Widiba brand is expected to disappear. No crypto services were found. It is supervised by the Bank of Italy.",
+  "fullName": "Banca Widiba S.p.A.",
+  "website": "https://www.widiba.it",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Italian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BdI"
+  ],
+  "area": {
+   "Europe": "Italy"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Digital plus advisers",
+    "Online bank with financial advisers"
+   ],
+   [
+    "AI in app",
+    "Conversational assistant DiAloga"
+   ]
+  ],
+  "cons": [
+   [
+    "Brand ending",
+    "Reorganised in MPS–Mediobanca merger"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Teleborsa: MPS approves demergers of Mediobanca Premier and Widiba",
+   "https://www.teleborsa.it/dettaglionews/5_2026-06-23_tlb/mps-cda-approva-progetti-di-scissione-di-mediobanca-premier-e-widiba.html"
+  ],
+  [
+   "Bluerating: farewell to the Widiba brand",
+   "https://www.bluerating.com/?p=864144"
+  ],
+  [
+   "EconomyUp: Widiba AI, Marco Marazia",
+   "https://economyup.it/fintech/widiba-prima-banca-italiana-prima-a-sperimentare-lai-conversazionale-come-funziona"
+  ],
+  [
+   "Soldionline: Widiba demerger",
+   "https://www.soldionline.it/?p=159562"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

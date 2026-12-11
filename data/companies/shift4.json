@@ -1,0 +1,107 @@
+{
+  "id": 340,
+  "name": "Shift4",
+  "country": "United States",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Processing"
+  ],
+  "ctype": [
+    "Payment Processor"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "USD",
+    "EUR",
+    "GBP",
+    "CAD"
+  ],
+  "detail": {
+    "desc": "Shift4 Payments (NYSE: FOUR), based in Center Valley, Pennsylvania, provides end-to-end payment processing and integrated POS software, describing itself as number one in hotels and stadiums, with SkyTab POS for restaurants and expanding SMB business in the UK, Ireland and Germany. In July 2025 it bought Global Blue, the leader in tax-free shopping and dynamic currency conversion for luxury retailers. In 2025 it processed $209 billion in volume on gross revenue of $4.18 billion; Q3 2026 volume was $61 billion and gross revenue $1.32 billion (+12%), with full-year 2026 volume guided at $240–250 billion. Pricing is by quote. Its own regulator could not be confirmed from sources. No crypto services were found.",
+    "fullName": "Shift4 Payments, Inc.",
+    "website": "https://www.shift4.com",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "American Express",
+      "Discover Financial Services"
+    ],
+    "features": [
+      "Acquiring bank",
+      "Currency exchange"
+    ],
+    "na": [
+      "Products",
+      "International Transfers",
+      "Authorities",
+      "Regulators"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "languages",
+      "cur",
+      "cards",
+      "comm",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Hospitality leader",
+        "Strong in hotels, stadiums and restaurants"
+      ],
+      [
+        "Global Blue",
+        "Tax-free shopping and DCC for luxury retail"
+      ]
+    ],
+    "cons": [
+      [
+        "Slowing growth",
+        "Underlying growth slipped to single digits in 2026"
+      ],
+      [
+        "Quote-based pricing",
+        "No public fee table"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Quartr: Shift4 Q3 2026 summary",
+      "https://quartr.com/events/shift4-payments-inc-four-q3-2026_3edsj5Bo"
+    ],
+    [
+      "Finviz: Shift4 Q3 2026 volume",
+      "https://finviz.com/news/417872/shift4s-3q-net-income-climbs-along-with-ebitda"
+    ],
+    [
+      "Yahoo Finance: Shift4 Q4 2025 call",
+      "https://finance.yahoo.com/news/shift4-payments-q4-earnings-call-082052756.html"
+    ],
+    [
+      "Digital Transactions: Shift4 strategy",
+      "https://www.digitaltransactions.net/we-are-just-beginning-says-shift4s-ceo-as-he-reviews-a-strong-quarter/"
+    ],
+    [
+      "Finsee: Shift4 Q3 2026 review",
+      "https://finsee.ai/earnings/four/2026/q3/en/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

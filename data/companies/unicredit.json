@@ -1,0 +1,125 @@
+{
+ "id": 391,
+ "name": "UniCredit",
+ "country": "Italy",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "RON",
+  "CZK",
+  "HUF",
+  "PLN"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "UniCredit is Italy's second-largest bank, headquartered in Milan and led by CEO Andrea Orcel, with major operations in Italy, Germany (HypoVereinsbank), Austria and Central and Eastern Europe. It reported a record net profit of €3.2 billion in Q1 2026 and €6.3 billion in the first half, and targets at least €11 billion for 2026 and about €13 billion in 2028 under its 'UniCredit Unlimited' plan. It has built large stakes in Commerzbank — launching a 2026 exchange offer valuing it at about €35 billion to go above 30% — and in Greece's Alpha Bank (about 30%), and was named Euromoney's best bank in Europe for 2026. No crypto services for retail clients were found.",
+  "fullName": "UniCredit S.p.A.",
+  "website": "https://www.unicredit.it",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Italian",
+   "English",
+   "German"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "BdI",
+   "ECB"
+  ],
+  "area": {
+   "Europe": "Italy"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Record profits",
+    "22 consecutive record quarters"
+   ],
+   [
+    "Pan-European",
+    "Italy, Germany, Austria and CEE"
+   ]
+  ],
+  "cons": [
+   [
+    "M&A risk",
+    "Large Commerzbank and Alpha Bank stakes"
+   ],
+   [
+    "No crypto",
+    "No retail crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "MarketScreener: UniCredit Q1 2026",
+   "https://www.marketscreener.com/news/unicredit-beats-expectations-in-q1-and-raises-full-year-guidance-ce7f58dcda8af025"
+  ],
+  [
+   "Quartr: UniCredit Q2 2026",
+   "https://quartr.com/events/unicredit-s-p-a-ucg-q2-2026_oqe5zB7U"
+  ],
+  [
+   "HL: UniCredit Commerzbank offer",
+   "https://www.hl.co.uk/shares/stock-market-news/company--news/unicredit-reports-record-quarterly-profit,-opens-commerzbank-offer"
+  ],
+  [
+   "Euromoney: Europe's best bank 2026",
+   "https://www.euromoney.com/article/ajp24hn9ilsssc00gog4oo4cw/europes-best-bank-2026-unicredit/"
+  ],
+  [
+   "Free Malaysia Today: Italy's second-largest bank",
+   "https://www.freemalaysiatoday.com/category/business/2026/05/05/unicredit-posts-record-net-earnings-in-q1"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

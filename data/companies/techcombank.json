@@ -1,0 +1,117 @@
+{
+ "id": 526,
+ "name": "Techcombank",
+ "country": "Vietnam",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "VND",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Techcombank is one of Vietnam's most profitable private banks, led by CEO Jens Lottner, serving about 18 million customers (2.7 million new in 2025) with 86% of retail transactions done digitally and the market's highest CASA ratio (about 40%). It earned a record VND 18.5 trillion before tax in the first half of 2026 (+22.5%), with strong FX, card, bancassurance and investment-banking income, and owns broker TCBS. Its affiliate Techcom Capital Exchange (TCEX), founded with TCBS, applied for a licence to operate a crypto market under Vietnam's 2025 pilot regime, but the bank itself does not offer crypto accounts. It is supervised by the State Bank of Vietnam.",
+  "fullName": "Vietnam Technological and Commercial Joint Stock Bank",
+  "website": "https://techcombank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Vietnamese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SBV"
+  ],
+  "area": {
+   "Asia": "Vietnam"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products"
+  ],
+  "pros": [
+   [
+    "Highly digital",
+    "86% of retail transactions online"
+   ],
+   [
+    "Record profits",
+    "Best half-year in 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto only via affiliate",
+    "TCEX licence pending, not in bank account"
+   ],
+   [
+    "Vietnam focus",
+    "Retail mainly for Vietnamese residents"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Techcombank: 6M26 press release",
+   "https://techcombank.com/content/dam/techcombank/public-site/documents/2q26-press-release-eng.pdf"
+  ],
+  [
+   "Techcombank: 2025 annual report (18 million customers)",
+   "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng.pdf"
+  ],
+  [
+   "Index.vn: Techcombank AGM 2026 (CASA)",
+   "https://index.vn/en/news/techcombank-aims-to-lead-with-capital-increase-and-expand-its-ecosystem-to-international-markets"
+  ],
+  [
+   "Index.vn: TCBS and TCEX crypto licence",
+   "https://index.vn/en/news/tcbs-posts-q1-2026-pre-tax-profit-of-vnd-1458-trillion"
+  ],
+  [
+   "Vietstock: Techcombank record Q2 (CEO Jens Lottner)",
+   "https://en.vietstock.vn/2026/07/techcombank-posts-record-q2-profit-on-strong-fee-income-and-digital-growth-37-638798.htm"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

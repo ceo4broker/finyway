@@ -1,0 +1,114 @@
+{
+ "id": 152,
+ "name": "Swan",
+ "country": "France",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service",
+  "Embedded Finance"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Swan is a French embedded banking provider that lets software companies offer accounts with local IBANs, Mastercard cards and payments inside their own products. It is an electronic money institution licensed by the French ACPR (EMI licence granted by the Banque de France in 2020) and passports this licence across the EEA, with localised offers in France, Germany, Spain, the Netherlands, Italy and Belgium; in 2026 it chose to stay in these six markets until profitable. It raised €42 million in its Series B and runs international transfers with Wise. Only one licence (France), so it is not multi-jurisdiction. No crypto services were found.",
+  "fullName": "Swan SAS",
+  "website": "https://www.swan.io",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "ACPR"
+  ],
+  "area": {
+   "Europe": "France, Germany, Spain, Netherlands, Italy, Belgium"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "founded"
+  ],
+  "pros": [
+   [
+    "Local IBANs",
+    "Domestic IBANs in six EU countries"
+   ],
+   [
+    "Full compliance",
+    "Swan takes regulatory responsibility for partners"
+   ]
+  ],
+  "cons": [
+   [
+    "EU only",
+    "No UK or US licence"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "na": [
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Swan: compliance first (ACPR EMI, passporting)",
+   "https://www.swan.io/blog-posts/why-embedded-banking-works-best-when-compliance-comes-first"
+  ],
+  [
+   "Swan: six key markets",
+   "https://www.swan.io/blog-posts/embedded-banking-opportunity-and-the-reality-of-compliance"
+  ],
+  [
+   "Swan: shareholder letter 2026",
+   "https://www.swan.io/blog-posts/swans-shareholder-letter-2026"
+  ],
+  [
+   "Swan: company (EMI licence 2020)",
+   "https://www.swan.io/company"
+  ],
+  [
+   "IBS Intelligence: Swan €42m Series B",
+   "https://ibsintelligence.com/ibsi-news/swan-secures-e42m-to-drive-embedded-banking-across-europe"
+  ],
+  [
+   "WebDisclosure: Swan and Wise transfers",
+   "https://www.webdisclosure.com/article/swan-etr-swans-strategic-expansion-in-benelux-following-amsterdam-launch-1T1AVyosqsE"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}

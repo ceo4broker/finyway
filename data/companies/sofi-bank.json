@@ -1,0 +1,104 @@
+{
+ "id": 102,
+ "name": "SoFi Bank",
+ "country": "United States",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Lending"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank",
+  "Lending Platform"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": true,
+ "detail": {
+  "desc": "SoFi Bank, N.A. is a US national bank and Member FDIC. SoFi Checking and Savings have no monthly fees; SoFi also offers investing (including crypto), credit cards, personal and student loan refinancing, mortgages and insurance.",
+  "fullName": "SoFi Bank, N.A.",
+  "website": "https://www.sofi.com",
+  "founded": 2011,
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans",
+   "Loans - Student loans",
+   "Loans - Car loans",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OCC",
+   "FDIC"
+  ],
+  "auth": [],
+  "na": [
+   "Authorities"
+  ],
+  "risk": "Low risk",
+  "area": {
+   "North America": "United States"
+  },
+  "pros": [
+   [
+    "High Savings APY",
+    "Savings rate with eligible direct deposit, no monthly fees"
+   ],
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly fees on SoFi Checking and Savings"
+   ]
+  ],
+  "cons": [
+   [
+    "Expensive International Wire Transfers",
+    "Fees for outgoing wires, instant transfers and global remittances"
+   ]
+  ],
+  "unverified": [
+   "transfers",
+   "features",
+   "founded"
+  ],
+  "aml": "Medium-High",
+  "cards": [
+   "Mastercard"
+  ]
+ },
+ "refs": [
+  [
+   "SoFi Banking",
+   "https://www.sofi.com/banking/"
+  ],
+  [
+   "SoFi",
+   "https://www.sofi.com"
+  ],
+  [
+   "Mastercard: SoFi Bank credit and debit on Mastercard network",
+   "https://www.mastercard.com/gb/en/news-and-trends/press/2026/march/sofi-and-mastercard-partner-to-enable-sofiusd-settlement-across-.html"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

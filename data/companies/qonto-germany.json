@@ -1,0 +1,97 @@
+{
+ "id": 571,
+ "name": "Qonto Germany",
+ "country": "Germany",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "PI",
+  "Digital Bank"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Qonto Germany is Qonto's business account for German freelancers, sole traders and companies (GmbH, UG, GbR and more) with a German IBAN on every plan, cards, e-invoicing and DATEV/Lexware sync; the Starter plan is permanently free. Qonto operates in Germany through its registered branch OLINDA Zweigniederlassung Deutschland (Berlin, HRB 213261 B); Qonto is a payment institution licensed by the French ACPR (CIB 16958).",
+  "fullName": "OLINDA Zweigniederlassung Deutschland",
+  "idn": "HRB 213261 B (Amtsgericht Charlottenburg)",
+  "address": "Warschauer Platz 11-13, 10245 Berlin, Germany",
+  "website": "https://qonto.com/de",
+  "regulators": [
+   "ACPR"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "German",
+   "English"
+  ],
+  "features": [
+   "Expense Management Tools",
+   "International Transfers"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "Germany"
+  },
+  "na": [
+   "Authorities",
+   "Products"
+  ],
+  "unverified": [
+   "cards",
+   "transfers",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Starter plan permanently free"
+   ],
+   [
+    "Local IBAN",
+    "German IBAN on every plan"
+   ]
+  ],
+  "cons": [
+   [
+    "Not a bank",
+    "Payment institution, not a bank"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Qonto Germany: pricing",
+   "https://qonto.com/en-de/pricing"
+  ],
+  [
+   "Qonto: German branch details",
+   "https://qonto.com/de/blog/business/banking"
+  ],
+  [
+   "Qonto: local German IBANs",
+   "https://qonto.com/en/blog/qonto/features/local-german-iban"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

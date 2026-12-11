@@ -1,0 +1,115 @@
+{
+ "id": 525,
+ "name": "Vietcombank",
+ "country": "Vietnam",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "VND",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Vietcombank (Joint Stock Commercial Bank for Foreign Trade of Vietnam) is Vietnam's largest listed lender and a state-controlled bank, with total assets of about VND 2.67 quadrillion by June 2026 and record quarterly pre-tax profit of VND 17.4 trillion in Q2 2026. It topped Decision Lab's Bank Satisfaction Rankings 2026 and Vietnam's bank brand rankings, became one of the first to adopt the Basel III standardised approach in 2026, and Moody's raised its outlook to positive. It is known for foreign-exchange, trade finance and the VCB Digibank app. No crypto services were found. It is supervised by the State Bank of Vietnam.",
+  "fullName": "Joint Stock Commercial Bank for Foreign Trade of Vietnam",
+  "website": "https://www.vietcombank.com.vn",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Vietnamese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SBV"
+  ],
+  "area": {
+   "Asia": "Vietnam"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Vietnam's top listed bank",
+    "Largest by market value"
+   ],
+   [
+    "Top satisfaction",
+    "No. 1 in 2026 rankings"
+   ]
+  ],
+  "cons": [
+   [
+    "State-controlled",
+    "Policy-driven lending"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Vietstock: Vietcombank top of satisfaction rankings",
+   "https://en.vietstock.vn/2026/08/vietcombank-returns-to-top-spot-in-bank-satisfaction-rankings-2026-37-640767.htm"
+  ],
+  [
+   "VietnamNet: Vietcombank H1 2026 (assets, Basel III, Moody's)",
+   "https://vietnamnet.vn/vietcombank-6-thang-dau-nam-mo-rong-dong-luc-tang-truong-2535646.html"
+  ],
+  [
+   "Stockbiz: Q2 2026 record profit",
+   "https://stockbiz.vn/en/markets/research?ma=VCB"
+  ],
+  [
+   "The Investor: largest listed lender",
+   "https://theinvestor.vn/vietcombank-profit-growth-likely-to-accelerate-after-two-year-slowdown-d18481.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

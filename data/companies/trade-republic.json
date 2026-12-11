@@ -1,0 +1,105 @@
+{
+ "id": 144,
+ "name": "Trade Republic",
+ "country": "Germany",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": true,
+ "detail": {
+  "desc": "Trade Republic is a Berlin-based bank and investing app: an interest-bearing current account, a card with 1% Saveback invested automatically, savings plans, shares, ETFs, bonds, derivatives and crypto with a €1 fee per trade. Trade Republic Bank GmbH has held a full banking licence from the ECB since December 2023 and is supervised by BaFin and the Bundesbank; deposits are protected by the German deposit guarantee scheme up to €100,000.",
+  "fullName": "Trade Republic Bank GmbH",
+  "idn": "HRB 244347B (Amtsgericht Charlottenburg)",
+  "address": "Brunnenstr. 19-21, 10119 Berlin, Germany",
+  "founded": 2015,
+  "website": "https://traderepublic.com",
+  "regulators": [
+   "BaFin",
+   "ECB"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "German"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "ATM support"
+  ],
+  "products": [
+   "Trading accounts"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "Germany and other EU countries"
+  },
+  "unverified": [
+   "cards",
+   "transfers",
+   "languages",
+   "features",
+   "area"
+  ],
+  "pros": [
+   [
+    "High Savings APY",
+    "Interest on uninvested cash"
+   ],
+   [
+    "Cashback & Rewards",
+    "1% Saveback on card payments"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "€1 fee per trade"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Trade Republic: depositor information sheet",
+   "https://assets.traderepublic.com/assets/files/TradeRepublic_DepositorInformationSheet.pdf"
+  ],
+  [
+   "Business Wire: Trade Republic receives full banking license from ECB",
+   "https://www.businesswire.com/news/home/20231204046066/en"
+  ],
+  [
+   "Sifted: Trade Republic gets full EU banking licence",
+   "https://sifted.eu/articles/trade-republic-gets-full-eu-banking-licence-news"
+  ],
+  [
+   "Trade Republic press release (Nov 2024)",
+   "https://assets.traderepublic.com/assets/files/241115_TradeRepublic_PressRelease_1BN_DE_EN.pdf"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

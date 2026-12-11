@@ -1,0 +1,101 @@
+{
+ "id": 207,
+ "name": "STC Bank",
+ "country": "Saudi Arabia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "crypto": false,
+ "comm": "Low",
+ "cur": [
+  "SAR"
+ ],
+ "detail": {
+  "desc": "STC Bank is Saudi Arabia's first licensed digital bank, owned by the stc Group and built on the stc pay wallet (founded 2018, the first fintech licensed by SAMA, with over 12 million customers). The Cabinet approved its licence in 2021 with SAR 2.5 billion capital; SAMA approved the transition from stc pay in April 2024 and gave no objection to full public operations in January 2025. It serves retail and business customers with digital accounts, salary deposits, bill payments and transfers, and existing stc pay users can upgrade their wallets to bank accounts. Supervised by the Saudi Central Bank (SAMA). No crypto services were found.",
+  "fullName": "STC Bank",
+  "website": "https://www.stcbank.com.sa",
+  "founded": 2018,
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "na": [
+   "Authorities",
+   "Card Networks / Card Schemes",
+   "International Transfers",
+   "Products",
+   "Features"
+  ],
+  "regulators": [
+   "SAMA"
+  ],
+  "area": {
+   "Asia": "Saudi Arabia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "transfers",
+   "crypto",
+   "comm"
+  ],
+  "pros": [
+   [
+    "First Saudi digital bank",
+    "Licensed and supervised by SAMA"
+   ],
+   [
+    "Large user base",
+    "Built on stc pay's 12+ million customers"
+   ]
+  ],
+  "cons": [
+   [
+    "Saudi only",
+    "Accounts for residents of Saudi Arabia"
+   ],
+   [
+    "New bank",
+    "Full operations only since January 2025"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "SAMA: STC Bank launches banking operations",
+   "https://www.sama.gov.sa/en-us/mediacenter/news/pages/news-1071.aspx"
+  ],
+  [
+   "Arab News: SAMA permits STC Bank launch",
+   "https://www.arabnews.pk/node/2588148/business-economy"
+  ],
+  [
+   "The Paypers: STC Bank approval (stc pay 12M customers)",
+   "https://thepaypers.com/fintech/news/stc-bank-secures-approval-to-operate-as-a-digital-bank-in-saudi-arabia"
+  ],
+  [
+   "Argaam: SAR 2.5 billion capital",
+   "https://www.argaam.com/en/article/articledetail/id/1785723"
+  ],
+  [
+   "Intellinews: retail and business customers",
+   "https://intellinews.com/saudi-arabia-stc-bank-launches-official-digital-banking-services-in-saudi-arabia-364095"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,117 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "FX",
+  "Cross-border Payments"
+ ],
+ "crypto": false,
+ "comm": "Medium-Low",
+ "id": 177,
+ "name": "TorFX",
+ "country": "United Kingdom",
+ "ctype": [
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD",
+  "AUD",
+  "CAD"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "features": [
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "aml": "Medium-Low",
+  "desc": "TorFX is a Cornwall-based currency broker founded in 2004 and owned by Currencies Direct, offering transfers in 40+ currencies to 120+ countries with a named dealer for each client. It charges no transfer fees and earns on the exchange rate; rates are given by quote online, in the app or by phone, online transfers are capped at £25,000, and forward contracts run up to 24 months. Tor Currency Exchange Ltd is authorised by the FCA as an e-money institution (FRN 900706) with client funds safeguarded; it is also regulated by ASIC in Australia.",
+  "fullName": "Tor Currency Exchange Ltd",
+  "website": "https://www.torfx.com",
+  "founded": 2004,
+  "transfers": [
+   "Faster Payments",
+   "SEPA",
+   "SWIFT"
+  ],
+  "languages": [
+   "English"
+  ],
+  "regulators": [
+   "FCA",
+   "ASIC"
+  ],
+  "auth": [
+   "FCA",
+   "ASIC"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "unverified": [
+   "transfers",
+   "languages",
+   "cur",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No transfer fees",
+    "No commission on transfers"
+   ],
+   [
+    "Personal Manager",
+    "Named dealer for every client"
+   ]
+  ],
+  "cons": [
+   [
+    "Quote-based pricing",
+    "Rates require a quote or call-back"
+   ],
+   [
+    "Online cap",
+    "Online transfers limited to £25,000; larger ones by phone"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Business Expert: TorFX review 2026 (FRN 900706)",
+   "https://www.businessexpert.co.uk/money-transfer/torfx-review/"
+  ],
+  [
+   "Pound Sterling Live: TorFX",
+   "https://www.poundsterlinglive.com/best-exchange-rates/providers/torfx"
+  ],
+  [
+   "Finder: TorFX review (FCA, ASIC)",
+   "https://www.finder.com/uk/torfx-foreign-currency-exchange"
+  ],
+  [
+   "TopMoneyCompare: TorFX (owned by Currencies Direct)",
+   "https://www.topmoneycompare.co.uk/reviews/torfx"
+  ],
+  [
+   "Good Money Guide: TorFX founded 2004",
+   "https://goodmoneyguide.com/review/key-currency/?reviews-page=2"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

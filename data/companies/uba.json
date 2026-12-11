@@ -1,0 +1,122 @@
+{
+ "id": 500,
+ "name": "UBA",
+ "country": "Nigeria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "NGN",
+  "USD",
+  "GBP",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "United Bank for Africa (UBA), incorporated in 1961 and chaired by Tony Elumelu, brands itself 'Africa's Global Bank': led by Group MD and CEO Oliver Alawuba, it serves more than 45 million customers through about 1,000 offices and touchpoints in 20 African countries, plus the UK, US, France and UAE. Its total assets reached ₦34.96 trillion and customer deposits ₦24.6 trillion by September 2026, though 2025 pre-tax profit fell 47% on FX and impairments. Euromoney named it Nigeria's best bank for retail and ESG in 2026. No crypto services were found. It is supervised by the Central Bank of Nigeria.",
+  "fullName": "United Bank for Africa Plc",
+  "website": "https://www.ubagroup.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "CBN"
+  ],
+  "area": {
+   "Africa": "Nigeria, Ghana, Ivory Coast, Senegal, Kenya, Cameroon, Chad, Burkina Faso, Mali",
+   "Europe": "United Kingdom, France",
+   "North America": "United States"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "area"
+  ],
+  "pros": [
+   [
+    "Pan-African reach",
+    "20 African countries"
+   ],
+   [
+    "45 million customers",
+    "Retail, commercial and institutional"
+   ]
+  ],
+  "cons": [
+   [
+    "Profit pressure",
+    "2025 profit down 47%"
+   ],
+   [
+    "Currency risk",
+    "Exposure to the naira"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "UBA: Q1 2026 press release (45 million, 20 countries)",
+   "https://www.ubagroup.com/wp-content/uploads/2026/04/Q1-_2026_Unaudited_Results_Earnings_Press_Release-v3.pdf"
+  ],
+  [
+   "Arise: UBA 9M 2026 assets",
+   "https://www.arise.tv/ubas-assets-hit-n35tn-as-deposits-rise-to-n24-6tn/"
+  ],
+  [
+   "UBA: 2025 audited statements (1961, Tony Elumelu)",
+   "https://doclib.ngxgroup.com/Financial_NewsDocs/46757_UNITED_BANK_FOR_AFRICA_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2025_FINANCIAL_STATEMENTS_APRIL_2026.pdf"
+  ],
+  [
+   "Nairametrics: UBA 2025 profit decline",
+   "https://nairametrics.com/?p=536918"
+  ],
+  [
+   "ThisDay: UBA Euromoney 2026",
+   "https://www.thisdaylive.com/2026/07/28/uba-wins-nigerias-best-esg-retail-bank-awards-at-2026-euromoney-awards/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

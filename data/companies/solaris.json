@@ -1,0 +1,113 @@
+{
+ "id": 224,
+ "name": "Solaris",
+ "country": "Germany",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Solaris SE is a Berlin-based Banking-as-a-Service provider with a full German banking licence, offering white-label accounts, cards, KYC and lending to partners such as Finom through its API platform; it has branches in London, Paris, Milan, Madrid and Vilnius. Japan's SBI Group became majority owner (over 80%) after a €140 million rescue round in 2025. In 2026 new CEO Steffen Jentsch began turning it into an 'AI-native bank', cutting about 80 jobs and moving SEPA Instant onto ACI Connetic; it also gave up parts of the Contis e-money business. With one licence (Germany) it is not multi-jurisdiction. Crypto services for clients were not confirmed.",
+  "fullName": "Solaris SE",
+  "website": "https://www.solarisgroup.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "German"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "BaFin"
+  ],
+  "area": {
+   "Europe": "Germany, United Kingdom, France, Italy, Spain, Lithuania"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "crypto",
+   "area"
+  ],
+  "pros": [
+   [
+    "Full banking licence",
+    "German bank under the hood"
+   ],
+   [
+    "Strong backer",
+    "SBI Group majority owner"
+   ]
+  ],
+  "cons": [
+   [
+    "Restructuring",
+    "Job cuts and write-downs"
+   ],
+   [
+    "Single licence",
+    "Only German licence (branches)"
+   ]
+  ],
+  "founded": 2015,
+  "auth": [
+   "BaFin"
+  ],
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Solaris: AI-native bank strategy (2026)",
+   "https://newsroom.solarisgroup.com/263686-solaris-announces-strategic-transformation-to-become-europe-s-first-ai-native-bank/"
+  ],
+  [
+   "Tech.eu: Solaris white-label banking, SBI stake",
+   "https://tech.eu/2026/06/05/huge-wave-coming-over-financial-services-industry-says-boss-of-europes-first-ai-native-bank/"
+  ],
+  [
+   "Wikipedia: Solaris (branches)",
+   "https://en.wikipedia.com/wiki/SolarisBank"
+  ],
+  [
+   "IT Brief: Solaris on ACI Connetic",
+   "https://itbrief.co.uk/story/solaris-goes-live-on-aci-connetic-for-sepa-instant"
+  ],
+  [
+   "PYMNTS: Solaris cuts 80 jobs",
+   "https://www.pymnts.com/?p=3600363"
+  ],
+  [
+   "IT Finanzmagazin: Solaris gives up parts of Contis",
+   "https://www.it-finanzmagazin.de/tag/solaris"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}

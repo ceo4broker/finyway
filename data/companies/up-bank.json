@@ -1,0 +1,108 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 193,
+ "name": "Up Bank",
+ "country": "Australia",
+ "cur": [
+  "AUD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Up is an Australian app-based bank launched in 2018 by Ferocia and Bendigo and Adelaide Bank, which acquired Ferocia in 2021 and runs Up as an independent arm. All Up banking products are issued by Bendigo and Adelaide Bank under its banking licence: the Everyday account with a free Debit Mastercard, savers and the shared 2Up accounts. Deposits are protected by the Financial Claims Scheme up to A$250,000 per person.",
+  "fullName": "Bendigo and Adelaide Bank Limited (Up)",
+  "idn": "ABN 11 068 049 178, AFSL 237879",
+  "address": "The Bendigo Centre, Bath Lane, Bendigo VIC 3550, Australia",
+  "founded": 2018,
+  "website": "https://up.com.au",
+  "regulators": [
+   "APRA",
+   "ASIC"
+  ],
+  "auth": [
+   "ASIC"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "regulators",
+   "transfers",
+   "mobile",
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free account and digital debit card; free ATM withdrawals in Australia"
+   ],
+   [
+    "Big bank backing",
+    "Products issued by Bendigo and Adelaide Bank"
+   ]
+  ],
+  "cons": [
+   [
+    "Residents only",
+    "Built for Australian customers"
+   ],
+   [
+    "Physical card fee",
+    "2Up plastic card costs A$10"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Up: fees, rates and charges",
+   "https://up.com.au/pricing"
+  ],
+  [
+   "Up: product terms (issuer Bendigo and Adelaide Bank)",
+   "https://up.com.au/product-terms/"
+  ],
+  [
+   "Bendigo Bank: Up launch",
+   "https://www.bendigobank.com.au/media-centre/australias-first-next-gen-digital-bank-is-live/"
+  ],
+  [
+   "The Adviser: Up operates under Bendigo's licence",
+   "https://www.theadviser.com.au/breaking-news/38372-new-digital-banking-alternative-launches"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

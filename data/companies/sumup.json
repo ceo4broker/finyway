@@ -1,0 +1,128 @@
+{
+ "id": 132,
+ "name": "SumUp",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Acquiring",
+  "Merchant Payments"
+ ],
+ "ctype": [
+  "PSP",
+  "Payment Processor"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "crypto": false,
+ "comm": "Medium-High",
+ "cur": [
+  "GBP",
+  "EUR"
+ ],
+ "detail": {
+  "desc": "SumUp is a London-founded payments company for small merchants, offering card readers, Tap to Pay, a POS app, payment links, an online checkout and invoicing, accepting Visa, Mastercard, American Express and other cards. Merchants also get a free SumUp Business Account — an e-money account with a virtual IBAN and a prepaid Mastercard, with no monthly fee, free bank transfers and a 2% fee on foreign ATM withdrawals — plus a consumer wallet, SumUp Pay. SumUp Payments Limited is authorised by the FCA as an e-money institution (900700); in the EU, SumUp Limited is an e-money institution authorised by the Central Bank of Ireland (C195030). No crypto services were found.",
+  "fullName": "SumUp Payments Limited",
+  "website": "https://www.sumup.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "German",
+   "French",
+   "Spanish",
+   "Italian"
+  ],
+  "cards": [
+   "Mastercard",
+   "Visa",
+   "American Express"
+  ],
+  "transfers": [
+   "SEPA",
+   "Faster Payments"
+  ],
+  "features": [
+   "Acquiring bank",
+   "ATM support",
+   "Expense Management Tools"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "regulators": [
+   "FCA",
+   "CBI"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Global": "38 countries"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "transfers",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No monthly fee",
+    "Pay-as-you-go card acceptance and a free business account"
+   ],
+   [
+    "All-in-one",
+    "Card reader, POS, online checkout and invoices"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Flat card fees are higher than interchange-plus pricing at scale"
+   ],
+   [
+    "ATM fees",
+    "2% on foreign ATM withdrawals with the business card"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "SumUp: payment terms UK (FCA 900700)",
+   "https://www.sumup.com/en-gb/terms/payment/?prc=PERU"
+  ],
+  [
+   "SumUp: payment terms (Central Bank of Ireland C195030)",
+   "https://www.sumup.com/en-mt/terms/payment/?gad=1"
+  ],
+  [
+   "SumUp: product and services regulation (Ireland)",
+   "https://www.sumup.com/en-ie/product-and-services-regulation/"
+  ],
+  [
+   "SumUp: business account fees (IE)",
+   "https://static.sumup.com/docs/cards/Business_Account_Fees_Dec_2020_en-IE.pdf"
+  ],
+  [
+   "SumUp: card networks accepted",
+   "https://www.sumup.com/en-mt/terms/payment/?prc=WEBPIN"
+  ],
+  [
+   "SumUp — why SumUp cannot support all businesses",
+   "https://help.sumup.com/en-US/articles/1AeI42pPk9iu5OfUitO01u-why-cant-sumup-support-all-businesses"
+  ],
+  [
+   "SumUp — newsroom: 38 markets",
+   "https://sumup.com/press/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

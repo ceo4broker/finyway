@@ -1,0 +1,109 @@
+{
+ "id": 211,
+ "name": "Sygnum Bank",
+ "country": "Switzerland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Crypto Infrastructure"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "CHF",
+  "EUR",
+  "USD"
+ ],
+ "comm": "Medium-High",
+ "crypto": true,
+ "detail": {
+  "desc": "Sygnum is a digital asset banking group founded in 2017 on Swiss and Singapore heritage; Sygnum Bank AG in Zurich received a FINMA banking and securities dealer licence in August 2019 and calls itself the world's first digital asset bank, while Sygnum Pte Ltd holds a MAS Capital Markets Services licence. It serves more than 2,300 high-net-worth individuals and institutions with fiat and digital asset accounts, crypto custody, trading, staking, lending and tokenization, and does not serve retail clients directly. It also operates in Abu Dhabi and Liechtenstein.",
+  "fullName": "Sygnum Bank AG",
+  "founded": 2017,
+  "website": "https://www.sygnum.com",
+  "regulators": [
+   "FINMA"
+  ],
+  "auth": [
+   "FINMA",
+   "MAS"
+  ],
+  "transfers": [
+   "SWIFT",
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "German"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "Personal Manager"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-High",
+  "area": {
+   "Europe": "Switzerland, Liechtenstein",
+   "Asia": "Singapore, United Arab Emirates"
+  },
+  "na": [
+   "Card Networks / Card Schemes"
+  ],
+  "unverified": [
+   "cur",
+   "transfers",
+   "mobile",
+   "languages"
+  ],
+  "pros": [
+   [
+    "Swiss bank licence",
+    "FINMA bank since 2019; assets segregated off balance sheet"
+   ],
+   [
+    "Crypto in a bank",
+    "Custody, trading, staking, lending and tokenization"
+   ]
+  ],
+  "cons": [
+   [
+    "Not for retail",
+    "Serves HNWIs and institutions, not retail directly"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Sygnum: about us (FINMA, MAS, 2,300 clients)",
+   "https://www.sygnum.com/about-us/"
+  ],
+  [
+   "Sygnum: private clients",
+   "https://www.sygnum.com/?p=20900"
+  ],
+  [
+   "Sygnum help: about Sygnum",
+   "https://www.sygnum.com/help/about-sygnum/"
+  ],
+  [
+   "Crowdfund Insider: Sygnum does not serve retail directly",
+   "https://www.crowdfundinsider.com/?p=229346"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

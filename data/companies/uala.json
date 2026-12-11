@@ -1,0 +1,88 @@
+{
+ "id": 189,
+ "name": "Ualá",
+ "country": "Argentina",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Digital Wallet",
+  "PSP"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "cur": [
+  "ARS"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Ualá is an Argentine financial app with an international Mastercard, a remunerated account, loans, buying official and MEP dollars and investing in fixed-term deposits, funds, bonds and CEDEARs. In 2022 the BCRA approved Ualá's purchase of Wilobank, now Uilo, its licensed bank for savings and salary accounts. Ualá also operates in Mexico and Colombia.",
+  "website": "https://www.uala.com.ar",
+  "regulators": [
+   "BCRA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "features": [
+   "Currency exchange",
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "South America": "Argentina, Colombia",
+   "North America": "Mexico"
+  },
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "unverified": [
+   "crypto",
+   "features"
+  ],
+  "pros": [
+   [
+    "High Savings APY",
+    "Remunerated account with daily returns"
+   ],
+   [
+    "Own bank",
+    "Savings and salary accounts through Uilo, its licensed bank"
+   ]
+  ],
+  "cons": []
+ },
+ "refs": [
+  [
+   "Ualá on the App Store",
+   "https://apps.apple.com/ar/app/ual%C3%A1/id1279808159"
+  ],
+  [
+   "Forbes Argentina: Ualá completes Wilobank acquisition",
+   "https://www.forbesargentina.com/money/uala-completa-adquisicion-wilobank-suma-eurnekian-compania-n17064/amp"
+  ],
+  [
+   "La Nación: Ualá launches savings account with Mastercard",
+   "https://www.lanacion.com.ar/economia/negocios/uala-lanzo-una-caja-de-ahorro-y-devuelve-el-5-de-todas-las-compras-con-su-tarjeta-nid22082023/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,120 @@
+{
+ "id": 436,
+ "name": "RBC Royal Bank",
+ "country": "Canada",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CAD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "RBC Royal Bank is the retail and commercial banking brand of Royal Bank of Canada, Canada's largest bank, led by CEO Dave McKay, serving roughly 15 million clients in Canada; the group also owns City National Bank in the US, RBC Dominion Securities and PH&N Investment Counsel. RBC reported record quarterly earnings of about C$6 billion in the third quarter of fiscal 2026, and Euromoney named it North America's best bank for 2026; it added 400,000 net new premium clients during the year and bought the mortgage fintech Pinch Financial. No crypto services were found. It is supervised by Canada's OSFI and reports to FINTRAC for anti-money-laundering.",
+  "fullName": "Royal Bank of Canada",
+  "website": "https://www.rbcroyalbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OSFI",
+   "FINTRAC"
+  ],
+  "area": {
+   "North America": "Canada"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Largest Canadian bank",
+    "About 15 million clients in Canada"
+   ],
+   [
+    "Strong results",
+    "Record earnings and Euromoney award"
+   ]
+  ],
+  "cons": [
+   [
+    "Canada focus",
+    "Retail mainly for Canadian residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Euromoney: North America's best bank 2026 (15 million clients)",
+   "https://www.euromoney.com/?p=131407"
+  ],
+  [
+   "RBC: Q3 2026 results call (record earnings)",
+   "https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q3speech.pdf"
+  ],
+  [
+   "RBC: Q3 2026 report (CEO)",
+   "https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q3_report.pdf"
+  ],
+  [
+   "Yahoo Finance: RBC Q1 (City National)",
+   "https://finance.yahoo.com/news/royal-bank-canada-q1-earnings-230703057.html"
+  ],
+  [
+   "Motley Fool: RBC Q2 2026 call (Dominion Securities)",
+   "https://www.fool.com/earnings/call-transcripts/2026/05/29/royal-bank-ry-q2-2026-earnings-transcript/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,116 @@
+{
+  "id": 577,
+  "name": "Satchel Business",
+  "country": "Lithuania",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "EMI",
+    "Payment Gateway"
+  ],
+  "license": "E-Money Institutions (EMIs)",
+  "comm": "High",
+  "cur": [
+    "EUR",
+    "USD",
+    "GBP"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Satchel Business is the business account of Satchel (UAB SatchelPay), a Lithuanian electronic money institution operating since 2018 under licence No. 28 from the Bank of Lithuania and a principal member of Mastercard Europe. Companies worldwide can open accounts remotely with a unique European IBAN, SEPA and SWIFT transfers in 38 currencies, Mastercard business cards and multi-currency sub-accounts; client money is held in a segregated account at the Bank of Lithuania. Fees are high for non-EU firms (EU business accounts: €375 opening and €35 a month per one review site). In 2019 the Bank of Lithuania fined SatchelPay and restricted its activities over the safeguarding of client funds. No crypto services were found.",
+    "fullName": "UAB SatchelPay",
+    "website": "https://satchel.eu/business",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Mastercard"
+    ],
+    "transfers": [
+      "SEPA",
+      "SWIFT"
+    ],
+    "features": [
+      "Currency exchange",
+      "International Transfers"
+    ],
+    "products": [],
+    "regulators": [
+      "BoL"
+    ],
+    "area": {
+      "Europe": "Lithuania"
+    },
+    "risk": "High risk",
+    "aml": "Medium-High",
+    "unverified": [
+      "languages",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Open worldwide",
+        "Remote account opening for any country"
+      ],
+      [
+        "38 currencies",
+        "SEPA and SWIFT transfers"
+      ]
+    ],
+    "cons": [
+      [
+        "High fees",
+        "Opening and monthly fees"
+      ],
+      [
+        "Past sanctions",
+        "2019 fine over client-fund safeguarding"
+      ]
+    ],
+    "na": [
+      "Products",
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Satchel: business account (IBAN, 38 currencies, worldwide)",
+      "https://satchel.eu/business"
+    ],
+    [
+      "Bank of Lithuania: licence No. 28 SatchelPay",
+      "https://www.lb.lt/en/licences-1/view_license?id=444"
+    ],
+    [
+      "Bank of Lithuania: SatchelPay fined and restricted (2019)",
+      "https://www.lb.lt/en/news/targetgroup.Electronic+money+institutions+?page=7"
+    ],
+    [
+      "PaymentProviders: Satchel fees",
+      "https://paymentproviders.io/providers/satchel.md"
+    ],
+    [
+      "Satchel: multi-currency business account (segregated funds)",
+      "https://satchel.eu/business/multi-currency-account"
+    ],
+    [
+      "Satchel — iGaming business accounts (Anjouan, Curacao licences)",
+      "https://satchel.eu/usecases"
+    ],
+    [
+      "Satchel — business accounts available worldwide, incl. non-EU residents",
+      "https://satchel.eu/business"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

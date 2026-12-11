@@ -1,0 +1,119 @@
+{
+ "id": 533,
+ "name": "Truist",
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Truist is a top-10 US commercial bank headquartered in Charlotte, North Carolina, formed by the merger of BB&T and SunTrust and led by CEO Mike Lyons (a CEO transition was announced in 2026). It serves about 15 million clients in 17 states and Washington, D.C., including seven of the ten fastest-growing US markets, with $554 billion in assets (September 2026). In Q3 2026 it earned $1.16 per share on an adjusted basis (+12%), with record wealth-management income, after selling Regional Acceptance auto loans and repositioning securities. No crypto services were found. Truist Bank is a state-chartered bank supervised by the Federal Reserve; deposits are FDIC-insured.",
+  "fullName": "Truist Financial Corporation",
+  "website": "https://www.truist.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FRB",
+   "FDIC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Large regional bank",
+    "15 million clients"
+   ],
+   [
+    "Growth markets",
+    "Footprint in fast-growing Southeast states"
+   ]
+  ],
+  "cons": [
+   [
+    "US only",
+    "Retail accounts for US residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Truist: media facts (15 million clients, $554B)",
+   "https://media.truist.com/"
+  ],
+  [
+   "Earnings Whispers: Truist Q3 2026 (BB&T and SunTrust)",
+   "https://www.earningswhispers.com/epsdetails/TFC/202609"
+  ],
+  [
+   "Fortune: Truist Q3 2026 call (CEO Mike Lyons)",
+   "https://fortune.com/company/bbt-corp/earnings/q3-2026/"
+  ],
+  [
+   "Proactive: Truist Q3 2026 results",
+   "https://www.proactiveinvestors.com/companies/news/1100241"
+  ],
+  [
+   "Quartr: Truist CEO transition",
+   "https://quartr.com/events/truist-financial-corporation-tfc-q3-2026_3YQDJQJi"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,102 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 195,
+ "name": "ubank",
+ "country": "Australia",
+ "cur": [
+  "AUD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "ubank is an Australian digital bank established in 2008 as a division of National Australia Bank (NAB) and merged with the neobank 86 400 in 2021. It offers the Spend account with a Visa debit card (with eftpos) and no monthly, overseas ATM or international transaction fees, linked high-interest Save accounts and home loans. All accounts are issued by NAB under its banking licence.",
+  "fullName": "National Australia Bank Limited (ubank)",
+  "idn": "ABN 12 004 044 937, AFSL 230686",
+  "founded": 2008,
+  "website": "https://www.ubank.com.au",
+  "regulators": [
+   "APRA",
+   "ASIC"
+  ],
+  "auth": [
+   "ASIC"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Mortgage loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "unverified": [
+   "regulators",
+   "transfers",
+   "mobile",
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Free card payments abroad",
+    "No overseas ATM or international transaction fees"
+   ],
+   [
+    "Big bank backing",
+    "A division of NAB"
+   ]
+  ],
+  "cons": [
+   [
+    "No branches",
+    "App only; maximum balance A$5 million"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "ubank: fees and limits",
+   "https://www.ubank.com.au/feesandlimits"
+  ],
+  [
+   "ubank: change notice (division of NAB)",
+   "https://cms.ubank.com.au/wp-content/uploads/change-notice.pdf"
+  ],
+  [
+   "Finder: ubank Spend account review",
+   "https://finder.com.au/86-400-pay-account-review"
+  ],
+  [
+   "The Champagne Mile: ubank Spend account guide",
+   "https://thechampagnemile.com.au/ubank-spend-account-guide/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

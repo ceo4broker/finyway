@@ -1,0 +1,123 @@
+{
+ "id": 135,
+ "name": "Worldline",
+ "country": "France",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Acquiring",
+  "Payment Processing"
+ ],
+ "ctype": [
+  "PSP",
+  "Payment Processor"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "crypto": false,
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP",
+  "CHF"
+ ],
+ "detail": {
+  "desc": "Worldline is a Paris-based European payments group listed on Euronext (WLN), providing merchant acquiring, terminals and online payments (Merchant Services) and issuing, SEPA, instant-payment and digital-identity processing for banks (Financial Services). It is in a turnaround under CEO Pierre-Antoine Vacheron: 2025 revenue was about €4.0 billion, it completed a €500 million capital raise in March 2026 and sold non-core businesses in North America, India, Australia and New Zealand. Worldline SA in Belgium is a payment institution supervised by the National Bank of Belgium; Worldline holds an FCA payment-institution authorisation in the UK, and equensWorldline is a Dutch settlement institution supervised by DNB. No crypto services were found.",
+  "fullName": "Worldline SA",
+  "website": "https://worldline.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "French",
+   "German",
+   "Dutch"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange"
+  ],
+  "na": [
+   "Products"
+  ],
+  "regulators": [
+   "NBB",
+   "FCA",
+   "DNB"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "France"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "European scale",
+    "One of Europe's largest acquirers and processors"
+   ],
+   [
+    "Wero and SEPA Instant",
+    "Processes instant payments and Wero"
+   ]
+  ],
+  "cons": [
+   [
+    "Restructuring",
+    "Revenue declined and the group sold several businesses"
+   ],
+   [
+    "Enterprise focus",
+    "Pricing negotiated individually"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Worldline: FY2025 results",
+   "https://www.globenewswire.com/news-release/2026/02/25/3244857/0/en/WORLDLINE-FY2025-results-Press-release.html"
+  ],
+  [
+   "Worldline: Q1 2026 revenue",
+   "https://live.euronext.com/en/products/equities/company-news/2026-04-28-worldline-q1-2026-revenue-press-release"
+  ],
+  [
+   "Latvijas Banka: Worldline SA (Belgium PI)",
+   "https://uzraudziba.bank.lv/en//market/payment-service-providers/payment-institutions/service-providers-from-the-eea/freedom-to-provide-services/worldline-sa"
+  ],
+  [
+   "Finextra: licences from National Bank of Belgium",
+   "https://finextra.com/pressarticle/74708/worldline-receives-tpp-licence-from-bank-of-belgium"
+  ],
+  [
+   "FF News: Worldline FCA authorisation",
+   "https://ffnews.com/newsarticle/paytech/worldline-awarded-payment-institution-authorisation-by-the-fca-ensuring-business-growth-in-the-post-brexit-uk-payments-landscape/"
+  ],
+  [
+   "Worldline: compliance (DNB)",
+   "https://worldline.com/en/home/main-navigation/how-we-work/compliance"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

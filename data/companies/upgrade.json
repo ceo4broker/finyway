@@ -1,0 +1,109 @@
+{
+  "id": 345,
+  "name": "Upgrade",
+  "country": "United States",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Lending",
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Lending Platform",
+    "Digital Bank"
+  ],
+  "license": "Money Services Business (MSB)",
+  "comm": "Medium-High",
+  "cur": [
+    "USD"
+  ],
+  "detail": {
+    "desc": "Upgrade is a San Francisco fintech founded in 2016 by former LendingClub co-founder Renaud Laplanche, offering personal loans (about $1,000–$50,000, APRs around 7.74%–35.99%, origination fees of 1.85%–9.99%, terms up to 84 months), auto refinance and home improvement loans, the Upgrade Card (a Visa credit card with fixed-payment installments), Rewards Checking with cash back on debit purchases and no monthly fees, and Premier Savings. Customers with Upgrade checking can get up to 20% off loan rates. Upgrade is not a bank: its loans, cards and deposit accounts are provided by partner banks, mainly Cross River Bank, Member FDIC. Its own regulator could not be confirmed from sources. No crypto services were found.",
+    "fullName": "Upgrade, Inc.",
+    "website": "https://www.upgrade.com",
+    "founded": 2016,
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "ACH Transfers"
+    ],
+    "products": [
+      "Loans - Consumer loans",
+      "Loans - Car loans",
+      "Payment Cards - CashbackCard"
+    ],
+    "na": [
+      "Features",
+      "Authorities",
+      "Regulators"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Loan discounts",
+        "Up to 20% off with Upgrade checking"
+      ],
+      [
+        "No monthly fees",
+        "Free checking and savings"
+      ]
+    ],
+    "cons": [
+      [
+        "Origination fee",
+        "At least 1.85% on every loan"
+      ],
+      [
+        "Not a bank",
+        "Accounts held at partner banks"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "NerdWallet: Upgrade review 2026",
+      "https://www.nerdwallet.com/personal-loans/reviews/upgrade-personal-loans"
+    ],
+    [
+      "MoneyLion: Upgrade (Cross River Bank)",
+      "https://www.moneylion.com/learn/upgrade-personal-loans"
+    ],
+    [
+      "Upgrade: products available",
+      "https://static.upgrade.com/help/about-upgrade/overview/what-products-are-available-through-upgrade/"
+    ],
+    [
+      "ConsumerAffairs: Upgrade fees",
+      "https://www.consumeraffairs.com/finance/upgrade-personal-loans.html"
+    ],
+    [
+      "SuperMoney: Upgrade vs Upstart (founded 2016)",
+      "https://www.supermoney.com/upgrade-vs-upstart"
+    ],
+    [
+      "Cross River: Upgrade case study",
+      "https://www.crossriver.com/case-study/upgrade"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

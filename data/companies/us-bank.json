@@ -1,0 +1,117 @@
+{
+ "id": 375,
+ "name": "U.S. Bank",
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "U.S. Bank is the main subsidiary of U.S. Bancorp (NYSE: USB), a Minneapolis-headquartered bank with about $686 billion in assets and roughly 70,000 employees in 2025, ranked the fifth-largest US bank by assets. It serves millions of customers through consumer, business, commercial and institutional banking, wealth management and payments — including the Elavon merchant business and the Avvance point-of-sale lending platform — and its custody arm holds over $11 trillion in assets under custody and administration. In 2025 it resumed bitcoin custody for institutional fund managers (with NYDIG as sub-custodian) and became custodian of stablecoin reserves for Anchorage Digital Bank, but it offers no crypto buying or wallets to retail customers. U.S. Bank National Association is a national bank supervised by the OCC.",
+  "fullName": "U.S. Bank National Association",
+  "website": "https://www.usbank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Car loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "regulators": [
+   "OCC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Very large bank",
+    "Fifth-largest US bank by assets"
+   ],
+   [
+    "Full range",
+    "Consumer, business, wealth and payments"
+   ]
+  ],
+  "cons": [
+   [
+    "No retail crypto",
+    "Crypto custody only for institutions"
+   ],
+   [
+    "US only",
+    "Accounts mainly for US residents"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "U.S. Bank: resumes bitcoin custody",
+   "https://www.usbank.com/about-us-bank/news-and-stories/article-library/us-bank-resumes-bitcoin-crypto-custody-services-for-institutional-investment-managers.html"
+  ],
+  [
+   "U.S. Bank IR: custody (assets under custody)",
+   "https://ir.usbank.com/news-events/news/news-details/2025/U-S--Bank-Resumes-Bitcoin-Cryptocurrency-Custody-Services-for-Institutional-Investment-Managers/default.aspx"
+  ],
+  [
+   "Business Wire: U.S. Bancorp ($686bn assets)",
+   "https://www.businesswire.com/news/home/20250903779452/en"
+  ],
+  [
+   "U.S. Bank: annual report 2025 (transformation)",
+   "https://www.usbank.com/about-us-bank/annual-report/2025/index/stories/our-transformation.html"
+  ],
+  [
+   "Blockworks: fifth-largest US bank",
+   "https://blockworks.com/news/banking-giant-launches-custody-services-for-bitcoin"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

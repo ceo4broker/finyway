@@ -1,0 +1,114 @@
+{
+ "id": 125,
+ "name": "Skrill",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Wallet"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD"
+ ],
+ "comm": "Medium-High",
+ "crypto": true,
+ "detail": {
+  "desc": "Skrill is a digital wallet from Paysafe for online payments, international money transfers, deposits to betting, forex and gaming sites, and buying and selling crypto. Skrill Limited (FRN 900001) is authorised by the FCA as an electronic money institution and registered as a cryptoasset firm.",
+  "fullName": "Skrill Limited",
+  "idn": "FRN 900001",
+  "website": "https://www.skrill.com",
+  "regulators": [
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "risk": "Medium risk",
+  "aml": "High",
+  "area": {
+   "Europe": "Austria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United Kingdom",
+   "Asia": "Cyprus",
+   "North America": "United States",
+   "Global": "Other serviced countries on the registration form"
+  },
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "cards",
+   "transfers",
+   "cur"
+  ],
+  "pros": [
+   [
+    "Crypto in the wallet",
+    "Buy, sell and withdraw crypto"
+   ],
+   [
+    "Fast International Transfers",
+    "Send money abroad from the wallet"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Currency conversion and withdrawal fees apply (see the fees page)"
+   ]
+  ],
+  "address": "1st Floor, 2 Gresham Street, London EC2V 7AD, United Kingdom"
+ },
+ "refs": [
+  [
+   "Skrill",
+   "https://www.skrill.com/en/"
+  ],
+  [
+   "FCA warning page with Skrill Limited's genuine details (FRN 900001)",
+   "https://www.fca.org.uk/news/warnings/evry-money-limited"
+  ],
+  [
+   "Paysafe: regulatory disclosures",
+   "https://paysafe.com/en/paysafegroup/regulatory-disclosures/"
+  ],
+  [
+   "Skrill support: registered with the FCA as a crypto asset firm",
+   "https://www.skrill.com/en/support/question/158/"
+  ],
+  [
+   "Skrill — which countries are serviced (EEA, US, other serviced countries)",
+   "https://www.skrill.com/en/support/question/11/"
+  ],
+  [
+   "Wise — Skrill review: operates in more than 100 countries",
+   "https://wise.com/us/blog/skrill-international-transfer"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

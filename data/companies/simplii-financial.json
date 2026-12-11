@@ -1,0 +1,120 @@
+{
+ "id": 441,
+ "name": "Simplii Financial",
+ "country": "Canada",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CAD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Simplii Financial is CIBC's no-fee, digital-only direct banking brand, created in 2017 when CIBC and Loblaw ended the President's Choice Financial partnership; it is a division of CIBC rather than a separate bank. It has more than two million clients, who can use CIBC's national ATM network free of charge. In October 2026 it launched a new account and piloted automated paycheque allocation, account folders and a payment backup feature, and it is linked with CIBC Investor's Edge for investing. Products include no-fee chequing, savings, GICs, mortgages, loans and credit cards. No crypto services were found. As part of CIBC it is supervised by OSFI and FINTRAC.",
+  "fullName": "Canadian Imperial Bank of Commerce (Simplii Financial division)",
+  "website": "https://www.simplii.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OSFI",
+   "FINTRAC"
+  ],
+  "area": {
+   "North America": "Canada"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No-fee banking",
+    "No monthly fees"
+   ],
+   [
+    "Free CIBC ATMs",
+    "Large national ATM network"
+   ]
+  ],
+  "cons": [
+   [
+    "No branches",
+    "Online and phone only"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 2017,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "BNN Bloomberg: Simplii DIY banking tools",
+   "https://www.bnnbloomberg.ca/investing/personal-finance/2026/10/13/simplii-financial-rolls-out-tools-for-diy-banking-in-bid-for-growth/"
+  ],
+  [
+   "Advisor.ca: Simplii (two million clients, Investor's Edge)",
+   "https://www.advisor.ca/industry-news/simplii-financial-rolls-out-tools-for-diy-banking-in-bid-for-growth/"
+  ],
+  [
+   "NCFA: Simplii expands digital banking",
+   "https://ncfacanada.org/simplii-expands-digital-banking-to-compete-for-deposits/"
+  ],
+  [
+   "CIBC: Simplii and CIBC ATM network",
+   "https://cibc.mediaroom.com/2026-02-09-Talk-money-to-me-Financial-compatibility-is-the-new-love-language-and-Canadians-are-speaking-it-fluently"
+  ],
+  [
+   "Maze: Simplii no-fee digital-first",
+   "https://maze.co/market-intelligence/retail-banking-report/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

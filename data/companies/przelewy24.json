@@ -1,0 +1,97 @@
+{
+ "id": 457,
+ "name": "Przelewy24",
+ "country": "Poland",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "PI",
+  "Payment Gateway"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "PLN",
+  "EUR"
+ ],
+ "detail": {
+  "desc": "Przelewy24 (P24) is a leading Polish online payment service operated by PayPro S.A., part of the Nexi Group in Poland; it merged with Dotpay and eCard and serves more than 330,000 partners with pay-by-link bank transfers, BLIK, cards and other methods. PayPro S.A. has been a domestic payment institution authorised by Poland's Financial Supervision Authority (KNF) since 2014 (register no. IP24/2014). In 2026 it joined forces with Nexi's Polskie ePłatności to combine online and in-store payments. It serves businesses only.",
+  "fullName": "PayPro S.A.",
+  "website": "https://www.przelewy24.pl",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Polish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Products",
+   "International Transfers",
+   "Authorities"
+  ],
+  "regulators": [
+   "KNF"
+  ],
+  "auth": [],
+  "area": {
+   "Europe": "Poland"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "mobile"
+  ],
+  "pros": [
+   [
+    "Market leader in Poland",
+    "330,000+ partners"
+   ],
+   [
+    "All local methods",
+    "Pay-by-link, BLIK and cards"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "No services for consumers"
+   ],
+   [
+    "Poland focus",
+    "Mainly Polish payments"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Przelewy24: KNF registration IP24/2014",
+   "https://www.przelewy24.pl/en/prizes"
+  ],
+  [
+   "Przelewy24: PayPro and eCard merger (330,000 partners)",
+   "https://www.przelewy24.pl/en/dla-mediow/PayPro-SA-and-eCard SA-Finalise-Merger"
+  ],
+  [
+   "Przelewy24: news (Nexi, PeP)",
+   "https://www.przelewy24.pl/en/news"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

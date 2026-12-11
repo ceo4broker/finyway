@@ -1,0 +1,121 @@
+{
+ "id": 292,
+ "name": "Unzer",
+ "country": "Germany",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing"
+ ],
+ "ctype": [
+  "PI",
+  "PSP"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "CHF"
+ ],
+ "detail": {
+  "desc": "Unzer is a Berlin-based payments and software provider for European merchants, especially in the DACH region, formed from heidelpay (founded 2003) and other acquisitions; it serves 90,000+ merchants with online payments, POS and tills, Tap to Pay and BNPL (Unzer Secured), and in 2026 launched Unzer Financial Services and secured up to €200 million for BNPL growth. KKR took a majority stake in 2019 but later handed control to creditors. Unzer E-Com GmbH is a payment institution supervised by BaFin and Unzer Luxembourg S.A. by the CSSF; BaFin barred Unzer E-Com from onboarding new merchants in 2022 over AML and onboarding shortcomings before lifting the special monitoring after a compliance rebuild. No crypto services were found.",
+  "fullName": "Unzer Group GmbH",
+  "website": "https://www.unzer.com",
+  "founded": 2003,
+  "mobile": [
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "German",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "products": [
+   "Loans - Consumer loans"
+  ],
+  "na": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "BaFin",
+   "CSSF"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "area": {
+   "Europe": "Germany"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "products",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "DACH specialist",
+    "Local payment methods and German-speaking support"
+   ],
+   [
+    "Omnichannel",
+    "Online, POS and BNPL from one provider"
+   ]
+  ],
+  "cons": [
+   [
+    "Compliance history",
+    "BaFin onboarding ban in 2022"
+   ],
+   [
+    "Pricing opacity",
+    "Full pricing requires a sales quote"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Unzer: payment gateway (BaFin)",
+   "https://unzer.com/en/payment-gateway"
+  ],
+  [
+   "Unzer: history (founded 2003, KKR)",
+   "https://unzer.com/en/alt"
+  ],
+  [
+   "Yespress: Unzer compliance rebuild",
+   "https://yespress.io/unzer"
+  ],
+  [
+   "European Stack: Unzer",
+   "https://europeanstack.pages.dev/software/unzer"
+  ],
+  [
+   "PaymentProviders: Unzer entities",
+   "https://paymentproviders.io/providers/unzer.md"
+  ],
+  [
+   "The Paypers: Unzer €200m for BNPL",
+   "https://thepaypers.com/payments/news/unzer-secures-up-to-eur-200-mln-from-i80-group-for-bnpl-growth"
+  ],
+  [
+   "PYMNTS: KKR to transfer Unzer to creditors",
+   "https://pymnts.com/?p=1590216"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false
+}

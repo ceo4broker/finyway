@@ -1,0 +1,105 @@
+{
+ "id": 458,
+ "name": "Tpay",
+ "country": "Poland",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "PI",
+  "Payment Gateway"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "PLN",
+  "EUR"
+ ],
+ "detail": {
+  "desc": "Tpay is a Polish online payment gateway for merchants, run by Krajowy Integrator Płatności S.A. from Poznań, which has operated on the Polish online payments market for more than 15 years and is led by co-founder and CEO Paweł Działak. It is a domestic payment institution (KIP) supervised by Poland's Financial Supervision Authority (KNF), which in July 2020 also authorised it for open-banking payment initiation and account information services. Bank Pekao, Poland's second-largest bank, holds a 38.33% stake, and Tpay brings Pekao's instalment loans to e-commerce. Merchants can accept BLIK, pay-by-link transfers, cards, Google Pay and Apple Pay, Click to Pay, Visa Mobile and pay-later options; Tpay also has a merchant mobile app. It serves businesses only.",
+  "fullName": "Krajowy Integrator Płatności S.A.",
+  "website": "https://tpay.com",
+  "mobile": [
+   "iOS",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Polish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Products",
+   "International Transfers",
+   "Authorities"
+  ],
+  "regulators": [
+   "KNF"
+  ],
+  "auth": [],
+  "area": {
+   "Europe": "Poland"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cards"
+  ],
+  "pros": [
+   [
+    "Bank-backed",
+    "Bank Pekao is a major shareholder"
+   ],
+   [
+    "Local payment methods",
+    "Pay-by-link and BLIK"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "No services for consumers"
+   ],
+   [
+    "Poland focus",
+    "Mainly Polish payments"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Electronic Payments International: Pekao stake in Tpay",
+   "https://www.electronicpaymentsinternational.com/?p=33917"
+  ],
+  [
+   "Tpay: PayPo partnership (KNF decision of 31 July 2020)",
+   "https://tpay.com/user/assets/files_for_download/news/tpay-poszerzyl-oferte-metody-platnosci-odroczonych-wspolpraca-operatora-z-paypo-informacja-prasowa.pdf"
+  ],
+  [
+   "Shoper: Tpay operating for more than 15 years",
+   "https://investors.shoper.pl/en/press-office/tpay-shoper"
+  ],
+  [
+   "Tpay: payment methods (OroCommerce plug-in)",
+   "https://tpay.com/user/assets/files_for_download/news/tpay-z-pierwsza-wtyczka-platniczka-do-oroommerce.pdf"
+  ],
+  [
+   "App Store: Tpay app",
+   "https://apps.apple.com/us/app/tpay/id6753002961"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

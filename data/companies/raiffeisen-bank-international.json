@@ -1,0 +1,130 @@
+{
+ "id": 409,
+ "name": "Raiffeisen Bank International",
+ "country": "Austria",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "CZK",
+  "HUF",
+  "RON",
+  "PLN"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Raiffeisen Bank International (RBI) is a Vienna-based banking group with a network of banks across Central and Eastern Europe serving about 18 million customers, and a corporate and investment banking business in Austria. Its 2025 consolidated profit excluding Russia rose 48% to €1,443 million, with a CET1 ratio of 15.5%; it is reducing its Russian business under restrictions, and provisions for Swiss-franc loans in Poland continue to weigh on results. In September 2026 it signed a group agreement with Bitpanda so its network banks can introduce crypto trading in their apps, building on a model already used by Austrian Raiffeisen regional banks; a country-by-country rollout has not been published. It is supervised within the ECB's banking supervision.",
+  "fullName": "Raiffeisen Bank International AG",
+  "website": "https://www.rbinternational.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German",
+   "English",
+   "Czech",
+   "Slovak",
+   "Hungarian",
+   "Romanian",
+   "Croatian",
+   "Polish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "FMA"
+  ],
+  "area": {
+   "Europe": "Austria"
+  },
+  "risk": "Medium risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Broad CEE network",
+    "About 18 million customers"
+   ],
+   [
+    "Crypto coming",
+    "Group deal with Bitpanda for its banks"
+   ]
+  ],
+  "cons": [
+   [
+    "Russia exposure",
+    "Still winding down Russian business"
+   ],
+   [
+    "Crypto not yet live",
+    "Rollout by country not announced"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "RBI: preliminary results 2025",
+   "https://www.rbinternational.com/en/raiffeisen/media-hub/press-releases/2026/preliminary-results-2025.html"
+  ],
+  [
+   "OTS: RBI 2025 results (Russia, Poland)",
+   "https://www.ots.at/presseaussendung/EQS_20260130_EQS0002/eqs-news-consolidated-profit-excluding-russia-above-14-billion-euros"
+  ],
+  [
+   "Bloomberg Tax: Raiffeisen crypto via Bitpanda",
+   "https://news.bloombergtax.com/crypto/raiffeisen-to-let-18-million-customers-buy-crypto-via-bitpanda"
+  ],
+  [
+   "Cointelegraph: Raiffeisen crypto in 11 markets",
+   "https://cointelegraph.com/news/raiffeisen-crypto-11-european-markets-bitpanda"
+  ],
+  [
+   "Cryptonews: how many can actually trade",
+   "https://cryptonews.net/news/market/33488759/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

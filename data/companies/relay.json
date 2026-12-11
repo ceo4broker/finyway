@@ -1,0 +1,99 @@
+{
+  "id": 106,
+  "name": "Relay",
+  "country": "United States",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Digital Bank"
+  ],
+  "license": "Money Services Business (MSB)",
+  "cur": [
+    "USD"
+  ],
+  "comm": "Low",
+  "crypto": false,
+  "detail": {
+    "desc": "Relay is a US business banking platform for small businesses: up to 20 checking accounts (50 on Scale), Visa debit and credit cards, invoicing, bill pay and accounting integrations. Plans: Starter ($0), Grow ($30 a month) and Scale ($90 a month). Banking is provided by Thread Bank, Member FDIC, with up to $3 million FDIC coverage through a sweep network; international payments run through Community Federal Savings Bank and Nium.",
+    "fullName": "Relay Financial Technologies, Inc.",
+    "website": "https://relayfi.com",
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "ACH Transfers",
+      "SWIFT"
+    ],
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English"
+    ],
+    "features": [
+      "International Transfers",
+      "Currency exchange",
+      "Expense Management Tools",
+      "ATM support"
+    ],
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "area": {
+      "North America": "United States"
+    },
+    "na": [
+      "Authorities",
+      "Products",
+      "Regulators"
+    ],
+    "unverified": [
+      "crypto",
+      "features"
+    ],
+    "pros": [
+      [
+        "Zero Account Maintenance Fees",
+        "Starter plan has no monthly fee"
+      ],
+      [
+        "Fast International Transfers",
+        "Local-network international wires from $1.50 on Scale"
+      ]
+    ],
+    "cons": [
+      [
+        "Hidden Fees & Commissions",
+        "SWIFT wires cost $20–25 depending on plan"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Relay",
+      "https://relayfi.com/"
+    ],
+    [
+      "Relay: pricing",
+      "https://relayfi.com/pricing/"
+    ],
+    [
+      "Relay help: subscription plans",
+      "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/"
+    ],
+    [
+      "Finder: Relay review",
+      "https://www.finder.com/business-banking/relay-financial-business-banking"
+    ],
+    [
+      "Relay — prohibited industries",
+      "https://relayfi.com/hc/en-us/articles/12833706581780-Industries-not-Supported-with-Relay/"
+    ]
+  ],
+  "checked": "2026-12-08",
+  "affp": null
+}

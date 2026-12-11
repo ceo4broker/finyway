@@ -1,0 +1,105 @@
+{
+ "id": 294,
+ "name": "Satispay",
+ "country": "Italy",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Merchant Payments"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Wallet"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Satispay is an Italian mobile payment app founded in Cuneo in 2013, used by about 5.5 million people and 400,000 shops in Italy. It links to the user's bank account by IBAN and works without card networks or POS: payments in shops and online, free person-to-person transfers, phone top-ups, PagoPA bills and meal vouchers. Payment services are provided by Satispay Europe S.A., an e-money institution supervised by Luxembourg's CSSF. For merchants, from September 2026 payments under €10 are free and other payments cost 0.95%.",
+  "fullName": "Satispay Europe S.A.",
+  "idn": "RCS Luxembourg B229149",
+  "address": "53 Boulevard Royal, L-2449 Luxembourg",
+  "founded": 2013,
+  "website": "https://www.satispay.com",
+  "regulators": [
+   "CSSF"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Italian",
+   "English",
+   "French"
+  ],
+  "features": [
+   "Expense Management Tools"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "Italy, France, Luxembourg"
+  },
+  "na": [
+   "Authorities",
+   "Card Networks / Card Schemes",
+   "Products"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "languages",
+   "area",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Free for users",
+    "No fees for people paying or sending money"
+   ],
+   [
+    "Card-free network",
+    "Works without card schemes or POS"
+   ]
+  ],
+  "cons": [
+   [
+    "Merchant fees",
+    "0.95% above €10 for shops"
+   ],
+   [
+    "Not a bank",
+    "E-money institution; funds kept in a segregated account"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Money.it: what Satispay is and costs (CSSF, Satispay Europe S.A.)",
+   "https://www.money.it/cos-e-satispay-come-funziona-e-quanto-costa"
+  ],
+  [
+   "PagamentiDigitali: zero fees under €10 from September 2026",
+   "https://www.pagamentidigitali.it/?p=34276"
+  ],
+  [
+   "EconomyUp: Satispay founded 2013, Bank of Italy 2015",
+   "https://economyup.it/fintech/le-diversificazioni-di-satispay-alla-ricerca-dellutile-dai-buoni-pasto-agli-investimenti"
+  ],
+  [
+   "Satispay: legal hub (Luxembourg address)",
+   "https://satispay.com/en-it/legal-hub/programs/consumer-get-merchant/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

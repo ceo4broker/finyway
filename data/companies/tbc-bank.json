@@ -1,0 +1,120 @@
+{
+ "id": 486,
+ "name": "TBC Bank",
+ "country": "Georgia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "GEL",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "TBC Bank is Georgia's largest bank, part of the London-listed TBC Bank Group, which also runs the fast-growing digital banking ecosystem TBC Uzbekistan; in Georgia it has about 3.6 million registered and 1.9 million monthly active customers, with George Tkhelidze as CEO of JSC TBC Bank since March 2026. The group earned GEL 1,420 million in 2025 and GEL 365 million in the first quarter of 2026 with an ROE above 23%, and won The Banker's Technology Award 2026 in CEE and Global Finance's Most Innovative Bank in CEE. No crypto services for customers were found. JSC TBC Bank is supervised by the National Bank of Georgia.",
+  "fullName": "JSC TBC Bank",
+  "website": "https://www.tbcbank.ge",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Georgian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "NBG"
+  ],
+  "area": {
+   "Europe": "Georgia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Georgia's largest bank",
+    "Strong digital adoption"
+   ],
+   [
+    "Innovation awards",
+    "The Banker and Global Finance 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Emerging-market risk",
+    "Exposure to Georgia and Uzbekistan"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Ticker: TBC FY2025 results (users, CEO)",
+   "https://www.ticker.app/lse/TBCG/rns/2026-02-20/4Q-and-FY-2025-Results-Report/7225T"
+  ],
+  [
+   "LSE: TBC Q1 2026 profit",
+   "https://www.lse.co.uk/rns/1q-2026-results-report-yuo7pcnajkkdy4b.html"
+  ],
+  [
+   "TBC 1Q 2026 report (awards)",
+   "https://pdf.dfcfw.com/pdf/H22_AN202605061821984336_1.pdf"
+  ],
+  [
+   "Stockopedia: TBC monthly active customers",
+   "https://www.stockopedia.com/share-prices/tbc-bank-LON:TBCG/news/4q-and-fy-2025-results-report-019e6a0e-8fcc-72bb-bf2b-eedaa9797bef/"
+  ],
+  [
+   "AJ Bell: TBC in Georgia and Uzbekistan",
+   "https://www.ajbell.co.uk/news/articles/tbc-bank-reports-strong-2025-thanks-fourth-quarter-boost"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

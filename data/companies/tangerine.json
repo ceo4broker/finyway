@@ -1,0 +1,105 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 192,
+ "name": "Tangerine",
+ "country": "Canada",
+ "cur": [
+  "CAD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Tangerine is a Canadian digital bank founded in 1997 as ING Direct Canada, acquired by Scotiabank in 2012 and operated independently as its wholly owned subsidiary. It offers the No-Fee Daily Chequing Account with a Debit Mastercard and free access to more than 3,500 Scotiabank ABMs, savings accounts, GICs, registered accounts, two no-annual-fee Mastercard credit cards, mortgages, lines of credit and investment funds. Deposits are covered by CDIC.",
+  "fullName": "Tangerine Bank",
+  "founded": 1997,
+  "website": "https://www.tangerine.ca",
+  "regulators": [
+   "OSFI"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts",
+   "Loans - Mortgage loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "Canada"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "regulators",
+   "transfers",
+   "mobile",
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly fee or minimum balance on chequing"
+   ],
+   [
+    "Big bank backing",
+    "Wholly owned by Scotiabank, with its ABM network"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "2.5% foreign transaction fee; $45 NSF fee"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Tangerine: No-Fee Daily Chequing Account",
+   "https://www.tangerine.ca/en/personal/spend/chequing-account-benefits"
+  ],
+  [
+   "NerdWallet Canada: Tangerine Bank review",
+   "https://www.nerdwallet.com/ca/banking/tangerine-bank-review"
+  ],
+  [
+   "Finder Canada: Tangerine bank accounts",
+   "https://finder.com/ca/bank-accounts/tangerine"
+  ],
+  [
+   "WealthNorth: Tangerine (Debit Mastercard)",
+   "https://wealthnorth.ca/banking/brands/tangerine/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

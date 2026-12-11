@@ -1,0 +1,107 @@
+{
+  "id": 544,
+  "name": "Tenpo",
+  "country": "Chile",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Bank",
+    "Digital Bank",
+    "Digital Wallet"
+  ],
+  "license": "Retail and Commercial Banks",
+  "comm": "Medium-Low",
+  "cur": [
+    "CLP"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Tenpo is a Chilean fintech created by Credicorp's corporate venture arm and led by CEO Fernando Araya, with over 2.6 million customers using its prepaid card, digital account, credit card (300,000+ holders) and investments. In January 2026 the CMF granted Tenpo Bank Chile its operating authorisation, making it Chile's first fully digital bank with a full banking licence; the bank planned to start operating in the second half of 2026, with existing customers invited to move to it free of charge in the app. Since April 2026 it sits in Credicorp's digital unit with Yape. No crypto services were found. It is supervised by Chile's CMF.",
+    "fullName": "Tenpo (Tenpo Bank Chile)",
+    "website": "https://www.tenpo.cl",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "cards": [
+      "Mastercard"
+    ],
+    "transfers": [
+      "SWIFT"
+    ],
+    "features": [
+      "ATM support",
+      "Currency exchange",
+      "International Transfers",
+      "Overdrafts"
+    ],
+    "products": [
+      "Loans - Consumer loans"
+    ],
+    "regulators": [
+      "CMF"
+    ],
+    "area": {
+      "South America": "Chile"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "products",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "First Chilean neobank",
+        "Full banking licence 2026"
+      ],
+      [
+        "Credicorp backing",
+        "Part of Peru's largest financial group"
+      ]
+    ],
+    "cons": [
+      [
+        "Bank still launching",
+        "Bank operations from H2 2026"
+      ],
+      [
+        "Chile only",
+        "For Chilean residents"
+      ]
+    ],
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "CMF: operating authorisation for Tenpo Bank Chile",
+      "https://www.cmfchile.cl/portal/principal/623/w4-article-102944.html"
+    ],
+    [
+      "Ex-Ante: CEO Fernando Araya, 2.6 million customers",
+      "https://www.ex-ante.cl/?p=358844"
+    ],
+    [
+      "The Paypers: Tenpo licence (Credicorp)",
+      "https://thepaypers.com/fintech/news/tenpo-gains-banking-license-in-chile"
+    ],
+    [
+      "Infomercado: Credicorp digital unit with Yape and Tenpo",
+      "https://infomercado.pe/credicorp-acelera-plan-para-convertir-yape-en-neobanco-billetera-digital-ya-concentra-mas-del-96-del-mercado/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

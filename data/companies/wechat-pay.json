@@ -1,0 +1,112 @@
+{
+  "id": 353,
+  "name": "WeChat Pay",
+  "country": "China",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Merchant Payments"
+  ],
+  "ctype": [
+    "Digital Wallet",
+    "PSP"
+  ],
+  "license": "Payment Institutions (PIs)",
+  "comm": "Low",
+  "cur": [
+    "CNY"
+  ],
+  "detail": {
+    "desc": "WeChat Pay (Weixin Pay), run by Tencent's payment arm Tenpay, is one of China's two dominant payment apps, built into WeChat for QR payments, mini-programs, transfers and red packets. Foreign visitors can link cards from Visa, Mastercard, American Express, Discover, JCB, Diners Club and UnionPay; payments under ¥200 carry no fee and larger ones normally 3%, with first-time foreign-card users getting a 90-day waiver through 2026. Tencent's 2026 Inbound Payment initiative added the TenPayGo app for visitors, PayPal QR payments for US users via TenPay Global, tax refunds to foreign e-wallets and links to nearly 50 overseas wallets; foreign passport holders can also top up via remittance. WeChat Pay operates under People's Bank of China payment rules. No crypto services were found.",
+    "fullName": "Tenpay (Tencent)",
+    "website": "https://pay.weixin.qq.com",
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "Chinese",
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "American Express",
+      "Discover Financial Services",
+      "Japan Credit Bureau",
+      "UnionPay"
+    ],
+    "features": [
+      "Currency exchange"
+    ],
+    "na": [
+      "Products",
+      "Authorities",
+      "International Transfers"
+    ],
+    "regulators": [
+      "PBOC"
+    ],
+    "area": {
+      "Asia": "China"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "features",
+      "regulators",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Built into WeChat",
+        "Payments, transfers and mini-programs in one app"
+      ],
+      [
+        "Fee waivers for visitors",
+        "No fee under ¥200; 90-day waiver for new foreign cards"
+      ]
+    ],
+    "cons": [
+      [
+        "3% fee on larger payments",
+        "For foreign cards above ¥200"
+      ],
+      [
+        "Limited for foreigners",
+        "Some P2P features unavailable"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Beijing government: WeChat Pay fee waiver",
+      "https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html"
+    ],
+    [
+      "Tencent: inbound payment initiative 2026",
+      "https://www.tencent.com/en-us/articles/2202338.html"
+    ],
+    [
+      "The Paypers: TenPayGo for foreign visitors",
+      "https://thepaypers.com/payments/news/tencent-launches-tenpaygo-payment-app-for-foreign-visitors-to-china"
+    ],
+    [
+      "The Paypers: PayPal users on WeChat Pay",
+      "https://thepaypers.com/payments/news/paypal-users-gain-access-to-wechat-pay-merchant-network-in-china-via-tenpay-global"
+    ],
+    [
+      "China Services Info: unified QR gateway (PBOC)",
+      "https://www.chinaservicesinfo.com/s/202609/01/WS6a963aa7498e23165e0726a3/nation-facilitates-mobile-payments-for-global-visitors.html"
+    ],
+    [
+      "Wise: WeChat Pay for foreigners",
+      "https://wise.com/gb/blog/wechat-pay-for-foreigners"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

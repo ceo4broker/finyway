@@ -1,0 +1,97 @@
+{
+ "id": 101,
+ "name": "Varo Bank",
+ "country": "United States",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Lending"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Varo Bank is a US app-based national bank: a checking account with no monthly or overdraft fees, a high-yield savings account, Varo Advance cash advances, a Varo Line of Credit and the Varo Believe secured credit-building card. In 2020 Varo became the first US consumer fintech to receive a full-service national bank charter from the OCC; deposits are FDIC-insured.",
+  "fullName": "Varo Bank, N.A.",
+  "founded": 2015,
+  "website": "https://www.varomoney.com",
+  "regulators": [
+   "OCC",
+   "FDIC"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Microloans",
+   "Loans - Consumer loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "crypto",
+   "founded",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly, overdraft or minimum-balance fees"
+   ],
+   [
+    "High Savings APY",
+    "Up to 3.75% on savings with qualifying direct deposits"
+   ]
+  ],
+  "cons": [
+   [
+    "Fees on advances",
+    "Varo Advance and the line of credit charge flat fees per advance"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Varo",
+   "https://www.varomoney.com/"
+  ],
+  [
+   "OCC: Varo Bank, N.A. receives its charter (2020)",
+   "https://www.occ.gov/news-issuances/news-releases/2020/nr-occ-2020-99.html"
+  ],
+  [
+   "TechCrunch: Varo gets a national bank charter",
+   "https://techcrunch.com/2020/08/03/mobile-banking-startup-varo-is-becoming-a-real-bank/"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

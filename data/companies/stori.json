@@ -1,14 +1,110 @@
 {
- "name": "Stori", "country": "Mexico", "seg": ["Individuals"], "focus": ["Digital Banking", "Lending"], "ctype": ["Digital Bank", "Lending Platform"],
- "license": "Savings and Loan (S&L) Associations", "cur": ["MXN"], "comm": "Low", "crypto": null,
+ "name": "Stori",
+ "country": "Mexico",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Lending"
+ ],
+ "ctype": [
+  "Digital Bank",
+  "Lending Platform"
+ ],
+ "license": "Savings and Loan (S&L) Associations",
+ "cur": [
+  "MXN"
+ ],
+ "comm": "Low",
+ "crypto": false,
  "detail": {
   "desc": "Stori is a Mexican fintech founded in 2018 and authorised as a Sociedad Financiera Popular (SOFIPO) supervised by the CNBV: a Mastercard credit card with cashback, the Cuenta+ savings account and small personal loans.",
-  "fullName": "Stori México, S.A. de C.V., Sociedad Financiera Popular", "address": "Calle Sevilla 40, Piso 2, Col. Juárez, Alcaldía Cuauhtémoc, 06600 Ciudad de México, Mexico",
-  "founded": 2018, "website": "https://www.storicard.com", "mobile": ["iOS", "Android"], "cards": ["Mastercard"], "products": ["Payment Cards - CashbackCard", "Loans - Consumer loans"], "languages": ["Spanish"],
-  "regulators": ["CNBV"], "auth": ["CNBV"], "area": {"North America": "Mexico"},
-  "pros": [["No annual fee", "The credit card has no annual fee for life"], ["Cashback", "Up to 10% cashback on the credit card"], ["High savings yield", "Cuenta+ advertises a nominal annual GAT of up to 15.00% (variable, conditions apply)"]],
-  "cons": [["Costs in a separate document", "The full list of costs and fees is published as a PDF, not on the main page"]]
+  "fullName": "Stori México, S.A. de C.V., Sociedad Financiera Popular",
+  "address": "Calle Sevilla 40, Piso 2, Col. Juárez, Alcaldía Cuauhtémoc, 06600 Ciudad de México, Mexico",
+  "founded": 2018,
+  "website": "https://www.storicard.com",
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "products": [
+   "Payment Cards - CashbackCard",
+   "Loans - Consumer loans"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "regulators": [
+   "CNBV"
+  ],
+  "auth": [],
+  "area": {
+   "North America": "Mexico"
+  },
+  "pros": [
+   [
+    "No annual fee",
+    "The credit card has no annual fee for life"
+   ],
+   [
+    "Cashback",
+    "Up to 10% cashback on the credit card"
+   ],
+   [
+    "High savings yield",
+    "Cuenta+ advertises a nominal annual GAT of up to 15.00% (variable, conditions apply)"
+   ]
+  ],
+  "cons": [
+   [
+    "Costs in a separate document",
+    "The full list of costs and fees is published as a PDF, not on the main page"
+   ]
+  ],
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "crypto",
+   "features"
+  ]
  },
- "refs": [["storicard.com", "https://www.storicard.com/"], ["DOF: CNBV authorisation terms", "https://sidof.segob.gob.mx/notas/docFuente/5744631"], ["Forbes México: CNBV authorises MasCaja acquisition", "https://www.forbes.com.mx/cnbv-autoriza-a-stori-adquirir-la-sofipo-de-depositos-mascaja/"], ["Portafolio (founded 2018)", "https://www.portafolio.co/economia/finanzas/la-fintech-stori-de-mexico-entra-al-mercado-local-613256"]],
- "affp": null, "checked": "2026-12-08"
+ "refs": [
+  [
+   "storicard.com",
+   "https://www.storicard.com/"
+  ],
+  [
+   "DOF: CNBV authorisation terms",
+   "https://sidof.segob.gob.mx/notas/docFuente/5744631"
+  ],
+  [
+   "Forbes México: CNBV authorises MasCaja acquisition",
+   "https://www.forbes.com.mx/cnbv-autoriza-a-stori-adquirir-la-sofipo-de-depositos-mascaja/"
+  ],
+  [
+   "Portafolio (founded 2018)",
+   "https://www.portafolio.co/economia/finanzas/la-fintech-stori-de-mexico-entra-al-mercado-local-613256"
+  ],
+  [
+   "Stori Cuenta+ information leaflet",
+   "https://www.storicard.com/files/stori-cuentamas/folleto-informativo-depositos.pdf?v=20250929"
+  ],
+  [
+   "Kardmatch: Stori card cash withdrawals",
+   "https://blog.kardmatch.com.mx/puedo-retirar-efectivo-de-mi-tarjeta-stori"
+  ]
+ ],
+ "affp": null,
+ "checked": "2026-12-08"
 }

@@ -1,0 +1,117 @@
+{
+ "id": 141,
+ "name": "Satchel",
+ "country": "Lithuania",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "crypto": false,
+ "comm": "High",
+ "cur": [
+  "EUR",
+  "USD",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "Satchel (UAB SatchelPay) is a Lithuanian electronic money institution operating under licence No. 28 from the Bank of Lithuania and a principal member of Mastercard Europe. It offers business accounts with a unique European IBAN, SEPA and SWIFT transfers in 38 currencies and Mastercard payment cards, plus personal accounts; client money is held in a segregated account at the Bank of Lithuania. Business accounts are open to companies worldwide but carry opening fees and monthly maintenance fees, higher for non-EU businesses. No crypto services were found.",
+  "fullName": "UAB SatchelPay",
+  "website": "https://satchel.eu",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "features": [
+   "Currency exchange",
+   "International Transfers"
+  ],
+  "na": [
+   "Authorities",
+   "Products"
+  ],
+  "regulators": [
+   "BoL"
+  ],
+  "area": {
+   "Europe": "Lithuania"
+  },
+  "risk": "High risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "mobile",
+   "cur",
+   "crypto",
+   "comm"
+  ],
+  "pros": [
+   [
+    "38 currencies",
+    "SEPA and SWIFT payments in 38 currencies"
+   ],
+   [
+    "Worldwide clients",
+    "Business accounts for companies from many countries"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Account opening and monthly maintenance fees"
+   ],
+   [
+    "Slow onboarding",
+    "Users report lengthy document requests"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Satchel: business account",
+   "https://satchel.eu/business"
+  ],
+  [
+   "Satchel: personal account (segregated funds)",
+   "https://satchel.eu/personal"
+  ],
+  [
+   "PaymentProviders: Satchel (UAB SatchelPay, Mastercard)",
+   "https://paymentproviders.io/providers/satchel"
+  ],
+  [
+   "PaymentProviders: Satchel fees",
+   "https://paymentproviders.io/providers/satchel.md"
+  ],
+  [
+   "Trustpilot: Satchel licence No. 28",
+   "https://pl.trustpilot.com/review/satchel.eu"
+  ],
+  [
+   "Satchel — iGaming business accounts (Anjouan, Curacao licences)",
+   "https://satchel.eu/usecases"
+  ],
+  [
+   "Satchel — business accounts available worldwide, incl. non-EU residents",
+   "https://satchel.eu/business"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

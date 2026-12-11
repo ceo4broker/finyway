@@ -1,0 +1,122 @@
+{
+ "id": 395,
+ "name": "UBS",
+ "country": "Switzerland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CHF",
+  "USD",
+  "EUR",
+  "GBP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "UBS is Switzerland's largest bank and the world's largest wealth manager (about $4.7 trillion in invested assets), headquartered in Zurich and led by CEO Sergio Ermotti, with personal and corporate banking in Switzerland, global wealth management, asset management and an investment bank; it absorbed Credit Suisse in 2023. Its 2025 profit rose 53% to $7.8 billion. In January 2026 it said it was preparing to let select Swiss private-banking clients buy and sell bitcoin and ether through outside partners, with possible later expansion to Asia-Pacific and the US, and it is pursuing tokenised deposits; broad retail crypto access was not confirmed. It is supervised by FINMA.",
+  "fullName": "UBS Group AG",
+  "website": "https://www.ubs.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German",
+   "French",
+   "Italian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FINMA"
+  ],
+  "area": {
+   "Europe": "Switzerland"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Global wealth leader",
+    "World's largest wealth manager"
+   ],
+   [
+    "Full Swiss banking",
+    "Personal, business and private banking"
+   ]
+  ],
+  "cons": [
+   [
+    "High fees",
+    "Premium pricing for many services"
+   ],
+   [
+    "Crypto limited",
+    "Crypto only planned for select private clients"
+   ]
+  ],
+  "auth": [
+   "FINMA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "The Block: UBS CEO on crypto access, FY25 profit",
+   "https://www.theblock.co/news/business/2026-02-04-ubs-ceo-crypto-access-tokenization-strong-fy25-results-388473"
+  ],
+  [
+   "Finviz: UBS plans BTC/ETH trading ($4.7 trillion)",
+   "https://finviz.com/news/285198/ubs-reportedly-planing-bitcoin-ethereum-trading-for-wealthy-clients"
+  ],
+  [
+   "Cointelegraph: UBS explores crypto trading",
+   "https://cointelegraph.com/news/ubs-explores-crypto-trading-private-banking-clients"
+  ],
+  [
+   "InvestmentNews: UBS crypto for wealthy clients",
+   "https://www.investmentnews.com/wirehouses/ubs-eyeing-crypto-trading-for-wealthy-clients-in-switzerland/264982"
+  ],
+  [
+   "KuCoin: UBS and Swiss banks crypto (FINMA reform)",
+   "https://www.kucoin.com/news/flash/ubs-joins-20-swiss-banks-offering-crypto-services-to-2-5m-accounts"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

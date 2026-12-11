@@ -1,0 +1,126 @@
+{
+ "id": 424,
+ "name": "Standard Chartered",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP",
+  "USD",
+  "EUR",
+  "HKD",
+  "SGD",
+  "AED"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Standard Chartered is a London-headquartered international bank whose business is concentrated in Asia, Africa and the Middle East, with Wealth and Retail Banking and Corporate and Investment Banking divisions. In October 2026 it launched crypto trading for eligible affluent clients in the UAE, who can buy and sell bitcoin and ether directly from their bank accounts, with custody and settlement kept in-house and infrastructure from its Zodia Markets venture under VARA regulation; it also offers crypto ETFs, crypto-linked structured products and institutional spot crypto trading in the UK and UAE. Retail crypto trading is so far limited to affluent clients in the UAE. As a UK bank it is regulated by the PRA and the FCA.",
+  "fullName": "Standard Chartered PLC",
+  "website": "https://www.sc.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Chinese",
+   "Arabic"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "PRA",
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom",
+   "Asia": "Hong Kong, United Arab Emirates"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "area"
+  ],
+  "pros": [
+   [
+    "Crypto in the bank account",
+    "Buy BTC and ETH directly (UAE)"
+   ],
+   [
+    "Emerging markets network",
+    "Strong in Asia, Africa and Middle East"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto only for some",
+    "Affluent UAE clients only"
+   ],
+   [
+    "Few UK retail services",
+    "Retail banking mainly outside the UK"
+   ]
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Standard Chartered: crypto trading for affluent clients",
+   "https://www.sc.com/en/press-release/standard-chartered-unveils-first-of-its-kind-cryptocurrency-trading-solution-for-affluent-clients/"
+  ],
+  [
+   "Zawya: StanChart crypto trading in UAE (VARA)",
+   "https://www.zawya.com/en/special-coverage/stanchart-unveils-first-of-its-kind-cryptocurrency-trading-solution-in-uae-1647607"
+  ],
+  [
+   "WealthBriefing: custody in-house",
+   "https://www.wealthbriefing.com/html/printarticle.php?id=209080"
+  ],
+  [
+   "AlphaMaven: BTC and ETH from bank accounts",
+   "https://alpha-maven.com/story/crypto/standard-chartered-unveils-crypto-trading-for-wealth-clients-markets-media"
+  ],
+  [
+   "Standard Chartered: institutional spot crypto in UAE",
+   "https://www.sc.com/EN/press-release/standard-chartered-becomes-first-global-systemically-important-bank-g-sib-to-launch-institutional-bitcoin-and-ether-spot-trading-in-the-uae/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

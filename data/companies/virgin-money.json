@@ -1,0 +1,108 @@
+{
+ "country": "United Kingdom",
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "id": 369,
+ "name": "Virgin Money",
+ "detail": {
+  "regulators": [
+   "FCA",
+   "PRA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "desc": "Virgin Money is a UK bank owned by Nationwide Building Society since October 2024; Nationwide is transferring Virgin Money's business to itself while the brand, cards and account numbers stay the same. The M Plus Account has no monthly fee, a Mastercard debit card with no fees on card payments abroad or in foreign currencies, interest on balances and a linked M Plus Saver, plus cashback offers in the app; it also offers credit cards (including Virgin Atlantic), savings, mortgages and business current accounts.",
+  "website": "https://uk.virginmoney.com",
+  "cards": [
+   "Mastercard"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "unverified": [
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Free card payments abroad",
+    "No fees on debit card payments in foreign currencies"
+   ],
+   [
+    "Zero Account Maintenance Fees",
+    "M Plus has no monthly fee"
+   ]
+  ],
+  "cons": [
+   [
+    "Integration period",
+    "Business is being transferred to Nationwide"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "£25 for outward CHAPS payments"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Virgin Money: M Account fees",
+   "https://uk.virginmoney.com/current-accounts/existing-customers/m-account/"
+  ],
+  [
+   "Nationwide: bringing Nationwide and Virgin Money together",
+   "https://www.nationwide.co.uk/news-and-stories/bringing-nationwide-and-virgin-money-together/"
+  ],
+  [
+   "Finder UK: Virgin Money M Plus (Mastercard)",
+   "https://www.finder.com/uk/virgin-money-m-plus-current-account-review"
+  ],
+  [
+   "Virgin Money: transfer FAQ (FSCS)",
+   "https://uk.virginmoney.com/nationwide-transfer/current-accounts/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

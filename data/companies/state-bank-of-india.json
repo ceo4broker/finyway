@@ -1,0 +1,118 @@
+{
+ "id": 514,
+ "name": "State Bank of India",
+ "country": "India",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "INR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "State Bank of India (SBI) is India's largest bank, state-owned and led by chairman C.S. Setty, serving about 530 million customers through 23,000 branches and over 160,000 touchpoints; about 170 million of them joined banking through zero-balance accounts. Its YONO app passed 100 million registered users, 66% of new savings accounts were opened digitally in FY26 and nearly 99% of transactions go through alternate channels; in 2026 it launched the AI assistant YONO Ji. Global Finance named it the world's best consumer bank for the second year and Euromoney gave it the world's best bank transformation award for 2026. No crypto services were found. It is regulated by the Reserve Bank of India.",
+  "fullName": "State Bank of India",
+  "website": "https://sbi.co.in",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Rupay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "RBI"
+  ],
+  "area": {
+   "Asia": "India"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "India's largest bank",
+    "About 530 million customers"
+   ],
+   [
+    "YONO super-app",
+    "100 million registered users"
+   ]
+  ],
+  "cons": [
+   [
+    "State-owned",
+    "Policy-driven lending"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Global Finance: SBI world's best consumer bank",
+   "https://gfmag.com/award/award-ceremonies-and-events/state-bank-of-india-cs-setty-inclusion/"
+  ],
+  [
+   "Euromoney: SBI best bank transformation 2026",
+   "https://www.euromoney.com/article/8ym17rgertc8ow4kkoowwg4kg/banking/the-worlds-best-bank-transformation-2026-state-bank-of-india/"
+  ],
+  [
+   "Multibagg: SBI FY26 (YONO, digital accounts)",
+   "https://www.multibagg.ai/market-pulse/articles/sbi-fy26-results-93565"
+  ],
+  [
+   "FF News: YONO Ji",
+   "https://ffnews.com/news/sbi-unveils-ai-powered-yono-ji-and-mobile-trade-finance-suite-on-71st-bank-day"
+  ],
+  [
+   "Quartr: SBI Q1 FY27",
+   "https://quartr.com/events/state-bank-of-india-sbin-q1-26-27_3exvnZtr"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

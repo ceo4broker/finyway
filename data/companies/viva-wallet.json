@@ -1,0 +1,126 @@
+{
+ "id": 289,
+ "name": "Viva Wallet",
+ "country": "Greece",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Acquiring",
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "PSP"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP",
+  "PLN",
+  "CZK",
+  "RON",
+  "HUF"
+ ],
+ "detail": {
+  "desc": "Viva Wallet, now operating as Viva Bank, is an Athens-based cloud-native neobank for merchants across Europe, offering card acceptance through its POS app and Android devices, online payments, business accounts with IBANs and cards, and connectivity to international and local card schemes. Founded by Haris Karonis, it is 51.5% owned by his company Werealize and 48.5% by JPMorgan, which bought its stake in 2022 for about $800 million; the shareholders have been in a long legal dispute in London and Athens over valuation and control, and in 2025 the London High Court ordered JPMorgan to stop its Greek lawsuit against Viva's directors. Supervised by the Bank of Greece. No crypto services were found.",
+  "fullName": "Viva Bank S.A.",
+  "website": "https://www.viva.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Greek",
+   "English",
+   "German",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "na": [
+   "Authorities"
+  ],
+  "regulators": [
+   "BoG"
+  ],
+  "area": {
+   "Europe": "Greece"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "fullName",
+   "languages",
+   "cur",
+   "products",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "All-in-one for merchants",
+    "Acquiring, POS app and business account"
+   ],
+   [
+    "Pan-European",
+    "Local card schemes across Europe"
+   ]
+  ],
+  "cons": [
+   [
+    "Shareholder dispute",
+    "Long legal fight between founder and JPMorgan"
+   ],
+   [
+    "Support complaints",
+    "Merchants report slow support and fund holds"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "American Banker: JPMorgan and Viva Wallet",
+   "https://www.americanbanker.com/payments/news/lessons-from-jpmorgans-fallout-with-the-fintech-viva-wallet"
+  ],
+  [
+   "Finextra: JPMorgan suits over Viva",
+   "https://www.finextra.com/newsarticle/45280/jpmorgan-files-suits-over-viva-wallet-dispute"
+  ],
+  [
+   "The Paypers: UK court on Greek lawsuit",
+   "https://thepaypers.com/fraud-and-fincrime/news/uk-court-rules-that-jp-morgan-must-stop-greek-lawsuit-against-viva-directors"
+  ],
+  [
+   "Banking Dive: JPMorgan stake 48.5%",
+   "https://www.bankingdive.com/news/jpmorgan-sues-4-viva-wallet-execs-fintechs-majority-owner/736947/"
+  ],
+  [
+   "Powergame: Viva Bank (formerly Viva Wallet)",
+   "https://www.powergame.gr/trapezes/1350500/viva-to-katigoro-karoni-kata-jp-morgan/"
+  ],
+  [
+   "Parapolitika: Viva Bank and Viva Payments merger",
+   "https://www.parapolitika.gr/oikonomia/article/1511670/karonis-pleon-i-jp-morgan-ehei-monadiko-kinitro-tin-auxisi-tis-axias-tis-viva/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "crypto": false
+}

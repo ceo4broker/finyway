@@ -1,0 +1,107 @@
+{
+  "id": 462,
+  "name": "Toqio",
+  "country": "United Kingdom",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Embedded Finance"
+  ],
+  "ctype": [
+    "White-label BaaS Platform"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "EUR",
+    "GBP"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Toqio is a B2B embedded finance orchestration platform that lets large corporates and financial institutions build and launch branded financial products — accounts, cards, payments and supplier finance — with a no-code/low-code Design Studio in as little as 12–16 weeks. It is a software provider, not a licensed institution: it connects clients to licence holders, card schemes, KYC providers and PSPs through its marketplace, with partners such as Adyen, Visa and Deloitte Spain. It was founded as a white-label fintech SaaS and raised a $9.4 million seed round led by Seaya and Speedinvest. No crypto services were found.",
+    "fullName": "Toqio FinTech Holdings Ltd",
+    "website": "https://toq.io",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "transfers": [
+      "SEPA",
+      "Faster Payments"
+    ],
+    "features": [
+      "Expense Management Tools"
+    ],
+    "regulators": [],
+    "area": {
+      "Europe": "United Kingdom, Spain"
+    },
+    "risk": "Medium risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "license",
+      "regulators",
+      "fullName",
+      "cur",
+      "area"
+    ],
+    "pros": [
+      [
+        "No-code platform",
+        "Launch products in about three months"
+      ],
+      [
+        "Partner marketplace",
+        "Adyen, Visa and licence providers"
+      ]
+    ],
+    "cons": [
+      [
+        "Not licensed",
+        "Relies on partner licence holders"
+      ],
+      [
+        "Corporate focus",
+        "Not for small businesses directly"
+      ]
+    ],
+    "cards": [
+      "Visa"
+    ],
+    "na": [
+      "International Transfers",
+      "Products",
+      "Authorities",
+      "Regulators"
+    ]
+  },
+  "refs": [
+    [
+      "CB Insights: Toqio no-code embedded finance",
+      "https://www.cbinsights.com/company/toqio"
+    ],
+    [
+      "Crowdfund Insider: Toqio Design Studio",
+      "https://www.crowdfundinsider.com/?p=238360"
+    ],
+    [
+      "FF News: Toqio and Adyen",
+      "https://ffnews.com/newsarticle/paytech/embedded-finance-platform-toqio-adyen-partnership/"
+    ],
+    [
+      "Speedinvest: Toqio connects licence providers",
+      "https://speedinvest.com/blog/realizing-the-potential-of-embedded-finance-with-toqio"
+    ],
+    [
+      "TechCrunch: Toqio $9.4m seed",
+      "https://techcrunch.com/2021/07/06/white-label-fintech-platform-toqio-secures-9-4m-seed-led-by-seaya-and-speedinvest"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

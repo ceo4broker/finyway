@@ -1,0 +1,110 @@
+{
+ "id": 297,
+ "name": "Verifone 2Checkout",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "Payment Gateway",
+  "PSP"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "comm": "High",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "2Checkout is an online monetisation platform for software, SaaS and digital-goods sellers, acquired by Verifone in 2020 and now operating as a Verifone brand. It supports payments in more than 180 countries, subscription billing, revenue recovery and global tax handling, and merchants can choose PSP, Merchant of Record, hybrid or gateway models. Published plans are 2Sell (3.5% + $0.35), 2Subscribe (4.5% + $0.45) and 2Monetize (6% + $0.60, with Merchant of Record), with no monthly or setup fees; reviewers note above-average fees, reports of held funds and no card-present processing. Its EU entity Avangate B.V. holds a PSD2 payment institution licence from De Nederlandsche Bank (2019). No crypto services were found.",
+  "fullName": "Avangate B.V. (2Checkout, a Verifone company)",
+  "website": "https://www.2checkout.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "features": [
+   "Currency exchange"
+  ],
+  "na": [
+   "Authorities",
+   "Products",
+   "International Transfers"
+  ],
+  "regulators": [
+   "DNB"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "cards",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Merchant of Record option",
+    "Handles global tax and compliance"
+   ],
+   [
+    "No monthly fees",
+    "Pay only per transaction"
+   ]
+  ],
+  "cons": [
+   [
+    "High fees",
+    "Up to 6% + $0.60 per transaction"
+   ],
+   [
+    "Fund holds",
+    "Frequent reports of held funds"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Compare PSP: 2Checkout fees 2026",
+   "https://comparepsp.pages.dev/providers/2checkout/"
+  ],
+  [
+   "Merchant Maverick: 2Checkout review",
+   "https://www.merchantmaverick.com/reviews/2checkout-review/"
+  ],
+  [
+   "2Checkout: PSD2 licence from Dutch National Bank",
+   "https://www.2checkout.com/press/press-single/2checkout-granted-psd2-payment-institution-license-dutch-national-bank.html"
+  ],
+  [
+   "The Paypers: DNB grants licence to 2Checkout",
+   "https://thepaypers.com/ecommerce/dutch-national-bank-grants-psd2-payment-institution-license-to-2checkout--780355"
+  ],
+  [
+   "Bank of Latvia: Avangate B.V. (Netherlands)",
+   "https://uzraudziba.bank.lv/en//market/payment-service-providers/payment-institutions/service-providers-from-the-eea/freedom-to-provide-services/avangate-b-v"
+  ],
+  [
+   "2Checkout: 2026 CODiE award (operating models)",
+   "https://www.2checkout.com/press/news-in-brief-single/codies-winner-2026.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

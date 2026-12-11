@@ -1,0 +1,110 @@
+{
+ "id": 223,
+ "name": "Railsr",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Railsr (formerly Railsbank) is a UK embedded finance and Banking-/Cards-as-a-Service provider, trading as Embedded Finance Limited after a 2023 rescue by a consortium led by D Squared Capital and Moneta VC, which later raised $24 million and combined it with Equals Money. Its UK e-money institution PayrNet Ltd is authorised by the FCA and can clear sterling on Faster Payments; the former Lithuanian unit UAB PayrNet lost its licence over AML and payment-law violations, and the group applied for a new EMI licence in France. Because only the UK licence is confirmed, it is not marked multi-jurisdiction. No crypto services were found.",
+  "fullName": "Embedded Finance Limited (Railsr)",
+  "website": "https://www.railsr.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT",
+   "SEPA"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "area",
+   "multi",
+   "cards"
+  ],
+  "pros": [
+   [
+    "Cards and accounts via API",
+    "BaaS and Cards-as-a-Service"
+   ],
+   [
+    "Backed by Equals",
+    "Combined with Equals Money"
+   ]
+  ],
+  "cons": [
+   [
+    "Troubled history",
+    "Administration in 2023, EU licence revoked"
+   ],
+   [
+    "EU licence pending",
+    "French EMI application not yet confirmed"
+   ]
+  ],
+  "founded": 2016,
+  "auth": [
+   "FCA"
+  ],
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "The Paypers: Railsr bought by consortium (PayrNet UK)",
+   "https://thepaypers.com/online-mobile-banking/railsr-purchased-by-a-consortium-led-by-d-squared-capital--1261737"
+  ],
+  [
+   "Finextra: Lithuania revokes former Railsr unit licence",
+   "https://finextra.com/newsarticle/42529/lithuania-revokes-licence-of-former-railsr-unit"
+  ],
+  [
+   "FF News: Railsr $24m funding, French EMI application",
+   "https://ffnews.com/newsarticle/fintech/railsr-bouncing-back-with-24m-funding-injection/"
+  ],
+  [
+   "FF News: Railsr and Equals combine",
+   "https://ffnews.com/newsarticle/fintech/railsr-and-equals-combine-to-create-europes-largest-embedded-finance-provider/"
+  ],
+  [
+   "Finextra: Embedded Finance Europe applies in France",
+   "https://www.finextra.com/pressarticle/98908/embedded-finance-europe-applies-for-emi-licence-in-france"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}

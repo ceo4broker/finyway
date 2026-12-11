@@ -1,0 +1,105 @@
+{
+ "country": "United Kingdom",
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "seg": [
+  "Individuals"
+ ],
+ "id": 367,
+ "name": "TSB",
+ "detail": {
+  "regulators": [
+   "FCA",
+   "PRA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "desc": "TSB Bank plc is a UK high-street bank that became part of Santander UK on 30 April 2026, when Santander completed its £2.65 billion purchase from Banco Sabadell. The Spend & Save account has no monthly fee and a Visa debit card, with Savings Pots, Save the Pennies and cashback for 20 card payments a month; Spend & Save Plus (£3 a month) adds ongoing cashback and no TSB fees on card use abroad. Standard Spend & Save charges 2.99% on foreign-currency card payments, plus £1 outside the EEA.",
+  "fullName": "TSB Bank plc",
+  "website": "https://www.tsb.co.uk",
+  "cards": [
+   "Visa"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "unverified": [
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Spend & Save has no monthly fee"
+   ],
+   [
+    "Big bank backing",
+    "Part of Santander UK since April 2026; no branch closures before 2028"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "2.99% on foreign card payments, plus £1 outside the EEA, on the free account"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Santander UK: acquisition of TSB completed",
+   "https://www.santander.co.uk/about-santander/media-centre/press-releases/santander-uk-completes-cash-acquisition-of-tsb-banking"
+  ],
+  [
+   "TSB: update for customers",
+   "https://www.tsb.co.uk/tsb-update.html"
+  ],
+  [
+   "TSB: Spend & Save overview (Visa)",
+   "https://www.tsb.co.uk/current-accounts/pdf/spend-and-save-account-overview-and-benefits.pdf"
+  ],
+  [
+   "Finder UK: TSB Spend & Save",
+   "https://www.finder.com/uk/tsb-spend-save-plus-current-account-review"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

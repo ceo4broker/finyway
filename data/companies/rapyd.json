@@ -1,0 +1,131 @@
+{
+ "id": 138,
+ "name": "Rapyd",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "PSP"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "crypto": false,
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP",
+  "USD",
+  "ISK",
+  "SGD"
+ ],
+ "detail": {
+  "desc": "Rapyd is a global payments and fintech-as-a-service platform founded in 2016, offering online and in-store acceptance, payouts, card issuing and multi-currency wallets through one API, with 900+ payment methods in 100+ countries. It bought Iceland's Valitor in 2022 and PayU's Global Payments Organisation, completing Latin America and Africa in 2025. Rapyd Europe hf. is an e-money institution regulated by the Central Bank of Iceland and passported across the EEA; Rapyd Payments Limited is an FCA-authorised e-money institution (900688); Rapyd Holding Pte. Ltd. is a MAS Major Payment Institution; it also holds licences in Hong Kong, Israel and the US. No crypto services were found.",
+  "fullName": "Rapyd Financial Network (2016) Ltd",
+  "website": "https://www.rapyd.net",
+  "founded": 2016,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT",
+   "Faster Payments",
+   "ACH Transfers"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange",
+   "International Transfers"
+  ],
+  "na": [
+   "Products"
+  ],
+  "regulators": [
+   "SÍ",
+   "FCA",
+   "MAS",
+   "FinCEN",
+   "ISA"
+  ],
+  "auth": [
+   "FCA",
+   "MAS"
+  ],
+  "area": {
+   "Global": "70+ countries of business registration"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Local payment methods",
+    "900+ payment methods in 100+ countries"
+   ],
+   [
+    "Licensed globally",
+    "EU, UK, Singapore, Hong Kong, Israel and US licences"
+   ]
+  ],
+  "cons": [
+   [
+    "Enterprise pricing",
+    "Fees agreed individually"
+   ],
+   [
+    "Complex group",
+    "Services split across many local entities"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Rapyd: regulatory framework",
+   "https://www.rapyd.net/security-compliance/regulatory-framework/"
+  ],
+  [
+   "Rapyd: UK licence (FCA 900688)",
+   "https://www.rapyd.net/?p=28983"
+  ],
+  [
+   "Finantsinspektsioon: Rapyd Europe hf.",
+   "https://subjektid.fi.ee/view/19026/PROVIDERS_OF_CROSS_BORDER_E_MONEY_SERVICES?lang=en"
+  ],
+  [
+   "CoinLaw: Rapyd statistics 2026",
+   "https://coinlaw.io/rapyd-statistics/"
+  ],
+  [
+   "FF News: Rapyd 900+ payment methods",
+   "https://ffnews.com/newsarticle/rapyd-launches-all-in-one-integrated-payment-solution-in-the-uk"
+  ],
+  [
+   "Rapyd — gaming payment processing",
+   "https://www.rapyd.net/?p=16955"
+  ],
+  [
+   "Rapyd — business must be domiciled in one of 70+ supported countries",
+   "https://rapyd.net/?p=10895"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

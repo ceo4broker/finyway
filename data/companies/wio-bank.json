@@ -1,0 +1,116 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 205,
+ "name": "Wio Bank",
+ "country": "United Arab Emirates",
+ "cur": [
+  "AED",
+  "USD",
+  "EUR",
+  "GBP"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Wio Bank PJSC is an Abu Dhabi digital bank licensed and regulated by the Central Bank of the UAE. Wio Personal offers free AED, USD, EUR and GBP accounts, one Mastercard that switches between debit and credit, no foreign-exchange fees on card spending abroad, savings, stocks, ETFs and UAE IPOs, transfers to more than 100 countries and, through a partnership with Fuze, crypto trading including Bitcoin and Ethereum; Wio Business serves companies. The Standard plan costs AED 25 a month unless AED 3,000 is kept in the account.",
+  "fullName": "Wio Bank PJSC",
+  "address": "Etihad Airways Centre, 5th Floor, Abu Dhabi, UAE",
+  "website": "https://wio.io",
+  "regulators": [
+   "CBUAE",
+   "SCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Asia": "United Arab Emirates"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "cards"
+  ],
+  "pros": [
+   [
+    "Free card payments abroad",
+    "No FX fees on card spending abroad"
+   ],
+   [
+    "Multi-currency",
+    "Free AED, USD, EUR and GBP accounts"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "AED 25 a month on Standard unless AED 3,000 is kept"
+   ],
+   [
+    "Residents only",
+    "Needs an Emirates ID or a UAE work visa"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Wio: schedule of fees",
+   "https://wio.io/personal-fees.pdf"
+  ],
+  [
+   "Wio: legal notice (CBUAE)",
+   "https://wio.io/fees"
+  ],
+  [
+   "App Store: Wio Personal",
+   "https://apps.apple.com/app/id1658472726"
+  ],
+  [
+   "Finextra: Wio Bank taps Fuze for virtual asset trading",
+   "https://finextra.com/pressarticle/98941/wio-bank-taps-fuze-to-provide-virtual-asset-trading-services"
+  ],
+  [
+   "Kredit.ae: Wio debit card (Mastercard)",
+   "https://kredit.ae/credit-cards/wio-debit-card/details"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

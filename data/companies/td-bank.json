@@ -1,0 +1,120 @@
+{
+ "id": 437,
+ "name": "TD Bank",
+ "country": "Canada",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CAD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "TD Bank Group (Toronto-Dominion Bank) is one of Canada's two largest banks, with about C$2.1 trillion in assets, and also operates TD Bank, America's Most Convenient Bank on the US East Coast; CEO is Raymond Chun. In 2024 it pleaded guilty in the US to failures in its anti-money-laundering programme, paid more than US$3 billion in penalties and accepted a cap on its US retail assets; it spent about US$561 million on US AML remediation in 2026 and aims to finish remediation in calendar 2027, while planning 100 new US branches by 2028 subject to approval. It earned C$4.2 billion in the fourth quarter of fiscal 2026. No crypto services were found. It is supervised by Canada's OSFI and FINTRAC.",
+  "fullName": "The Toronto-Dominion Bank",
+  "website": "https://www.td.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OSFI",
+   "FINTRAC"
+  ],
+  "area": {
+   "North America": "Canada, United States"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Huge Canada–US network",
+    "Banking in Canada and on the US East Coast"
+   ],
+   [
+    "Strong wealth arm",
+    "C$828 billion of assets under administration"
+   ]
+  ],
+  "cons": [
+   [
+    "US AML penalty",
+    "More than US$3 billion fine and US asset cap"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "BNN Bloomberg: TD Q4 2026 and AML remediation",
+   "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/us-remediation-efforts-remain-a-priority-for-td-bank-as-it-reports-higher-q4-profit/"
+  ],
+  [
+   "CTV News: TD US remediation (US$561 million)",
+   "https://www.ctvnews.ca/business/article/us-remediation-efforts-remain-a-priority-for-td-bank-as-it-reports-higher-q4-profit/"
+  ],
+  [
+   "American Banker: TD Q2 2026 (assets)",
+   "https://www.americanbanker.com/news/strong-u-s-results-drive-bottom-line-growth-for-td"
+  ],
+  [
+   "Advisor.ca: TD wealth assets",
+   "https://www.advisor.ca/industry-news/u-s-remediation-efforts-remain-a-priority-for-td/"
+  ],
+  [
+   "Investment Executive: remediation in 2027",
+   "https://www.investmentexecutive.com/?p=121465"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

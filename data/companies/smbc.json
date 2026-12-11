@@ -1,0 +1,119 @@
+{
+ "id": 509,
+ "name": "SMBC",
+ "country": "Japan",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "JPY",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Sumitomo Mitsui Banking Corporation (SMBC) is one of Japan's three megabanks and the core bank of Sumitomo Mitsui Financial Group (SMFG). Its retail strategy centres on Olive, launched in March 2023 with SMBC Card, which combines a bank account, a Visa card with flexible debit/credit/points payment, online securities (via SBI Securities) and insurance in one app; Olive grew to 7.63 million accounts in three years, and SMBC targets over 15 million. It also runs Trunk, a digital service for business accounts and cards, and the remote advisory service Olive Consulting. No crypto services were found. It is supervised by the Financial Services Agency of Japan.",
+  "fullName": "Sumitomo Mitsui Banking Corporation",
+  "website": "https://www.smbc.co.jp",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Japanese",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "Japan Credit Bureau"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "JFSA",
+   "BoJ"
+  ],
+  "area": {
+   "Asia": "Japan"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Olive super-app",
+    "7.63 million accounts"
+   ],
+   [
+    "Megabank strength",
+    "One of Japan's three largest banks"
+   ]
+  ],
+  "cons": [
+   [
+    "Japan focus",
+    "Retail mainly for Japanese residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "SMFG: Olive 7.63 million accounts",
+   "https://www.smfg.co.jp/english/gr2026/strategy/division/"
+  ],
+  [
+   "SMFG: Olive integrated service (2024 report)",
+   "https://www.smfg.co.jp/english/gr2024/special/special02/"
+  ],
+  [
+   "SMFG: Olive Consulting and SBI",
+   "https://www.smfg.co.jp/english/gr2026/strategy/interview01/"
+  ],
+  [
+   "Tokyo FinTech: Olive 3 million accounts",
+   "https://medium.com/tokyo-fintech/smbcs-olive-reaches-3-million-accounts-8a87c05ef72c"
+  ],
+  [
+   "SMFG: Trunk business service",
+   "https://www.smfg.co.jp/english/investor/library/annual/fy2024e_f01_pdf/fy2024e_f01_11.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

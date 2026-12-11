@@ -1,0 +1,93 @@
+{
+  "id": 111,
+  "name": "Ramp",
+  "country": "United States",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Card Issuing"
+  ],
+  "ctype": [
+    "Card Issuer Processor"
+  ],
+  "license": "Money Services Business (MSB)",
+  "cur": [
+    "USD"
+  ],
+  "comm": "Low",
+  "crypto": true,
+  "detail": {
+    "desc": "Ramp is a US finance automation platform for startups, small businesses, mid-market and enterprise teams: Visa corporate cards with cashback, expense management, bill pay, procurement and travel. Plans: Free ($0), Plus ($15 per user a month) and Enterprise. Ramp is not a bank: the Corporate Card is issued by Celtic Bank and Column N.A., the Commercial Card by Sutton Bank; deposits sit with First Internet Bank of Indiana (FDIC).",
+    "fullName": "Ramp Business Corporation",
+    "address": "28 West 23rd Street, New York, NY, United States",
+    "website": "https://ramp.com",
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "ACH Transfers"
+    ],
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English"
+    ],
+    "features": [
+      "Expense Management Tools",
+      "Currency exchange"
+    ],
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "area": {
+      "North America": "United States"
+    },
+    "na": [
+      "Authorities",
+      "Products",
+      "Regulators"
+    ],
+    "unverified": [
+      "crypto",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Zero Account Maintenance Fees",
+        "Free plan with unlimited cards"
+      ],
+      [
+        "Cashback & Rewards",
+        "Cashback on card spend"
+      ]
+    ],
+    "cons": [
+      [
+        "Paid plan per user",
+        "Plus costs $15 per user a month"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Ramp",
+      "https://ramp.com/"
+    ],
+    [
+      "Merchant Maverick: Ramp review",
+      "https://www.merchantmaverick.com/reviews/ramp-corporate-card-review/"
+    ],
+    [
+      "CreditCards.com: Ramp review",
+      "https://www.creditcards.com/reviews/ramp-visa-corporate-card-review"
+    ],
+    [
+      "Slash: business accounts that hold USDC and USDT (Ramp Stablecoin Account)",
+      "https://www.slash.com/blog/business-accounts-usdc-and-usdt-2026"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

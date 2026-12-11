@@ -1,0 +1,97 @@
+{
+  "id": 568,
+  "name": "Tide Business",
+  "country": "India",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Digital Bank"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "cur": [
+    "INR"
+  ],
+  "comm": "Low",
+  "crypto": false,
+  "detail": {
+    "desc": "Tide Business is Tide's business financial platform in India for small businesses: a Tide Business Account with the RuPay Tide Expense Card, QR, POS and payment-gateway collections, bill payments, payroll, accounting tools and loans of up to ₹1 crore from RBI-regulated lenders. It is run by Tide Platform Private Limited, which is not a bank; the Expense Card is issued with Transcorp International Ltd, an RBI-regulated prepaid payment instrument issuer.",
+    "fullName": "Tide Platform Private Limited",
+    "website": "https://www.tide.co/en-IN/",
+    "cards": [
+      "Rupay"
+    ],
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English"
+    ],
+    "features": [
+      "Expense Management Tools"
+    ],
+    "products": [
+      "Payment Cards - Prepaid"
+    ],
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "area": {
+      "Asia": "India"
+    },
+    "na": [
+      "Authorities",
+      "International Transfers",
+      "Regulators"
+    ],
+    "unverified": [
+      "mobile",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Zero Account Maintenance Fees",
+        "Free business account"
+      ],
+      [
+        "Expense Management Tools",
+        "Accounting, payroll and collections in one app"
+      ]
+    ],
+    "cons": [
+      [
+        "Not a bank",
+        "Card issued through partner Transcorp; Tide holds no banking licence"
+      ]
+    ],
+    "refs": [
+      [
+        "Tide — who can open a Tide account",
+        "https://www.tide.co/faq/who-can-open-a-tide-account/"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Tide India: business account features",
+      "https://www.tide.co/en-IN/lp/business-account-features/"
+    ],
+    [
+      "Tide: partnership with Transcorp (RuPay Expense Card)",
+      "https://www.tide.co/en-IN/blog/tide-update/tide-partners-with-transcorp-to-roll-out-rupay-powered-expense-card/"
+    ],
+    [
+      "Finextra: Tide launches prepaid cards for Indian SMEs",
+      "https://finextra.com/newsarticle/40578/tide-launches-pre-paid-cards-for-indian-smes"
+    ],
+    [
+      "Tide — who can open a Tide account",
+      "https://www.tide.co/faq/who-can-open-a-tide-account/"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

@@ -1,0 +1,143 @@
+{
+ "id": 128,
+ "name": "Stripe",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "PSP",
+  "Payment Gateway",
+  "Payment Processor"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "crypto": true,
+ "comm": "Medium-High",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP"
+ ],
+ "detail": {
+  "desc": "Stripe is a payments and financial infrastructure platform for online and in-person businesses, founded in 2010 by Patrick and John Collison. Standard US pricing is 2.9% + 30¢ per successful domestic card payment (+1.5% for international cards, +1% for currency conversion) with no setup or monthly fees; it also offers Billing, Connect for platforms, Terminal, Radar fraud tools, Issuing and multi-currency Financial Accounts. Businesses can accept stablecoin payments (1.5%) and, via Bridge, hold USDC balances and send or receive stablecoins in 100+ countries. In Europe Stripe Technology Europe Ltd is an e-money institution authorised by the Central Bank of Ireland (C187865); the UK entity holds an FCA e-money licence.",
+  "fullName": "Stripe, Inc.",
+  "website": "https://stripe.com",
+  "founded": 2010,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "French",
+   "German",
+   "Spanish",
+   "Japanese"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SEPA",
+   "SWIFT",
+   "Faster Payments"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Currency exchange",
+   "Expense Management Tools",
+   "Cryptopayments"
+  ],
+  "na": [
+   "Products"
+  ],
+  "regulators": [
+   "CBI",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia, New Zealand",
+   "Europe": "Austria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Gibraltar, Greece, Hungary, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom",
+   "South America": "Brazil",
+   "North America": "Canada, Mexico, United States",
+   "Asia": "Cyprus, Hong Kong, Japan, Malaysia, Singapore, Thailand, United Arab Emirates"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "transfers",
+   "cards"
+  ],
+  "pros": [
+   [
+    "Transparent pricing",
+    "Published pay-as-you-go fees, no monthly fee"
+   ],
+   [
+    "Stablecoins",
+    "Accept stablecoin payments and hold USDC balances"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Extra 1.5% for international cards and 1% for conversion"
+   ],
+   [
+    "Account reviews",
+    "Payouts can be paused during risk reviews"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Stripe: pricing",
+   "https://stripe.com/pricing?tp=1"
+  ],
+  [
+   "Stripe: pricing (stablecoins 1.5%)",
+   "https://stripe.com/us/pricing?locale=fr"
+  ],
+  [
+   "Stripe: STEL authorised by Central Bank of Ireland",
+   "https://stripe.com/fr/legal/stel"
+  ],
+  [
+   "Yahoo Finance: Stripe Irish e-money licence (UK licence too)",
+   "https://uk.finance.yahoo.com/news/payments-giant-stripe-secures-irish-e-money-licence-162514804.html"
+  ],
+  [
+   "Stripe: Stablecoin Financial Accounts",
+   "https://stripe.com/au/blog/introducing-stablecoin-financial-accounts"
+  ],
+  [
+   "The Block: Stripe stablecoin accounts",
+   "https://www.theblock.co/post/353605/stripe-unveils-new-stablecoin-feature-following-1-1-billion-bridge-acquisition"
+  ],
+  [
+   "Irish Times: Stripe founded 2010",
+   "https://www.irishtimes.com/business/technology/stripe-moves-payment-processing-to-dublin-due-to-brexit-1.4394802"
+  ],
+  [
+   "Stripe — prohibited and restricted businesses",
+   "https://stripe.com/legal/restricted-businesses"
+  ],
+  [
+   "Stripe — global availability (countries where businesses can sign up)",
+   "https://stripe.com/global"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

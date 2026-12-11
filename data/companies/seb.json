@@ -1,0 +1,124 @@
+{
+ "id": 401,
+ "name": "SEB",
+ "country": "Sweden",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "SEK",
+  "EUR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "SEB (Skandinaviska Enskilda Banken) is one of the largest banks in the Nordic region, serving around four million private customers and businesses in Sweden, Estonia, Latvia and Lithuania, with a strong corporate and investment banking franchise; it reported net income of about SEK 7.5 billion in Q1 2026. SEB does not offer crypto trading or custody on its own platform; customers can transfer money to regulated crypto exchanges, while the bank has been restrictive towards some crypto fintech clients, citing money-laundering risk. It is supervised by Finansinspektionen.",
+  "fullName": "Skandinaviska Enskilda Banken AB (publ)",
+  "website": "https://seb.se",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Swedish",
+   "English",
+   "Estonian",
+   "Latvian",
+   "Lithuanian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FI"
+  ],
+  "area": {
+   "Europe": "Sweden"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Large Nordic-Baltic bank",
+    "About four million private customers"
+   ],
+   [
+    "Strong corporate bank",
+    "Leading Nordic corporate franchise"
+   ]
+  ],
+  "cons": [
+   [
+    "No crypto",
+    "No crypto trading in the bank"
+   ],
+   [
+    "Restrictive on crypto",
+    "Cautious towards crypto businesses"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Finbold: SEB (four million customers, no crypto)",
+   "https://finbold.com/guide/buy-bitcoin-with-seb"
+  ],
+  [
+   "Datawallet: SEB and crypto exchanges",
+   "https://www.datawallet.com/crypto/buy-crypto-seb-bank"
+  ],
+  [
+   "Realtid: SEB restrictive with crypto fintech",
+   "https://www.realtid.se/seb-restriktiv-med-krypto-fintech-risken-penningtvatt-bedoms-vara-hog"
+  ],
+  [
+   "Trading Economics: SEB net income Q1 2026",
+   "https://tradingeconomics.com/shba:ss:net-income"
+  ],
+  [
+   "App Store: SEB app",
+   "https://apps.apple.com/lu/app/seb/id366674595"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

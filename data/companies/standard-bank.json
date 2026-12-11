@@ -1,0 +1,120 @@
+{
+ "id": 447,
+ "name": "Standard Bank",
+ "country": "South Africa",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "ZAR",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Standard Bank Group is Africa's largest bank by assets (about R3.8 trillion), headquartered in Johannesburg and led by CEO Sim Tshabalala, with about 19.5 million clients, more than 1,200 branches and 5,600 ATMs across around 20 African countries, plus offshore businesses and a 40% stake in ICBC Standard Bank. It reported record headline earnings of R26.1 billion in the first half of 2026, with South Africa contributing 51%. It is the continent's largest payments franchise by value and the first African bank connected to China's CIPS. No crypto trading for retail customers was found. The Standard Bank of South Africa is regulated by the SARB's Prudential Authority and the FSCA.",
+  "fullName": "The Standard Bank of South Africa Limited",
+  "website": "https://www.standardbank.co.za",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "SARB",
+   "FSCA"
+  ],
+  "area": {
+   "Africa": "South Africa"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Pan-African reach",
+    "About 20 African countries"
+   ],
+   [
+    "Record earnings",
+    "Strong 2026 results"
+   ]
+  ],
+  "cons": [
+   [
+    "Emerging-market risk",
+    "Exposure to volatile African economies"
+   ],
+   [
+    "No crypto",
+    "No retail crypto trading"
+   ]
+  ],
+  "auth": [
+   "FSCA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Standard Bank: 2026 interim factsheet (20 million clients)",
+   "https://www.standardbank.com/file_source/Investor%20Relations/Documents/Financial-results/Interim-Results/SBG-2026-Interim-Results-Factsheet.pdf"
+  ],
+  [
+   "Standard Bank: financial highlights (branches, ATMs)",
+   "https://www.standardbank.com/sbg/standard-bank-group/investor-relations/financial-highlights"
+  ],
+  [
+   "EWN: record first-half profit",
+   "https://www.ewn.co.za/2026/08/13/standard-bank-shoots-the-lights-out-with-record-first-half-profit"
+  ],
+  [
+   "TechCabal: largest payments franchise",
+   "https://techcabal.com/?p=194594"
+  ],
+  [
+   "TimesLive: South Africa 51% of earnings",
+   "https://www.timeslive.co.za/news/business/2026-08-15-standard-banks-south-african-operations-drive-profit-growth/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

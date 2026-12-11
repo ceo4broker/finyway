@@ -1,0 +1,106 @@
+{
+  "id": 295,
+  "name": "TWINT",
+  "country": "Switzerland",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Merchant Payments"
+  ],
+  "ctype": [
+    "PI",
+    "Digital Wallet"
+  ],
+  "license": "Payment Institutions (PIs)",
+  "comm": "Medium-High",
+  "cur": [
+    "CHF"
+  ],
+  "detail": {
+    "desc": "TWINT is Switzerland's most popular payment app, founded in September 2016 from the merger of PostFinance's TWINT and the banks' Paymit, and owned by Swiss banks. In 2025 it handled 901 million transactions for more than 6 million users — about two in three Swiss people — and is accepted by more than four in five shops; users pay by QR code, send money to friends, pay parking, store loyalty cards and, from 2026–2027, pay invoices and direct debits. The app is free for users, while merchants pay fees of around 1.3% per transaction, which retailers and the Competition Commission have criticised as about twice debit-card costs. TWINT apps are issued through participating Swiss banks; no TWINT AG licence or supervisor could be confirmed from sources. No crypto services were found.",
+    "fullName": "TWINT AG",
+    "website": "https://www.twint.ch",
+    "founded": 2016,
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "German",
+      "French",
+      "Italian",
+      "English"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "na": [
+      "Authorities",
+      "Products",
+      "Card Networks / Card Schemes",
+      "International Transfers",
+      "Regulators"
+    ],
+    "area": {
+      "Europe": "Switzerland"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "crypto",
+      "features",
+      "languages",
+      "license"
+    ],
+    "pros": [
+      [
+        "Ubiquitous in Switzerland",
+        "6M+ users and most shops accept it"
+      ],
+      [
+        "Free for users",
+        "No fees for consumers"
+      ]
+    ],
+    "cons": [
+      [
+        "High merchant fees",
+        "Around 1.3% per payment, about twice debit cards"
+      ],
+      [
+        "Switzerland only",
+        "Works only with Swiss bank accounts"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "TWINT: 2025 results (901M transactions)",
+      "https://www.twint.ch/en/press/twint-makes-switzerlands-payment-infrastructure-more-independent/"
+    ],
+    [
+      "TWINT: company (founded 2016)",
+      "https://www.twint.ch/en/company/"
+    ],
+    [
+      "blue News: TWINT 900 million transactions",
+      "https://www.bluewin.ch/en/news/twint-records-over-900-million-transactions-in-li.3101722"
+    ],
+    [
+      "blue News: TWINT fees costing merchants",
+      "https://www.bluewin.ch/en/news/switzerland/twint-fees-are-costing-merchants-dearly-li.3572159"
+    ],
+    [
+      "Moneyland: TWINT direct debit (1.3% fees)",
+      "https://www.moneyland.ch/en/twint-direct-debit-analysis"
+    ],
+    [
+      "OECD: PostFinance/SIX/TWINT merger",
+      "https://one.oecd.org/document/DAF/COMP/WD(2025)41/en/pdf"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null,
+  "crypto": false
+}

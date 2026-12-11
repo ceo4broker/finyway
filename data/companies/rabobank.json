@@ -1,0 +1,120 @@
+{
+ "id": 394,
+ "name": "Rabobank",
+ "country": "Netherlands",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Rabobank is a Dutch cooperative bank headquartered in Utrecht, serving more than 9 million private and business customers in the Netherlands and a global food and agriculture (Wholesale & Rural) business. It held about 21% of new Dutch mortgage production in 2025, earned €4,957 million in 2025 and €2,694 million in the first half of 2026 (flat, after higher loan-loss provisions), with Dutch retail deposits of about €375 billion; it is rated A+ (S&P), Aa3 (Moody's) and AA- (Fitch) and is one of Europe's best-capitalised banks. Its chair Stefaan Decraene has said it is open to acquisitions. It is supervised by De Nederlandsche Bank within the ECB's banking supervision. No crypto services for retail clients were found.",
+  "fullName": "Coöperatieve Rabobank U.A.",
+  "website": "https://www.rabobank.nl",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Dutch",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "DNB",
+   "ECB"
+  ],
+  "area": {
+   "Europe": "Netherlands"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Very strong ratings",
+    "A+/Aa3/AA- credit ratings"
+   ],
+   [
+    "Cooperative model",
+    "Owned by its members"
+   ]
+  ],
+  "cons": [
+   [
+    "Mainly Dutch",
+    "Retail banking focused on the Netherlands"
+   ],
+   [
+    "No crypto",
+    "No retail crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Rabobank: H1 2026 results",
+   "https://www.rabobank.nl/en/nieuws/011537973/rabobank-posts-a-net-result-of-eur-2-694-million-in-first-half-of-2026"
+  ],
+  [
+   "Rabobank: 2025 results (9 million customers)",
+   "https://www.rabobank.nl/en/nieuws/011514177/rabobank-posts-a-net-result-of-eur-4-957-million-in-2025"
+  ],
+  [
+   "DutchNews: Rabobank profit flat",
+   "https://dutchnews.nl/2026/08/rabobank-profit-flat-as-it-braces-for-loan-losses"
+  ],
+  [
+   "Rabobank: results and ratings",
+   "https://www.rabobank.nl/en/about-us/organization/results-and-reports"
+  ],
+  [
+   "Rabobank: H1 2025 (21% mortgage share)",
+   "https://www.rabobank.nl/en/nieuws/011493165/rabobank-posts-a-net-result-of-eur-2-694-million-in-the-first-half-of-2025"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

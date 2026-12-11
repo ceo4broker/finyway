@@ -1,0 +1,103 @@
+{
+  "id": 232,
+  "name": "Upstart",
+  "country": "United States",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Lending"
+  ],
+  "ctype": [
+    "Lending Platform"
+  ],
+  "license": "Money Services Business (MSB)",
+  "crypto": false,
+  "comm": "High",
+  "cur": [
+    "USD"
+  ],
+  "detail": {
+    "desc": "Upstart is an AI lending marketplace founded in 2012 in San Mateo, California, that connects borrowers with partner banks and credit unions; Upstart Network, Inc. (NMLS #936133) is not itself a lender — all loans are made by regulated financial institutions. Unsecured personal loans run from $1,000 to $75,000 over three or five years at fixed APRs of about 6.1%–35.99%, with a one-time origination fee of up to about 12% deducted from the proceeds and late fees of 5% or $15. It also offers car loan refinancing and home equity lending through Upstart Home Lending. Rate checks use a soft credit pull. No crypto services were found.",
+    "fullName": "Upstart Network, Inc.",
+    "website": "https://www.upstart.com",
+    "founded": 2012,
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English"
+    ],
+    "products": [
+      "Loans - Consumer loans",
+      "Loans - Car loans",
+      "Loans - Mortgage loans"
+    ],
+    "na": [
+      "Authorities",
+      "Card Networks / Card Schemes",
+      "International Transfers",
+      "Features",
+      "Regulators"
+    ],
+    "area": {
+      "North America": "United States"
+    },
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "mobile",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Thin credit welcome",
+        "Model considers more than the credit score"
+      ],
+      [
+        "Fast funding",
+        "Funds often the next business day"
+      ]
+    ],
+    "cons": [
+      [
+        "High origination fee",
+        "Up to about 12% deducted from the loan"
+      ],
+      [
+        "High APR possible",
+        "Up to 35.99% APR"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Upstart: home (6.1%–35.99% APR)",
+      "https://upstart.com/?lang=en"
+    ],
+    [
+      "Upstart: about (NMLS #936133)",
+      "https://www.upstart.com/learn/category/upstart/"
+    ],
+    [
+      "NerdWallet: Upstart review 2026",
+      "https://www.nerdwallet.com/personal-loans/reviews/upstart-personal-loans"
+    ],
+    [
+      "MoneyLion: Upstart review (founded 2012)",
+      "https://www.moneylion.com/learn/personal-loans/reviews/upstart-loans"
+    ],
+    [
+      "Financer: Upstart fees",
+      "https://financer.com/company/upstart"
+    ],
+    [
+      "The Penny Hoarder: Upstart review",
+      "https://www.thepennyhoarder.com/debt/upstart-personal-loans-review/"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

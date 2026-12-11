@@ -1,0 +1,109 @@
+{
+ "id": 142,
+ "name": "Wirex",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Issuing",
+  "Crypto"
+ ],
+ "ctype": [
+  "EMI",
+  "Crypto Infrastructure"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "AUD"
+ ],
+ "comm": "Medium-Low",
+ "crypto": true,
+ "detail": {
+  "desc": "Wirex is a crypto and fiat payments platform: multi-currency accounts in USD, EUR, GBP and more, Visa and Mastercard cards, cashback, crypto wallets and onchain FX, with Wirex One apps for individuals and businesses. Wirex Limited (FRN 902025) is an FCA-authorised electronic money institution since 2018; in 2022 it withdrew its application for the FCA cryptoasset register.",
+  "fullName": "Wirex Limited",
+  "idn": "FRN 902025",
+  "address": "8 Devonshire Square, London EC2M 3TY, United Kingdom",
+  "website": "https://wirexapp.com",
+  "regulators": [
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "Faster Payments",
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "Cryptopayments",
+   "Currency exchange",
+   "International Transfers"
+  ],
+  "products": [
+   "Payment Cards - Crypto"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "area": {
+   "Global": "130+ countries"
+  },
+  "unverified": [
+   "mobile"
+  ],
+  "pros": [
+   [
+    "Crypto card",
+    "Spend crypto and fiat with one card"
+   ]
+  ],
+  "cons": [
+   [
+    "Crypto register application withdrawn",
+    "Withdrew its FCA cryptoasset registration application in 2022"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Wirex",
+   "https://wirexapp.com/"
+  ],
+  [
+   "FCA register: Wirex Limited (902025)",
+   "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10531-902025"
+  ],
+  [
+   "The Fintech Times: Wirex FCA e-money licence",
+   "https://thefintechtimes.com/wirex-becomes-third-crypto-enabled-company-to-receive-uk-fca-e-money-licence"
+  ],
+  [
+   "PYMNTS: Wirex withdraws from FCA registry",
+   "https://www.pymnts.com/cryptocurrency/2022/crypto-payments-firm-wirex-withdraws-from-fca-registry/"
+  ],
+  [
+   "Wirex — available in 130+ countries",
+   "https://www.wirexapp.com/personal"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,102 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "crypto": false,
+ "id": 197,
+ "name": "Toss Bank",
+ "country": "South Korea",
+ "cur": [
+  "KRW"
+ ],
+ "detail": {
+  "desc": "Toss Bank is a South Korean internet-only bank launched in October 2021 by Viva Republica, operator of the Toss app. It offers accounts, savings and loans, a debit card (Mastercard for overseas use) with cashback, and since January 2024 a foreign currency account with fee-free exchange in 17 currencies and fee-free overseas card payments. Since May 2022 foreign residents can open accounts fully online. Supervised by the Financial Services Commission and the Financial Supervisory Service.",
+  "fullName": "Toss Bank Corp.",
+  "founded": 2021,
+  "website": "https://www.tossbank.com",
+  "regulators": [
+   "FSC KR",
+   "FSS"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Payment Cards - Travel"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Asia": "South Korea"
+  },
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "unverified": [
+   "regulators",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Free currency exchange",
+    "Fee-free exchange in 17 currencies"
+   ],
+   [
+    "Free card payments abroad",
+    "No overseas payment fees with the foreign currency account"
+   ]
+  ],
+  "cons": [
+   [
+    "Korea only",
+    "Built for residents of Korea"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "KED Global: Toss Bank fee-free foreign exchange",
+   "https://www.kedglobal.com/newsView/ked202401180009"
+  ],
+  [
+   "Korea Times: Toss Bank for foreign customers",
+   "https://www.koreatimes.co.kr/business/banking-finance/20220502/toss-bank-extends-exclusive-online-services-to-foreign-customers"
+  ],
+  [
+   "Toss: debit card (overseas Mastercard)",
+   "https://toss.im/tossfeed/article/korealifehacks-10"
+  ],
+  [
+   "Korea Times: Toss Bank Apple Pay",
+   "https://www.koreatimes.co.kr/business/banking-finance/20261203/toss-bank-joins-apple-pay-race-heating-up-competition"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

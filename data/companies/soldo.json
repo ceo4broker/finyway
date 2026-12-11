@@ -1,0 +1,116 @@
+{
+ "id": 215,
+ "name": "Soldo",
+ "country": "Ireland",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Card Issuing"
+ ],
+ "ctype": [
+  "Card Issuer Processor",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "crypto": false,
+ "comm": "Medium-High",
+ "cur": [
+  "EUR",
+  "GBP",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Soldo is a spend management platform for businesses that combines prepaid Mastercard company cards (physical and virtual), multiple budget wallets, outbound bank transfers, spending limits, approval workflows, receipt capture in a mobile app and accounting sync. Plans (Standard, Plus, Unlimited) are paid monthly — in the UK Standard starts at £27 a month plus VAT — with extra fees for card issuance, cash withdrawals and other services. In the EEA the e-money business account is operated by Soldo Financial Services Ireland DAC, authorised by the Central Bank of Ireland (C179925), which gives customers an Irish IBAN; UK customers are served by an FCA-regulated entity. No crypto services were found.",
+  "fullName": "Soldo Financial Services Ireland DAC",
+  "website": "https://www.soldo.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Italian",
+   "French",
+   "German",
+   "Spanish"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "Faster Payments"
+  ],
+  "features": [
+   "Expense Management Tools",
+   "ATM support"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "regulators": [
+   "CBI",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "Ireland"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "transfers",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Budget wallets",
+    "Separate wallets and cards per team or project"
+   ],
+   [
+    "Regulated in EU and UK",
+    "Central Bank of Ireland and FCA"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "No free plan; Standard from £27 a month"
+   ],
+   [
+    "Irish IBAN",
+    "EEA customers get an Irish IBAN, not a local one"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Soldo: business account T&Cs (CBI C179925)",
+   "https://www.soldo.com/wp-content/uploads/2025/08/SoldoBusinessAccountTC-ROE-v.1.12.pdf"
+  ],
+  [
+   "Soldo: pricing",
+   "https://soldo.com/en-eu/pricing"
+  ],
+  [
+   "Soldo: regulated by FCA and CBI",
+   "https://www.soldo.com/en-eu/main"
+  ],
+  [
+   "PaymentProviders: Soldo",
+   "https://paymentproviders.io/providers/soldo"
+  ],
+  [
+   "The Flight Club: Soldo guide 2026",
+   "https://www.theflightclub.it/en/2026/10/complete-guide-to-standard-and-plus/amp/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

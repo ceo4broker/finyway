@@ -1,0 +1,120 @@
+{
+ "id": 432,
+ "name": "Westpac",
+ "country": "Australia",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "AUD",
+  "NZD",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Westpac Banking Corporation is one of Australia's four major banks, also operating in New Zealand, led by CEO Anthony Miller. It made a statutory net profit of A$6.8 billion in the year to September 2026 (down 1%), with A$7.0 billion excluding notable items, and is in a multi-year technology transformation; its mobile app was ranked Australia's best by Forrester in 2023–2025. In late 2025 it agreed to sell the RAMS mortgage portfolio. Products include transaction and savings accounts, term deposits, home, personal and business loans, credit cards, FX and international payments and merchant EFTPOS. No crypto services were found. It is regulated by APRA and ASIC.",
+  "fullName": "Westpac Banking Corporation",
+  "website": "https://www.westpac.com.au",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "APRA",
+   "ASIC"
+  ],
+  "area": {
+   "Australia and Oceania": "Australia"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Award-winning app",
+    "Forrester top banking app in Australia"
+   ],
+   [
+    "Full range",
+    "Personal, business and institutional banking"
+   ]
+  ],
+  "cons": [
+   [
+    "Flat profit",
+    "FY26 profit slightly down"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "auth": [
+   "ASIC"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Westpac: FY26 result",
+   "https://www.westpac.com.au/about-westpac/media/media-releases/2026/2-november/"
+  ],
+  [
+   "Westpac: half-year result (CEO Anthony Miller)",
+   "https://www.westpac.com.au/news/making-news/2026/05/miller-says-customers-showing-resilience-amid-uncertainty/amp/"
+  ],
+  [
+   "Westpac: consumer update June 2026 (app awards)",
+   "https://announcements.nzx.com/attachment/470494.pdf"
+  ],
+  [
+   "Westpac: 1Q26 update (RAMS sale)",
+   "https://announcements.nzx.com/attachment/462162.pdf"
+  ],
+  [
+   "Westpac: products",
+   "https://www.westpac.com.au/news/making-news/2026/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

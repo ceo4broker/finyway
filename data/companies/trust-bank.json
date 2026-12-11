@@ -1,0 +1,105 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "crypto": false,
+ "id": 182,
+ "name": "Trust Bank",
+ "country": "Singapore",
+ "cur": [
+  "SGD"
+ ],
+ "detail": {
+  "desc": "Trust is a Singapore digital bank launched in 2022 by Standard Chartered and FairPrice Group, operating under a full banking licence from the Monetary Authority of Singapore. It offers a savings account paying up to 3.0% p.a., a numberless Visa card that switches between debit and credit with no annual fee and no foreign transaction fees, a cashback credit card, instant personal loans for card customers and insurance, with savings at FairPrice. Deposits are insured by SDIC up to S$100,000.",
+  "fullName": "Trust Bank Singapore Limited",
+  "address": "77 Robinson Road #25-00, Robinson 77, Singapore 068896",
+  "founded": 2022,
+  "website": "https://trustbank.sg",
+  "regulators": [
+   "MAS"
+  ],
+  "auth": [
+   "MAS"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "Chinese"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Asia": "Singapore"
+  },
+  "na": [
+   "International Transfers"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Free card payments abroad",
+    "No foreign transaction fees; Visa rates"
+   ],
+   [
+    "Zero Account Maintenance Fees",
+    "No annual fee on the card"
+   ]
+  ],
+  "cons": [
+   [
+    "Credit eligibility",
+    "Credit cards need minimum income"
+   ],
+   [
+    "Singapore only",
+    "Built for Singapore residents"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Trust: savings account key facts (Visa)",
+   "https://trustbank.sg/legal/key-facts-sheet-savings-account"
+  ],
+  [
+   "App Store: Trust Bank SG",
+   "https://apps.apple.com/gb/app/trust-bank-sg/id1598460384"
+  ],
+  [
+   "SingSaver: Trust card review (full MAS licence)",
+   "https://www.singsaver.com.sg/credit-card/blog/6-reasons-why-a-trust-credit-card-is-a-game-changer-for-frequent-travellers-and-ntuc-fairprice-shoppers"
+  ],
+  [
+   "Yahoo Finance: Trust Bank launch",
+   "https://sg.finance.yahoo.com/news/stanchart-fairprice-backed-trust-bank-174028516.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

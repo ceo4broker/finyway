@@ -1,0 +1,119 @@
+{
+ "id": 335,
+ "name": "Transak",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "Crypto Infrastructure",
+  "PSP"
+ ],
+ "license": "Virtual Asset Service Providers (VASPs)",
+ "comm": "Medium-High",
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "CAD",
+  "AUD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Transak is a crypto on- and off-ramp used inside 450–600+ wallets and apps, including MetaMask and Uniswap, by more than 10 million users, letting people buy and sell crypto and stablecoins with local money; its Native Ramps APIs let apps run the ramp inside their own interface. It has raised about $53 million, including from Tether. Transak Limited has been registered with the UK FCA as a cryptoasset firm since December 2021; in November 2026 its Vienna entity Transak GmbH was authorised by Austria's Financial Market Authority as a MiCA crypto-asset service provider for all 30 EEA countries; it is also registered with FINTRAC in Canada and holds US state money transmitter licences.",
+  "fullName": "Transak Limited",
+  "website": "https://transak.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "Faster Payments"
+  ],
+  "features": [
+   "Cryptocurrency exchange"
+  ],
+  "na": [
+   "Products"
+  ],
+  "regulators": [
+   "FCA",
+   "FMA",
+   "FINTRAC"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "cards",
+   "transfers",
+   "comm"
+  ],
+  "pros": [
+   [
+    "Embedded in major wallets",
+    "MetaMask and 450+ apps"
+   ],
+   [
+    "MiCA authorised",
+    "Licensed for the whole EEA since November 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Card fees",
+    "Card purchases cost more than bank transfers"
+   ],
+   [
+    "English-only support",
+    "Support mainly in English"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Transak: MiCA licence (Transak GmbH, FMA)",
+   "https://transak.com/blog/transak-mica-license-austria"
+  ],
+  [
+   "Transak: MiCA licence Europe",
+   "https://transak.com/blog/transak-mica-license-europe"
+  ],
+  [
+   "EdgeX/Chainwire: Transak MiCA (10M users)",
+   "https://pro.edgex.exchange/en-US/news/article/transak-secures-mica-licence"
+  ],
+  [
+   "Transak: FCA registration (2021)",
+   "https://transak.com/blog/transak-receives-full-authorization-with-the-uk-fca-as-a-registered-crypto-asset-firm"
+  ],
+  [
+   "Finance Magnates: Transak FINTRAC and Delaware",
+   "https://www.financemagnates.com/cryptocurrency/transak-secures-dual-licenses-in-canada-and-delaware-for-crypto-access/"
+  ],
+  [
+   "Skrumble: Transak review",
+   "https://www.skrumble.com/on-ramps/transak-review/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

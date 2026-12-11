@@ -1,0 +1,106 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 183,
+ "name": "GoTyme Bank",
+ "country": "South Africa",
+ "cur": [
+  "ZAR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "GoTyme Bank (formerly TymeBank), South Africa's first digital bank, took its new name at the beginning of 2026; the old TymeBank app was discontinued on 31 August 2026. It offers the EveryDay account with no monthly fees, a free personalised Visa debit card issued on the spot at kiosks in supermarkets, free instant payments up to R5,000, GoalSave savings pockets, fixed deposits, loans and business accounts. R10 per withdrawal at any South African ATM.",
+  "fullName": "GoTyme Bank (formerly TymeBank)",
+  "founded": 2018,
+  "website": "https://gotyme.co.za",
+  "regulators": [
+   "SARB"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Time Deposits",
+   "Loans - Consumer loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Africa": "South Africa"
+  },
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "unverified": [
+   "regulators",
+   "mobile",
+   "transfers",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly fees; free instant payments up to R5,000"
+   ],
+   [
+    "Open in minutes",
+    "Kiosks in supermarkets issue a card on the spot"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "R10 per ATM withdrawal; 2% on international card conversions"
+   ],
+   [
+    "Residents only",
+    "Needs a South African ID"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "BusinessTech: GoTyme Bank (renamed 2026)",
+   "https://businesstech.co.za/news/?p=886330"
+  ],
+  [
+   "GoTyme Bank: terms (replace TymeBank terms from 22 Jan 2026)",
+   "https://gotyme.co.za/personal/legal-terms-and-conditions"
+  ],
+  [
+   "Wise: TymeBank fees",
+   "https://wise.com/za/blog/open-tymebank-account"
+  ],
+  [
+   "Visa: TymeBank issuing Visa debit cards",
+   "https://navigate.visa.com/sustainability/south-africa-face-to-face-banking/"
+  ],
+  [
+   "App Store: GoTyme Bank",
+   "https://apps.apple.com/us/app/-/id1546033972"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

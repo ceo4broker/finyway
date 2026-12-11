@@ -1,0 +1,121 @@
+{
+ "id": 562,
+ "name": "Revolut Business",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Card Issuing"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Bank"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD"
+ ],
+ "comm": "Medium-Low",
+ "crypto": true,
+ "detail": {
+  "desc": "Revolut Business is Revolut's business account in the UK, provided by Revolut Ltd — an e-money institution, separate from the Revolut UK personal bank. Multi-currency accounts in 25+ currencies, cards, payment acceptance, bills, spend controls and savings. Plans: Basic (£10), Grow (£35), Scale (£125 a month) and Enterprise (custom). Revolut Ltd is authorised by the FCA under the Electronic Money Regulations (FRN 900562) and registered for cryptoasset services.",
+  "fullName": "Revolut Ltd",
+  "idn": "08804411",
+  "address": "30 South Colonnade, London E14 5HX, United Kingdom",
+  "website": "https://www.revolut.com/business/",
+  "regulators": [
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "SEPA",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Expense Management Tools",
+   "Cryptocurrency exchange"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "na": [
+   "Products"
+  ],
+  "unverified": [
+   "cards",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Multi-currency account",
+    "Send and receive 25+ currencies"
+   ],
+   [
+    "Business & Personal Accounts",
+    "Unlimited team members on all plans"
+   ]
+  ],
+  "cons": [
+   [
+    "No deposit guarantee",
+    "E-money account at Revolut Ltd, not a bank deposit"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "2% fee on ATM withdrawals; £20 per guaranteed SWIFT (OUR) transfer"
+   ]
+  ],
+  "refs": [
+   [
+    "Revolut Business — unsupported industries",
+    "https://help.revolut.com/business/help/setting-up-an-account/is-my-business-eligible/what-industries-are-not-supported/"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Revolut: Business plans",
+   "https://www.revolut.com/business/business-account-plans/"
+  ],
+  [
+   "Revolut: Business fees (all plans)",
+   "https://www.revolut.com/legal/business-fees-all-plans-current"
+  ],
+  [
+   "Revolut Ltd Business Terms",
+   "https://assets.revolut.com/legal/terms/Revolut Ltd Business Terms.pdf"
+  ],
+  [
+   "Revolut help: Business (FRN 900562)",
+   "https://help.revolut.com/business/help/"
+  ],
+  [
+   "Revolut Business — unsupported industries",
+   "https://help.revolut.com/business/help/setting-up-an-account/is-my-business-eligible/what-industries-are-not-supported/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

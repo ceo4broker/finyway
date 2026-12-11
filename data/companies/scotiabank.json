@@ -1,0 +1,125 @@
+{
+ "id": 438,
+ "name": "Scotiabank",
+ "country": "Canada",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CAD",
+  "USD",
+  "MXN"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Scotiabank (The Bank of Nova Scotia) is one of Canada's big five banks with a large international business, especially in Mexico, Chile and Peru, led by CEO Scott Thomson under a turnaround plan launched in 2023. It earned C$10.7 billion in fiscal 2026 (C$11.1 billion adjusted), with Canadian Banking earnings up 19%, and sold its operations in Colombia and Central America. Products include everyday banking, mortgages, car and personal loans, credit cards, wealth management and investing. No crypto services were found. It is supervised by Canada's OSFI and FINTRAC.",
+  "fullName": "The Bank of Nova Scotia",
+  "website": "https://www.scotiabank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "French",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "transfers": [
+   "EFT Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "OSFI",
+   "FINTRAC"
+  ],
+  "area": {
+   "North America": "Canada, Mexico",
+   "South America": "Chile, Peru"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto",
+   "area"
+  ],
+  "pros": [
+   [
+    "International reach",
+    "Canada plus Latin America"
+   ],
+   [
+    "Profit growth",
+    "Strong 2026 results"
+   ]
+  ],
+  "cons": [
+   [
+    "Restructuring",
+    "Exited Colombia and Central America"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Scotiabank: fourth quarter and 2026 results",
+   "https://www.placera.se/pressmeddelanden/bank-of-nova-scotia-scotiabank-reports-fourth-quarter-and-2026-results-20261202"
+  ],
+  [
+   "MPA: Scotiabank Q4 2026 (Canadian Banking +19%)",
+   "https://www.mpamag.com/ca/mortgage-industry/industry-trends/scotiabank-reports-fourth-quarter-earnings/599626"
+  ],
+  [
+   "CTV News: turnaround plan",
+   "https://www.ctvnews.ca/business/article/scotiabank-posts-jump-in-q4-profit-as-turnaround-plan-progresses/"
+  ],
+  [
+   "Yahoo Finance: sale of Colombia and Central America",
+   "https://finance.yahoo.com/news/bank-nova-scotia-q1-earnings-202419915.html"
+  ],
+  [
+   "Scotiabank: Q1 2026 release (OSFI)",
+   "https://www.newswire.ca/news-releases/scotiabank-reports-first-quarter-results-896175624.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,104 @@
+{
+  "id": 311,
+  "name": "Synctera",
+  "country": "United States",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Banking-as-a-Service"
+  ],
+  "ctype": [
+    "White-label BaaS Platform"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Medium-Low",
+  "cur": [
+    "USD",
+    "CAD"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Synctera is a Palo Alto-based banking and payments platform, founded in 2020 by CEO Peter Hazlehurst, that gives fintechs and embedded finance builders APIs for core banking, card processing, onboarding, payments and fraud monitoring, together with a connection to a sponsor bank and a compliance framework. It is not a bank and holds no deposits: banking services come from its network of eight active sponsor banks (Main Street Bank, CCBank and others), spreading programmes across several charters. In 2026 it bought compliance-testing firm Cable, signed 20 clients, raised $24.5 million and expanded to Canada. No crypto services were found.",
+    "fullName": "Synctera Inc.",
+    "website": "https://www.synctera.com",
+    "mobile": [
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English"
+    ],
+    "transfers": [
+      "ACH Transfers"
+    ],
+    "features": [
+      "Expense Management Tools"
+    ],
+    "regulators": [],
+    "area": {
+      "North America": "United States, Canada"
+    },
+    "risk": "Medium risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "license",
+      "regulators",
+      "cards",
+      "cur"
+    ],
+    "pros": [
+      [
+        "Multi-bank network",
+        "Eight sponsor banks"
+      ],
+      [
+        "Compliance tooling",
+        "Continuous control testing via Cable"
+      ]
+    ],
+    "cons": [
+      [
+        "Not a bank",
+        "Depends on sponsor banks"
+      ],
+      [
+        "North America only",
+        "US and Canada"
+      ]
+    ],
+    "founded": 2020,
+    "na": [
+      "International Transfers",
+      "Card Networks / Card Schemes",
+      "Products",
+      "Authorities",
+      "Regulators"
+    ]
+  },
+  "refs": [
+    [
+      "The Paypers: Synctera $24.5m, eight sponsor banks",
+      "https://thepaypers.com/fintech/news/synctera-raises-usd-245-mln-and-adds-main-street-bank-as-partner"
+    ],
+    [
+      "FinTech Global: Synctera founded 2020, Cable",
+      "https://fintech.global/2026/11/09/synctera-raises-24-5m-as-banks-return-to-baas/"
+    ],
+    [
+      "Synctera: llms.txt (platform, partner banks)",
+      "https://synctera.com/llms.txt"
+    ],
+    [
+      "Simplify: Synctera not a bank, US and Canada",
+      "https://simplify.jobs/c/Synctera"
+    ],
+    [
+      "Synctera: CCBank partnership",
+      "https://www.synctera.com/post/ccbank-and-synctera-partner-to-deliver-new-business-and-consumer-credit-card-products"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

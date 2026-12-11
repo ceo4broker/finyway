@@ -1,0 +1,112 @@
+{
+ "id": 273,
+ "name": "Weavr",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Embedded Finance",
+  "Card Issuing"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "Card Issuer Processor",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "GBP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Weavr is a London-based embedded finance provider for B2B SaaS companies, co-founded in 2018 by CEO Alex Mifsud, that lets software platforms embed business accounts, IBANs, corporate cards and payments into accounting, expense and travel tools. In 2024 the Malta Financial Services Authority granted Weavr an e-money institution licence after reviewing its 'embeddable by design' model, which it passports across Europe to offer domiciled IBANs; it also partners with B4B Payments for card issuing. Only the Maltese licence is confirmed, so it is not marked multi-jurisdiction. No crypto services were found.",
+  "fullName": "Weavr (Weavr Europe Ltd)",
+  "website": "https://www.weavr.io",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "MFSA"
+  ],
+  "area": {
+   "Europe": "Malta, United Kingdom"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "area",
+   "multi",
+   "cur",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Built for B2B SaaS",
+    "Embeds accounts and cards in software"
+   ],
+   [
+    "EU EMI licence",
+    "Licensed by the MFSA"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "Only via SaaS platforms"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 2018,
+  "auth": [
+   "MFSA"
+  ],
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "FF News: Weavr secures e-money licence (MFSA)",
+   "https://ffnews.com/newsarticle/fintech/weavr-secures-e-money-licence-to-transform-embedded-finance-for-b2b-saas-across-europe/"
+  ],
+  [
+   "Malta CEOs: Weavr CEO Alex Mifsud",
+   "https://maltaceos.mt/ceo-alex-mifsud-lauds-weavrs-acquisition-of-european-e-money-licence-from-mfsa/"
+  ],
+  [
+   "FinTech Futures: Weavr EMI in Malta, domiciled IBANs",
+   "https://fintechfutures.com/?p=15361981"
+  ],
+  [
+   "Weavr: EMI green light",
+   "https://www.weavr.io/blog/emi-green-light-for-embedded-finance-innovation/"
+  ],
+  [
+   "Finextra: Weavr and B4B Payments",
+   "https://www.finextra.com/keywords/embedded-finance"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}

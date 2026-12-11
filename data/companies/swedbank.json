@@ -1,0 +1,119 @@
+{
+ "id": 403,
+ "name": "Swedbank",
+ "country": "Sweden",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "SEK",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Swedbank is one of Sweden's largest banks, with retail and business banking in Sweden and the Baltic countries (Estonia, Latvia and Lithuania); it reported net income of about SEK 7.35 billion in Q1 2026. Swedbank offers no crypto products; customers can send money to MiCA-licensed exchanges, but the bank monitors crypto payments closely and may stop them. It is supervised by Finansinspektionen.",
+  "fullName": "Swedbank AB (publ)",
+  "website": "https://www.swedbank.se",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Swedish",
+   "English",
+   "Estonian",
+   "Latvian",
+   "Lithuanian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FI"
+  ],
+  "area": {
+   "Europe": "Sweden"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Large Nordic-Baltic bank",
+    "Sweden plus the three Baltic states"
+   ],
+   [
+    "Broad offering",
+    "Banking, savings and funds"
+   ]
+  ],
+  "cons": [
+   [
+    "No crypto",
+    "No crypto products"
+   ],
+   [
+    "Crypto payment checks",
+    "May block payments to exchanges"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Datawallet: Swedbank and crypto payments",
+   "https://www.datawallet.com/de/crypto/buy-crypto-with-swedbank"
+  ],
+  [
+   "Finbold: Swedbank crypto",
+   "https://finbold.com/guide/buy-bitcoin-with-swedbank/"
+  ],
+  [
+   "Trading Economics: Swedbank net income Q1 2026",
+   "https://tradingeconomics.com/shba:ss:net-income"
+  ],
+  [
+   "Datawallet: Swedbank (Europabetalning)",
+   "https://www.datawallet.com/es/crypto/buy-crypto-with-swedbank"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,119 @@
+{
+ "id": 420,
+ "name": "QNB",
+ "country": "Qatar",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "QAR",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "QNB Group (Qatar National Bank) is the largest bank in the Middle East and Africa by assets, with total assets of about QAR 1,410 billion (USD 387 billion) and operations in more than 28 countries, including QNB Türkiye and QNB Egypt. It earned QAR 17.0 billion in 2025 and QAR 8.7 billion in the first half of 2026, with a cost-to-income ratio of about 24% and a non-performing loan ratio of 2.7%; hyperinflation in Turkey weighs on reported results. Group CEO is Abdulla Mubarak Al-Khalifa. No crypto services were found. It is regulated by the Qatar Central Bank (QCB).",
+  "fullName": "Qatar National Bank (Q.P.S.C.)",
+  "website": "https://www.qnb.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "QCB"
+  ],
+  "area": {
+   "Asia": "Qatar"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Very large and stable",
+    "Largest bank in the Middle East and Africa"
+   ],
+   [
+    "International network",
+    "More than 28 countries"
+   ]
+  ],
+  "cons": [
+   [
+    "Turkey exposure",
+    "Hyperinflation in Turkey hits results"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "QNB: Q1 2026 results",
+   "https://qnb.com/sites/qnb/qnbglobal/en/financialresultsq12026news"
+  ],
+  [
+   "QNB: H1 2026 results",
+   "https://qnb.com/sites/qnb/qnbglobal/en/financialresultsq22026news"
+  ],
+  [
+   "QNB: 2025 results",
+   "https://jobs.qnb.com/sites/qnb/qnbglobal/en/financialresultsq42025news"
+  ],
+  [
+   "The Peninsula: QNB H1 2026",
+   "https://thepeninsulaqatar.com/article/08/07/2026/qnb-group-delivers-net-profit-of-qr87bn-for-h1-up-3"
+  ],
+  [
+   "Qatar Tribune: QNB 9M 2026",
+   "https://www.qatar-tribune.com/article/258444/business/qnb-groups-nine-month-net-profit-rises-4-to-qr133-billion/amp"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

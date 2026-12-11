@@ -1,0 +1,120 @@
+{
+ "id": 308,
+ "name": "Tap Payments",
+ "country": "Kuwait",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "Payment Gateway",
+  "PSP"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "comm": "Medium-Low",
+ "cur": [
+  "KWD",
+  "SAR",
+  "AED",
+  "BHD",
+  "QAR",
+  "OMR"
+ ],
+ "detail": {
+  "desc": "Tap Payments is a payments company founded in Kuwait (launched 2013–2014) and now headquartered in Saudi Arabia, offering online payment acceptance built around local methods such as KNET in Kuwait, mada in Saudi Arabia and Apple Pay, for businesses across the Gulf and wider MENA. In April 2025 the Central Bank of the UAE granted it a Retail Payment Services licence, completing regulatory approvals in all six GCC countries (Saudi Arabia, Kuwait, Qatar, Bahrain, Oman and the UAE); it is licensed by SAMA and has served Saudi merchants since 2018, and it is authorised by the Central Bank of Egypt as a payment facilitator. It ranked 13th in the 2026 Forbes Middle East Fintech 50. Pricing is by quote. No crypto services were found.",
+  "fullName": "Tap Payments",
+  "website": "https://www.tap.company",
+  "founded": 2013,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "na": [
+   "Products",
+   "Features",
+   "International Transfers",
+   "Authorities"
+  ],
+  "regulators": [
+   "SAMA",
+   "CBUAE",
+   "CBK",
+   "CBB",
+   "QCB",
+   "CBO",
+   "CBE"
+  ],
+  "area": {
+   "Asia": "Kuwait"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "cards",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Licensed across the GCC",
+    "Approvals in all six Gulf countries"
+   ],
+   [
+    "Local methods",
+    "KNET, mada and Apple Pay"
+   ]
+  ],
+  "cons": [
+   [
+    "Quote-based pricing",
+    "No public fee table"
+   ],
+   [
+    "Regional focus",
+    "Mainly Gulf and MENA markets"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "IBS Intelligence: Tap Payments UAE licence",
+   "https://ibsintelligence.com/ibsi-news/tap-payments-secures-retail-payment-license-by-uae-central-bank"
+  ],
+  [
+   "The Fintech Times: Tap Payments UAE licence",
+   "https://thefintechtimes.com/tap-payments-sets-sights-on-helping-mena-firms-expand-across-borders-after-securing-uae-licence/"
+  ],
+  [
+   "Tap blog: full licence across GCC",
+   "https://blog.tap.company/central-bank-of-the-uae-awards-tap-payments-full-license-gcc"
+  ],
+  [
+   "Arabian Post: Tap 13th in Forbes ME Fintech 50",
+   "https://thearabianpost.com/tap-payments-rises-to-13th-in-regional-fintech-ranking/"
+  ],
+  [
+   "Sharikat Mubasher: Tap licensed by SAMA since 2018",
+   "https://www.sharikatmubasher.com/media-hub/news/21507114/tap-payments-expands-to-9-countries-eyes-global-partnerships?lang=en"
+  ],
+  [
+   "Gulf News: Tap Payments (KNET, mada)",
+   "https://gulfnews.com/business/how-tap-payments-helps-businesses-scale-across-mena-1.500121492"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

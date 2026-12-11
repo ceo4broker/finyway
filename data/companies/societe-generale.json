@@ -1,0 +1,116 @@
+{
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "country": "France",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "id": 384,
+ "name": "Société Générale",
+ "detail": {
+  "regulators": [
+   "ACPR",
+   "ECB"
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "French"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "France"
+  },
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "desc": "Société Générale (brand SG), one of France's three oldest major banks, serves private and business clients through about 2,700 branches and its app; BoursoBank is its online subsidiary. Account fees are €7.65 a quarter, included in the Sobrio package, which bundles a CB Visa card (Evolution, Visa, Premier or Infinite), insurance and alerts and replaced the former Jazz offer; a CB Visa card alone costs €50 a year. It offers savings, life insurance, securities, consumer loans, mortgages and business banking. Supervised by the ACPR and the ECB.",
+  "fullName": "Société Générale SA",
+  "idn": "RCS Paris 552 120 222",
+  "address": "29 boulevard Haussmann, 75009 Paris, France",
+  "website": "https://particuliers.sg.fr",
+  "cards": [
+   "Visa"
+  ],
+  "unverified": [
+   "mobile",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Big bank backing",
+    "About 2,700 branches in France"
+   ],
+   [
+    "Package option",
+    "Sobrio bundles account fees, card and insurance"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "€7.65 a quarter account fee without Sobrio"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "CB Visa card €50 a year on its own; SMS alerts €1 a month"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "SG: tariff information document (Oct 2026)",
+   "https://particuliers.sg.fr/static/Particuliers/Medias/Home/Tous-nos-tarifs/DIT-011026.pdf"
+  ],
+  [
+   "SG: Sobrio pre-contract information",
+   "https://static.sg.fr/bigfiles/pri/notices/SG_Sobrio_NIP.pdf"
+  ],
+  [
+   "SG: Sobrio offer",
+   "https://particuliers.sg.fr/nos-offres-bancaires/offre-sobrio"
+  ],
+  [
+   "JeChange: Sobrio replaces Jazz",
+   "https://www.jechange.fr/banques/societe-generale/sobrio"
+  ],
+  [
+   "Meilleurtaux: Société Générale",
+   "https://banque.meilleurtaux.com/frais-bancaires/frais-bancaires-par-banque/societe-generale/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

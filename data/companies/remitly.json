@@ -1,0 +1,123 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "comm": "Medium-High",
+ "id": 170,
+ "name": "Remitly",
+ "country": "United States",
+ "ctype": [
+  "PSP"
+ ],
+ "license": "Money Services Business (MSB)",
+ "crypto": true,
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "CAD",
+  "AUD"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Cryptopayments"
+  ],
+  "desc": "Remitly is a digital remittance service for migrants, sending money from 17 countries to 170+ countries by bank deposit, mobile wallet, cash pickup or home delivery. Express transfers arrive in minutes (card-funded) and cost more; Economy transfers take 3–5 business days at lower fees, and the exchange rate includes a markup. US customers can send dollars delivered as USDC to a recipient's crypto wallet, and Remitly Wallet lets eligible members hold balances including USDC. Remitly, Inc. is a US-registered money services business licensed as a money transmitter; Remitly Europe Limited is a payment institution authorised by the Central Bank of Ireland, Remitly U.K. Ltd by the FCA.",
+  "fullName": "Remitly, Inc.",
+  "website": "https://www.remitly.com",
+  "founded": 2011,
+  "transfers": [
+   "ACH Transfers",
+   "SEPA",
+   "Faster Payments"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "regulators": [
+   "FinCEN",
+   "CBI",
+   "FCA",
+   "CBUAE"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "unverified": [
+   "founded",
+   "transfers",
+   "languages",
+   "cur",
+   "mobile"
+  ],
+  "pros": [
+   [
+    "Fast International Transfers",
+    "Express delivery in minutes to many countries"
+   ],
+   [
+    "Cash pickup",
+    "Bank deposit, mobile wallet, cash pickup or home delivery"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Exchange rate includes a markup on top of the fee"
+   ],
+   [
+    "Limited sending countries",
+    "Sends from about 17 countries only"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Remitly: licenses",
+   "https://remitly.com/us/en/home/licenses"
+  ],
+  [
+   "Latvijas Banka: Remitly Europe Limited (Ireland PI)",
+   "https://uzraudziba.bank.lv/en//market/payment-service-providers/payment-institutions/service-providers-from-the-eea/freedom-to-provide-services/remitly-europe-limited"
+  ],
+  [
+   "Remitly blog: stablecoin payouts (USDC)",
+   "https://www.remitly.com/blog/money-transfer/how-to-send-stablecoin-payouts-with-remitly/"
+  ],
+  [
+   "American Banker: Remitly Wallet holds USDC",
+   "https://www.americanbanker.com/news/remitly-creates-membership-tier-expands-product-offerings"
+  ],
+  [
+   "Wise: Remitly review (17 sending countries)",
+   "https://wise.com/us/blog/remitly-money-transfer-review"
+  ],
+  [
+   "Business Expert: Remitly review 2026 (FCA, fees)",
+   "https://www.businessexpert.co.uk/money-transfer/remitly-review/"
+  ],
+  [
+   "Remitly — countries you can send money from",
+   "https://www.remitly.com/gb/en/home"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

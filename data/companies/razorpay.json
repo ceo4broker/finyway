@@ -1,0 +1,121 @@
+{
+  "id": 236,
+  "name": "Razorpay",
+  "country": "India",
+  "seg": [
+    "Legal Entities"
+  ],
+  "focus": [
+    "Payment Gateway"
+  ],
+  "ctype": [
+    "Payment Gateway",
+    "PSP"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "crypto": false,
+  "comm": "Medium-Low",
+  "cur": [
+    "INR",
+    "USD",
+    "MYR",
+    "SGD"
+  ],
+  "detail": {
+    "desc": "Razorpay is a Bengaluru-based payments company serving 10M+ merchants with about $180 billion in annualised payment volume, offering a payment gateway, payment links and pages, subscriptions, POS, payouts and RazorpayX business banking and payroll. Most domestic payment methods cost 2% + GST per successful transaction with no setup or annual fees, and new merchants get a 0% platform fee for their first 90 days; in the US cards cost 2.70% + $0.30. Razorpay Payments Private Limited is an RBI-authorised payment aggregator for online payments, received a physical (PA-P) licence in January 2026 and holds a cross-border (PA-CB) authorisation for inward and outward payments. No crypto services were found.",
+    "fullName": "Razorpay Payments Private Limited",
+    "website": "https://razorpay.com",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web",
+      "Api"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard",
+      "Rupay",
+      "American Express"
+    ],
+    "features": [
+      "Acquiring bank",
+      "Expense Management Tools",
+      "International Transfers"
+    ],
+    "na": [
+      "Authorities",
+      "Products"
+    ],
+    "regulators": [
+      "RBI"
+    ],
+    "area": {
+      "Asia": "India"
+    },
+    "risk": "Medium risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "cards",
+      "languages",
+      "cur",
+      "crypto",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Free first 90 days",
+        "0% platform fee for new merchants"
+      ],
+      [
+        "Full RBI authorisation",
+        "Online, physical and cross-border payment aggregator"
+      ]
+    ],
+    "cons": [
+      [
+        "GST on fees",
+        "18% GST is charged on top of the 2% fee"
+      ],
+      [
+        "India focus",
+        "Built mainly for Indian businesses"
+      ]
+    ],
+    "transfers": [
+      "UPI",
+      "IMPS / NEFT"
+    ]
+  },
+  "refs": [
+    [
+      "Razorpay: pricing",
+      "https://razorpay.com/pricing/?preferred-country=IN"
+    ],
+    [
+      "Razorpay: payment gateway pricing explained",
+      "https://razorpay.com/blog/?p=26027"
+    ],
+    [
+      "Razorpay: PA-CB licence",
+      "https://razorpay.com/blog/razorpay-rbi-pa-cb-licence-international-payments/"
+    ],
+    [
+      "Razorpay: PA-P licence (Jan 2026)",
+      "https://razorpay.com/newsroom/?p=4693"
+    ],
+    [
+      "Razorpay: TPV and merchants",
+      "https://razorpay.com/blog/?p=27936"
+    ],
+    [
+      "Razorpay: US pricing",
+      "https://razorpay.com/us/pricing/"
+    ]
+  ],
+  "checked": "2026-12-09",
+  "affp": null
+}

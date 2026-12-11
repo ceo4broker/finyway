@@ -1,0 +1,125 @@
+{
+ "id": 423,
+ "name": "UOB",
+ "country": "Singapore",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "SGD",
+  "USD",
+  "MYR",
+  "THB",
+  "IDR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "UOB (United Overseas Bank) is one of Singapore's three big banks, led by Deputy Chairman and CEO Wee Ee Cheong, with a network across Southeast Asia and Greater China. After integrating Citigroup's consumer businesses in Malaysia, Thailand, Indonesia and Vietnam, its regional retail franchise serves more than 8.5 million customers, half of whom joined digitally, including through the UOB TMRW app; corporates use UOB Infinity in 10 markets. It made an operating profit of S$7.7 billion in 2025 and S$1.5 billion net profit in the second quarter of 2026, and aims to double wealth income by 2030. No retail crypto services were found. It is regulated by the Monetary Authority of Singapore (MAS).",
+  "fullName": "United Overseas Bank Limited",
+  "website": "https://www.uob.com.sg",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Chinese",
+   "Malay",
+   "Thai",
+   "Indonesian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "MAS"
+  ],
+  "area": {
+   "Asia": "Singapore"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Strong in ASEAN",
+    "8.5 million retail customers in the region"
+   ],
+   [
+    "Digital app",
+    "UOB TMRW with personalised insights"
+   ]
+  ],
+  "cons": [
+   [
+    "Lower 2025 profit",
+    "Retail profit fell as rates dropped"
+   ],
+   [
+    "No crypto",
+    "No retail crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "UOB: FY25 results",
+   "https://www.uob.com.sg/uobgroup/newsroom/news-releases/2026/uobgroup-fy25-financial-results.page"
+  ],
+  [
+   "UOB: 1H26 results",
+   "https://www.uobgroup.com/uobgroup/newsroom/news-releases/2026/uobgroup-1h26-financial-results.page"
+  ],
+  [
+   "UOB: CEO report 2025 (8.5 million customers)",
+   "https://www.uobgroup.com/AR2025/deputy-chairman-and-ceos-report.html"
+  ],
+  [
+   "UOB: Group Retail 2025 (TMRW)",
+   "https://www.uobgroup.com/AR2025/building-the-future-for-each-of-our-customers-across-asean.html"
+  ],
+  [
+   "The Asian Banker: UOB wealth target",
+   "https://www.theasianbanker.com/updates-and-articles/uob-targets-fee-led-growth-as-citi-integration-yields-8-5-million-asean-customers"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

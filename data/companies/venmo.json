@@ -1,0 +1,114 @@
+{
+ "id": 359,
+ "name": "Venmo",
+ "country": "United States",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Merchant Payments"
+ ],
+ "ctype": [
+  "Digital Wallet"
+ ],
+ "license": "Money Services Business (MSB)",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Venmo is PayPal's US peer-to-peer payments app with over 100 million accounts and about 67 million monthly actives, used to split bills, pay friends and shops, and checkout online with Pay with Venmo. Its revenue grew about 20% to $1.7 billion in 2025, and the Venmo Debit Card is its fastest-growing product, with monthly users up more than 50%; since March 2026 users can also send money to PayPal users in about 90 markets. In the app's crypto hub, verified users can buy, sell, hold and send Bitcoin, Ethereum, Litecoin, Bitcoin Cash, Solana, Chainlink and the PayPal USD (PYUSD) stablecoin, including transfers to external wallets; from 19 May 2026 crypto is provided by PayPal Digital, Inc. (Venmo Digital). Venmo is operated by PayPal, Inc., a licensed money transmitter.",
+  "fullName": "PayPal, Inc. (Venmo)",
+  "website": "https://venmo.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "Cryptopayments",
+   "International Transfers"
+  ],
+  "products": [
+   "Payment Cards - Crypto"
+  ],
+  "regulators": [
+   "FinCEN",
+   "CFPB",
+   "NYDFS"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Huge US network",
+    "100 million+ accounts"
+   ],
+   [
+    "Crypto in the app",
+    "Buy, sell and send crypto to wallets"
+   ]
+  ],
+  "cons": [
+   [
+    "US only",
+    "Accounts for US residents"
+   ],
+   [
+    "Not a bank",
+    "Balances not held as bank deposits"
+   ]
+  ],
+  "founded": 2009,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "AOL: PayPal Q4 2025 call (Venmo revenue, 100 million accounts, 67 million MAA)",
+   "https://www.aol.com/articles/paypal-pypl-q4-2025-earnings-143743423.html"
+  ],
+  [
+   "Zacks: Venmo expands to 90 markets (March 2026)",
+   "https://www.zacks.com/stock/news/2891645/paypal-expands-venmo-will-it-become-a-global-commerce-engine"
+  ],
+  [
+   "Venmo: cryptocurrency FAQ (coins, PayPal Digital from 19 May 2026)",
+   "https://help.venmo.com/cs/articles/cryptocurrency-faq-vhel141"
+  ],
+  [
+   "Venmo: crypto transfers to external wallets",
+   "https://help.venmo.com/hc/en-us/articles/16145303480595-Crypto-Transfers-"
+  ],
+  [
+   "Venmo: crypto terms (PayPal, Inc.)",
+   "https://venmo.com/legal/crypto-terms"
+  ],
+  [
+   "Prioridata: Venmo debit card growth 2026",
+   "https://prioridata.com/data/venmo-statistics/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

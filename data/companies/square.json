@@ -1,0 +1,127 @@
+{
+ "id": 133,
+ "name": "Square",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Merchant Payments",
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "PSP",
+  "Payment Processor"
+ ],
+ "license": "Money Services Business (MSB)",
+ "crypto": true,
+ "comm": "Medium-High",
+ "cur": [
+  "USD",
+  "CAD",
+  "GBP",
+  "EUR",
+  "AUD",
+  "JPY"
+ ],
+ "detail": {
+  "desc": "Square is Block, Inc.'s commerce platform for sellers, combining free POS software, hardware, online stores, invoices, payroll and banking. In the US the Square Free plan charges 2.6% + 15¢ for tap, dip or swipe, 3.3% + 30¢ for online and invoices and 3.5% + 15¢ for keyed-in payments, with +1.5% on international cards; there are no fees for chargebacks, PCI compliance or account inactivity. Sellers can automatically convert a share of daily sales into bitcoin (1% fee) and buy or sell bitcoin. Square Checking, Square Savings and Square Loans are provided by Square Financial Services, an FDIC-insured industrial bank in Utah owned by Block.",
+  "fullName": "Block, Inc.",
+  "website": "https://squareup.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Spanish",
+   "French",
+   "Japanese"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express",
+   "Discover Financial Services",
+   "Japan Credit Bureau"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "features": [
+   "Acquiring bank",
+   "Cryptocurrency exchange",
+   "Expense Management Tools"
+  ],
+  "products": [
+   "Time Deposits"
+  ],
+  "regulators": [
+   "FDIC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "cards",
+   "cur",
+   "products"
+  ],
+  "pros": [
+   [
+    "Free POS software",
+    "No monthly fee on Square Free; many tools included"
+   ],
+   [
+    "Bitcoin conversions",
+    "Convert part of daily sales to bitcoin"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "3.5% + 15¢ for keyed-in payments, +1.5% for international cards"
+   ],
+   [
+    "Flat pricing",
+    "No interchange-plus pricing on standard plans"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Square: processing fees",
+   "https://squareup.com/help/us/en/article/5068"
+  ],
+  [
+   "Square: fees (bitcoin conversions)",
+   "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees"
+  ],
+  [
+   "Block: Square Financial Services",
+   "https://block.xyz/sfs"
+  ],
+  [
+   "Square: SFS begins banking operations",
+   "https://squareup.com/us/en/press/square-financial-services-begins-banking-operations"
+  ],
+  [
+   "TechCrunch: Square's bank arm launches",
+   "https://techcrunch.com/2021/03/01/squares-bank-arm-launches-as-fintech-aims-to-operate-more-nimbly"
+  ],
+  [
+   "Business Wire: Square Checking and Savings",
+   "https://www.businesswire.com/news/home/20250429680286/en"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

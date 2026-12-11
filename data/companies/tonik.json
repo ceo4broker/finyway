@@ -1,0 +1,110 @@
+{
+  "id": 529,
+  "name": "Tonik",
+  "country": "Philippines",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Bank",
+    "Digital Bank"
+  ],
+  "license": "Retail and Commercial Banks",
+  "comm": "Medium-Low",
+  "cur": [
+    "PHP"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Tonik is the Philippines' first standalone digital bank, holding BSP digital banking licence No. 001 and launched in 2021 by founder and CEO Greg Krasnov with backing from investors including Peak XV. It focuses on consumer lending — credit-builder, flex and installment loans — funded by high-yield savings and time deposits, plus a debit card and in-app bill payments, mobile load and game credits. Its loan book reached about USD 110 million and in Q1 2026 it became the first non-ecosystem digital bank in the Philippines to turn profitable. No crypto services were found. It is supervised by the Bangko Sentral ng Pilipinas; deposits are insured by PDIC.",
+    "fullName": "Tonik Digital Bank, Inc.",
+    "website": "https://www.tonikbank.com",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "SWIFT"
+    ],
+    "features": [
+      "ATM support"
+    ],
+    "products": [
+      "Loans - Consumer loans",
+      "Time Deposits"
+    ],
+    "regulators": [
+      "BSP"
+    ],
+    "area": {
+      "Asia": "Philippines"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "products",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "First digital bank licence",
+        "BSP licence No. 001"
+      ],
+      [
+        "Profitable",
+        "Profitable since Q1 2026"
+      ]
+    ],
+    "cons": [
+      [
+        "Philippines only",
+        "For Philippine residents"
+      ],
+      [
+        "No crypto",
+        "No crypto services"
+      ]
+    ],
+    "founded": 2021,
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "BusinessWorld: Tonik Q1 profit",
+      "https://www.bworldonline.com/banking-finance/2026/05/13/749153/tonik-posts-q1-income-1st-standalone-digital-lender-in-phl-to-turn-profitable/"
+    ],
+    [
+      "Manila Bulletin: Tonik first profitable standalone digital bank (Greg Krasnov)",
+      "https://mb.com.ph/2026/05/12/tonik-becomes-first-profitable-standalone-digital-bank-in-the-philippines"
+    ],
+    [
+      "Antara: Tonik loan portfolio USD 110 million",
+      "https://en.antaranews.com/news/415587/homepage-v2.html"
+    ],
+    [
+      "Peak XV: Tonik products",
+      "https://www.peakxv.com/companies/tonik"
+    ],
+    [
+      "TechNode Global: Tonik mobile load and game credits",
+      "https://technode.global/prnasia/tonik-brings-everyday-spending-into-the-bank-with-mobile-load-telco-promos-and-game-credits/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

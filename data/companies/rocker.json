@@ -1,0 +1,114 @@
+{
+  "id": 556,
+  "name": "Rocker",
+  "country": "Sweden",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Digital Bank"
+  ],
+  "license": "Retail and Commercial Banks",
+  "comm": "Medium-Low",
+  "cur": [
+    "SEK",
+    "EUR"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Rocker (formerly Bynk) is a Stockholm-based consumer-finance app offering credit cards, consumer loans, loan refinancing and payments in Sweden and Finland. Bankaktiebolaget Nordiska bought and recapitalised it in 2024, and since 1 September 2025 Rocker has been a secondary trade name of Nordiska, which is the legal lender and is supervised by Finansinspektionen; Rocker AB handed back its own payment-services licence. Rocker took over Handelsbanken's Finnish Ecster card and loan portfolios. In 2026 the Swedish Consumer Ombudsman banned one of its credit-marketing offers under a SEK 900,000 penalty. No crypto services were found.",
+    "fullName": "Bankaktiebolaget Nordiska (Rocker)",
+    "website": "https://www.rocker.com",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "Swedish",
+      "Finnish",
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "transfers": [
+      "SWIFT"
+    ],
+    "features": [
+      "ATM support",
+      "Currency exchange",
+      "International Transfers",
+      "Overdrafts"
+    ],
+    "products": [
+      "Loans - Consumer loans"
+    ],
+    "regulators": [
+      "FI"
+    ],
+    "area": {
+      "Europe": "Sweden, Finland"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "products",
+      "crypto",
+      "regulators"
+    ],
+    "pros": [
+      [
+        "Bank-backed",
+        "Lender is Nordiska bank"
+      ],
+      [
+        "Credit and refinancing",
+        "Cards and loans in an app"
+      ]
+    ],
+    "cons": [
+      [
+        "Marketing ban",
+        "Consumer Ombudsman penalty 2026"
+      ],
+      [
+        "No crypto",
+        "No crypto services"
+      ]
+    ],
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Nordiska support: Rocker trade name of Nordiska since Sept 2025",
+      "https://support.nordiska.com/hc/sv/articles/39236401351825-Positiivinen-luottorekisteri-Positiva-kreditupplysningsregistret"
+    ],
+    [
+      "FI: Rocker returned payment-services licence",
+      "https://www.fi.se/contentassets/2f66ff7c039e467482669e52256cea4f/avskrivning_rocker.pdf"
+    ],
+    [
+      "Cision: Nordiska acquired and recapitalised Rocker",
+      "https://news.cision.com/bankaktiebolaget-nordiska--publ-/r/nordiska-appoints-michael-merzinger-as-the-new-ceo-of-rocker,c4080954"
+    ],
+    [
+      "DLA Piper: Rocker buys Finnish loan portfolios",
+      "https://sweden.dlapiper.com/sv/pdf/news/5787"
+    ],
+    [
+      "Realtid: KO bans Rocker marketing",
+      "https://www.realtid.se/ko-sagar-rockers-rantegaranti-utfardar-vite/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

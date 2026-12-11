@@ -1,0 +1,111 @@
+{
+ "id": 536,
+ "name": "Synchrony Bank",
+ "country": "United States",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Card Issuing"
+ ],
+ "ctype": [
+  "Bank",
+  "Card Issuer Processor"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Synchrony is one of the largest US consumer-financing companies, led by President and CEO Brian Doubles, issuing private-label and co-branded credit cards and installment and buy-now-pay-later financing through retail partners such as Amazon, Lowe's, Sam's Club, PayPal and Walmart's OnePay program (launched 2025, its fastest-growing program ever). In 2025 it added over 20 million new accounts, engaged nearly 70 million customers and generated $182 billion of sales for partners; Q2 2026 net earnings were $885 million. Synchrony Bank also offers online high-yield savings and CDs. No crypto services were found. Deposits are FDIC-insured.",
+  "fullName": "Synchrony Bank",
+  "website": "https://www.synchrony.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits"
+  ],
+  "regulators": [
+   "OCC",
+   "FDIC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Huge partner network",
+    "Store and co-brand cards"
+   ],
+   [
+    "Online savings",
+    "High-yield savings and CDs"
+   ]
+  ],
+  "cons": [
+   [
+    "Credit-focused",
+    "Mainly cards and financing"
+   ],
+   [
+    "US only",
+    "For US residents"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Synchrony: 2025 annual report (accounts, OnePay)",
+   "https://investors.synchrony.com/filings-regulatory/sec-filings/all-sec-filings/content/0001601712-26-000018/a2025ars.pdf"
+  ],
+  [
+   "Yahoo Finance: Synchrony Q4 2025 call (Brian Doubles)",
+   "https://finance.yahoo.com/news/synchrony-syf-q4-2025-earnings-145028210.html"
+  ],
+  [
+   "Stock Analysis: Synchrony Q2 2026 net earnings",
+   "https://stockanalysis.com/stocks/SYF/transcripts/"
+  ],
+  [
+   "eMarketer: Synchrony Q2 2026 and Walmart",
+   "https://www.emarketer.com/content/synchrony-grows-cardholder-base-first-time-over-year"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

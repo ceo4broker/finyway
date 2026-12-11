@@ -1,0 +1,112 @@
+{
+ "id": 272,
+ "name": "Treezor",
+ "country": "France",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service",
+  "Card Issuing"
+ ],
+ "ctype": [
+  "BaaS Provider",
+  "Card Issuer Processor",
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Treezor is a French Banking-as-a-Service pioneer founded in 2015 and licensed by the ACPR as an e-money institution since 2016 (the first French EMI authorised for all payment services), passported in 25 countries and a principal member of Mastercard. It powered fintechs such as Qonto, Lydia and Swile, processing over €120 billion of flows and issuing 7 million cards. Société Générale owned it from 2019 and sold 100% to French investment platform Shares in October 2026, which plans to combine accounts, cards and investments in white label. With one licence (France) it is not multi-jurisdiction. Treezor was fined €1 million by the ACPR earlier. No crypto services of Treezor itself were found.",
+  "fullName": "Treezor SAS",
+  "website": "https://www.treezor.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "ACPR"
+  ],
+  "area": {
+   "Europe": "France, Germany, Belgium, Netherlands, Italy"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "area"
+  ],
+  "pros": [
+   [
+    "BaaS pioneer",
+    "Powered Qonto, Lydia and Swile"
+   ],
+   [
+    "Card issuing",
+    "Principal Mastercard member"
+   ]
+  ],
+  "cons": [
+   [
+    "Ownership change",
+    "Sold by Société Générale to Shares in 2026"
+   ],
+   [
+    "Past ACPR fine",
+    "€1 million sanction"
+   ]
+  ],
+  "cards": [
+   "Mastercard",
+   "Visa"
+  ],
+  "founded": 2015,
+  "auth": [
+   "ACPR"
+  ],
+  "na": [
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Treezor: shaping BaaS in Europe (ACPR, 25 countries)",
+   "https://www.treezor.com/treezor-is-shaping-the-future-of-baas-in-europe/"
+  ],
+  [
+   "The Fintech Times: Shares acquires Treezor",
+   "https://thefintechtimes.com/shares-acquires-treezor-from-societe-generale-in-baas-expansion/"
+  ],
+  [
+   "Treezor: press kit (founded 2015, EMI 2016)",
+   "https://www.treezor.com/app/uploads/2023/05/TRZ_Dossier-presse_EN.pdf"
+  ],
+  [
+   "FF News: Treezor all payment services",
+   "https://ffnews.com/newsarticle/treezor-becomes-the-1st-french-electronic-money-institution-authorized-for-all-payment-services/"
+  ],
+  [
+   "MoneyVox: Treezor sale and €1m fine",
+   "https://www.moneyvox.fr/banque/actualites/107336/la-societe-generale-va-revendre-la-fintech-treezor-a-shares"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}
