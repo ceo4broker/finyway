@@ -63,7 +63,7 @@
    "FCA"
   ],
   "area": {
-   "Europe": "United Kingdom"
+   "Global": "Skrill and NETELLER wallets live in 130 countries"
   },
   "risk": "Medium risk",
   "aml": "Medium-High",
@@ -119,8 +119,16 @@
   [
    "Paysafe — iGaming payments in Brazil",
    "https://www.paysafe.com/ca-en/paysafegroup/news/detail/paysafe-expands-payment-options-business-to-brazil/"
+  ],
+  [
+   "Business Wire — Paysafe and CMC Markets (Skrill and Neteller in 130 countries), Sep 2025",
+   "https://www.businesswire.com/news/home/20250922900405/en"
+  ],
+  [
+   "Paysafe — Paysafe and Pay.com partnership (wallets live across 130 countries)",
+   "https://www.paysafe.com/gb-en/paysafegroup/news/detail/paysafe-and-paycom-launch-strategic-partnership/"
   ]
  ],
- "checked": "2026-12-09",
+ "checked": "2026-12-11",
  "affp": null
 }

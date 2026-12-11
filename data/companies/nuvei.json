@@ -62,7 +62,8 @@
    "FCA"
   ],
   "area": {
-   "North America": "Canada"
+   "North America": "Canada, United States",
+   "Global": "200+ markets via direct and partner acquiring"
   },
   "risk": "Medium risk",
   "aml": "Medium-High",
@@ -125,8 +126,16 @@
   [
    "Nuvei — online gaming payments",
    "https://www.nuvei.com/industries/online-gaming"
+  ],
+  [
+   "Nuvei — Global acquiring: 200+ global markets",
+   "https://nuvei.com/global-payment-solutions"
+  ],
+  [
+   "Nuvei — North America: local acquiring in the US and Canada",
+   "https://www.nuvei.com/event/regions/north-america"
   ]
  ],
- "checked": "2026-12-09",
+ "checked": "2026-12-11",
  "affp": null
 }
