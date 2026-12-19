@@ -35,7 +35,8 @@
    "Visa"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "FPS (Hong Kong)"
   ],
   "mobile": [
    "iOS",
@@ -106,6 +107,14 @@
   [
    "Statrys: ZA Bank business account",
    "https://www.statrys.com/blog/za-bank/review-za-bank"
+  ],
+  [
+   "HKSAR Government — Participating institutions in the FPS x PromptPay link",
+   "https://gia.info.gov.hk/general/202312/04/P2023120100528_441026_1_1701662567469.pdf"
+  ],
+  [
+   "ZA Bank — FPS guide",
+   "https://blog.za.group/en/article/FPS_Guide"
   ]
  ],
  "checked": "2026-12-09",
