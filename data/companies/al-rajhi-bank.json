@@ -37,7 +37,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "sarie"
   ],
   "features": [
    "ATM support",
@@ -112,6 +113,14 @@
   [
    "Al Rajhi Bank: strategic direction (group companies)",
    "https://www.alrajhibank.com.sa/ir25/context/strategic_direction.html"
+  ],
+  [
+   "Saudi Central Bank (SAMA) — sarie",
+   "https://www.sama.gov.sa/en-US/payment/Pages/Sarie.aspx"
+  ],
+  [
+   "Saudi Gazette — sarie supports all Saudi banks",
+   "https://saudigazette.com.sa/article/605960/BUSINESS/Saudi-Payments-launches-Instant-Payments-System-sarie"
   ]
  ],
  "checked": "2026-12-10",

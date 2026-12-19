@@ -35,7 +35,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Pix"
   ],
   "features": [
    "ATM support",
@@ -102,6 +103,14 @@
   [
    "Investidor10: Pan 3Q25 (32.5 million, consignado)",
    "https://investidor10.com.br/acoes/link_comunicado/BPAN4/25635"
+  ],
+  [
+   "Banco Central do Brasil — List of active Pix participants (13 May 2026)",
+   "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20260513.pdf"
+  ],
+  [
+   "Canaltech — banks offering Pix by proximity in Google Wallet",
+   "https://canaltech.com.br/mercado/quais-bancos-ja-aceitam-o-pix-por-aproximacao-veja-se-o-seu-esta-na-lista/"
   ]
  ],
  "checked": "2026-12-10",

@@ -38,7 +38,8 @@
    "American Express"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Pix"
   ],
   "features": [
    "ATM support",
@@ -112,6 +113,18 @@
   [
    "Alta Renda: Bradesco branches and profit",
    "https://altarendablog.com.br/?p=98093"
+  ],
+  [
+   "Banco Central do Brasil — List of active Pix participants (13 May 2026)",
+   "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20260513.pdf"
+  ],
+  [
+   "Tecnoblog — Pix launch: mandatory for institutions with 500k+ accounts (Itaú, Bradesco, Caixa, BB, Nubank, Inter, C6, PagSeguro; PicPay also)",
+   "https://tecnoblog.net/384393/pix-e-lancado-para-todos-os-clientes-de-bancos-e-fintechs-e-este-e-so-o-comeco/"
+  ],
+  [
+   "Canaltech — banks offering Pix by proximity in Google Wallet",
+   "https://canaltech.com.br/mercado/quais-bancos-ja-aceitam-o-pix-por-aproximacao-veja-se-o-seu-esta-na-lista/"
   ]
  ],
  "checked": "2026-12-10",

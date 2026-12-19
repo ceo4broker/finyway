@@ -37,7 +37,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NPP / PayID"
   ],
   "features": [
    "ATM support",
@@ -113,6 +114,14 @@
   [
    "ANZ: annual report 2026",
    "https://announcements.asx.com.au/asxpdf/20261109/pdf/076cgg1vdh0167.pdf"
+  ],
+  [
+   "ANZ — Make fast payments (Osko, PayID)",
+   "https://www.anz.com/institutional/solutions/payments-cash-management/make-fast-payments/"
+  ],
+  [
+   "AP+ — Institutions that offer NPP-enabled services",
+   "https://auspayplus.com.au/brands/nppa-find-an-institution"
   ]
  ],
  "checked": "2026-12-10",

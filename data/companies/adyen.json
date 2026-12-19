@@ -68,7 +68,7 @@
    "North America": "Canada, United States",
    "Australia and Oceania": "Australia, New Zealand"
   },
-  "risk": "Low risk",
+  "risk": "Medium risk",
   "aml": "Low",
   "unverified": [
    "cards",
@@ -129,6 +129,10 @@
   [
    "Adyen Docs — Classic platforms: supported countries",
    "https://docs.adyen.com/classic-platforms"
+  ],
+  [
+   "Adyen: Prohibited and Restricted Products and Services (licensed gambling, crypto exchanges, FX and CFD — restricted, allowed with extra documents)",
+   "https://www.adyen.com/legal/list-restricted-prohibited"
   ]
  ],
  "checked": "2026-12-11",

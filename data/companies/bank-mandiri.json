@@ -38,7 +38,8 @@
    "Japan Credit Bureau"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "BI-FAST"
   ],
   "features": [
    "ATM support",
@@ -108,6 +109,14 @@
   [
    "BCA Sekuritas: Livin' 41 million users",
    "https://bcasekuritas.co.id/en/latest-news/news/bank-mandiri-pengguna-aplikasi-livin-tembus-41-juta-per-juni-2026"
+  ],
+  [
+   "Bank Indonesia — List of BI-FAST participants (24 September 2026)",
+   "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/infrastruktur/Documents/List-Peserta-BI-FAST.pdf"
+  ],
+  [
+   "CNBC Indonesia — BI-FAST participants, batch 1 (BCA, Mandiri)",
+   "https://www.cnbcindonesia.com/tech/20220823182841-37-366046/mantap-makin-banyak-bank-peserta-transfer-murah-rp-2500"
   ]
  ],
  "checked": "2026-12-10",

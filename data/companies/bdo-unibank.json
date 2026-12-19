@@ -40,7 +40,9 @@
    "UnionPay"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "InstaPay",
+   "PESONet"
   ],
   "features": [
    "ATM support",
@@ -109,6 +111,18 @@
   [
    "Manila Bulletin: BDO H1 2026 (CEO Nestor Tan, SM group)",
    "https://mb.com.ph/2026/07/27/bdo-nets-41-billion-in-first-half-as-loan-expansion-counters-higher-provisions"
+  ],
+  [
+   "BDO — InstaPay participating banks (January 2025)",
+   "https://www.bdo.com.ph/content/dam/bdounibank/en-ph/mcg-digital-marketing/bdo-network-bank/pdfs/instapay-participating-banks-january-2025.pdf"
+  ],
+  [
+   "BDO — PESONet participating banks (January 2025)",
+   "https://bdo.com.ph/content/dam/bdounibank/en-ph/mcg-digital-marketing/bdo-network-bank/pdfs/pesonet-participating-banks-january-2025.pdf"
+  ],
+  [
+   "Metrobank — Fund transfer partners (InstaPay, PESONet)",
+   "https://www.metrobank.com.ph/articles/list-of-ft-partners"
   ]
  ],
  "checked": "2026-12-10",

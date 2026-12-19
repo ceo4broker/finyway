@@ -38,7 +38,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NIP (Nigeria)"
   ],
   "features": [
    "ATM support",
@@ -59,7 +60,7 @@
   "area": {
    "Africa": "Nigeria"
   },
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Low",
   "unverified": [
    "languages",
@@ -112,6 +113,14 @@
   [
    "BusinessDay: capital requirement",
    "https://businessday.ng/?p=1130519"
+  ],
+  [
+   "NIBSS — Who are the users of the NIP service (all CBN-licensed institutions)",
+   "https://contactcentre.nibss-plc.com.ng/support/solutions/articles/47001265114-who-are-the-users-of-the-nip-service-"
+  ],
+  [
+   "Leadership — NIBSS National Payment Stack early adopters (GTBank, Access Bank, Moniepoint)",
+   "https://leadership.ng/?p=671355"
   ]
  ],
  "checked": "2026-12-10",

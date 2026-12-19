@@ -35,7 +35,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NPP / PayID"
   ],
   "features": [
    "ATM support",
@@ -109,6 +110,14 @@
   [
    "ASX: regulatory matters 18 August 2026",
    "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vwcc915hyp1.pdf"
+  ],
+  [
+   "AP+ — Institutions that offer NPP-enabled services (Bendigo Bank a direct participant)",
+   "https://auspayplus.com.au/brands/nppa-find-an-institution"
+  ],
+  [
+   "InfoChoice — Which banks use Osko (includes Bendigo Bank)",
+   "https://www.infochoice.com.au/savings-accounts/which-banks-use-osko"
   ]
  ],
  "checked": "2026-12-10",

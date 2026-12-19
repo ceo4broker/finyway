@@ -38,7 +38,8 @@
    "American Express"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Bre-B"
   ],
   "features": [
    "ATM support",
@@ -111,6 +112,14 @@
   [
    "Forbes Colombia: outages and complaints",
    "https://forbes.co/tag/bancolombia"
+  ],
+  [
+   "La República — Bancolombia and Davivienda lead Bre-B volumes",
+   "https://www.larepublica.co/finanzas/bancolombia-y-davivienda-son-los-bancos-que-mas-dinero-mueven-a-traves-de-bre-b-4321886"
+  ],
+  [
+   "Bancolombia — Bre-B instant payments (Bancolombia, Davivienda, Nequi)",
+   "https://blog.bancolombia.com/educacion-financiera/pago-inmediato-bre-b/"
   ]
  ],
  "checked": "2026-12-10",

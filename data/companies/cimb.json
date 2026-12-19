@@ -41,7 +41,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "DuitNow"
   ],
   "features": [
    "ATM support",
@@ -110,6 +111,14 @@
   [
    "The Star: CIMB 3Q 2026",
    "https://www.thestar.com.my/business/business-news/2026/11/25/cimb-records-rm188bil-net-profit-in-3q-55c-divshare"
+  ],
+  [
+   "Bank Negara Malaysia — Malaysia–Singapore real-time payment linkage (DuitNow participants Maybank, CIMB)",
+   "https://www.bnm.gov.my/-/mysg-pmt-en"
+  ],
+  [
+   "ABS — PayNow–DuitNow FAQ",
+   "https://www.abs.org.sg/docs/library/paynow-duitnow-faq.pdf"
   ]
  ],
  "checked": "2026-12-10",

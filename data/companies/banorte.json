@@ -37,7 +37,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "SPEI"
   ],
   "features": [
    "ATM support",
@@ -111,6 +112,18 @@
   [
    "BMV: Banorte 3T26 report",
    "https://bmv.com.mx/docs-pub/infingps/gpsinfin_1601140_2026-03_2.pdf"
+  ],
+  [
+   "Banco de México — Institutions in the SPEI electronic payment receipt (CEP) service",
+   "https://www.banxico.org.mx/cep-scl/listaInstituciones.do"
+  ],
+  [
+   "Banco de México — SPEI participants (PDF)",
+   "https://www.banxico.org.mx/servicios/d/%7BC24C7DBC-9ABF-6F41-DA38-561CEB1401B3%7D.pdf"
+  ],
+  [
+   "SDP Noticias — banks affected by SPEI maintenance (BBVA, Banamex, Banorte)",
+   "https://www.sdpnoticias.com/negocios/bbva-banorte-bancoppel-los-bancos-que-suspendieron-transferencias-hoy/"
   ]
  ],
  "checked": "2026-12-10",

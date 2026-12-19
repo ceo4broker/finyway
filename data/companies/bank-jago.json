@@ -35,7 +35,8 @@
    "Visa"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "BI-FAST"
   ],
   "features": [
    "International Transfers"
@@ -100,6 +101,14 @@
   [
    "Bank Jago: 2025 results (Jago Dana Cepat)",
    "https://www.jago.com/en/media-center/press-release/consistent-growth-continues-in-2025-as-bank-jago-delivers-tangible-benefits-for-customer"
+  ],
+  [
+   "Bank Indonesia — List of BI-FAST participants (24 September 2026)",
+   "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/infrastruktur/Documents/List-Peserta-BI-FAST.pdf"
+  ],
+  [
+   "Kontan — BI-FAST participants, batch 3 (Bank Jago)",
+   "https://keuangan.kontan.co.id/news/ini-daftar-77-peserta-bi-fast-ada-25-tambahan-baru"
   ]
  ],
  "checked": "2026-12-10",

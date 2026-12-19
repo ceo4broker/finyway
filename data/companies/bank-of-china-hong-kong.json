@@ -39,7 +39,8 @@
    "UnionPay"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "FPS (Hong Kong)"
   ],
   "features": [
    "ATM support",
@@ -111,6 +112,14 @@
   [
    "The Asian Banker: BOCHK Global Remittance",
    "https://www.theasianbanker.com/updates-and-articles/what-the-best-retail-bank-is-doing-differently"
+  ],
+  [
+   "HKSAR Government — Participating banks and SVFs for the FPS 5th anniversary campaign",
+   "https://gia.info.gov.hk/general/202309/26/P2023092600313_433528_1_1695727011072.pdf"
+  ],
+  [
+   "HKMA — List of FPS participants at launch (17 Sep 2018)",
+   "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180917e3a1.pdf"
   ]
  ],
  "checked": "2026-12-10",

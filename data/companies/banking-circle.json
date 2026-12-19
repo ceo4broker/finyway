@@ -55,7 +55,7 @@
    "Asia": "Singapore",
    "Australia and Oceania": "Australia"
   },
-  "risk": "Low risk",
+  "risk": "Medium risk",
   "aml": "Low",
   "unverified": [
    "languages",
@@ -109,6 +109,14 @@
   [
    "CB Insights: Banking Circle (24 currencies, founded 2013)",
    "https://www.cbinsights.com/company/banking-circle"
+  ],
+  [
+   "Banking Circle: digital asset institutions — serves digital asset exchanges and stablecoin issuers",
+   "https://www.bankingcircle.com/digital-assets-institutions/"
+  ],
+  [
+   "AMF France: Banking Circle S.A. — MiCA CASP (from 15 Apr 2026)",
+   "https://www.amf-france.org/en/warnings/white-lists/casp/banking-circle-sa"
   ]
  ],
  "multi": true,
