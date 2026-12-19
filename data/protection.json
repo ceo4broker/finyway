@@ -121,6 +121,285 @@
         "South African Reserve Bank — CODI frequently asked questions",
         "https://www.resbank.co.za/en/home/what-we-do/Deposit-insurance/CODI-Frequently-Asked-Questions"
       ]
+    },
+    "MX": {
+      "name": "Instituto para la Protección al Ahorro Bancario (IPAB)",
+      "limit": "400,000 UDIS (about MX$3.5 million)",
+      "per": "per person per bank",
+      "note": "The peso amount changes daily with the UDI, an inflation-indexed unit published by Banco de México.",
+      "src": [
+        "CONDUSEF — Seguro de depósitos del IPAB",
+        "https://www.condusef.gob.mx/?idc=709&p=contenido"
+      ]
+    },
+    "MXS": {
+      "name": "Fondo de Protección de Sociedades Financieras Populares (PROSOFIPO)",
+      "limit": "25,000 UDIS (about MX$215,000)",
+      "per": "per person per Sofipo",
+      "src": [
+        "Expansión — Bancos vs fintechs: what happens to savings if they fail",
+        "https://expansion.mx/economia/2024/12/18/bancos-vs-fintechs-que-pasa-con-mis-ahorros-si-quiebran"
+      ]
+    },
+    "KR": {
+      "name": "Korea Deposit Insurance Corporation (KDIC)",
+      "limit": "₩100,000,000 (₩100 million)",
+      "per": "per depositor per financial institution, principal and interest",
+      "src": [
+        "Financial Services Commission — Maximum deposit protection of KRW100 million from 1 September 2025",
+        "https://fsc.go.kr/eng/pr010101/84977"
+      ]
+    },
+    "CN": {
+      "name": "Deposit Insurance Fund of China (People's Bank of China)",
+      "limit": "¥500,000 (RMB)",
+      "per": "per depositor per insured institution, principal and interest",
+      "src": [
+        "People's Bank of China — Deposit Insurance Regulation",
+        "https://camlmac.pbc.gov.cn/en/3688253/3689006/2025080817514348530/index.html"
+      ]
+    },
+    "TR": {
+      "name": "Savings Deposit Insurance Fund (TMSF)",
+      "limit": "₺1,200,000",
+      "per": "per person per bank",
+      "note": "This is the limit for 2026; TMSF revises it at the start of each year. It covers lira, foreign-currency and precious-metal deposits held at branches in Turkey.",
+      "src": [
+        "İşbank — Information about TMSF deposit insurance",
+        "https://www.isbank.com.tr/tmsf-hakkinda-bilgilendirme"
+      ]
+    },
+    "ID": {
+      "name": "Indonesia Deposit Insurance Corporation (LPS)",
+      "limit": "Rp2,000,000,000 (Rp2 billion)",
+      "per": "per depositor per bank, principal and interest",
+      "note": "A deposit is covered only if it is recorded in the bank's books and its interest rate does not exceed the LPS guarantee rate.",
+      "src": [
+        "Bisnis.com — LPS covers deposits up to Rp2 billion (3T conditions)",
+        "https://finansial.bisnis.com/read/20261203/90/2026674/bpr-bontang-bangkrut-cek-syarat-agar-tabungan-diganti-lps"
+      ]
+    },
+    "PH": {
+      "name": "Philippine Deposit Insurance Corporation (PDIC)",
+      "limit": "₱1,000,000",
+      "per": "per depositor per bank",
+      "src": [
+        "PDIC Memorandum No. 2025-01 — Increase in maximum deposit insurance coverage",
+        "https://www.robinsonsbank.com.ph/wp-content/uploads/2025/03/MEMORANDUM-NO.-2025-01-Increase-in-PDIC-Maximum-Deposit-Insurance-Coverage.pdf"
+      ]
+    },
+    "MY": {
+      "name": "Perbadanan Insurans Deposit Malaysia (PIDM)",
+      "limit": "RM250,000",
+      "per": "per depositor per member bank, principal and interest",
+      "note": "Islamic and conventional deposits are insured separately, each up to RM250,000.",
+      "src": [
+        "PIDM — How we protect you",
+        "https://pidm.gov.my/general/how-we-protect-you"
+      ]
+    },
+    "TH": {
+      "name": "Deposit Protection Agency (DPA)",
+      "limit": "฿1,000,000",
+      "per": "per depositor per financial institution",
+      "note": "Only Thai baht deposits are covered.",
+      "src": [
+        "Bangkok Bank — Deposit protection",
+        "https://www.bangkokbank.com/en/Personal/Tips-and-Insights/Save-and-Invest/Practical-advice-on-deposit-protection"
+      ]
+    },
+    "NG": {
+      "name": "Nigeria Deposit Insurance Corporation (NDIC)",
+      "limit": "₦5,000,000",
+      "per": "per depositor per institution",
+      "note": "This is the limit for deposit money banks. Microfinance banks, primary mortgage banks and payment service banks are covered up to ₦2,000,000.",
+      "src": [
+        "The Guardian Nigeria — NDIC coverage of up to ₦5 million",
+        "https://guardian.ng/?p=2926545"
+      ]
+    },
+    "NGM": {
+      "name": "Nigeria Deposit Insurance Corporation (NDIC)",
+      "limit": "₦2,000,000",
+      "per": "per depositor per institution",
+      "note": "Microfinance banks are covered up to ₦2,000,000; deposit money banks up to ₦5,000,000.",
+      "src": [
+        "The Guardian Nigeria — NDIC coverage of up to ₦5 million (₦2 million for microfinance banks)",
+        "https://guardian.ng/?p=2926545"
+      ]
+    },
+    "CO": {
+      "name": "Fondo de Garantías de Instituciones Financieras (Fogafín)",
+      "limit": "COP 50,000,000",
+      "per": "per person per registered institution",
+      "src": [
+        "Fogafín — ABC of the deposit insurance payment process",
+        "https://www.fogafin.gov.co/sites/default/files/2025-12/ABC%20del%20proceso%20de%20pago%20del%20seguro%20de%20dep%C3%B3sitos.pdf"
+      ]
+    },
+    "KZ": {
+      "name": "Kazakhstan Deposit Insurance Fund (KDIF)",
+      "limit": "₸20,000,000",
+      "per": "per depositor per bank, all deposits combined",
+      "note": "Within this total: up to ₸20 million on tenge savings deposits, ₸10 million on other tenge deposits and accounts, and ₸5 million on foreign-currency deposits.",
+      "src": [
+        "National Bank of Kazakhstan — Kazakhstan Deposit Insurance Fund",
+        "https://nationalbank.kz/en/news/dochernie-predpriyatiya/14"
+      ]
+    },
+    "KE": {
+      "name": "Kenya Deposit Insurance Corporation (KDIC)",
+      "limit": "KSh 500,000",
+      "per": "per depositor per member institution",
+      "src": [
+        "KDIC — Frequently asked questions",
+        "https://kdic.go.ke/faqs"
+      ]
+    },
+    "UA": {
+      "name": "Deposit Guarantee Fund of Ukraine",
+      "limit": "Full amount (during martial law)",
+      "per": "per depositor per bank",
+      "note": "While martial law is in force and for a period after it ends, the Fund repays deposits in full with no upper limit; after that the limit is UAH 600,000. Martial law is currently extended to 29 January 2027.",
+      "src": [
+        "SEB Ukraine — Deposit Guarantee Fund: amount of reimbursement",
+        "https://sebgroup.com/siteassets/sebgroup.com/about-seb/our-locations/international-offices/ukraine/guarantee-fund/6.2/about-gf-amount-030925.pdf"
+      ],
+      "short": "Full amount (during martial law)"
+    },
+    "GE": {
+      "name": "Deposit Insurance Agency of Georgia",
+      "limit": "GEL 50,000",
+      "per": "per depositor per bank",
+      "src": [
+        "Parliament of Georgia — Deposit Insurance Agency 2025 annual report (limit raised to GEL 50,000 from 1 April 2026)",
+        "https://www.parliament.ge/en/print/news/safinanso-sabiujeto-komitetma-depozitebis-dazghvevis-saagentos-2025-tslis-tsliuri-angarishi-moismina"
+      ]
+    },
+    "VN": {
+      "name": "Deposit Insurance of Vietnam (DIV)",
+      "limit": "₫125,000,000 (₫125 million)",
+      "per": "per depositor per insured institution, principal and interest",
+      "src": [
+        "Deposit Insurance of Vietnam — Coverage limit of VND 125 million",
+        "https://www.div.gov.vn/increasing-the-coverage-limit-the-impetus-for-the-development-of-the-banking-system-and-depositor-protection-en"
+      ]
+    },
+    "AR": {
+      "name": "Seguro de Depósitos S.A. (SEDESA)",
+      "limit": "ARS 50,000,000",
+      "per": "per person per institution",
+      "note": "Covers peso and foreign-currency deposits; this limit applies from 1 April 2026.",
+      "src": [
+        "Banco Central de la República Argentina — Communication A 8407",
+        "https://www.bcra.gob.ar/Pdfs/comytexord/A8407.pdf"
+      ]
+    },
+    "CL": {
+      "name": "State guarantee on deposits (General Banking Law)",
+      "limit": "Demand deposits in full; time deposits up to UF 200",
+      "per": "per individual per bank per calendar year",
+      "note": "Demand deposits (current and sight accounts) at banks are guaranteed in full. Time deposits and savings of individuals are guaranteed up to UF 200 per bank and UF 400 across all banks each calendar year.",
+      "src": [
+        "CMF Chile — State guarantee on deposits",
+        "https://www.cmfchile.cl/portal/principal/613/w3-propertyvalue-50162.html"
+      ],
+      "short": "Demand deposits in full; time deposits up to UF 200"
+    },
+    "PE": {
+      "name": "Fondo de Seguro de Depósitos (FSD)",
+      "limit": "S/ 125,100",
+      "per": "per depositor per member institution",
+      "note": "The limit is updated every quarter; S/ 125,100 applies from December 2026 to February 2027.",
+      "src": [
+        "El Peruano — SBS Circular F-619-2026 (December 2026 – February 2027)",
+        "https://busquedas.elperuano.pe/dispositivo/NL/2580851-1"
+      ]
+    },
+    "NZ": {
+      "name": "Depositor Compensation Scheme (DCS)",
+      "limit": "NZ$100,000",
+      "per": "per depositor per licensed deposit taker",
+      "src": [
+        "Reserve Bank of New Zealand — Depositor Compensation Scheme now in effect",
+        "https://www.rbnz.govt.nz/news-and-events/news/2025/07/depositor-compensation-scheme-now-in-effect"
+      ]
+    },
+    "SA": {
+      "name": "Depositors Protection Fund (Saudi Central Bank)",
+      "limit": "SAR 200,000",
+      "per": "per person per bank",
+      "src": [
+        "Saudi Central Bank rulebook — Depositors Protection Fund rules",
+        "https://rulebook.sama.gov.sa/en/node/8938"
+      ]
+    },
+    "RS": {
+      "name": "Deposit Insurance Agency of Serbia",
+      "limit": "€50,000",
+      "per": "per depositor per bank",
+      "note": "Dinar deposits are paid out in dinars, foreign-currency deposits in euros.",
+      "src": [
+        "Paragraf — new Law on Deposit Insurance (€50,000 per depositor per bank)",
+        "https://www.paragraf.rs/dnevne-vesti/130526/130526-vest6.html"
+      ]
+    },
+    "AM": {
+      "name": "Deposit Guarantee Fund of Armenia",
+      "limit": "AMD 16,000,000",
+      "per": "per depositor per bank",
+      "note": "AMD 16 million applies to dram deposits; foreign-currency deposits are covered up to AMD 7 million.",
+      "src": [
+        "Deposit Guarantee Fund of Armenia — Frequently asked questions",
+        "https://adgf.am/en/faq"
+      ]
+    },
+    "TW": {
+      "name": "Central Deposit Insurance Corporation (CDIC)",
+      "limit": "NT$3,000,000",
+      "per": "per depositor per insured institution, principal and interest",
+      "note": "Covers deposits in New Taiwan dollars and in foreign currencies.",
+      "src": [
+        "UOB Taiwan — Depositor rights (CDIC coverage)",
+        "https://www.uobgroup.com/tw/disclosure/depositor-rights.page"
+      ]
+    },
+    "PK": {
+      "name": "Deposit Protection Corporation (DPC)",
+      "limit": "PKR 1,000,000",
+      "per": "per depositor per bank",
+      "src": [
+        "Deposit Protection Corporation — FAQs for depositors",
+        "https://dpc.org.pk/FAQ-d.html"
+      ]
+    },
+    "BD": {
+      "name": "Deposit Protection Fund (Bangladesh Bank)",
+      "limit": "Tk 200,000",
+      "per": "per depositor per bank",
+      "src": [
+        "BSS News — Deposit Protection Ordinance 2025",
+        "https://www.bssnews.net/news/319657"
+      ]
+    },
+    "MA": {
+      "name": "Fonds Collectif de Garantie des Dépôts (FCGD)",
+      "limit": "MAD 80,000",
+      "per": "per depositor per bank",
+      "src": [
+        "Finances News Hebdo — Deposit guarantee fund (80,000 dirhams per depositor)",
+        "https://fnh.ma/article/actualite-financiere-maroc/fonds-de-garantie-des-depots-bancaires-la-societe-gestionnaire-deja-creee"
+      ]
+    },
+    "GI": {
+      "name": "Gibraltar Deposit Guarantee Scheme (GDGS)",
+      "limit": "£120,000",
+      "per": "per depositor per bank",
+      "note": "The limit was set at £120,000 in January 2026; before that it was the equivalent of €100,000. Deposits in other currencies are covered up to the equivalent amount.",
+      "src": [
+        "Gibraltar Gazette No. 5275, 8 January 2026 — Deposit Guarantee Scheme amendment",
+        "https://www.gibraltarlaws.gov.gi/uploads/legislations/financial-services/2019-26/2026=003.pdf"
+      ]
     }
   },
   "emoney": {
@@ -174,7 +453,34 @@
     "India": "IN",
     "Japan": "JP",
     "Brazil": "BR",
-    "South Africa": "ZA"
+    "South Africa": "ZA",
+    "Mexico": "MX",
+    "South Korea": "KR",
+    "China": "CN",
+    "Turkey": "TR",
+    "Indonesia": "ID",
+    "Philippines": "PH",
+    "Malaysia": "MY",
+    "Thailand": "TH",
+    "Nigeria": "NG",
+    "Colombia": "CO",
+    "Kazakhstan": "KZ",
+    "Kenya": "KE",
+    "Ukraine": "UA",
+    "Georgia": "GE",
+    "Vietnam": "VN",
+    "Argentina": "AR",
+    "Chile": "CL",
+    "Peru": "PE",
+    "New Zealand": "NZ",
+    "Saudi Arabia": "SA",
+    "Serbia": "RS",
+    "Armenia": "AM",
+    "Taiwan": "TW",
+    "Pakistan": "PK",
+    "Bangladesh": "BD",
+    "Morocco": "MA",
+    "Gibraltar": "GI"
   },
   "euro": [
     "Austria",
@@ -227,16 +533,75 @@
       "kind": "skip"
     },
     "187": {
-      "kind": "skip",
-      "why": "PicPay: wallet balance is a payment account — FGC coverage of the balance not verified"
+      "kind": "deposit",
+      "scheme": "BR",
+      "entity": "PicPay Bank – Banco Múltiplo S.A.",
+      "note": "The PicPay account balance is placed in CDBs issued by PicPay Bank, which are covered by the FGC.",
+      "src": [
+        "Seu Dinheiro — PicPay moves account balances to CDBs issued by PicPay Bank (FGC-covered)",
+        "https://www.seudinheiro.com/2022/nubank/apos-nubank-picpay-tambem-anuncia-mudancas-na-conta-veja-o-que-melhorou-o-que-piorou-e-compare-as-duas-julw"
+      ]
     },
     "302": {
       "kind": "skip",
-      "why": "PagBank: account balance coverage by FGC not verified"
+      "why": "PagBank: the account is a payment account; its yielding balance is invested in government bonds, not an FGC-covered deposit (only PagBank CDBs are covered)"
+    },
+    "539": {
+      "kind": "deposit",
+      "scheme": "MXS",
+      "ptype": "Sofipo deposit protection",
+      "entLabel": "Licensed Sofipo",
+      "note": "Klar operates as a Sofipo (popular financial company), not a bank, so its deposits are covered by PROSOFIPO rather than by the IPAB bank deposit insurance."
+    },
+    "581": {
+      "kind": "deposit",
+      "scheme": "MXS",
+      "ptype": "Sofipo deposit protection",
+      "entLabel": "Licensed Sofipo",
+      "note": "Stori operates as a Sofipo (popular financial company), not a bank, so its deposits are covered by PROSOFIPO rather than by the IPAB bank deposit insurance."
+    },
+    "201": {
+      "kind": "deposit",
+      "scheme": "NGM"
+    },
+    "203": {
+      "kind": "deposit",
+      "scheme": "NGM"
+    },
+    "545": {
+      "kind": "deposit",
+      "scheme": "CO",
+      "entity": "Nequi S.A. Compañía de Financiamiento",
+      "src": [
+        "Fogafín — Registered institutions (Nequi S.A. Compañía de Financiamiento listed)",
+        "https://www.fogafin.gov.co/que-es-el-seguro-de-depositos/entidades-inscritas",
+        "La República — Nequi to operate as a financing company from 1 September 2026; deposits backed by Fogafín",
+        "https://www.larepublica.co/finanzas/nequi-iniciara-operaciones-como-compania-de-financiamiento-a-partir-del-1-de-septiembre-4448388"
+      ]
+    },
+    "548": {
+      "kind": "deposit",
+      "scheme": "PE",
+      "entity": "Banco de Crédito del Perú (BCP)",
+      "note": "Yape balances are held in a BCP savings account (Cuenta Yape); deposits at BCP are covered by the FSD.",
+      "src": [
+        "BCP — Cuenta Yape (savings account; deposits covered by the Fondo de Seguro de Depósitos)",
+        "https://www.viabcp.com/cuentas/cuenta-ahorro-exp/cuenta-yape",
+        "Gestión — Yape users keep their money in a BCP savings account",
+        "https://gestion.pe/tu-dinero/finanzas-personales/yape-ahora-incentiva-a-usuarios-con-dni-a-abrir-cuentas-en-bcp-noticia/"
+      ]
+    },
+    "544": {
+      "kind": "skip",
+      "why": "Tenpo Bank Chile licensed in January 2026; which customer balances are already bank deposits not verified"
     },
     "549": {
-      "kind": "skip",
-      "why": "Caixa Econômica Federal: FGC membership not verified"
+      "kind": "deposit",
+      "scheme": "BR",
+      "src": [
+        "FGC — Associated institutions and conglomerates (includes Caixa Econômica Federal)",
+        "https://fgc.org.br/en/instituicoes-associadas-e-conglomerados"
+      ]
     }
   },
   "updated": "2026-12-11"

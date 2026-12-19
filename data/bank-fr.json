@@ -1,0 +1,549 @@
+{
+ "1": {
+  "desc": "Revolut Bank UAB est un établissement de crédit européen agréé, opérant en Lituanie, qui propose banque en ligne, comptes multidevises, virements internationaux, cartes de paiement, épargne, investissements et services financiers pour les entreprises."
+ },
+ "2": {
+  "desc": "Revolut est une super-application financière mondiale dont le siège est à Londres. Au Royaume-Uni, elle opère comme banque agréée et propose comptes multidevises, cartes, épargne, investissement, crypto et comptes professionnels."
+ },
+ "12": {
+  "desc": "N26 est une banque en ligne allemande disposant d'une licence bancaire complète, qui propose comptes courants mobiles, cartes de débit, épargne et investissement aux clients de tout l'EEE."
+ },
+ "21": {
+  "desc": "Vivid Money est une société de technologie financière basée au Luxembourg qui propose banque en ligne, sous-comptes multidevises, cashback et investissement aux particuliers et aux entreprises dans tout l'EEE."
+ },
+ "26": {
+  "desc": "Swissquote CH est un grand groupe bancaire suisse spécialisé dans les services financiers en ligne, le trading, le forex, la gestion automatisée (robo-advisor), les comptes multidevises et les services de cryptomonnaies."
+ },
+ "25": {
+  "desc": "Dukascopy Bank est une banque en ligne suisse innovante basée à Genève, qui propose trading sur internet et mobile, services bancaires et autres services financiers grâce à des technologies propriétaires."
+ },
+ "29": {
+  "desc": "Lunar est une banque digitale nordique qui propose des comptes personnels et professionnels pensés pour le mobile, des prêts, des investissements et l'achat-vente de cryptomonnaies, sans agences physiques."
+ },
+ "24": {
+  "desc": "ZEN.COM est un portefeuille numérique et une passerelle de paiement européens qui proposent comptes personnels et professionnels, fonctions multidevises, change sans frais et cashback immédiat sur les achats."
+ },
+ "20": {
+  "desc": "Bunq est une néobanque néerlandaise qui propose des comptes personnels et professionnels pensés pour le mobile, une épargne à haut rendement et des fonctions de banque durable dans tout l'Espace économique européen."
+ },
+ "11": {
+  "desc": "Wise est un fournisseur mondial de transferts d'argent et de comptes multidevises qui permet aux particuliers et aux entreprises de détenir, convertir et envoyer plus de 40 devises au taux de change moyen du marché."
+ },
+ "35": {
+  "desc": "Starling Bank est une banque en ligne britannique entièrement agréée qui propose des comptes personnels, joints et professionnels, ainsi que des prêts, des découverts et des dépenses à l'étranger sans frais."
+ },
+ "36": {
+  "desc": "First Direct est une banque de détail par téléphone et internet, division de HSBC UK Bank plc, qui sert principalement des clients au Royaume-Uni."
+ },
+ "34": {
+  "desc": "Monzo est une grande banque 100 % en ligne basée au Royaume-Uni, qui propose des comptes personnels, joints et professionnels via son application."
+ },
+ "30": {
+  "desc": "Tomorrow est une néobanque durable allemande qui propose des comptes courants et des cartes de débit pensés pour le mobile, et utilise les dépôts de ses clients uniquement pour financer la protection du climat et des projets durables."
+ },
+ "32": {
+  "desc": "Neon est une application bancaire mobile suisse indépendante qui propose des comptes du quotidien sans frais, une Mastercard et des fonctions d'investissement, en partenariat avec Hypothekarbank Lenzburg, qui détient les dépôts."
+ },
+ "40": {
+  "desc": "Santander UK est un grand prestataire de services financiers au Royaume-Uni, qui propose une large gamme de produits pour les particuliers et les entreprises, dont les comptes courants, les prêts immobiliers et la banque d'entreprise."
+ },
+ "31": {
+  "desc": "Yuh est une application financière suisse tout-en-un créée par Swissquote et PostFinance, qui propose banque du quotidien, comptes multidevises, épargne, prévoyance pilier 3a et investissement fractionné."
+ },
+ "33": {
+  "desc": "Kroo est une banque sociale en ligne britannique entièrement agréée qui propose un compte courant personnel sans frais avec des intérêts élevés intégrés, aucun frais à l'étranger et un engagement envers des causes sociales."
+ },
+ "28": {
+  "desc": "Blackcatcard est une solution de néobanque internationale émise par Papaya Ltd, qui propose banque mobile et en ligne, IBAN européens gratuits, cartes Mastercard et services crypto intégrés pour les particuliers et les entreprises."
+ },
+ "23": {
+  "desc": "Tide est une grande plateforme britannique de banque en ligne pour les entreprises, qui propose comptes courants, facturation, comptabilité et gestion des dépenses conçus pour les PME, les indépendants et les entrepreneurs individuels."
+ },
+ "22": {
+  "desc": "Qonto est une solution européenne de premier plan pour la gestion financière des entreprises, conçue exclusivement pour les PME et les indépendants, qui réunit compte professionnel, facturation, comptabilité et gestion des dépenses."
+ },
+ "27": {
+  "desc": "Plutus est une application financière Web3 qui réinvente les programmes de fidélité en associant fonctions bancaires classiques et blockchain, avec une carte de débit Visa et du cashback en crypto."
+ },
+ "100": {
+  "desc": "Chime est une fintech américaine, pas une banque : ses comptes courants et d'épargne sont détenus chez The Bancorp Bank, N.A. et Stride Bank, N.A., membres de la FDIC, et elle propose une carte de débit Visa et la carte de crédit garantie Secured Chime Visa.",
+  "pros": [
+   [
+    "Aucun frais de tenue de compte",
+    "Pas de frais mensuels obligatoires"
+   ]
+  ],
+  "cons": [
+   [
+    "Virements internationaux coûteux",
+    "Comptes réservés aux États-Unis ; pas de virements internationaux"
+   ]
+  ]
+ },
+ "101": {
+  "desc": "Varo Bank est une banque nationale américaine accessible par application : compte courant sans frais mensuels ni frais de découvert, compte d'épargne à haut rendement, avances Varo Advance, ligne de crédit Varo Line of Credit et carte garantie Varo Believe pour se constituer un historique de crédit. En 2020, Varo est devenue la première fintech grand public américaine à obtenir de l'OCC une licence de banque nationale complète ; les dépôts sont assurés par la FDIC.",
+  "pros": [
+   [
+    "Aucun frais de tenue de compte",
+    "Ni frais mensuels, ni frais de découvert, ni solde minimum"
+   ],
+   [
+    "Épargne à haut rendement",
+    "Jusqu'à 3,75 % sur l'épargne avec un dépôt de salaire éligible"
+   ]
+  ],
+  "cons": [
+   [
+    "Frais sur les avances",
+    "Varo Advance et la ligne de crédit facturent un forfait par avance"
+   ]
+  ]
+ },
+ "102": {
+  "desc": "SoFi Bank, N.A. est une banque nationale américaine, membre de la FDIC. SoFi Checking and Savings n'a pas de frais mensuels ; SoFi propose aussi l'investissement (y compris la crypto), des cartes de crédit, le refinancement de prêts personnels et étudiants, des prêts immobiliers et des assurances.",
+  "pros": [
+   [
+    "Épargne à haut rendement",
+    "Taux d'épargne avec dépôt de salaire éligible, sans frais mensuels"
+   ],
+   [
+    "Aucun frais de tenue de compte",
+    "Pas de frais mensuels sur SoFi Checking and Savings"
+   ]
+  ],
+  "cons": [
+   [
+    "Virements internationaux coûteux",
+    "Frais sur les virements sortants, les virements instantanés et les transferts internationaux"
+   ]
+  ]
+ },
+ "103": {
+  "desc": "Current est une application bancaire américaine d'une fintech (pas une banque) : compte de dépenses avec carte de débit Visa, découvert sans frais, Savings Pods, avance sur salaire jusqu'à 1 000 $, carte de crédit garantie Build et achat-vente de crypto. Les comptes et cartes sont fournis par Cross River Bank, membre de la FDIC ; l'avance sur salaire est proposée par Finco Advance LLC ; la crypto fonctionne avec Zero Hash.",
+  "pros": [
+   [
+    "Découvert sans frais",
+    "Découvert gratuit pour les membres éligibles"
+   ],
+   [
+    "Crypto dans la même appli",
+    "Achat et vente de crypto sans frais de transaction au-delà de l'écart de prix"
+   ]
+  ],
+  "cons": [
+   [
+    "Pas une banque",
+    "Les dépôts sont chez Cross River Bank ; protection FDIC indirecte seulement sous conditions"
+   ]
+  ]
+ },
+ "104": {
+  "desc": "Mercury est une fintech américaine pour les startups et les entreprises, pas une banque : les dépôts sont détenus chez Choice Financial Group et Column N.A., membres de la FDIC. L'offre de base est gratuite ; Plus coûte 29,90 $ et Pro 299 $ par mois. Les virements nationaux et les virements internationaux en USD sont gratuits ; les virements dans une autre devise ont des frais de conversion de 1 %.",
+  "pros": [
+   [
+    "Aucun frais de tenue de compte",
+    "Offre de base gratuite avec virements nationaux gratuits"
+   ],
+   [
+    "Virements internationaux rapides",
+    "Virements internationaux en USD gratuits"
+   ]
+  ],
+  "cons": [
+   [
+    "Virements internationaux coûteux",
+    "Frais de conversion de 1 % sur les virements hors USD"
+   ]
+  ]
+ },
+ "105": {
+  "desc": "Novo est une plateforme bancaire américaine pour les petites entreprises, pas une banque : les comptes sont fournis par Middlesex Federal Savings, F.A., membre de la FDIC, avec une carte de débit Mastercard et sans frais mensuels.",
+  "pros": [
+   [
+    "Aucun frais de tenue de compte",
+    "Pas de frais mensuels"
+   ]
+  ]
+ },
+ "106": {
+  "desc": "Relay est une plateforme bancaire américaine pour les petites entreprises : jusqu'à 20 comptes courants (50 avec Scale), cartes de débit et de crédit Visa, facturation, paiement de factures et intégrations comptables. Offres : Starter (0 $), Grow (30 $ par mois) et Scale (90 $ par mois). Les services bancaires sont fournis par Thread Bank, membre de la FDIC, avec une couverture FDIC jusqu'à 3 millions $ via un réseau de banques ; les paiements internationaux passent par Community Federal Savings Bank et Nium.",
+  "pros": [
+   [
+    "Aucun frais de tenue de compte",
+    "L'offre Starter n'a pas de frais mensuels"
+   ],
+   [
+    "Virements internationaux rapides",
+    "Virements internationaux par réseaux locaux dès 1,50 $ avec Scale"
+   ]
+  ],
+  "cons": [
+   [
+    "Frais cachés",
+    "Les virements SWIFT coûtent 20 à 25 $ selon l'offre"
+   ]
+  ]
+ },
+ "107": {
+  "desc": "Found est une application bancaire américaine pour les dirigeants de petites entreprises — entrepreneurs individuels, LLC, S-Corp et C-Corp — avec comptabilité, estimation des impôts et facturation intégrées. L'offre de base n'a pas de frais mensuels ; Found Plus coûte 35 $ et Found Pro 80 $ par mois. Les services bancaires sont fournis par Lead Bank, membre de la FDIC, qui émet aussi la carte de débit Mastercard Business.",
+  "pros": [
+   [
+    "Aucun frais de tenue de compte",
+    "L'offre de base n'a pas de frais mensuels"
+   ],
+   [
+    "Outils de gestion des dépenses",
+    "Comptabilité, estimation des impôts et facturation dans une seule appli"
+   ]
+  ],
+  "cons": [
+   [
+    "Pas une banque",
+    "Les dépôts sont chez Lead Bank"
+   ]
+  ]
+ },
+ "108": {
+  "desc": "Bluevine est une plateforme américaine de comptes et de crédit pour les petites entreprises, les indépendants et les cabinets comptables : offres Standard (sans frais mensuels), Plus et Premier avec intérêts sur le solde, carte Business Debit Mastercard, paiement de factures, paiements internationaux et ligne de crédit jusqu'à 250 000 $ émise par Celtic Bank. Les services bancaires sont fournis par Coastal Community Bank, membre de la FDIC, avec une couverture FDIC jusqu'à 3 millions $ via des banques partenaires.",
+  "pros": [
+   [
+    "Aucun frais de tenue de compte",
+    "L'offre Standard n'a pas de frais mensuels"
+   ],
+   [
+    "Épargne à haut rendement",
+    "Jusqu'à 3,3 % de rendement annuel avec Plus et Premier"
+   ]
+  ],
+  "cons": [
+   [
+    "Paiements internationaux limités",
+    "Paiements internationaux réservés aux entreprises enregistrées aux États-Unis dont les dirigeants résident dans certains pays"
+   ]
+  ]
+ },
+ "109": {
+  "desc": "Lili est une application bancaire américaine pour les dirigeants de petites entreprises : compte courant avec carte de débit Visa, épargne rémunérée, comptabilité intelligente, outils fiscaux et facturation (offres Smart et Premium), Express ACH, virements nationaux et internationaux pour les LLC, sociétés et partnerships. Offres : Core (gratuite), Pro (15 $), Smart (35 $) et Premium (55 $) par mois. Les services bancaires sont fournis par Sunrise Banks, N.A., membre de la FDIC ; les virements passent par Column Bank.",
+  "pros": [
+   [
+    "Aucun frais de tenue de compte",
+    "L'offre Core n'a pas de frais mensuels"
+   ],
+   [
+    "Épargne à haut rendement",
+    "Jusqu'à 4,00 % sur les soldes élevés"
+   ]
+  ],
+  "cons": [
+   [
+    "Offres payantes pour les outils fiscaux",
+    "La préparation des impôts et la facturation exigent Smart ou Premium"
+   ]
+  ]
+ },
+ "110": {
+  "desc": "Brex est une plateforme américaine de gestion des dépenses pour les startups, les entreprises de taille moyenne et les grands groupes : cartes d'entreprise, banque professionnelle, gestion des dépenses, paiement de factures, voyages et paiements mondiaux dans plus de 120 pays. Brex est une fintech, pas une banque : le compte courant est proposé par Column N.A., la gestion de trésorerie par Brex Treasury LLC (membre FINRA/SIPC), et la carte de crédit Brex Mastercard Corporate est émise par Emigrant Bank, Fifth Third Bank ou Airwallex (Netherlands) B.V. Brex appartient désormais à Capital One.",
+  "pros": [
+   [
+    "Couverture FDIC jusqu'à 6 M$",
+    "Assurance FDIC supplémentaire via des banques partenaires"
+   ],
+   [
+    "Dépenses mondiales",
+    "Disponible dans plus de 120 pays"
+   ]
+  ],
+  "cons": [
+   [
+    "Pas une banque",
+    "Comptes et cartes reposent sur des banques partenaires"
+   ]
+  ]
+ },
+ "111": {
+  "desc": "Ramp est une plateforme américaine d'automatisation financière pour les startups, les PME, les entreprises de taille moyenne et les grands groupes : cartes d'entreprise Visa avec cashback, gestion des dépenses, paiement de factures, achats et voyages. Offres : Free (0 $), Plus (15 $ par utilisateur et par mois) et Enterprise. Ramp n'est pas une banque : la carte Corporate est émise par Celtic Bank et Column N.A., la carte Commercial par Sutton Bank ; les dépôts sont chez First Internet Bank of Indiana (FDIC).",
+  "pros": [
+   [
+    "Aucun frais de tenue de compte",
+    "Offre gratuite avec cartes illimitées"
+   ],
+   [
+    "Cashback et récompenses",
+    "Cashback sur les dépenses par carte"
+   ]
+  ],
+  "cons": [
+   [
+    "Offre payante par utilisateur",
+    "Plus coûte 15 $ par utilisateur et par mois"
+   ]
+  ]
+ },
+ "112": {
+  "desc": "Monese est un compte d'argent mobile pour les résidents du Royaume-Uni et de 31 pays de l'EEE : comptes personnels, joints et professionnels avec carte de débit Mastercard, cagnottes d'épargne, transferts vers plus de 30 pays et une avance de 50 £. Monese Ltd est réglementée par la FCA au Royaume-Uni ; les comptes EEE sont fournis par PPS EU SA sous la supervision de la Banque nationale de Belgique. Monese a été rachetée par Pockit en 2024.",
+  "pros": [
+   [
+    "Aucuns frais de tenue de compte",
+    "Formules dès 0 £ par mois"
+   ],
+   [
+    "Virements internationaux rapides",
+    "Transferts vers plus de 30 pays"
+   ]
+  ],
+  "cons": [
+   [
+    "Pannes du partenaire",
+    "En décembre 2026, un bandeau signalait des problèmes techniques d'un partenaire bancaire touchant les connexions, les paiements par carte et les virements"
+   ],
+   [
+    "Changement de propriétaire",
+    "Rachetée par Pockit en 2024 après de lourdes pertes"
+   ]
+  ]
+ },
+ "113": {
+  "desc": "Curve est une carte qui réunit vos autres cartes bancaires en une seule Mastercard, avec des économies de change à l'étranger et la possibilité de changer la carte débitée après un achat. Curve UK Limited est un établissement de monnaie électronique agréé par la FCA ; Curve Europe UAB détient une licence de monnaie électronique de la Banque de Lituanie ; Curve Credit Limited propose Curve Flex au Royaume-Uni.",
+  "pros": [
+   [
+    "Cartes virtuelles instantanées",
+    "Une seule carte pour toutes vos autres cartes"
+   ],
+   [
+    "Virements internationaux rapides",
+    "Frais de change réduits pour payer à l'étranger"
+   ]
+  ],
+  "cons": []
+ },
+ "114": {
+  "desc": "Chase UK est la banque britannique sur application de J.P. Morgan : compte courant, Chase Saver et épargne régulière, arrondis, carte de crédit et J.P. Morgan Personal Investing, sans frais sur les paiements par carte à l'étranger. Chase est un nom commercial de J.P. Morgan Europe Limited, agréée par la PRA et réglementée par la FCA et la PRA ; les dépôts sont protégés par le FSCS.",
+  "pros": [
+   [
+    "Aucuns frais de tenue de compte",
+    "Pas de frais mensuels"
+   ],
+   [
+    "Cashback et récompenses",
+    "Arrondis et bonus d'épargne"
+   ]
+  ],
+  "cons": [
+   [
+    "Restrictions strictes sur les cryptos",
+    "Les paiements vers les plateformes crypto sont bloqués"
+   ]
+  ]
+ },
+ "115": {
+  "desc": "Atom bank est une banque britannique sur application pour l'épargne, les prêts immobiliers et les prêts aux entreprises : Cash ISA, épargne disponible ou à terme, prêts immobiliers résidentiels et commerciaux, prêts professionnels. Agréée par la PRA et réglementée par la FCA et la PRA ; les dépôts éligibles sont protégés par le FSCS.",
+  "pros": [
+   [
+    "Rendement d'épargne élevé",
+    "Épargne disponible, à terme et ISA dans une seule application"
+   ]
+  ],
+  "cons": [
+   [
+    "Virements internationaux coûteux",
+    "Ni compte courant ni carte : uniquement épargne, prêts immobiliers et prêts aux entreprises"
+   ]
+  ]
+ },
+ "116": {
+  "desc": "Zopa Bank est une banque numérique britannique : compte courant Biscuit, Smart Saver et épargne à terme, ISA espèces et actions, prêts personnels, carte de crédit et financement automobile. Réglementée par la PRA et la FCA ; dépôts protégés par le FSCS jusqu'à 120 000 £.",
+  "pros": [
+   [
+    "Rendement d'épargne élevé",
+    "Smart Saver, épargne à terme et ISA"
+   ],
+   [
+    "Aucuns frais de tenue de compte",
+    "Compte courant sans frais mensuels"
+   ]
+  ],
+  "cons": []
+ },
+ "117": {
+  "desc": "Allica Bank est une banque britannique pour les PME établies, basée à Londres et à Milton Keynes. Son Business Rewards Account n'a ni frais mensuels ni frais sur les paiements bancaires, avec une carte Visa à débit différé offrant jusqu'à 1,5 % de cashback, une cagnotte d'épargne disponible et un chargé de relation dédié au Royaume-Uni ; elle propose aussi des prêts immobiliers commerciaux, des prêts professionnels, des découverts et de l'épargne. Elle est agréée par la PRA et réglementée par la FCA et la PRA ; les dépôts sont protégés par le FSCS.",
+  "pros": [
+   [
+    "Aucuns frais de tenue de compte",
+    "Ni frais mensuels ni frais sur les paiements"
+   ],
+   [
+    "Conseiller personnel",
+    "Chargé de relation dédié au Royaume-Uni"
+   ]
+  ],
+  "cons": [
+   [
+    "Entreprises établies uniquement",
+    "Sociétés immatriculées depuis au moins 12 mois ; les meilleurs taux exigent un solde de 50 000 £"
+   ],
+   [
+    "Ni espèces ni chèques",
+    "Les dépôts d'espèces et de chèques ne sont pas acceptés"
+   ]
+  ]
+ },
+ "118": {
+  "desc": "Zempler Bank, anciennement Cashplus, est une banque britannique pour les petites entreprises et les indépendants : Business Go (gratuit), Business Extra (9 £ par mois) et Business Pro (19 £ par mois), ainsi que les comptes courants personnels Freedom et Activeplus. Agréée par la PRA et réglementée par la FCA et la PRA ; les dépôts éligibles sont protégés par le FSCS jusqu'à 120 000 £.",
+  "pros": [
+   [
+    "Aucuns frais de tenue de compte",
+    "Le compte Business Go est sans frais mensuels"
+   ]
+  ],
+  "cons": []
+ },
+ "119": {
+  "desc": "ANNA Money est un compte professionnel et une application de gestion administrative au Royaume-Uni pour les indépendants, freelances, startups, sociétés à responsabilité limitée et bailleurs. Les cartes sont émises par PayrNet, établissement de monnaie électronique agréé par la FCA ; certains comptes sont fournis par Griffin Bank. Formules mensuelles : Free, Grow (12,90 £ HT), Business (22,90 £ HT) et Big Business (59,90 £ HT).",
+  "pros": [
+   [
+    "Aucuns frais de tenue de compte",
+    "Formule gratuite disponible"
+   ]
+  ],
+  "cons": []
+ },
+ "120": {
+  "desc": "Countingup est un compte courant professionnel au Royaume-Uni avec comptabilité intégrée pour les indépendants et les sociétés à responsabilité limitée. Les comptes sont fournis par Griffin Bank (PRA et FCA) ; certains clients détiennent des comptes de monnaie électronique chez PrePay Technologies. Les formules coûtent 5 £, 12 £ ou 20 £ par mois selon les encaissements mensuels.",
+  "pros": [
+   [
+    "Gestion des dépenses",
+    "Tenue de comptes et facturation intégrées au compte"
+   ]
+  ],
+  "cons": [
+   [
+    "Frais cachés",
+    "Le prix mensuel augmente avec le montant encaissé"
+   ]
+  ]
+ },
+ "121": {
+  "desc": "Mettle est un compte professionnel gratuit de NatWest pour les indépendants et les sociétés à responsabilité limitée du Royaume-Uni comptant jusqu'à deux propriétaires, avec le logiciel comptable FreeAgent inclus ; Mettle+ coûte 4 £ par mois. Les comptes bancaires sont fournis par National Westminster Bank plc (protégés par le FSCS) ; certains comptes de monnaie électronique par PPS (Prepay Technologies Ltd).",
+  "pros": [
+   [
+    "Aucuns frais de tenue de compte",
+    "Compte professionnel gratuit avec logiciel comptable"
+   ]
+  ],
+  "cons": [
+   [
+    "Pas d'ouverture à distance",
+    "Réservé aux entreprises britanniques dont les propriétaires sont résidents fiscaux au Royaume-Uni"
+   ]
+  ]
+ },
+ "122": {
+  "desc": "Payoneer est une plateforme de paiements transfrontaliers pour les freelances, les vendeurs en ligne et les entreprises : elle encaisse les paiements des marketplaces et des clients, conserve des soldes en plusieurs devises et émet des cartes Mastercard. C'est un transmetteur de fonds agréé aux États-Unis, un établissement de monnaie électronique dans l'EEE (Banque centrale d'Irlande) et au Royaume-Uni (FCA), avec des licences en Australie, à Hong Kong, au Japon, à Singapour et en Inde.",
+  "pros": [
+   [
+    "Comptes multidevises",
+    "Recevez et conservez des soldes en plusieurs devises"
+   ],
+   [
+    "Virements internationaux rapides",
+    "Paiements vers 200 pays et territoires"
+   ]
+  ],
+  "cons": [
+   [
+    "Frais cachés",
+    "Plusieurs frais pour recevoir, convertir et retirer des fonds"
+   ]
+  ]
+ },
+ "123": {
+  "desc": "Airwallex est une plateforme mondiale de comptes professionnels et de paiements fondée à Melbourne en 2015 : comptes multidevises, change, cartes, paiements en ligne et API. Elle déclare détenir 80 licences, dont des AFSL de l'ASIC en Australie, une licence de monnaie électronique de la FCA au Royaume-Uni, une licence de Major Payment Institution de la MAS à Singapour et des licences de transmetteur de fonds aux États-Unis.",
+  "pros": [
+   [
+    "Comptes multidevises",
+    "Comptes professionnels dans de nombreuses devises"
+   ],
+   [
+    "Virements internationaux rapides",
+    "Virements mondiaux via les réseaux de paiement locaux"
+   ]
+  ],
+  "cons": []
+ },
+ "124": {
+  "desc": "Paysera est un établissement de monnaie électronique lituanien qui propose des comptes personnels et professionnels avec IBAN, des cartes de paiement, du change, des virements et l'encaissement pour les boutiques en ligne. Paysera LT, UAB a reçu en 2012 la licence de monnaie électronique n° 1 de la Banque de Lituanie et peut fournir des services de paiement dans toute l'UE.",
+  "pros": [
+   [
+    "Comptes professionnels et personnels",
+    "Comptes IBAN pour particuliers et entreprises"
+   ],
+   [
+    "Agréé depuis 2012",
+    "La première licence de monnaie électronique délivrée en Lituanie"
+   ]
+  ],
+  "cons": [
+   [
+    "Amende du régulateur",
+    "En 2025, la Banque de Lituanie a infligé à Paysera LT une amende de 362 000 € pour ne pas avoir exécuté à temps ses instructions contraignantes"
+   ]
+  ]
+ },
+ "125": {
+  "desc": "Skrill est un portefeuille numérique de Paysafe pour les paiements en ligne, les transferts internationaux, les dépôts sur des sites de paris, de forex et de jeux, et l'achat et la vente de cryptos. Skrill Limited (FRN 900001) est agréée par la FCA comme établissement de monnaie électronique et enregistrée comme entreprise de cryptoactifs.",
+  "pros": [
+   [
+    "Crypto dans le portefeuille",
+    "Achetez, vendez et retirez des cryptos"
+   ],
+   [
+    "Virements internationaux rapides",
+    "Envoyez de l'argent à l'étranger depuis le portefeuille"
+   ]
+  ],
+  "cons": [
+   [
+    "Frais cachés",
+    "Des frais de conversion et de retrait s'appliquent (voir la page des frais)"
+   ]
+  ]
+ },
+ "126": {
+  "desc": "Neteller est un portefeuille numérique de Paysafe pour les paiements en ligne, les dépôts de jeux et de trading, les transferts internationaux vers des comptes bancaires et l'achat et la vente de cryptos, avec les cartes Net+. Paysafe Financial Services Limited (FRN 900015) est agréée par la FCA comme établissement de monnaie électronique ; Neteller est aussi enregistré auprès du FINTRAC au Canada. Non disponible aux États-Unis.",
+  "pros": [
+   [
+    "Crypto dans le portefeuille",
+    "Achetez et vendez des cryptos"
+   ]
+  ],
+  "cons": [
+   [
+    "Non disponible aux États-Unis",
+    "Les clients américains sont redirigés vers Skrill"
+   ]
+  ]
+ },
+ "127": {
+  "desc": "PayPal est un portefeuille numérique mondial et un réseau de paiement en ligne pour les consommateurs et les commerçants dans environ 200 marchés : paiement en ligne, paiements entre particuliers, facturation et traitement pour les commerçants (dont Braintree et Venmo aux États-Unis). Aux États-Unis, PayPal, Inc. est un transmetteur de fonds agréé (NMLS 910457) ; depuis mai 2026, les services crypto sont fournis par PayPal Digital, Inc., qui permet aux titulaires de comptes personnels d'acheter, vendre, détenir et transférer des cryptos et le stablecoin PYUSD vers des portefeuilles externes (jusqu'à 25 000 $ par semaine). En Europe, PayPal (Europe) S.à r.l. et Cie, S.C.A. est une banque luxembourgeoise supervisée par la CSSF ; PayPal UK Ltd est un établissement de monnaie électronique agréé par la FCA.",
+  "pros": [
+   [
+    "Portée mondiale",
+    "Accepté par des millions de commerçants dans environ 200 marchés"
+   ],
+   [
+    "Crypto dans le portefeuille",
+    "Achetez, vendez, détenez et envoyez des cryptos et du PYUSD (États-Unis)"
+   ]
+  ],
+  "cons": [
+   [
+    "Frais cachés",
+    "Les frais de conversion et les frais commerçants sont relativement élevés"
+   ],
+   [
+    "Blocages de compte",
+    "Les comptes et les fonds peuvent être limités ou bloqués pendant les vérifications"
+   ]
+  ]
+ }
+}
