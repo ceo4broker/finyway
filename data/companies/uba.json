@@ -39,7 +39,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NIP (Nigeria)"
   ],
   "features": [
    "ATM support",
@@ -62,7 +63,7 @@
    "Europe": "United Kingdom, France",
    "North America": "United States"
   },
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Low",
   "unverified": [
    "languages",
@@ -115,6 +116,14 @@
   [
    "ThisDay: UBA Euromoney 2026",
    "https://www.thisdaylive.com/2026/07/28/uba-wins-nigerias-best-esg-retail-bank-awards-at-2026-euromoney-awards/"
+  ],
+  [
+   "NIBSS — Who are the users of the NIP service (all CBN-licensed institutions)",
+   "https://contactcentre.nibss-plc.com.ng/support/solutions/articles/47001265114-who-are-the-users-of-the-nip-service-"
+  ],
+  [
+   "Leadership — NIBSS National Payment Stack early adopters (GTBank, Access Bank, Moniepoint)",
+   "https://leadership.ng/?p=671355"
   ]
  ],
  "checked": "2026-12-10",

@@ -63,7 +63,7 @@
   "area": {
    "Europe": "France"
   },
-  "risk": "Medium risk",
+  "risk": "High risk",
   "aml": "Medium-Low",
   "unverified": [
    "languages",
@@ -116,6 +116,10 @@
   [
    "Worldline: compliance (DNB)",
    "https://worldline.com/en/home/main-navigation/how-we-work/compliance"
+  ],
+  [
+   "Worldline: Acquiring for Regulated Business (online gaming, forex, cryptocurrency)",
+   "https://worldline.com/en/home/main-navigation/solutions/merchants/acquiring-for-regulated-business.html"
   ]
  ],
  "checked": "2026-12-09",

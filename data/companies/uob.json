@@ -44,7 +44,9 @@
    "UnionPay"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "FAST (Singapore)",
+   "PayNow"
   ],
   "features": [
    "ATM support",
@@ -118,6 +120,14 @@
   [
    "The Asian Banker: UOB wealth target",
    "https://www.theasianbanker.com/updates-and-articles/uob-targets-fee-led-growth-as-citi-integration-yields-8-5-million-asean-customers"
+  ],
+  [
+   "ABS — FAST participating banks (fact sheet, 7 July 2026)",
+   "https://abs.org.sg/docs/library/2026-07-07-fast-fact-sheet.pdf"
+  ],
+  [
+   "IRAS — Banks in Singapore that offer PayNow",
+   "https://www.iras.gov.sg/docs/default-source/uploadedfiles/pdf/paynow-participating-banks.pdf"
   ]
  ],
  "checked": "2026-12-10",

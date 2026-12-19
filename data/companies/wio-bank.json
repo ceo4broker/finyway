@@ -35,7 +35,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Aani"
   ],
   "mobile": [
    "iOS",
@@ -109,6 +110,14 @@
   [
    "Kredit.ae: Wio debit card (Mastercard)",
    "https://kredit.ae/credit-cards/wio-debit-card/details"
+  ],
+  [
+   "Al Etihad Payments — Aani participants",
+   "https://aep.ae/en/services/"
+  ],
+  [
+   "Emirates 24|7 — Aani participant list",
+   "https://www.emirates247.com/uae-guide/aani-uae-how-to-send-money-instantly-using-just-a-phone-number/2778"
   ]
  ],
  "checked": "2026-12-09",

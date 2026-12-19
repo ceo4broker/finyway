@@ -38,7 +38,8 @@
    "Japan Credit Bureau"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Zengin"
   ],
   "features": [
    "ATM support",
@@ -112,6 +113,14 @@
   [
    "SMFG: Trunk business service",
    "https://www.smfg.co.jp/english/investor/library/annual/fy2024e_f01_pdf/fy2024e_f01_11.pdf"
+  ],
+  [
+   "Japanese Bankers Association — member banks list (2026)",
+   "https://www.zenginkyo.or.jp/hosho/member-list/"
+  ],
+  [
+   "Business Insider Japan — almost all Japanese financial institutions are connected to the Zengin System",
+   "https://www.businessinsider.jp/post-258193"
   ]
  ],
  "checked": "2026-12-10",

@@ -67,7 +67,7 @@
   "na": [
    "Authorities"
   ],
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Medium-High",
   "unverified": [
    "languages",
@@ -120,6 +120,10 @@
   [
    "Business Wire: Square Checking and Savings",
    "https://www.businesswire.com/news/home/20250429680286/en"
+  ],
+  [
+   "Square: Prohibited goods and services (betting and gambling unsupported)",
+   "https://squareup.com/help/us/en/article/5089-prohibited-goods-and-services-with-square-point-of-sale"
   ]
  ],
  "checked": "2026-12-09",

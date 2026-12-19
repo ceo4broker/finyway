@@ -36,7 +36,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NPP / PayID"
   ],
   "mobile": [
    "iOS",
@@ -101,6 +102,14 @@
   [
    "The Adviser: Up operates under Bendigo's licence",
    "https://www.theadviser.com.au/breaking-news/38372-new-digital-banking-alternative-launches"
+  ],
+  [
+   "Up — Paying someone (Osko and PayID)",
+   "https://up.com.au/blog/paying-someone/"
+  ],
+  [
+   "AP+ — NPP institutions (Bendigo and Adelaide Bank, issuer of Up, is a direct participant)",
+   "https://auspayplus.com.au/brands/nppa-find-an-institution"
   ]
  ],
  "checked": "2026-12-09",

@@ -38,7 +38,9 @@
    "Rupay"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "IMPS / NEFT",
+   "UPI"
   ],
   "features": [
    "ATM support",
@@ -111,6 +113,30 @@
   [
    "Quartr: SBI Q1 FY27",
    "https://quartr.com/events/state-bank-of-india-sbin-q1-26-27_3exvnZtr"
+  ],
+  [
+   "Reserve Bank of India — Bank-wise NEFT statistics (July 2025)",
+   "https://website.rbi.org.in/documents/d/rbi/neftjuly2025"
+  ],
+  [
+   "Reserve Bank of India — Bank-wise NEFT statistics (December 2025)",
+   "https://website.rbi.org.in/documents/d/rbi/neft_rtgs_dec2025"
+  ],
+  [
+   "Indiastat — Top 50 UPI remitter banks (NPCI data)",
+   "https://indiastat.com/table/template/banks-and-financial-institutions/performance-top-50-unified-payments-interface-upi-/1460874"
+  ],
+  [
+   "IIFL — SBI top UPI remitter bank, 5.2 billion transactions (SBI Research, Aug 2025)",
+   "https://www.indiainfoline.com/news/banks/upi-daily-transactions-hit-90446-crore-sbi-tops-5-2-billion-transfers"
+  ],
+  [
+   "The Tribune — SBI top UPI remitter member (2025)",
+   "https://www.tribuneindia.com/news/business/upi-transactions-surge-in-2025-daily-average-value-crosses-rs-90000-crore-in-august-report"
+  ],
+  [
+   "NPCI — IMPS bank performance (beneficiary banks)",
+   "https://npci.org.in/what-we-do/imps/imps-bank-performance"
   ]
  ],
  "checked": "2026-12-10",

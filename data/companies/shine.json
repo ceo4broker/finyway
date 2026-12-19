@@ -48,7 +48,7 @@
   "features": [
    "Expense Management Tools"
   ],
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Medium-Low",
   "area": {
    "Europe": "France"

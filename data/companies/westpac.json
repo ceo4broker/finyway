@@ -37,7 +37,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NPP / PayID"
   ],
   "features": [
    "ATM support",
@@ -113,6 +114,14 @@
   [
    "Westpac: products",
    "https://www.westpac.com.au/news/making-news/2026/"
+  ],
+  [
+   "Westpac — What is PayID?",
+   "https://www.westpac.com.au/personal-banking/online-banking/making-the-most/payid/"
+  ],
+  [
+   "AP+ — Institutions that offer NPP-enabled services",
+   "https://auspayplus.com.au/brands/nppa-find-an-institution"
   ]
  ],
  "checked": "2026-12-10",

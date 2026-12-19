@@ -77,6 +77,9 @@
     "Residents only",
     "Needs a South African ID"
    ]
+  ],
+  "transfers": [
+   "PayShap"
   ]
  },
  "refs": [
@@ -99,6 +102,14 @@
   [
    "App Store: GoTyme Bank",
    "https://apps.apple.com/us/app/-/id1546033972"
+  ],
+  [
+   "Nedbank — PayShap Request FAQs (lists TymeBank)",
+   "https://personal.nedbank.co.za/bank/digital-banking/needs/payments/payshap/payshap-request-faqs.html"
+  ],
+  [
+   "Discovery Bank — PayShap participating banks (lists TymeBank)",
+   "https://www.discovery.co.za/bank/news-introducing-payshap-request-in-your-app"
   ]
  ],
  "checked": "2026-12-09",

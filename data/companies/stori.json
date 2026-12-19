@@ -72,7 +72,7 @@
   "features": [
    "ATM support"
   ],
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Medium-Low",
   "unverified": [
    "crypto",
@@ -103,6 +103,10 @@
   [
    "Kardmatch: Stori card cash withdrawals",
    "https://blog.kardmatch.com.mx/puedo-retirar-efectivo-de-mi-tarjeta-stori"
+  ],
+  [
+   "El CEO — New Sofipo rules give Klar and Stori an edge (October 2026)",
+   "https://elceo.com/negocios/nuevas-reglas-para-sofipos-dan-ventaja-a-klar-y-stori-frente-a-las-tradicionales/"
   ]
  ],
  "affp": null,

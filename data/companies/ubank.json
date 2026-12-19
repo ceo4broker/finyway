@@ -35,7 +35,8 @@
    "Visa"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NPP / PayID"
   ],
   "mobile": [
    "iOS",
@@ -95,6 +96,14 @@
   [
    "The Champagne Mile: ubank Spend account guide",
    "https://thechampagnemile.com.au/ubank-spend-account-guide/"
+  ],
+  [
+   "InfoChoice — Which banks use Osko (includes ubank)",
+   "https://www.infochoice.com.au/savings-accounts/which-banks-use-osko"
+  ],
+  [
+   "AP+ — NPP institutions (NAB, issuer of ubank, is a direct participant)",
+   "https://auspayplus.com.au/brands/nppa-find-an-institution"
   ]
  ],
  "checked": "2026-12-09",

@@ -39,7 +39,7 @@
       "Expense Management Tools",
       "Currency exchange"
     ],
-    "risk": "Medium risk",
+    "risk": "Low risk",
     "aml": "Medium-Low",
     "area": {
       "North America": "United States"

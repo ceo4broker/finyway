@@ -80,6 +80,10 @@
     "Singapore only",
     "Built for Singapore residents"
    ]
+  ],
+  "transfers": [
+   "FAST (Singapore)",
+   "PayNow"
   ]
  },
  "refs": [
@@ -98,6 +102,14 @@
   [
    "Yahoo Finance: Trust Bank launch",
    "https://sg.finance.yahoo.com/news/stanchart-fairprice-backed-trust-bank-174028516.html"
+  ],
+  [
+   "ABS — FAST participating banks (fact sheet, 7 July 2026)",
+   "https://abs.org.sg/docs/library/2026-07-07-fast-fact-sheet.pdf"
+  ],
+  [
+   "IRAS — Banks in Singapore that offer PayNow",
+   "https://www.iras.gov.sg/docs/default-source/uploadedfiles/pdf/paynow-participating-banks.pdf"
   ]
  ],
  "checked": "2026-12-09",
