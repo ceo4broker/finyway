@@ -40,7 +40,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "DuitNow"
   ],
   "features": [
    "ATM support",
@@ -113,6 +114,14 @@
   [
    "Quartr: Maybank 2025 net profit",
    "https://quartr.com/events/malayan-banking-berhad-maybank-q1-2026_F9PpRgaB"
+  ],
+  [
+   "Bank Negara Malaysia — Malaysia–Singapore real-time payment linkage (DuitNow participants Maybank, CIMB)",
+   "https://www.bnm.gov.my/-/mysg-pmt-en"
+  ],
+  [
+   "ABS — PayNow–DuitNow FAQ",
+   "https://www.abs.org.sg/docs/library/paynow-duitnow-faq.pdf"
   ]
  ],
  "checked": "2026-12-10",

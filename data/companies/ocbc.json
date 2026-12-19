@@ -40,7 +40,9 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "FAST (Singapore)",
+   "PayNow"
   ],
   "features": [
    "ATM support",
@@ -114,6 +116,14 @@
   [
    "OCBC: consumer banking 2025",
    "https://www.ocbc.com/group/investors/annual-reports/2025-annual-report/year-in-review/consumer-banking.page"
+  ],
+  [
+   "ABS — FAST participating banks (fact sheet, 7 July 2026)",
+   "https://abs.org.sg/docs/library/2026-07-07-fast-fact-sheet.pdf"
+  ],
+  [
+   "IRAS — Banks in Singapore that offer PayNow",
+   "https://www.iras.gov.sg/docs/default-source/uploadedfiles/pdf/paynow-participating-banks.pdf"
   ]
  ],
  "checked": "2026-12-10",

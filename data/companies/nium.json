@@ -59,7 +59,7 @@
    "North America": "United States, Canada",
    "South America": "Brazil"
   },
-  "risk": "Low risk",
+  "risk": "Medium risk",
   "aml": "Low",
   "unverified": [
    "languages",
@@ -122,6 +122,14 @@
   [
    "PaymentsJournal: Nium UK EMI licence",
    "https://www.paymentsjournal.com/global-fintech-platform-nium-receives-emi-licence-in-uk/"
+  ],
+  [
+   "Nium: Prohibited business categories (gambling and adult prohibited; cryptocurrencies and digital assets only with prior written approval)",
+   "https://www.nium.com/legal/prohibited-business-categories"
+  ],
+  [
+   "Visa partner directory: Nium — licensed in 40+ countries, serves clients across the globe",
+   "https://partner.visa.com/site/partner-directory/nium.html"
   ]
  ],
  "multi": true,

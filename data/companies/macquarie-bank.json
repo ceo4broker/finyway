@@ -36,7 +36,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NPP / PayID"
   ],
   "features": [
    "ATM support",
@@ -108,6 +109,14 @@
   [
    "Macquarie: BFS (account opening)",
    "https://www.macquarie.com/kr/en/about/company/banking-and-financial-services.html"
+  ],
+  [
+   "Macquarie — What is PayID?",
+   "https://macquarie.com.au/help/personal/payments-transfers-and-deposits/payid/What-is-PayID-and-how-it-works.html"
+  ],
+  [
+   "AP+ — NPP shareholders and participants",
+   "https://auspayplus.com.au/brands/nppa-find-an-institution"
   ]
  ],
  "checked": "2026-12-10",

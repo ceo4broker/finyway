@@ -38,7 +38,8 @@
    "Japan Credit Bureau"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Zengin"
   ],
   "features": [
    "ATM support",
@@ -112,6 +113,14 @@
   [
    "MUFG Bank: newsroom",
    "https://www.bk.mufg.jp/global/newsroom/"
+  ],
+  [
+   "Japanese Bankers Association — member banks list (2026)",
+   "https://www.zenginkyo.or.jp/hosho/member-list/"
+  ],
+  [
+   "Business Insider Japan — almost all Japanese financial institutions are connected to the Zengin System",
+   "https://www.businessinsider.jp/post-258193"
   ]
  ],
  "checked": "2026-12-10",

@@ -42,7 +42,7 @@
    "Loans - Consumer loans",
    "Payment Cards - CashbackCard"
   ],
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Medium-Low",
   "area": {
    "South America": "Argentina"

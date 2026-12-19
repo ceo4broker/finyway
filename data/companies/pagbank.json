@@ -81,6 +81,9 @@
     "Pressure on fees",
     "Take rates squeezed by competition"
    ]
+  ],
+  "transfers": [
+   "Pix"
   ]
  },
  "refs": [
@@ -107,6 +110,14 @@
   [
    "Mercado: PagBank 1Q26 deposits",
    "https://mercado.com.ar/finanzas/pagbank-gano-r-575-millones-en-el-1t26-y-subio-depositos-23"
+  ],
+  [
+   "Banco Central do Brasil — List of active Pix participants (13 May 2026)",
+   "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20260513.pdf"
+  ],
+  [
+   "Canaltech — banks offering Pix by proximity in Google Wallet",
+   "https://canaltech.com.br/mercado/quais-bancos-ja-aceitam-o-pix-por-aproximacao-veja-se-o-seu-esta-na-lista/"
   ]
  ],
  "checked": "2026-12-10",

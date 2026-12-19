@@ -38,7 +38,8 @@
    "Japan Credit Bureau"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Zengin"
   ],
   "features": [
    "ATM support",
@@ -113,6 +114,14 @@
   [
    "Mizuho Bank: overseas network",
    "https://mizuhogroup.com/bank"
+  ],
+  [
+   "Japanese Bankers Association — member banks list (2026)",
+   "https://www.zenginkyo.or.jp/hosho/member-list/"
+  ],
+  [
+   "Business Insider Japan — almost all Japanese financial institutions are connected to the Zengin System",
+   "https://www.businessinsider.jp/post-258193"
   ]
  ],
  "checked": "2026-12-10",

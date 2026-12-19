@@ -35,7 +35,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Bre-B"
   ],
   "features": [
    "ATM support",
@@ -102,6 +103,14 @@
   [
    "Valora Analitik: close to 30 million users",
    "https://www.valoraanalitik.com/?p=625812"
+  ],
+  [
+   "La República — Bancolombia and Davivienda lead Bre-B volumes",
+   "https://www.larepublica.co/finanzas/bancolombia-y-davivienda-son-los-bancos-que-mas-dinero-mueven-a-traves-de-bre-b-4321886"
+  ],
+  [
+   "Bancolombia — Bre-B instant payments (Bancolombia, Davivienda, Nequi)",
+   "https://blog.bancolombia.com/educacion-financiera/pago-inmediato-bre-b/"
   ]
  ],
  "checked": "2026-12-10",

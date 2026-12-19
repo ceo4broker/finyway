@@ -37,7 +37,9 @@
       "Mastercard"
     ],
     "transfers": [
-      "SWIFT"
+      "SWIFT",
+      "InstaPay",
+      "PESONet"
     ],
     "features": [
       "International Transfers",
@@ -105,6 +107,18 @@
     [
       "Maya: wallet with crypto trading (Maya Philippines)",
       "https://www.maya.ph/stories/maya-bank-leads-digital-banks-as-it-crosses-1m-customer-base-in-five-months-3"
+    ],
+    [
+      "BDO — InstaPay participating banks (January 2025)",
+      "https://www.bdo.com.ph/content/dam/bdounibank/en-ph/mcg-digital-marketing/bdo-network-bank/pdfs/instapay-participating-banks-january-2025.pdf"
+    ],
+    [
+      "BDO — PESONet participating banks (January 2025)",
+      "https://bdo.com.ph/content/dam/bdounibank/en-ph/mcg-digital-marketing/bdo-network-bank/pdfs/pesonet-participating-banks-january-2025.pdf"
+    ],
+    [
+      "Metrobank — Fund transfer partners (InstaPay, PESONet)",
+      "https://www.metrobank.com.ph/articles/list-of-ft-partners"
     ]
   ],
   "checked": "2026-12-10",

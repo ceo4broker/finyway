@@ -37,7 +37,8 @@
    "American Express"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "PayShap"
   ],
   "features": [
    "ATM support",
@@ -110,6 +111,14 @@
   [
    "Nedbank Group: iKhokha and NCBA",
    "https://group.nedbank.co.za/"
+  ],
+  [
+   "Standard Chartered South Africa — PayShap participating institutions (12 Oct 2026)",
+   "https://www.sc.com/za/uploads/sites/36/content/docs/User-Guide-Straight2Bank-PayShap.pdf"
+  ],
+  [
+   "Nedbank — PayShap Request FAQs",
+   "https://personal.nedbank.co.za/bank/digital-banking/needs/payments/payshap/payshap-request-faqs.html"
   ]
  ],
  "checked": "2026-12-10",

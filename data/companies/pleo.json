@@ -57,7 +57,7 @@
   "products": [
    "Payment Cards - Prepaid"
   ],
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Medium-Low",
   "area": {
    "Europe": "European Economic Area, United Kingdom"

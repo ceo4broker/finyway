@@ -50,7 +50,7 @@
   "area": {
    "Africa": "Nigeria"
   },
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Medium-High",
   "unverified": [
    "features",
@@ -76,6 +76,9 @@
     "Support delays",
     "Users report slow resolution of complex disputes"
    ]
+  ],
+  "transfers": [
+   "NIP (Nigeria)"
   ]
  },
  "refs": [
@@ -98,6 +101,14 @@
   [
    "TechCabal: Moniepoint PoS and credit",
    "https://techcabal.com/?p=180023"
+  ],
+  [
+   "NIBSS — Who are the users of the NIP service (all CBN-licensed institutions)",
+   "https://contactcentre.nibss-plc.com.ng/support/solutions/articles/47001265114-who-are-the-users-of-the-nip-service-"
+  ],
+  [
+   "Leadership — NIBSS National Payment Stack early adopters (GTBank, Access Bank, Moniepoint)",
+   "https://leadership.ng/?p=671355"
   ]
  ],
  "checked": "2026-12-09",

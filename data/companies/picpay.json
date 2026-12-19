@@ -78,6 +78,9 @@
     "No international transfers",
     "No international transfers in the app"
    ]
+  ],
+  "transfers": [
+   "Pix"
   ]
  },
  "refs": [
@@ -108,6 +111,14 @@
   [
    "Investidor10: 68 million customers",
    "https://investidor10.com.br/amp/noticias/picpay-pics-tem-o-aval-do-banco-central-para-comprar-ex-seguradora-do-banco-master-121622/"
+  ],
+  [
+   "Banco Central do Brasil — List of active Pix participants (13 May 2026)",
+   "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20260513.pdf"
+  ],
+  [
+   "Tecnoblog — Pix launch: mandatory for institutions with 500k+ accounts (Itaú, Bradesco, Caixa, BB, Nubank, Inter, C6, PagSeguro; PicPay also)",
+   "https://tecnoblog.net/384393/pix-e-lancado-para-todos-os-clientes-de-bancos-e-fintechs-e-este-e-so-o-comeco/"
   ]
  ],
  "checked": "2026-12-09",

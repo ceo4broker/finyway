@@ -37,7 +37,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NPP / PayID"
   ],
   "features": [
    "ATM support",
@@ -113,6 +114,14 @@
   [
    "NAB: HY26 results (Banked acquisition)",
    "https://news.nab.com.au/tag/results/nab-announces-its-2026-half-year-results"
+  ],
+  [
+   "NAB — PayID",
+   "https://www.nab.com.au/personal/customer-support/payid"
+  ],
+  [
+   "InfoChoice — Which banks use Osko",
+   "https://www.infochoice.com.au/savings-accounts/which-banks-use-osko"
   ]
  ],
  "checked": "2026-12-10",
