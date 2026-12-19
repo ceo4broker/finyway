@@ -39,7 +39,8 @@
    "American Express"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "FAST (Turkey)"
   ],
   "features": [
    "ATM support",
@@ -60,7 +61,7 @@
   "area": {
    "Europe": "Turkey"
   },
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Low",
   "unverified": [
    "languages",
@@ -112,6 +113,14 @@
   [
    "Garanti BBVA: branches and services",
    "https://www.garantibbva.com.tr/tr/garanti_hakkinda/sosyal_medyada_garanti/hesaplar.page"
+  ],
+  [
+   "Garanti BBVA — FAST para transfer sistemi",
+   "https://www.garantibbva.com.tr/fast-para-transfer-sistemi"
+  ],
+  [
+   "Enuygun Finans — TCMB FAST participant list (accessed 26 Aug 2026)",
+   "https://www.enuygunfinans.com/finans-rehberi/fast-nedir-para-transfer-limiti-ne-kadar/"
   ]
  ],
  "checked": "2026-12-10",

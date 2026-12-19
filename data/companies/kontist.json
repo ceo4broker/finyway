@@ -42,7 +42,7 @@
       "ATM support",
       "Overdrafts"
     ],
-    "risk": "Medium risk",
+    "risk": "Low risk",
     "aml": "Medium-Low",
     "area": {
       "Europe": "Germany"

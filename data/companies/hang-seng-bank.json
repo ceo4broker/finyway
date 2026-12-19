@@ -39,7 +39,8 @@
    "UnionPay"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "FPS (Hong Kong)"
   ],
   "features": [
    "ATM support",
@@ -111,6 +112,18 @@
   [
    "East & Partners: largest privatisation in HK",
    "https://eastandpartners.com/?p=15991"
+  ],
+  [
+   "Hang Seng Bank — Faster Payment System (FPS)",
+   "https://www.hangseng.com/en-hk/e-services/fps"
+  ],
+  [
+   "Hang Seng Bank — FPS registration FAQ",
+   "https://e-banking1.hangseng.com/online/faq/using-hang-seng-e-banking-services/p-p-payment/fps-registration"
+  ],
+  [
+   "HKMA — List of FPS participants at launch (17 Sep 2018)",
+   "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180917e3a1.pdf"
   ]
  ],
  "checked": "2026-12-10",

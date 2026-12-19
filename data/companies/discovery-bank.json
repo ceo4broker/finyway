@@ -34,7 +34,8 @@
    "Visa"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "PayShap"
   ],
   "features": [
    "Currency exchange",
@@ -102,6 +103,18 @@
   [
    "BusinessDay: Moody's, CEO Hylton Kallner",
    "https://www.businessday.co.za/companies/2026-10-15-moodys-forecasts-21-asset-growth-for-discovery-bank/"
+  ],
+  [
+   "Standard Chartered South Africa — PayShap participating institutions (12 Oct 2026)",
+   "https://www.sc.com/za/uploads/sites/36/content/docs/User-Guide-Straight2Bank-PayShap.pdf"
+  ],
+  [
+   "Nedbank — PayShap Request FAQs",
+   "https://personal.nedbank.co.za/bank/digital-banking/needs/payments/payshap/payshap-request-faqs.html"
+  ],
+  [
+   "Discovery Bank — PayShap Request",
+   "https://www.discovery.co.za/bank/news-introducing-payshap-request-in-your-app"
   ]
  ],
  "checked": "2026-12-10",

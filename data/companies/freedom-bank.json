@@ -38,7 +38,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Interbank Mobile Payments (Kazakhstan)"
   ],
   "features": [
    "ATM support",
@@ -112,6 +113,14 @@
   [
    "The Asian Banker: Freedom and Ant International",
    "https://www.theasianbanker.com/press-releases/freedom-holding-corp-and-ant-international-s-antom-sign-mou-on-cross-border-payments-for-kazakhstan"
+  ],
+  [
+   "Digital Business — banks in the instant payment system (11 Mar 2026)",
+   "https://digitalbusiness.kz/2026-03-11/kazahstantsi-teper-mogut-sovershat-mobilnie-perevodi-do-1-mln-tenge-mezhdu-bankami-bez-komissii/"
+  ],
+  [
+   "Bes.media — 12 banks connected to transfers by phone number",
+   "https://bes.media/amp/k-sisteme-perevodov-po-nomeru-telefona-podklyuchilis-12-bankov-polniy-spisok/"
   ]
  ],
  "checked": "2026-12-10",

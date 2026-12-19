@@ -51,7 +51,7 @@
   "area": {
    "Europe": "United Kingdom, Netherlands"
   },
-  "risk": "Low risk",
+  "risk": "Medium risk",
   "aml": "Low",
   "unverified": [
    "languages",
@@ -102,6 +102,10 @@
   [
    "PYMNTS: ClearBank MiCA (EURC, USDC)",
    "https://www.pymnts.com/?p=3648395"
+  ],
+  [
+   "ClearBank: digital asset platforms as clients (Coinbase, Gemini, Crypto.com, OKX, Kraken, BCB Group)",
+   "https://clear.bank/use-cases/digital-assets"
   ]
  ],
  "multi": true,

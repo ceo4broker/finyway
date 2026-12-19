@@ -38,7 +38,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Aani"
   ],
   "features": [
    "ATM support",
@@ -112,6 +113,18 @@
   [
    "Zawya: FAB FY25 (assets AED 1.40 trillion)",
    "https://www.zawya.com/en/press-release/companies-news/fab-delivers-24-year-on-year-growth-in-fy25-net-profit-to-aed-2111bln-driven-by-franchise-wide-execution-hwltdnpq"
+  ],
+  [
+   "Central Bank of the UAE — Al Etihad Payments launches Aani (16 Oct 2023)",
+   "https://www.centralbank.ae/media/eccjvuib/al-etihad-payments-launches-aani-a-instant-payments-platform-for-digital-transactions-in-the-uae-en.pdf"
+  ],
+  [
+   "Gulf News — Aani participating institutions",
+   "https://gulfnews.com/business/banking/al-etihad-payments-launches-instant-payment-platform-aani-in-uae-1.98781227"
+  ],
+  [
+   "FAB — Aani instant payments",
+   "https://www.bankfab.com/en-ae/personal/aani-instant-payments"
   ]
  ],
  "checked": "2026-12-10",

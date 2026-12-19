@@ -41,7 +41,9 @@
    "American Express"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "FAST (Singapore)",
+   "PayNow"
   ],
   "features": [
    "ATM support",
@@ -114,6 +116,14 @@
   [
    "Forkast: DBS and Temasek stake",
    "https://forkast.news/headlines/singapore-dbs-crypto-offerings-slump/"
+  ],
+  [
+   "ABS — FAST participating banks (fact sheet, 7 July 2026)",
+   "https://abs.org.sg/docs/library/2026-07-07-fast-fact-sheet.pdf"
+  ],
+  [
+   "IRAS — Banks in Singapore that offer PayNow",
+   "https://www.iras.gov.sg/docs/default-source/uploadedfiles/pdf/paynow-participating-banks.pdf"
   ]
  ],
  "checked": "2026-12-10",

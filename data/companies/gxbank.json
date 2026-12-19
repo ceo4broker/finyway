@@ -36,7 +36,8 @@
    "Visa"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "DuitNow"
   ],
   "features": [
    "International Transfers"
@@ -104,6 +105,14 @@
   [
    "TechNode Global: CEO Kaushik Chowdhury",
    "https://technode.global/2026/03/19/gxbank/"
+  ],
+  [
+   "GXBank — DuitNow services FAQ",
+   "https://www.gxbank.my/docs/terms/DuitNow%20Services%20-%20Frequently%20Asked%20Questions%20(FAQ).pdf"
+  ],
+  [
+   "Lowyat — DuitNow downtime (GXBank notice)",
+   "https://www.lowyat.net/2024/321971/duitnow-currently-experiencing-downtime"
   ]
  ],
  "checked": "2026-12-10",

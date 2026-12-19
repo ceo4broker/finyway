@@ -39,7 +39,8 @@
    "UnionPay"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "PromptPay"
   ],
   "features": [
    "ATM support",
@@ -112,6 +113,14 @@
   [
    "KBank: Q1 2026 (CEO Kattiya Indaravijaya)",
    "https://www.kasikornbank.com/en/News/Pages/q1_69.aspx"
+  ],
+  [
+   "Bank of Thailand — Cross-border payment linkages (PromptPay banks BBL, KBANK, KTB, SCB)",
+   "https://www.bot.or.th/en/financial-innovation/digital-finance/digital-payment/cross-border-payment.html"
+  ],
+  [
+   "POSB — PayNow–PromptPay participating banks",
+   "https://www.posb.com.sg/personal/deposits/pay-with-ease/paynow/paynow-promptpay"
   ]
  ],
  "checked": "2026-12-10",

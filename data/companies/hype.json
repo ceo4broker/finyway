@@ -51,7 +51,7 @@
    "Loans - Consumer loans",
    "Payment Cards - Prepaid"
   ],
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Medium-Low",
   "area": {
    "Europe": "Italy"

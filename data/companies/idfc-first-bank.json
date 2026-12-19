@@ -38,7 +38,8 @@
    "Rupay"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "IMPS / NEFT"
   ],
   "features": [
    "ATM support",
@@ -111,6 +112,22 @@
   [
    "Daily Pioneer: CEO V Vaidyanathan",
    "https://dailypioneer.com/india/idfc-first-bank-reports-highest-ever-q1-pat-of-rs-1075-crore-up-132-4-yoy"
+  ],
+  [
+   "Reserve Bank of India — Bank-wise NEFT statistics (July 2025)",
+   "https://website.rbi.org.in/documents/d/rbi/neftjuly2025"
+  ],
+  [
+   "Reserve Bank of India — Bank-wise NEFT statistics (December 2025)",
+   "https://website.rbi.org.in/documents/d/rbi/neft_rtgs_dec2025"
+  ],
+  [
+   "Bajaj Finserv Markets — list of IMPS participating banks",
+   "https://www.bajajfinservmarkets.in/banking/what-is-imps"
+  ],
+  [
+   "Standard Chartered India — IMPS participating banks",
+   "https://www.sc.com/global/av/in-imps-bank-list.pdf"
   ]
  ],
  "checked": "2026-12-10",

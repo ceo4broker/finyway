@@ -38,7 +38,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Interbank Mobile Payments (Kazakhstan)"
   ],
   "features": [
    "ATM support",
@@ -111,6 +112,14 @@
   [
    "Euromoney: Kazakhstan best bank 2026",
    "https://www.euromoney.com/article/axoxmi1qah44oo044ccwcgckk/banking/awards-for-excellence-country-territory-winners-2026-kazakhstan/"
+  ],
+  [
+   "Digital Business — banks in the instant payment system (11 Mar 2026)",
+   "https://digitalbusiness.kz/2026-03-11/kazahstantsi-teper-mogut-sovershat-mobilnie-perevodi-do-1-mln-tenge-mezhdu-bankami-bez-komissii/"
+  ],
+  [
+   "Bes.media — 12 banks connected to transfers by phone number",
+   "https://bes.media/amp/k-sisteme-perevodov-po-nomeru-telefona-podklyuchilis-12-bankov-polniy-spisok/"
   ]
  ],
  "checked": "2026-12-10",

@@ -79,6 +79,10 @@
     "App only",
     "No branches; everything in the GXS app"
    ]
+  ],
+  "transfers": [
+   "FAST (Singapore)",
+   "PayNow"
   ]
  },
  "refs": [
@@ -101,6 +105,14 @@
   [
    "The Asian Banker: GXS Visa credit card",
    "https://www.theasianbanker.com/press-releases/gxs-bank-launches-the-gxs-credit-card-designed-in-collaboration-with-grab-and-singtel"
+  ],
+  [
+   "ABS — FAST participating banks (fact sheet, 7 July 2026)",
+   "https://abs.org.sg/docs/library/2026-07-07-fast-fact-sheet.pdf"
+  ],
+  [
+   "IRAS — Banks in Singapore that offer PayNow",
+   "https://www.iras.gov.sg/docs/default-source/uploadedfiles/pdf/paynow-participating-banks.pdf"
   ]
  ],
  "checked": "2026-12-09",

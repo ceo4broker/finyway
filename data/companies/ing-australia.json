@@ -75,6 +75,9 @@
   ],
   "na": [
    "International Transfers"
+  ],
+  "transfers": [
+   "NPP / PayID"
   ]
  },
  "refs": [
@@ -89,6 +92,14 @@
   [
    "Finder: ING savings and bank accounts (APRA)",
    "https://www.finder.com.au/bank-accounts/ing-savings-accounts"
+  ],
+  [
+   "ING Australia — PayID and the New Payments Platform",
+   "https://www.ing.com.au/everyday-banking/pay-id.html"
+  ],
+  [
+   "InfoChoice — Which banks use Osko (includes ING)",
+   "https://www.infochoice.com.au/savings-accounts/which-banks-use-osko"
   ]
  ],
  "checked": "2026-12-09",

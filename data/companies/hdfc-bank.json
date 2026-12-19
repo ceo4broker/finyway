@@ -39,7 +39,9 @@
    "American Express"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "IMPS / NEFT",
+   "UPI"
   ],
   "features": [
    "ATM support",
@@ -113,6 +115,30 @@
   [
    "Multibagg: HDFC Bank Q2 FY27 call",
    "https://www.multibagg.ai/market-pulse/articles/hdfc-bank-q2-fy27-results-cmvl8pdbv00072jpawkcjr0qm"
+  ],
+  [
+   "Reserve Bank of India — Bank-wise NEFT statistics (July 2025)",
+   "https://website.rbi.org.in/documents/d/rbi/neftjuly2025"
+  ],
+  [
+   "Reserve Bank of India — Bank-wise NEFT statistics (December 2025)",
+   "https://website.rbi.org.in/documents/d/rbi/neft_rtgs_dec2025"
+  ],
+  [
+   "Indiastat — Top 50 UPI remitter banks (NPCI data)",
+   "https://indiastat.com/table/template/banks-and-financial-institutions/performance-top-50-unified-payments-interface-upi-/1460874"
+  ],
+  [
+   "Business Standard — Leading UPI remitter and beneficiary banks (NPCI data)",
+   "https://www.business-standard.com/article/economy-policy/up-economy-boost-121052000020_1.html"
+  ],
+  [
+   "NPCI — IMPS bank performance (beneficiary banks)",
+   "https://npci.org.in/what-we-do/imps/imps-bank-performance"
+  ],
+  [
+   "Bajaj Finserv Markets — list of IMPS participating banks",
+   "https://www.bajajfinservmarkets.in/banking/what-is-imps"
   ]
  ],
  "checked": "2026-12-10",

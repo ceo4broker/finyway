@@ -38,7 +38,8 @@
    "UnionPay"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Raast"
   ],
   "features": [
    "ATM support",
@@ -59,7 +60,7 @@
   "area": {
    "Asia": "Pakistan, China"
   },
-  "risk": "Medium risk",
+  "risk": "Low risk",
   "aml": "Low",
   "unverified": [
    "languages",
@@ -107,6 +108,14 @@
   [
    "ProPakistani: HBL Euromoney best bank",
    "https://propakistani.pk/2026/08/04/hbl-declares-h126-profit-before-tax-of-rs-73-1-billion-reflecting-continued-client-focus-and-disciplined-execution-of-strategy/"
+  ],
+  [
+   "State Bank of Pakistan — Raast P2P partner banks",
+   "https://www.sbp.org.pk/our-subsidiaries/raast/raast-person-to-person"
+  ],
+  [
+   "HBL — Raast",
+   "https://www.hbl.com/personal/digital-banking/raast"
   ]
  ],
  "checked": "2026-12-10",

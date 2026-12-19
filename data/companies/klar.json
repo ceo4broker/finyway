@@ -34,7 +34,8 @@
       "Mastercard"
     ],
     "transfers": [
-      "SWIFT"
+      "SWIFT",
+      "SPEI"
     ],
     "features": [
       "ATM support",
@@ -106,6 +107,18 @@
     [
       "Expansión: Klar enters mortgages",
       "https://expansion.mx/economia/2026/05/25/klar-entra-al-credito-hipotecario-en-medio-de-la-desaceleracion-del-sector"
+    ],
+    [
+      "El CEO — New Sofipo rules give Klar and Stori an edge (October 2026)",
+      "https://elceo.com/negocios/nuevas-reglas-para-sofipos-dan-ventaja-a-klar-y-stori-frente-a-las-tradicionales/"
+    ],
+    [
+      "Banco de México — Institutions in the SPEI electronic payment receipt (CEP) service",
+      "https://www.banxico.org.mx/cep-scl/listaInstituciones.do"
+    ],
+    [
+      "Banco de México — SPEI participants (PDF)",
+      "https://www.banxico.org.mx/servicios/d/%7BC24C7DBC-9ABF-6F41-DA38-561CEB1401B3%7D.pdf"
     ]
   ],
   "checked": "2026-12-10",

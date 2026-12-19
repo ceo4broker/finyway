@@ -36,7 +36,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "NPP / PayID"
   ],
   "features": [
    "ATM support",
@@ -112,6 +113,14 @@
   [
    "Blockworks: CBA ceases crypto pilot (Gemini)",
    "https://blockworks.co/top-australian-bank-ceases-crypto-pilot-amid-market-downturn-report"
+  ],
+  [
+   "CommBank — What is PayID?",
+   "https://www.commbank.com.au/digital-banking/pay-id.html"
+  ],
+  [
+   "AP+ — Institutions that offer NPP-enabled services",
+   "https://auspayplus.com.au/brands/nppa-find-an-institution"
   ]
  ],
  "checked": "2026-12-10",

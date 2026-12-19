@@ -38,7 +38,8 @@
    "Rupay"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "IMPS / NEFT"
   ],
   "features": [
    "ATM support",
@@ -112,6 +113,18 @@
   [
    "NewsBytes: Kotak asset quality",
    "https://www.newsbytesapp.com/news/business/kotak-mahindra-bank-s-q2-fy27-results-are-now-out/story"
+  ],
+  [
+   "Reserve Bank of India — Bank-wise NEFT statistics (July 2025)",
+   "https://website.rbi.org.in/documents/d/rbi/neftjuly2025"
+  ],
+  [
+   "Reserve Bank of India — Bank-wise NEFT statistics (December 2025)",
+   "https://website.rbi.org.in/documents/d/rbi/neft_rtgs_dec2025"
+  ],
+  [
+   "NPCI — IMPS bank performance (beneficiary banks)",
+   "https://npci.org.in/what-we-do/imps/imps-bank-performance"
   ]
  ],
  "checked": "2026-12-10",
