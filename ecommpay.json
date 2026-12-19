@@ -1,0 +1,114 @@
+{
+ "id": 339,
+ "name": "ECOMMPAY",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Processing",
+  "Card Acquiring"
+ ],
+ "ctype": [
+  "Payment Processor",
+  "PSP"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD"
+ ],
+ "detail": {
+  "desc": "Ecommpay is a London-based payment processor and direct merchant acquirer founded in 2012, a principal member of Visa and Mastercard since 2015, with offices in the UK, Latvia, Cyprus and Kazakhstan; it offers card acquiring and global and local payment methods for online merchants. Ecommpay Limited is an authorised payment institution regulated by the UK FCA (FRN 607597) and is not a bank or e-money institution, so merchant funds are safeguarded rather than covered by the FSCS. Its sister company ECOMMBX Limited is an e-money institution licensed by the Central Bank of Cyprus for EU services. Pricing is by quote. No crypto services were found.",
+  "fullName": "Ecommpay Limited",
+  "website": "https://ecommpay.com",
+  "founded": 2012,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Products",
+   "International Transfers"
+  ],
+  "regulators": [
+   "FCA",
+   "CBC"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "High risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cur",
+   "comm",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Direct acquirer",
+    "Principal member of Visa and Mastercard"
+   ],
+   [
+    "UK and EU licences",
+    "FCA payment institution and Cyprus EMI"
+   ]
+  ],
+  "cons": [
+   [
+    "No FSCS cover",
+    "Funds safeguarded, not deposit-protected"
+   ],
+   [
+    "Quote-based pricing",
+    "No public fee table"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Ecommpay: regulatory notice (FCA 607597)",
+   "https://ecommpay.com/regulatory-notice"
+  ],
+  [
+   "Ecommpay: safeguarding of funds",
+   "https://ecommpay.com/safeguarding-of-funds"
+  ],
+  [
+   "The Paypers: Ecommpay company profile",
+   "https://thepaypers.com/payments/company-information/ecommpay"
+  ],
+  [
+   "Retail Technology Show: Ecommpay 10 years",
+   "https://www.retailtechnologyshow.com/exhibitor-news/ecommpay-celebrates-10-year-anniversary-impressive-journey-leading-fintech-company-reaches-two-million-transactions-per-day"
+  ],
+  [
+   "Bank of Latvia: ECOMMBX Limited (Cyprus EMI)",
+   "https://uzraudziba.bank.lv/en//market/payment-service-providers/electronic-money-institutions/service-providers-from-the-eea/freedom-to-provide-services/ecommbx-limited"
+  ],
+  [
+   "ECOMMPAY — business risk appetite",
+   "https://ecommpay.com/compliance/business-risk-appetite"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

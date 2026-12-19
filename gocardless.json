@@ -1,0 +1,126 @@
+{
+ "id": 217,
+ "name": "GoCardless",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Open Banking",
+  "Payment Processing"
+ ],
+ "ctype": [
+  "Payment Processor",
+  "Open Banking Provider"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "crypto": false,
+ "comm": "Low",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD",
+  "AUD",
+  "CAD",
+  "NZD"
+ ],
+ "detail": {
+  "desc": "GoCardless is a London-based bank payments company founded in 2011, specialising in Direct Debit, recurring payments and Pay by Bank (open banking), with Pay by Bank available across 38 countries and operations in Europe, the US, Canada, Australia and New Zealand. On 1 September 2026 Mollie completed its roughly €1.1 billion acquisition of GoCardless; the combined group serves more than 350,000 businesses in 30+ markets, and GoCardless continues as 'GoCardless, a Mollie company' led by co-founder Hiroki Takeuchi, with no immediate change to products or pricing. GoCardless Ltd is regulated in the UK by the FCA and holds an Australian Financial Services Licence (478976). No crypto services were found.",
+  "fullName": "GoCardless Ltd",
+  "website": "https://gocardless.com",
+  "founded": 2011,
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "French",
+   "German",
+   "Spanish"
+  ],
+  "transfers": [
+   "SEPA",
+   "ACH Transfers",
+   "Faster Payments"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "regulators": [
+   "FCA",
+   "ASIC"
+  ],
+  "auth": [
+   "FCA",
+   "ASIC"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "transfers",
+   "regulators",
+   "comm"
+  ],
+  "pros": [
+   [
+    "Recurring bank payments",
+    "Direct Debit and Pay by Bank instead of cards"
+   ],
+   [
+    "Part of Mollie",
+    "Combined with Mollie's card and local payment methods"
+   ]
+  ],
+  "cons": [
+   [
+    "No card acquiring",
+    "Bank payments only (cards via Mollie)"
+   ],
+   [
+    "Integration ahead",
+    "Merger with Mollie still being integrated"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "GoCardless: Mollie and GoCardless combine",
+   "https://gocardless.com/blog/mollie-and-gocardless-combine"
+  ],
+  [
+   "The Paypers: Mollie finalises GoCardless acquisition",
+   "https://thepaypers.com/mergers-aquisitions-and-investments/news/mollie-finalises-gocardless-acquisition-to-expand-payments-offer"
+  ],
+  [
+   "BusinessCloud: €1.1bn deal",
+   "https://businesscloud.co.uk/news/mollie-completes-e1-1bn-gocardless-swoop/"
+  ],
+  [
+   "GoCardless NZ: AFSL 478976",
+   "https://gocardless.com/en-nz/blog/mollie-and-gocardless-combine"
+  ],
+  [
+   "Wikipedia: GoCardless",
+   "https://en.wikipedia.org/wiki/GoCardless"
+  ],
+  [
+   "Crowdfund Insider: Mollie closes GoCardless",
+   "https://www.crowdfundinsider.com/2026/09/305461-mollie-closes-on-acquisition-of-uk-fintech-gocardless/"
+  ],
+  [
+   "GoCardless — restricted activities (gambling, any cryptocurrency activity)",
+   "https://gocardless.com/legal/restrictions"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

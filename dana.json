@@ -1,0 +1,111 @@
+{
+  "id": 358,
+  "name": "DANA",
+  "country": "Indonesia",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Merchant Payments"
+  ],
+  "ctype": [
+    "Digital Wallet",
+    "EMI"
+  ],
+  "license": "E-Money Institutions (EMIs)",
+  "comm": "Low",
+  "cur": [
+    "IDR"
+  ],
+  "detail": {
+    "desc": "DANA is an Indonesian e-wallet launched in November 2018 by Vincent Iswara, backed by Ant Group's technology and co-owned by Emtek, with close to 200 million registered users (about 46–60 million monthly active). Users pay by QRIS, pay bills and mobile top-ups, send money to other users and to bank accounts such as BCA, BRI, BNI and Mandiri with no admin fee, top up other e-wallets, save bank cards and use DANA PayLater; in 2025 it bought a multi-finance company for consumer lending. DANA is registered with Bank Indonesia as a Category I payment service provider (e-wallet, payment gateway, acquiring and remittance) and supervised by Bank Indonesia and Kominfo. No crypto services were found.",
+    "fullName": "PT Espay Debit Indonesia Koe (DANA)",
+    "website": "https://www.dana.id",
+    "founded": 2018,
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "Indonesian",
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "products": [
+      "Loans - Consumer loans"
+    ],
+    "na": [
+      "Features",
+      "Authorities"
+    ],
+    "regulators": [
+      "BI"
+    ],
+    "area": {
+      "Asia": "Indonesia"
+    },
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "fullName",
+      "languages",
+      "cards",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Free bank transfers",
+        "Send to major Indonesian banks with no admin fee"
+      ],
+      [
+        "Huge user base",
+        "Close to 200 million registered users"
+      ]
+    ],
+    "cons": [
+      [
+        "Indonesia only",
+        "Works with Indonesian accounts"
+      ],
+      [
+        "Active users far lower",
+        "Registered users exceed active users"
+      ]
+    ],
+    "transfers": [
+      "QRIS"
+    ]
+  },
+  "refs": [
+    [
+      "DANA: corporate (Bank Indonesia Category I)",
+      "https://www.dana.id/corporate/biz-group"
+    ],
+    [
+      "DANA: terms",
+      "https://dana.id/terms"
+    ],
+    [
+      "Wikipedia: DANA (founded 2018)",
+      "https://en.wikipedia.org/wiki/DANA_(payment_service)"
+    ],
+    [
+      "Google Play: DANA app",
+      "https://play.google.com/store/apps/details?id=id.dana"
+    ],
+    [
+      "Digital in Asia: DANA market position",
+      "https://digitalinasia.com/dana-market-position/"
+    ],
+    [
+      "Coda: DANA payment guide",
+      "https://www.coda.co/payment-guides/dana/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

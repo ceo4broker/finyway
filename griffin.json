@@ -1,0 +1,106 @@
+{
+ "id": 315,
+ "name": "Griffin",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service"
+ ],
+ "ctype": [
+  "Bank",
+  "BaaS Provider"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Griffin is a London-based bank built as a full-stack Banking-as-a-Service platform by CEO David Jarvis (ex-Airbnb) and CTO Allen Rohner (CircleCI founder). It applied for a licence in May 2022, entered mobilisation in March 2023 and became a fully authorised UK bank in March 2024 (PRA-authorised, regulated by the FCA and PRA, FRN 970920), giving fintechs access to UK payment rails, bank accounts, debit cards, an integrated ledger and automated onboarding. By September 2026 it had processed over £8.9 billion for more than 300,000 retail and business customers and raised a $20 million Series B. Licensed only in the UK.",
+  "fullName": "Griffin Bank Ltd",
+  "website": "https://www.griffin.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "regulators": [
+   "PRA",
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards"
+  ],
+  "pros": [
+   [
+    "Full UK bank",
+    "Own banking licence since 2024"
+   ],
+   [
+    "Developer-friendly",
+    "Ledger and onboarding built in"
+   ]
+  ],
+  "cons": [
+   [
+    "UK only",
+    "Licence only in the United Kingdom"
+   ],
+   [
+    "Young bank",
+    "Licensed in 2024"
+   ]
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Griffin: company facts (FRN, licence journey)",
+   "https://www.griffin.com/company-facts"
+  ],
+  [
+   "FinTech Futures: Griffin $20m Series B",
+   "https://www.fintechfutures.com/venture-capital-funding/griffin-20m-series-b"
+  ],
+  [
+   "FinTech Futures: full UK banking licence",
+   "https://www.fintechfutures.com/?p=15330516"
+  ],
+  [
+   "FinTech Futures: licence with restrictions",
+   "https://www.fintechfutures.com/bankingtech/griffin-secures-uk-banking-licence-with-restrictions-from-pra"
+  ],
+  [
+   "Griffin — eligibility criteria for customers",
+   "https://support.griffin.com/en/articles/182928-what-is-our-eligibility-criteria-for-your-customers"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}

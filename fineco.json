@@ -1,0 +1,112 @@
+{
+ "id": 162,
+ "name": "Fineco",
+ "country": "Italy",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "FinecoBank is an independent Italian online bank with more than 1.6 million clients that combines banking, cards, trading and investing in one account. Fineco One has no monthly fee, Classic costs €3.95 a month (free with €50,000 of assets) and Max €29.95; Visa debit cards (BANCOMAT and Visa Debit) and Visa or Mastercard credit cards are available, with free SEPA transfers and no FX fee on Card Debit purchases.",
+  "fullName": "FinecoBank S.p.A.",
+  "idn": "ABI 03015",
+  "address": "Piazza Durante 11, 20131 Milan, Italy",
+  "founded": 1999,
+  "website": "https://www.finecobank.com",
+  "regulators": [
+   "BdI",
+   "CONSOB"
+  ],
+  "auth": [
+   "CONSOB"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Italian"
+  ],
+  "features": [
+   "ATM support",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans",
+   "Payment Cards - Prepaid"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Italy"
+  },
+  "unverified": [
+   "regulators",
+   "mobile",
+   "languages",
+   "features",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Fineco One has no monthly fee; free for under-30s"
+   ],
+   [
+    "All-in-one",
+    "Banking, trading and investing in one account"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Extra-SEPA transfers €9.95; physical debit card €9.95 a year"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Fineco: compare accounts",
+   "https://it.finecobank.com/banking/confronto-conti/"
+  ],
+  [
+   "Fineco One: fee information document",
+   "https://images.finecobank.com/docs/pdf/pub/popup/trasparenza/fid_documentoinformativospese_72110_one.pdf"
+  ],
+  [
+   "Punto Informatico: Fineco review",
+   "https://www.punto-informatico.it/conto-fineco-recensione/"
+  ],
+  [
+   "Facile.it: Fineco current account",
+   "https://www.facile.it/conti/news/il-conto-corrente-fineco-a-luglio-2025.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

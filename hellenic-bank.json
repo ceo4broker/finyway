@@ -1,0 +1,124 @@
+{
+  "id": 474,
+  "name": "Eurobank Cyprus",
+  "country": "Cyprus",
+  "seg": [
+    "Individuals",
+    "Legal Entities"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Bank"
+  ],
+  "license": "Retail and Commercial Banks",
+  "comm": "Medium-Low",
+  "cur": [
+    "EUR"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Hellenic Bank no longer operates under its own name: on 1 September 2025 it absorbed all assets and liabilities of Eurobank Cyprus and on 2 September 2025 was renamed Eurobank Limited, part of Greece's Eurobank S.A. group, ending the Hellenic Bank brand after nearly half a century. The combined bank, led by CEO Michalis Louis, is Cyprus' largest banking and insurance group, with assets above €28 billion, more than 710,000 retail and 11,500 business customers and 67 branches and business centres; Euromoney named it Cyprus' best bank for 2026. Former Hellenic Bank customers keep their accounts, cards and terms. No crypto services were found. Eurobank Limited is supervised by the ECB and the Central Bank of Cyprus.",
+    "fullName": "Eurobank Limited (formerly Hellenic Bank Public Company Limited)",
+    "website": "https://www.eurobank.com.cy",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "Greek",
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "transfers": [
+      "SEPA",
+      "SEPA / SEPA Instant",
+      "SWIFT"
+    ],
+    "features": [
+      "ATM support",
+      "Currency exchange",
+      "International Transfers",
+      "Overdrafts"
+    ],
+    "products": [
+      "Loans - Mortgage loans",
+      "Loans - Consumer loans",
+      "Loans - Car loans",
+      "Time Deposits",
+      "Trading accounts"
+    ],
+    "regulators": [
+      "ECB",
+      "CBC"
+    ],
+    "area": {
+      "Europe": "Cyprus"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "website",
+      "languages",
+      "cards",
+      "products",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Largest in Cyprus",
+        "Biggest banking and insurance group on the island"
+      ],
+      [
+        "Strong parent",
+        "Part of the Eurobank group"
+      ]
+    ],
+    "cons": [
+      [
+        "Brand retired",
+        "Now operates as Eurobank"
+      ],
+      [
+        "No crypto",
+        "No crypto services"
+      ]
+    ],
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Eurobank Limited: financial statements 2025 (renamed)",
+      "https://www.eurobank.gr/-/media/eurobank/omilos/enimerosi-ependuton/oikonomikes-katastaseis-thigatrikon-etairion/oikonomikes-katastaseis-thigatrikon-etairion-2025/eurobank-limited-group-fs-2025.pdf"
+    ],
+    [
+      "DOM: Hellenic Bank officially became Eurobank",
+      "https://dom.com.cy/en/live/digest/on-september-1-hellenic-bank-officially-became-eurobank"
+    ],
+    [
+      "Cyprus Mail: Euromoney Cyprus best bank (customers)",
+      "https://cyprus-mail.com/2026/07/17/eurobank-named-cyprus-best-bank-praised-for-corporate-banking-services"
+    ],
+    [
+      "Cyprus Mail: largest group, assets over €28bn",
+      "https://cyprus-mail.com/2026/08/18/eurobank-named-leading-bank-for-both-private-business-customers"
+    ],
+    [
+      "Cyprus Mail: 67 branches",
+      "https://cyprus-mail.com/2026/08/05/eurobank-highlights-cyprus-role-in-regional-growth-plans"
+    ],
+    [
+      "Cyprus Mail: CEO Michalis Louis",
+      "https://cyprus-mail.com/2025/09/15/eurobank-hails-seamless-merger-outlines-next-steps-for-clients"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

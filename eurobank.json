@@ -1,0 +1,121 @@
+{
+ "id": 472,
+ "name": "Eurobank",
+ "country": "Greece",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "BGN"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Eurobank is one of Greece's four systemic banks, led by CEO Fokion Karavias, with core markets in Greece, Cyprus and Bulgaria (Postbank) and total assets of €112.9 billion in mid-2026. In Cyprus it merged its subsidiary with Hellenic Bank, renamed Eurobank Limited in September 2025, which serves more than 710,000 retail customers and was named Cyprus' best bank by Euromoney for 2026. Eurobank earned €1.36 billion in 2025 and €1.16 billion in the first nine months of 2026. No crypto services were found. Eurobank S.A. is supervised by the ECB and the Bank of Greece.",
+  "fullName": "Eurobank S.A.",
+  "website": "https://www.eurobank.gr",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Greek",
+   "English",
+   "Bulgarian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BoG"
+  ],
+  "area": {
+   "Europe": "Greece, Cyprus, Bulgaria"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Three core markets",
+    "Greece, Cyprus and Bulgaria"
+   ],
+   [
+    "Strong profits",
+    "Over €1 billion a year"
+   ]
+  ],
+  "cons": [
+   [
+    "Integration changes",
+    "Hellenic Bank merged into Eurobank Limited"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Cyprus Mail: Eurobank 2025 profit",
+   "https://cyprus-mail.com/2026/02/27/eurobank-cyprus-profits-rise-as-lender-consolidates-island-presence"
+  ],
+  [
+   "Cyprus Mail: Eurobank 9M 2026",
+   "https://cyprus-mail.com/2026/11/02/eurobank-builds-on-its-cyprus-presence-as-group-earnings-climb"
+  ],
+  [
+   "Cyprus Mail: Eurobank H1 2026 assets",
+   "https://cyprus-mail.com/2026/07/31/eurobank-posts-e738m-profit-in-first-half-of-2026-cyprus-contributes-e231m"
+  ],
+  [
+   "Eurobank Limited: renamed from Hellenic Bank",
+   "https://www.eurobank.gr/-/media/eurobank/omilos/enimerosi-ependuton/oikonomikes-katastaseis-thigatrikon-etairion/oikonomikes-katastaseis-thigatrikon-etairion-2025/eurobank-limited-group-fs-2025.pdf"
+  ],
+  [
+   "Cyprus Mail: Euromoney Cyprus best bank 2026",
+   "https://cyprus-mail.com/2026/07/17/eurobank-named-cyprus-best-bank-praised-for-corporate-banking-services"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

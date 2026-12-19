@@ -1,0 +1,96 @@
+{
+ "id": 190,
+ "name": "KOHO",
+ "country": "Canada",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Digital Bank"
+ ],
+ "license": "Money Services Business (MSB)",
+ "cur": [
+  "CAD"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "KOHO is a Canadian money app with a prepaid Mastercard: interest of up to 3.5% on the balance, cashback of up to 2%, credit-building tools and international money transfers. Plans: Core ($0), Extra ($12) and Everything ($14.75 a month). KOHO Financial Inc. is registered as a payment service provider with the Bank of Canada; interest-earning funds are held in trust at CDIC member institutions.",
+  "fullName": "KOHO Financial Inc.",
+  "founded": 2014,
+  "website": "https://www.koho.ca",
+  "regulators": [
+   "BoC"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "EFT Transfers"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English",
+   "French"
+  ],
+  "features": [
+   "International Transfers"
+  ],
+  "products": [
+   "Payment Cards - Prepaid",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "North America": "Canada"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "High Savings APY",
+    "Up to 3.5% on the whole balance"
+   ],
+   [
+    "Cashback & Rewards",
+    "Up to 2% cashback"
+   ]
+  ],
+  "cons": [
+   [
+    "Not a bank",
+    "Only interest-earning funds sit with CDIC member institutions"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "KOHO",
+   "https://www.koho.ca/"
+  ],
+  [
+   "Business Wire: KOHO registered as a payment service provider (Bank of Canada)",
+   "https://www.businesswire.com/news/home/20251105086055/en/"
+  ],
+  [
+   "Fintech.ca: KOHO registered PSP",
+   "https://www.fintech.ca/2025/11/10/koho-step-forward-registered-payment-service-provider/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

@@ -1,0 +1,126 @@
+{
+ "id": 399,
+ "name": "Danske Bank",
+ "country": "Denmark",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "DKK",
+  "EUR",
+  "SEK",
+  "NOK"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Danske Bank is Denmark's largest bank and a major Northern European retail and corporate bank with more than five million customers, operating in Denmark, Sweden, Finland and Norway (where it has sold its retail business), alongside the Danica pension business. It earned DKK 23.0 billion in 2025 and DKK 18.3 billion in the first nine months of 2026, guiding for DKK 24–25 billion for the full year under its Forward '28 strategy. After years of caution, in February 2026 it began letting self-directed customers buy two bitcoin and one ether exchange-traded products (from BlackRock and WisdomTree) in eBanking and Mobile Banking; it does not offer direct crypto buying or custody, but has not blocked payments to crypto exchanges.",
+  "fullName": "Danske Bank A/S",
+  "website": "https://danskebank.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Danish",
+   "Swedish",
+   "Finnish",
+   "Norwegian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "DFSA",
+   "ECB"
+  ],
+  "area": {
+   "Europe": "Denmark"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Market leader",
+    "Largest bank in Denmark"
+   ],
+   [
+    "Crypto ETPs",
+    "Bitcoin and ether ETPs on its trading platform"
+   ]
+  ],
+  "cons": [
+   [
+    "No direct crypto",
+    "Only exchange-traded products"
+   ],
+   [
+    "Suitability test",
+    "Crypto ETPs require answering a questionnaire"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Inderes: Danske Bank 9M 2026 results",
+   "https://www.inderes.dk/en/releases/solid-customer-activity-broad-based-growth-and-strong-credit-quality-drove-strong-results-for-the-first-nine-months-of-2026-net-profit-of-dkk-183-bn-outlook-for-the-full-year-2026-narrowed-to-a-net-profit-in-the-range-of-dkk-24-25-bn"
+  ],
+  [
+   "Danske Bank: crypto-related investments",
+   "https://danskebank.com/news-and-insights/news-archive/press-releases/2026/pr11022026"
+  ],
+  [
+   "Cointelegraph: Danske Bank BTC/ETH ETPs",
+   "https://cointelegraph.com/news/denmark-largest-bank-danske-pivots-bitcoin-ether"
+  ],
+  [
+   "Quartr: Danske Bank 2025 net profit",
+   "https://quartr.com/events/danske-bank-danske-q3-2025_3PlPTZgv"
+  ],
+  [
+   "Datawallet: Danske Bank and crypto payments",
+   "https://www.datawallet.com/de/crypto/buy-crypto-with-danske-bank"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

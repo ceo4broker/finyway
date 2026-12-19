@@ -1,0 +1,102 @@
+{
+  "id": 355,
+  "name": "GrabPay",
+  "country": "Singapore",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Merchant Payments"
+  ],
+  "ctype": [
+    "Digital Wallet"
+  ],
+  "license": "Payment Service Provider (PSP)",
+  "comm": "Low",
+  "cur": [
+    "SGD"
+  ],
+  "detail": {
+    "desc": "GrabPay is the e-wallet inside the Grab super-app, used to pay for Grab rides and food, scan SGQR codes at Singapore merchants and pay online. Verified users can hold up to S$5,000 and spend up to S$30,000 a year, in line with MAS rules, and GrabPay Singapore reported profit of S$14 million for 2025. In Singapore it is operated by GPay Network (S) Pte. Ltd., which holds a Major Payment Institution licence (PS20200167) from the Monetary Authority of Singapore covering e-money issuance, account issuance, merchant acquisition and domestic and cross-border transfers; Grab and Singtel also own the digital bank GXS. GrabPay operates under separate licences in other Southeast Asian markets.",
+    "fullName": "GPay Network (S) Pte. Ltd.",
+    "website": "https://www.grab.com/sg/pay/",
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "features": [
+      "Acquiring bank"
+    ],
+    "na": [
+      "Products",
+      "Authorities",
+      "International Transfers"
+    ],
+    "regulators": [
+      "MAS"
+    ],
+    "area": {
+      "Asia": "Singapore"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "comm",
+      "crypto"
+    ],
+    "pros": [
+      [
+        "Built into Grab",
+        "Pay for rides, food and shops in one app"
+      ],
+      [
+        "MAS regulated",
+        "Wallet balances safeguarded in trust accounts"
+      ]
+    ],
+    "cons": [
+      [
+        "Balance caps",
+        "Up to S$5,000 held, S$30,000 a year"
+      ],
+      [
+        "Grab ecosystem",
+        "Most useful for Grab users"
+      ]
+    ]
+  },
+  "refs": [
+    [
+      "Grab: payment terms (MAS licence PS20200167)",
+      "https://www.grab.com/sg/terms-policies/payment-rewards/"
+    ],
+    [
+      "Wikipedia: GrabPay Wallet",
+      "https://en.wikipedia.org/wiki/GrabPay_Wallet"
+    ],
+    [
+      "Stripe: what is GrabPay (limits)",
+      "https://stripe.com/resources/more/what-is-grabpay"
+    ],
+    [
+      "SGP Business: GPay Network media coverage",
+      "https://www.sgpbusiness.com/company/Gpay-Network-S-Pte-Ltd/Media-Coverage"
+    ],
+    [
+      "GXS Bank: GXS Credit Card",
+      "https://gxs.com.sg/news-press/gxs-bank-launches-the-gxs-credit-card-designed-in-collaboration-with-grab-and-singtel"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null,
+  "crypto": false
+}

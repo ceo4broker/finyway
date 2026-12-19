@@ -1,0 +1,115 @@
+{
+ "id": 489,
+ "name": "Kaspi Bank",
+ "country": "Kazakhstan",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank",
+  "Digital Wallet"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "KZT"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Kaspi Bank is the banking arm of Nasdaq-listed Kaspi.kz, Kazakhstan's dominant super-app combining payments, an e-commerce marketplace and fintech (loans, buy-now-pay-later, deposits), led by co-founder and CEO Mikheil Lomtadze. Kaspi.kz made revenue of over $8 billion and net income of about $2.1 billion in 2025, launched the palm-payment service Kaspi Alaqan, and is expanding into Türkiye through Hepsiburada (65.41% bought in January 2025) and Hepsi Bank (the former Rabobank A.Ş., bought in July 2026). Higher bank taxes and reserve requirements in Kazakhstan weigh on profits in 2026. No crypto services were found. Kaspi Bank is regulated by Kazakhstan's ARDFM.",
+  "fullName": "Kaspi Bank JSC",
+  "website": "https://kaspi.kz",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Kazakh",
+   "Russian"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits"
+  ],
+  "regulators": [
+   "ARDFM"
+  ],
+  "area": {
+   "Asia": "Kazakhstan"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Super-app",
+    "Payments, shopping and banking in one app"
+   ],
+   [
+    "Highly profitable",
+    "About $2.1 billion net income in 2025"
+   ]
+  ],
+  "cons": [
+   [
+    "Kazakhstan focus",
+    "Retail mainly for Kazakhstan residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Finviz: Kaspi.kz FY2025 results",
+   "https://finviz.com/news/326621/kaspikz-4q-fy-2025-financial-results"
+  ],
+  [
+   "AOL: Kaspi.kz Q4 2025 call (revenue, Alaqan)",
+   "https://www.aol.com/articles/kaspi-kz-kspi-q4-2025-145110563.html"
+  ],
+  [
+   "StockAnalysis: Kaspi.kz 2Q 2026 (Hepsi Bank)",
+   "https://stockanalysis.com/news/pr/12807-kaspi-kz-2q-and-1h-2026-financial-results/"
+  ],
+  [
+   "Digital Business: Hepsiburada stake",
+   "https://digitalbusiness.kz/2026-03-02/kaspi-kz-podvel-finansovie-itogi-2025-goda-i-rasskazal-o-progresse-hepsiburada-v-turtsii/"
+  ],
+  [
+   "Kaspi.kz: 3Q 2026 results",
+   "https://kase.kz/files/emitters/KSPI/kspi_relizs_091126_en.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

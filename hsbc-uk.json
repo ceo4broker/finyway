@@ -1,0 +1,106 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "id": 362,
+ "name": "HSBC UK",
+ "detail": {
+  "regulators": [
+   "FCA",
+   "PRA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "desc": "HSBC UK Bank plc is the UK ring-fenced retail and commercial bank of the HSBC group. Its Bank Account has no monthly fee, a contactless Visa debit card, an optional arranged overdraft and access to the Global Money Account for holding and sending 50 currencies to 200 countries; there are also Premier, basic, student and business accounts, savings, credit cards, loans and mortgages, with branches and app opening. Eligible deposits are protected by the FSCS up to £120,000 (£240,000 for joint accounts) across HSBC UK, HSBC Private Banking and first direct.",
+  "fullName": "HSBC UK Bank plc",
+  "website": "https://www.hsbc.co.uk",
+  "cards": [
+   "Visa"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "Currency exchange",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits"
+  ],
+  "unverified": [
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly fee on the Bank Account"
+   ],
+   [
+    "Global Money Account",
+    "Hold and send 50 currencies to 200 countries"
+   ]
+  ],
+  "cons": [
+   [
+    "Shared FSCS limit",
+    "HSBC UK, HSBC Private Banking and first direct share one £120,000 limit"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "HSBC UK: Bank Account",
+   "https://www.hsbc.co.uk/current-accounts/products/bank-account/"
+  ],
+  [
+   "HSBC UK: FSCS protection",
+   "https://www.hsbc.co.uk/bank-account/"
+  ],
+  [
+   "HSBC UK: account details (Global Money)",
+   "https://hsbc.co.uk/1/2/current-accounts/bank-account"
+  ],
+  [
+   "Wise: HSBC UK debit cards",
+   "https://wise.com/gb/blog/hsbc-uk-debit-card"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "country": "United Kingdom"
+}

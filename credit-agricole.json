@@ -1,0 +1,129 @@
+{
+ "id": 385,
+ "name": "Crédit Agricole",
+ "country": "France",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "PLN"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Crédit Agricole is a French cooperative banking group made up of regional banks (Caisses régionales), which hold 63.5% of the listed Crédit Agricole S.A.; it is one of Europe's largest retail banks, with LCL, Amundi asset management, insurance, consumer finance and the CACIB investment bank, and retail operations in France, Italy, Poland, Egypt and Ukraine. In 2025 the group earned €8.8 billion (Crédit Agricole S.A. €7.07 billion on revenue of €28.1 billion), won 2.1 million new clients and had a CET1 ratio of 17.4%; it also holds about 20% of Italy's Banco BPM and is building the Estreem payments processor with BNP Paribas. In 2026 it launched an AI programme of nearly €500 million. No crypto services for retail clients were found.",
+  "fullName": "Crédit Agricole S.A.",
+  "website": "https://www.credit-agricole.fr",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "French",
+   "English",
+   "Italian",
+   "Polish"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ACPR",
+   "ECB"
+  ],
+  "area": {
+   "Europe": "France"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Very large and solid",
+    "CET1 ratio of 17.4%"
+   ],
+   [
+    "Full service",
+    "Banking, insurance and asset management"
+   ]
+  ],
+  "cons": [
+   [
+    "Regional structure",
+    "Services differ between regional banks"
+   ],
+   [
+    "No crypto",
+    "No retail crypto services"
+   ]
+  ],
+  "auth": [
+   "ACPR"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "Crédit Agricole: 2025 results",
+   "https://www.credit-agricole.com/pdfPreview/208647"
+  ],
+  [
+   "Crédit Agricole: 2025 results presentation",
+   "https://www.credit-agricole.com/pdfPreview/208645"
+  ],
+  [
+   "Boursorama: Casa 2025 results",
+   "https://www.boursorama.com/bourse/actualites/le-credit-agricole-tient-son-rang-en-2025-e093048661ba26aa94a1990df789e5c0"
+  ],
+  [
+   "Trivano: Crédit Agricole Q2 2026 (63.5%)",
+   "https://www.trivano.com/persbericht/credit-agricole-sa-activite-dynamique-acceleration-de-la-transformation-ia-749483.html"
+  ],
+  [
+   "Moneyvox: Banco BPM stake",
+   "https://www.moneyvox.fr/banque/actualites/107440/le-credit-agricole-progresse-un-peu-en-2025-malgre-une-charge-italienne"
+  ],
+  [
+   "KPMG: Estreem with BNP Paribas",
+   "https://assets.kpmg.com/content/dam/kpmgsites/fr/pdf/newsletters/banque/122025-pggb.pdf.coredownload.inline.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,111 @@
+{
+ "id": 576,
+ "name": "Genome Business",
+ "country": "Lithuania",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-High",
+ "cur": [
+  "EUR",
+  "USD",
+  "GBP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Genome Business is the business account of Genome, a Lithuanian electronic money institution operated by UAB Maneuver LT (founded 2018) and led by CEO Daumantas Barauskas. Businesses get online multi-currency IBAN accounts with SEPA Instant and SWIFT transfers, currency exchange, Visa business cards, automated bulk payouts and, since 2026, Visa and Mastercard card acceptance for online merchants with settlement in EUR, USD or GBP. Genome processed €8.53 billion of payments in the 12 months to March 2026, fourth among 70 Lithuanian e-money institutions. Business accounts carry opening and monthly fees, and customers reported new monthly fees in 2026. No crypto services were found. It is supervised by the Bank of Lithuania.",
+  "fullName": "UAB Maneuver LT",
+  "website": "https://genome.eu",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Lithuanian",
+   "German"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "Currency exchange",
+   "International Transfers",
+   "Acquiring bank"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "regulators": [
+   "BoL"
+  ],
+  "area": {
+   "Europe": "Lithuania"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Card acceptance",
+    "Visa and Mastercard for merchants"
+   ],
+   [
+    "Large volumes",
+    "4th largest Lithuanian EMI by payments"
+   ]
+  ],
+  "cons": [
+   [
+    "Fees",
+    "Opening and monthly fees"
+   ],
+   [
+    "Account reviews",
+    "Compliance checks can delay"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "The Paypers: Genome card acceptance, volumes, CEO",
+   "https://thepaypers.com/payments/news/genome-launches-visa-and-mastercard-acceptance-for-online-merchants"
+  ],
+  [
+   "PaymentProviders: Genome (Maneuver LT, Bank of Lithuania)",
+   "https://paymentproviders.io/providers/genome"
+  ],
+  [
+   "Campio Group: Genome business accounts",
+   "https://www.campiogroup.com/english/services/scheta/perechen-bankov/genome/"
+  ],
+  [
+   "Trustpilot: Genome reviews (fees 2026)",
+   "https://no.trustpilot.com/review/genome.eu"
+  ],
+  [
+   "Genome — iGaming financial services (Gamingtec partnership)",
+   "https://prnewswire.com/news-releases/genome-partners-with-gamingtec-to-enhance-igaming-financial-services-301979991.html"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

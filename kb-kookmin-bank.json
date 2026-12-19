@@ -1,0 +1,115 @@
+{
+ "id": 511,
+ "name": "KB Kookmin Bank",
+ "country": "South Korea",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "KRW",
+  "USD"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "KB Kookmin Bank is South Korea's largest lender and the core of KB Financial Group, the country's largest banking group, which earned a record ₩5.84 trillion in 2025 and ₩3.88 trillion in the first half of 2026; the bank produced more than half of group profit. Led by president Lee Hwan-ju, it offers retail and corporate banking, mortgages, deposits and digital banking through the KB Star Banking app, alongside group affiliates in securities, cards and insurance. No crypto services for customers were found. It is supervised by Korea's Financial Services Commission and Financial Supervisory Service.",
+  "fullName": "Kookmin Bank",
+  "website": "https://www.kbstar.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "UnionPay"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FSC KR",
+   "FSS"
+  ],
+  "area": {
+   "Asia": "South Korea"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Korea's largest lender",
+    "Core of KB Financial Group"
+   ],
+   [
+    "Record profits",
+    "Group record in 2025 and H1 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "Korea focus",
+    "Retail mainly for Korean residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "UPI: KB Kookmin largest lender, H1 2026",
+   "https://www.upi.com/Top_News/World-News/2026/07/23/KBFinancial-record-profits/4721784823847/"
+  ],
+  [
+   "Herald: KB Financial record H1 2026",
+   "https://mbiz.heraldcorp.com/article/10818117"
+  ],
+  [
+   "Korea Herald: KB 2025 profit",
+   "https://www.koreaherald.com/article/10670745"
+  ],
+  [
+   "Asiae: KB Kookmin president Lee Hwan-ju",
+   "https://www.asiae.co.kr/en/article/2026010210531524331"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

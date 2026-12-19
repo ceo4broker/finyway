@@ -1,0 +1,98 @@
+{
+ "id": 146,
+ "name": "DKB",
+ "country": "Germany",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "DKB (Deutsche Kreditbank AG) is a German direct bank: a current account free with €700 monthly income or for under-28s (otherwise €4.50 a month), a free Visa debit card, an optional Visa credit card (€2.49 a month), instant transfers, overnight and fixed-term savings, a securities account, personal loans and mortgages. Deposits are protected by statutory deposit insurance up to €100,000.",
+  "fullName": "Deutsche Kreditbank AG",
+  "website": "https://www.dkb.de",
+  "regulators": [
+   "BaFin"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "German"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Germany"
+  },
+  "unverified": [
+   "crypto",
+   "mobile",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Free with €700 monthly income or under 28"
+   ],
+   [
+    "Free cash worldwide",
+    "Free card payments and ATM withdrawals worldwide with active status"
+   ]
+  ],
+  "cons": [
+   [
+    "Fee without salary",
+    "€4.50 a month without €700 monthly income"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "DKB: current account",
+   "https://www.dkb.de/privatkunden/girokonto"
+  ],
+  [
+   "DKB: Visa debit card",
+   "https://www.dkb.de/fragen-antworten/was-ist-die-visa-debitkarte"
+  ],
+  [
+   "test.de: DKB current account",
+   "https://www.test.de/Girokonto-im-Test-5069390-detail/2015911000T!33/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

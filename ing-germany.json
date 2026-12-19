@@ -1,0 +1,105 @@
+{
+ "id": 147,
+ "name": "ING Germany",
+ "country": "Germany",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "ING Germany (ING-DiBa AG) is Germany's large direct bank: a current account with a free Visa debit card, overnight savings (Extra-Konto), securities accounts, consumer loans and mortgages. The current account is free with at least €1,000 monthly incoming payments or for under-28s, otherwise €4.90 a month. ING-DiBa AG is supervised by BaFin and is part of the ING Group; deposits are covered by statutory deposit insurance.",
+  "fullName": "ING-DiBa AG",
+  "idn": "HRB 7727 (AG Frankfurt am Main)",
+  "address": "Theodor-Heuss-Allee 2, 60486 Frankfurt am Main, Germany",
+  "website": "https://www.ing.de",
+  "regulators": [
+   "BaFin"
+  ],
+  "auth": [
+   "BaFin"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "German"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts"
+  ],
+  "products": [
+   "Time Deposits",
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Loans - Mortgage loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Germany"
+  },
+  "unverified": [
+   "crypto",
+   "mobile",
+   "products",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Free cash withdrawals",
+    "Free with the Visa debit card at ATMs with the Visa sign from €50"
+   ],
+   [
+    "Zero Account Maintenance Fees",
+    "Free with €1,000 monthly income or under 28"
+   ]
+  ],
+  "cons": [
+   [
+    "Fee without salary",
+    "€4.90 a month with less than €1,000 monthly incoming payments"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "1% fee on cash deposits at ING ATMs"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "ING: current account prices and conditions",
+   "https://www.ing.de/girokonto/konditionen"
+  ],
+  [
+   "ING: current account terms (BaFin BAKNR 100088)",
+   "https://www.ing.de/dokumente/agb-girokonto/"
+  ],
+  [
+   "ING: notice of changes from 01.12.2024",
+   "https://ing.de/binaries/content/assets/pdf/partnervertrieb/newsletter-dokumente/anschreiben_infoblatt_girokonto.pdf"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

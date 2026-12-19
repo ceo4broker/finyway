@@ -1,0 +1,86 @@
+{
+ "id": 113,
+ "name": "Curve",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Card Issuing"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Wallet"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "GBP",
+  "EUR"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Curve is a card that combines your other bank cards into one Mastercard, with FX savings abroad and options to switch the paying card after a purchase. Curve UK Limited is an FCA-authorised e-money institution; Curve Europe UAB holds an e-money licence from the Bank of Lithuania; Curve Credit Limited offers Curve Flex in the UK.",
+  "fullName": "Curve UK Limited",
+  "idn": "09523903",
+  "website": "https://www.curve.com",
+  "regulators": [
+   "FCA",
+   "BoL"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Currency exchange"
+  ],
+  "products": [
+   "Loans - Consumer loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "United Kingdom, Lithuania"
+  },
+  "na": [
+   "International Transfers"
+  ],
+  "unverified": [
+   "crypto",
+   "cur"
+  ],
+  "pros": [
+   [
+    "Instant Virtual Cards",
+    "One card for all your other cards"
+   ],
+   [
+    "Fast International Transfers",
+    "Lower FX costs when paying abroad"
+   ]
+  ],
+  "cons": []
+ },
+ "refs": [
+  [
+   "Curve",
+   "https://www.curve.com/"
+  ],
+  [
+   "Companies House 09523903",
+   "https://find-and-update.company-information.service.gov.uk/company/09523903"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

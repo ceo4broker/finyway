@@ -1,0 +1,105 @@
+{
+ "id": 313,
+ "name": "Cross River Bank",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Banking-as-a-Service",
+  "Lending"
+ ],
+ "ctype": [
+  "Bank",
+  "BaaS Provider"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Cross River Bank is a New Jersey state-chartered, FDIC-supervised bank founded by CEO Gilles Gade, one of the earliest US banks to focus on Banking-as-a-Service: it provides lending, payments and accounts to more than 100 fintechs and is known as a crypto-friendly partner bank (Coinbase, Circle). In March 2023 the FDIC put it under a consent order over fair-lending and third-party compliance, requiring approval for new fintech partners and credit products; the FDIC terminated that order in October 2026. Licensed only in the US.",
+  "fullName": "Cross River Bank",
+  "website": "https://www.crossriver.com",
+  "mobile": [
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "features": [
+   "International Transfers",
+   "Cryptopayments"
+  ],
+  "regulators": [
+   "FDIC"
+  ],
+  "area": {
+   "North America": "United States"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "features"
+  ],
+  "pros": [
+   [
+    "BaaS pioneer",
+    "100+ fintech partners"
+   ],
+   [
+    "Crypto-friendly",
+    "Partner bank for crypto firms"
+   ]
+  ],
+  "cons": [
+   [
+    "Past consent order",
+    "FDIC order 2023–2026"
+   ],
+   [
+    "US only",
+    "Licence only in the United States"
+   ]
+  ],
+  "na": [
+   "Card Networks / Card Schemes",
+   "Products",
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "American Banker: FDIC terminates Cross River order",
+   "https://www.americanbanker.com/news/fdic-terminates-3-year-cross-river-bank-consent-order"
+  ],
+  [
+   "Stablecoin Insider: order lifted October 2026",
+   "https://stablecoininsider.org/cross-river-bank-fdic-consent-order-lifted/"
+  ],
+  [
+   "ABA Banking Journal: 2023 consent order",
+   "https://bankingjournal.aba.com/2023/05/cross-river-bank-enters-consent-order-with-fdic-over-fair-lending-compliance-practices/"
+  ],
+  [
+   "Benzinga: crypto-friendly Cross River (CEO Gilles Gade)",
+   "https://benzinga.com/z/32094913"
+  ],
+  [
+   "BFKN: one of the earliest BaaS banks",
+   "https://www.bfkn.com/newsroom/publications/bfkn-alert-enhanced-compliance-scrutiny-of-baas-fintech-relationships"
+  ]
+ ],
+ "multi": false,
+ "checked": "2026-12-10",
+ "affp": null
+}

@@ -1,0 +1,121 @@
+{
+ "id": 400,
+ "name": "DNB",
+ "country": "Norway",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "NOK",
+  "EUR",
+  "USD",
+  "SEK"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "DNB is Norway's largest financial group, headquartered in Oslo, with personal and business banking, Norway's largest asset manager (about 676,000 fund customers in Norway and more than 800 institutional clients in Norway and Sweden), life and pension insurance, a leading FX desk offering more than 170 currency pairs, and offices in 17 countries; it has about 10,700 full-time employees and is a major international lender to the energy sector. DNB says it does not offer direct trading in cryptocurrency but provides securities that give exposure to crypto; customers may buy and sell crypto elsewhere and use gains if they can document the source of funds. Its regulator is Finanstilsynet.",
+  "fullName": "DNB Bank ASA",
+  "website": "https://www.dnb.no",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Norwegian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "NFSA"
+  ],
+  "area": {
+   "Europe": "Norway"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Norway's largest bank",
+    "Banking, asset management and insurance"
+   ],
+   [
+    "Strong FX",
+    "More than 170 currency pairs"
+   ]
+  ],
+  "cons": [
+   [
+    "No direct crypto",
+    "Only crypto-linked securities"
+   ],
+   [
+    "Crypto checks",
+    "Strict documentation of crypto funds"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "DNB: why banks must know crypto customers",
+   "https://www.dnb.no/dnbnyheter/no/meninger/hvorfor-ma-bankene-kjenne-sine-krypto-kunder-"
+  ],
+  [
+   "DNB: about us",
+   "https://www.dnb.no/om-oss"
+  ],
+  [
+   "DNB: insight and facts",
+   "https://www.dnb.no/innsikt"
+  ],
+  [
+   "DNB: digital asset product expert",
+   "https://www.dnb.no/dnbnyheter/no/samfunn/dnb-ansetter-produktekspert-pa-digitale-aktiva"
+  ],
+  [
+   "Norges Bank: crypto survey 2026",
+   "https://www.norges-bank.no/contentassets/64cef153c5cf44d4baf0651d13ab8c45/nb_memo_6_26_kryptoeiendeler.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

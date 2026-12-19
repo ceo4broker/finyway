@@ -1,0 +1,115 @@
+{
+  "id": 354,
+  "name": "GCash",
+  "country": "Philippines",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Digital Banking"
+  ],
+  "ctype": [
+    "Digital Wallet",
+    "EMI"
+  ],
+  "license": "E-Money Institutions (EMIs)",
+  "comm": "Low",
+  "cur": [
+    "PHP"
+  ],
+  "crypto": true,
+  "detail": {
+    "desc": "GCash is the Philippines' number one finance super app, run by G-Xchange, Inc. (an e-money issuer regulated by the Bangko Sentral ng Pilipinas) under parent Mynt, whose shareholders include Globe, Ant Group, Ayala and MUFG; Mynt listed on the Philippine Stock Exchange on 20 October 2026 in a record ₱60.9 billion IPO. GCash had about 40–41 million monthly active users in 2026 (about 55% of Filipino adults), 2.1 million QR Ph merchants and 1.3 million cash-in/out points, and offers payments, bills, transfers, savings, loans (via Fuse), insurance, stock investing and GCrypto — a PDAX-powered service to buy, sell, send and receive crypto, including PYUSD. Mynt earned ₱16.5 billion in the first nine months of 2026.",
+    "fullName": "G-Xchange, Inc. (Mynt)",
+    "website": "https://www.gcash.com",
+    "founded": 2015,
+    "mobile": [
+      "iOS",
+      "Android"
+    ],
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "cards": [
+      "Visa",
+      "Mastercard"
+    ],
+    "features": [
+      "Cryptocurrency exchange",
+      "Cryptopayments"
+    ],
+    "products": [
+      "Loans - Consumer loans",
+      "Trading accounts"
+    ],
+    "na": [
+      "Authorities"
+    ],
+    "regulators": [
+      "BSP"
+    ],
+    "area": {
+      "Asia": "Philippines"
+    },
+    "risk": "Low risk",
+    "aml": "Medium-Low",
+    "unverified": [
+      "cards",
+      "languages",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Market leader",
+        "About 55% of Filipino adults use it monthly"
+      ],
+      [
+        "All-in-one",
+        "Payments, loans, investing and crypto"
+      ]
+    ],
+    "cons": [
+      [
+        "Philippines only",
+        "Built for Philippine users"
+      ],
+      [
+        "Fees on some transfers",
+        "InstaPay transfers cost ₱10"
+      ]
+    ],
+    "transfers": [
+      "InstaPay",
+      "PESONet"
+    ]
+  },
+  "refs": [
+    [
+      "BDO Securities: about Mynt (40.4M MAU)",
+      "https://www.bdo.com.ph/bdo-securities/ipo-mynt"
+    ],
+    [
+      "SunStar: GCash IPO",
+      "https://www.sunstar.com.ph/cebu/gcash-goes-public-with-record-p609-b-ipo"
+    ],
+    [
+      "Gulf News: Mynt 9M 2026 profit and owners",
+      "https://gulfnews.com/technology/fin-tech/gcash-posts-261-million-net-income-in-first-9-months-of-2026-up-174-1.500744467"
+    ],
+    [
+      "GCash help: what is GCrypto",
+      "https://help.gcash.com/hc/en-us/articles/47624429776025-What-is-GCrypto"
+    ],
+    [
+      "Tribune: GCrypto transfers",
+      "https://tribune.net.ph/2026/10/21/gcash-simplifies-crypto-trading-transfers-through-gcrypto"
+    ],
+    [
+      "Datawallet: GCash regulated by BSP",
+      "https://www.datawallet.com/it/crittografia/acquistare-crypto-gcash"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}

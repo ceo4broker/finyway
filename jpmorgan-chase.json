@@ -1,0 +1,114 @@
+{
+ "country": "United States",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Medium-High",
+ "crypto": false,
+ "id": 370,
+ "name": "JPMorgan Chase",
+ "detail": {
+  "regulators": [
+   "OCC",
+   "FDIC",
+   "CFPB"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "North America": "United States"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "desc": "Chase is the consumer and business banking brand of JPMorgan Chase Bank, N.A., the largest US bank, with branches in nearly every state. Chase Total Checking, its most popular account, costs $15 a month, waived with $500 of monthly electronic deposits, a $1,500 daily balance or $5,000 across Chase accounts; Chase Secure Banking costs $4.95 and has no overdraft fees. Debit card purchases and withdrawals in foreign currency cost 3%, and other banks' ATMs $3 in the US and $5 abroad. It also offers savings, CDs, credit cards, mortgages, auto loans, investing through J.P. Morgan and business checking. Deposits are FDIC-insured.",
+  "fullName": "JPMorgan Chase Bank, N.A.",
+  "website": "https://www.chase.com",
+  "cards": [
+   "Visa"
+  ],
+  "unverified": [
+   "cards",
+   "regulators",
+   "languages",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Branch network",
+    "Branches in nearly every state and a large ATM network"
+   ],
+   [
+    "Fee waivers",
+    "$15 fee waived with $500 of electronic deposits"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "$15 a month on Total Checking unless waived"
+   ],
+   [
+    "Hidden Fees & Commissions",
+    "3% on foreign-currency card use; $34 insufficient funds fees"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Chase: Total Checking",
+   "https://www.chase.com/personal/checking/total-checking"
+  ],
+  [
+   "Chase: deposit account agreement — fees (2026)",
+   "https://www.chase.com/apps/services/pdfreader.WWD0pW0Vxv9dvweYh4FbwGD9NNbeTPg9QYgMRwKiOVFDNk8Pwo-CHsKrq2hknU_49eOo5Lm8vZz9NB5wCWh1Ip_m45DO7q5cgMAupl-vTARXn7XymIlhhTbkNSgJldSO0f7xbA==.pdf"
+  ],
+  [
+   "NerdWallet: Chase checking accounts",
+   "https://www.nerdwallet.com/banking/reviews/chase-checking-accounts"
+  ],
+  [
+   "Money Crashers: Chase Total Checking review",
+   "https://www.moneycrashers.com/chase-total-checking-review/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

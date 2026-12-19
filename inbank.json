@@ -1,0 +1,103 @@
+{
+ "id": 167,
+ "name": "Inbank",
+ "country": "Estonia",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Bank",
+  "Lending Platform"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "detail": {
+  "desc": "AS Inbank is an EU-licensed credit institution registered in Estonia and listed on Nasdaq Baltic, operating in Estonia, Latvia, Lithuania, Poland and Czechia. It focuses on consumer finance — personal loans, car financing, instalment payments at merchant partners and rental services — and takes deposits, including in Germany through comparison portals. In 2024 it held a 20.3% share of consumer lending in Estonia. Supervised by the Estonian Financial Supervision and Resolution Authority.",
+  "fullName": "AS Inbank",
+  "idn": "12001988",
+  "website": "https://www.inbank.ee",
+  "regulators": [
+   "EFSA"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Estonian",
+   "English"
+  ],
+  "products": [
+   "Time Deposits",
+   "Loans - Consumer loans",
+   "Loans - Car loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Estonia, Latvia, Lithuania, Poland, Czechia"
+  },
+  "na": [
+   "Authorities",
+   "Card Networks / Card Schemes",
+   "Features"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "languages",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Consumer finance leader",
+    "20.3% of consumer lending in Estonia in 2024"
+   ],
+   [
+    "Deposits",
+    "Takes term deposits in several EU countries"
+   ]
+  ],
+  "cons": [
+   [
+    "No current account",
+    "A lender and deposit-taker, not an everyday bank"
+   ],
+   [
+    "Regulatory precept",
+    "In 2025 the Estonian FSA found shortcomings in creditworthiness checks at Inbank Finance"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Finantsinspektsioon: AS Inbank licence",
+   "https://www.fi.ee/en/banking-and-credit/banking-and-credit/credit-institutions/licensed-credit-institutions-estonia/inbank"
+  ],
+  [
+   "Inbank: interim report Q1 2026",
+   "https://nasdaqbaltic.com/market/upload/reports/inb/2026_q1_en_eur_con.pdf"
+  ],
+  [
+   "Inbank: interim report Q4 2025",
+   "https://nasdaqbaltic.com/market/upload/reports/inb/2025_q4_en_eur_con.pdf"
+  ],
+  [
+   "GlobeNewswire: FSA precept to AS Inbank Finance",
+   "https://www.globenewswire.com/news-release/2025/10/14/3166353/0/en/The-Estonian-Financial-Supervision-and-Resolution-Authority-issued-a-precept-to-AS-Inbank-Finance.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}
