@@ -1,0 +1,100 @@
+{
+ "id": 116,
+ "name": "Zopa Bank",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Lending",
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank",
+  "Lending Platform"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Low",
+ "crypto": false,
+ "detail": {
+  "desc": "Zopa Bank is a UK digital bank: the Biscuit current account, Smart Saver and fixed-term savings, cash and stocks and shares ISAs, personal loans, a credit card and car finance. Regulated by the PRA and FCA; deposits protected by the FSCS up to £120,000.",
+  "fullName": "Zopa Bank Limited",
+  "idn": "10627575",
+  "address": "Level 12, 20 Water Street, Canary Wharf, London E14 5GX, United Kingdom",
+  "website": "https://www.zopa.com",
+  "regulators": [
+   "PRA",
+   "FCA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support"
+  ],
+  "products": [
+   "Time Deposits",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Trading accounts"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "unverified": [
+   "crypto",
+   "features",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "High Savings APY",
+    "Smart Saver, fixed-term savings and ISAs"
+   ],
+   [
+    "Zero Account Maintenance Fees",
+    "Current account without a monthly fee"
+   ]
+  ],
+  "cons": [],
+  "cards": [
+   "Visa"
+  ]
+ },
+ "refs": [
+  [
+   "Zopa",
+   "https://www.zopa.com/"
+  ],
+  [
+   "Companies House 10627575",
+   "https://find-and-update.company-information.service.gov.uk/company/10627575"
+  ],
+  [
+   "Finder: Zopa credit card on Visa network",
+   "https://www.finder.com/uk/credit-cards/zopa-credit-card"
+  ],
+  [
+   "Zopa: current account terms (Visa debit card)",
+   "https://www.zopa.com/personal-current-account-terms"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

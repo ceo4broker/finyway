@@ -1,0 +1,122 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "comm": "Medium-High",
+ "id": 171,
+ "name": "WorldRemit",
+ "country": "United Kingdom",
+ "ctype": [
+  "PI",
+  "PSP"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "crypto": false,
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD",
+  "CAD",
+  "AUD"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "features": [
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "desc": "WorldRemit is a London-based digital remittance service, part of the Zepz group with Sendwave, sending to 130+ countries by bank deposit, mobile money, cash pickup and airtime top-up. Fees start from about £0.99–£2.99 per transfer plus an exchange rate margin. WorldRemit Ltd is regulated by the FCA in the UK; WorldRemit Belgium is a payment institution authorised by the National Bank of Belgium, and the group also holds licences in the US, Canada, Singapore and Hong Kong. No crypto services were found.",
+  "fullName": "WorldRemit Ltd",
+  "website": "https://www.worldremit.com",
+  "founded": 2010,
+  "transfers": [
+   "Faster Payments",
+   "SEPA",
+   "ACH Transfers"
+  ],
+  "languages": [
+   "English",
+   "French",
+   "Spanish"
+  ],
+  "regulators": [
+   "FCA",
+   "NBB",
+   "FinCEN",
+   "FINTRAC",
+   "MAS"
+  ],
+  "auth": [
+   "FCA",
+   "MAS"
+  ],
+  "na": [
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "unverified": [
+   "transfers",
+   "languages",
+   "cur",
+   "mobile",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Mobile money payouts",
+    "Bank, mobile money, cash pickup and airtime"
+   ],
+   [
+    "Low flat fees",
+    "Transfer fees from about £0.99"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Exchange rate margin on top of the fee"
+   ],
+   [
+    "No account",
+    "No balance or multi-currency account"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "WorldRemit: WorldRemit Belgium (NBB)",
+   "https://www.worldremit.com/en-se/cultureclashes"
+  ],
+  [
+   "TopMoneyCompare: WorldRemit review 2026",
+   "https://www.topmoneycompare.co.uk/reviews/worldremit"
+  ],
+  [
+   "WorldRemit: modern slavery statement (Zepz)",
+   "https://www.worldremit.com/default/about-us/modern-slavery-statement"
+  ],
+  [
+   "CB Insights: Zepz (founded 2010)",
+   "https://cbinsights.com/company/worldremit"
+  ],
+  [
+   "PaymentProviders: WorldRemit",
+   "https://paymentproviders.io/providers/worldremit.md"
+  ],
+  [
+   "WorldRemit — available to senders in 50 countries",
+   "https://www.worldremit.com/en-us/faq/getting-started"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

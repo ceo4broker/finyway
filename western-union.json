@@ -1,0 +1,123 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "comm": "Medium-High",
+ "id": 172,
+ "name": "Western Union",
+ "country": "United States",
+ "ctype": [
+  "PSP"
+ ],
+ "license": "Money Services Business (MSB)",
+ "crypto": true,
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "CAD",
+  "AUD"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Cryptopayments"
+  ],
+  "desc": "Western Union is the world's largest money transfer network, sending to 200+ countries and territories in 130+ currencies through apps, the web and hundreds of thousands of agent locations, with payout to bank accounts, mobile wallets or cash. Fees depend on amount, destination and payment method, and the exchange rate includes a markup. In 2026 it launched USDPT, a dollar stablecoin issued by Anchorage Digital Bank on Solana, and Stablecard — a wallet and Visa card to hold, receive, send and spend USDPT in 37 markets. In Europe money transfers are provided by Western Union Payment Services Ireland Limited, a payment institution regulated by the Central Bank of Ireland; its European digital bank was closed in 2026.",
+  "fullName": "The Western Union Company",
+  "website": "https://www.westernunion.com",
+  "founded": 1851,
+  "transfers": [
+   "ACH Transfers",
+   "SEPA",
+   "Faster Payments"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "products": [
+   "Payment Cards - Crypto"
+  ],
+  "regulators": [
+   "FinCEN",
+   "CBI"
+  ],
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "founded",
+   "transfers",
+   "languages",
+   "cur",
+   "mobile"
+  ],
+  "pros": [
+   [
+    "Global Reach",
+    "200+ countries and a huge cash agent network"
+   ],
+   [
+    "Stablecoin wallet",
+    "Hold and send USDPT with the Stablecard in 37 markets"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Transfer fee plus an exchange rate markup"
+   ],
+   [
+    "Expensive cash transfers",
+    "Agent and card-funded transfers cost more"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Western Union: USDPT launch (IR)",
+   "https://ir.westernunion.com/news/archived-press-releases/press-release-details/2026/Western-Union-Launches-USDPT-on-Solana-Advancing-Regulated-Digital-Infrastructure-for-Global-Payments/default.aspx"
+  ],
+  [
+   "Cointelegraph: Western Union Stablecard",
+   "https://cointelegraph.com/news/western-union-stablecard-stablecoin-remittances-visa"
+  ],
+  [
+   "Bank of Lithuania: Western Union Payment Services Ireland",
+   "https://www.lb.lt/en/sfi-financial-market-participants/western-union-payment-services-ireland-limited"
+  ],
+  [
+   "FinTech Futures: Western Union Digital Bank closed",
+   "https://www.fintechfutures.com/digital-banking/western-union-discontinues-european-digital-banking-service"
+  ],
+  [
+   "NerdWallet: Western Union review",
+   "https://www.nerdwallet.com/banking/learn/western-union-review"
+  ],
+  [
+   "Wise: is Western Union safe",
+   "https://wise.com/us/blog/is-western-union-safe"
+  ],
+  [
+   "Western Union — over 200 countries and territories, 500,000+ agent locations",
+   "https://www.westernunion.com/en/home.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

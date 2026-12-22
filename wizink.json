@@ -1,0 +1,104 @@
+{
+ "id": 160,
+ "name": "WiZink",
+ "country": "Spain",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Bank",
+  "Lending Platform"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "EUR"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "detail": {
+  "desc": "WiZink Bank is a Spanish digital bank without branches, created in 2016 from Bancopopular-e and owned by funds managed by Värde Partners. It specialises in consumer credit — Visa and Mastercard credit cards (no annual fee; revolving APR around 23.85%), personal loans of €3,000–30,000 and instalment payments — and in savings: a fee-free savings account and fixed-term deposits covered by the Spanish deposit guarantee fund up to €100,000. It does not offer a full current account or a debit card. Supervised by the Banco de España (code 0229), with a branch in Portugal.",
+  "fullName": "WiZink Bank, S.A.U.",
+  "idn": "BdE 0229, CIF A-81831067",
+  "address": "C/ Ulises 16-18, 28043 Madrid, Spain",
+  "founded": 2016,
+  "website": "https://www.wizink.es",
+  "regulators": [
+   "BdE"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "products": [
+   "Time Deposits",
+   "Loans - Consumer loans"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "Spain, Portugal"
+  },
+  "na": [
+   "Authorities",
+   "Features"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "languages"
+  ],
+  "pros": [
+   [
+    "No annual card fee",
+    "Credit cards with no issue or maintenance fee"
+   ],
+   [
+    "Deposit guarantee",
+    "Savings covered up to €100,000"
+   ]
+  ],
+  "cons": [
+   [
+    "High revolving rates",
+    "Revolving mode APR about 23.85%"
+   ],
+   [
+    "No current account",
+    "No payroll account or debit card"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "WiZink: credit card pre-contract information",
+   "https://faf.wizink.es/public/content/dam/wizink-web-es/documents/legal/precontractual/ine/WZDIA_INE_B.pdf"
+  ],
+  [
+   "Rankia: WiZink review (BdE 0229, FGD)",
+   "https://www.rankia.com/blog/mejores-depositos/4623146-wizink-opiniones"
+  ],
+  [
+   "HelpMyCash: WiZink",
+   "https://www.helpmycash.com/banco/wizink/"
+  ],
+  [
+   "BankingGeek: WiZink card 2026",
+   "https://bankinggeek.com/es/tarjeta-wizink/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

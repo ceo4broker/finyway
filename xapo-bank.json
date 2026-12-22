@@ -1,0 +1,113 @@
+{
+ "id": 209,
+ "name": "Xapo Bank",
+ "country": "Gibraltar",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank",
+  "Crypto Infrastructure"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "USD"
+ ],
+ "comm": "Medium-High",
+ "crypto": true,
+ "detail": {
+  "desc": "Xapo Bank is a Gibraltar bank for Bitcoin holders that grew out of the Xapo bitcoin custodian (2014). Xapo Bank Limited holds a GFSC banking permission (No. 23171) and its sister Xapo VASP Limited is a GFSC-regulated DLT provider (No. 26061). A paid membership of US$1,000 a year gives an account with interest-bearing USD and BTC balances, BTC buy and sell, a global debit card with no FX fees and Bitcoin cashback, Bitcoin-backed loans, stock investing and SWIFT, SEPA and Faster Payments rails. USD deposits are covered by the Gibraltar Deposit Guarantee Scheme up to €100,000; US persons are not accepted.",
+  "fullName": "Xapo Bank Limited",
+  "idn": "GFSC permission 23171",
+  "founded": 2014,
+  "website": "https://www.xapobank.com",
+  "regulators": [
+   "GFSC"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT",
+   "SEPA",
+   "Faster Payments"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "ATM support",
+   "Personal Manager",
+   "International Transfers"
+  ],
+  "products": [
+   "Trading accounts",
+   "Loans - Consumer loans",
+   "Payment Cards - Crypto"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-High",
+  "area": {
+   "Europe": "Gibraltar, United Kingdom"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "cards",
+   "mobile",
+   "languages",
+   "area"
+  ],
+  "pros": [
+   [
+    "Bitcoin and USD in one bank",
+    "Hold, earn on and spend BTC and USD"
+   ],
+   [
+    "Free card payments abroad",
+    "No FX fees and up to 1% Bitcoin cashback"
+   ]
+  ],
+  "cons": [
+   [
+    "Membership fee",
+    "US$1,000 a year"
+   ],
+   [
+    "No US clients",
+    "US persons are not accepted"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Xapo Bank: membership and deposit guarantee",
+   "https://www.xapobank.com/pomp"
+  ],
+  [
+   "CryptoSlate: Xapo Bank review (payment rails)",
+   "https://cryptoslate.com/xapo-bank-review-premium-bitcoin-banking-for-global-usd-users/"
+  ],
+  [
+   "Private Law Wiki: Xapo Bank (GFSC register)",
+   "https://wiki.private.law/en/xapo-bank"
+  ],
+  [
+   "The Block: Xapo passports licence to the UK",
+   "https://www.theblock.co/post/309323/xapo-bank-uk-bitcoin"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

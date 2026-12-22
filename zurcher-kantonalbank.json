@@ -1,0 +1,118 @@
+{
+ "id": 397,
+ "name": "Zürcher Kantonalbank",
+ "country": "Switzerland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "CHF",
+  "EUR",
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Zürcher Kantonalbank (ZKB) is Switzerland's second-largest universal bank and largest cantonal bank, an independent public-law institution of the Canton of Zurich with a state guarantee and AAA ratings, founded over 155 years ago. In 2025 it earned a record pre-tax group profit of CHF 1,422 million, with CHF 581 million going to the canton and municipalities. Since September 2024 its private clients (and other banks via a B2B service) have been able to buy, sell and hold bitcoin and ether through its app and e-banking, in partnership with Crypto Finance. ZKB is supervised by FINMA.",
+  "fullName": "Zürcher Kantonalbank",
+  "website": "https://www.zkb.ch",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "German",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "FINMA"
+  ],
+  "area": {
+   "Europe": "Switzerland"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products"
+  ],
+  "pros": [
+   [
+    "State guarantee",
+    "Backed by the Canton of Zurich, AAA rated"
+   ],
+   [
+    "Crypto in e-banking",
+    "Buy and hold bitcoin and ether"
+   ]
+  ],
+  "cons": [
+   [
+    "Regional focus",
+    "Mainly Zurich clients"
+   ],
+   [
+    "Limited crypto",
+    "Only bitcoin and ether"
+   ]
+  ],
+  "auth": [
+   "FINMA"
+  ],
+  "na": []
+ },
+ "refs": [
+  [
+   "ZKB: 2025 annual results",
+   "https://www.zkb.ch/de/ueber-uns/medien/medienmitteilungen/2026/jahresergebnis-2025.html"
+  ],
+  [
+   "ZKB: reporting (state guarantee)",
+   "https://www.zkb.ch/berichterstattung"
+  ],
+  [
+   "ZKB: crypto trading and custody",
+   "https://www.zkb.ch/de/private/blog/private/anlegen/markt-trends/kryptowaehrungen-sicher-handeln-und-verwahren.html"
+  ],
+  [
+   "BTC-ECHO: ZKB and Crypto Finance",
+   "https://www.btc-echo.de/schlagzeilen/zuercher-kantonalbank-steigt-in-den-krypto-markt-ein-191177/"
+  ],
+  [
+   "ZKB: half-yearly report 2026",
+   "https://www.zkb.ch/media/zkb/dokumente/investor-relations/zkb_half_yearly_report_2026_en_web.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

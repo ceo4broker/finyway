@@ -1,0 +1,111 @@
+{
+  "id": 548,
+  "name": "Yape",
+  "country": "Peru",
+  "seg": [
+    "Individuals"
+  ],
+  "focus": [
+    "Merchant Payments"
+  ],
+  "ctype": [
+    "Digital Wallet"
+  ],
+  "license": "Retail and Commercial Banks",
+  "comm": "Medium-Low",
+  "cur": [
+    "PEN"
+  ],
+  "crypto": false,
+  "detail": {
+    "desc": "Yape is Peru's dominant mobile payments app, created and operated by BCP (Credicorp), with about 17 million users in Peru by Q3 2026 and over 16 million monthly active users who make around 67–69 transactions a month; it also runs in Bolivia through BCP Bolivia with about 5 million users. Beyond free transfers and QR payments it offers micro-loans (PEN 1.8 billion lent, 5.6 million borrowers), bill payments, shopping and remittances, and Credicorp is turning it into a neobank. It works under BCP's banking licence; no crypto services were found. It is supervised by Peru's SBS.",
+    "fullName": "Yape (Banco de Crédito del Perú)",
+    "website": "https://www.yape.com.pe",
+    "mobile": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "cards": [
+      "Visa"
+    ],
+    "transfers": [
+      "SWIFT"
+    ],
+    "features": [
+      "ATM support",
+      "Currency exchange",
+      "International Transfers",
+      "Overdrafts"
+    ],
+    "products": [
+      "Loans - Microloans",
+      "Loans - Consumer loans"
+    ],
+    "regulators": [
+      "SBS"
+    ],
+    "area": {
+      "South America": "Peru"
+    },
+    "risk": "Low risk",
+    "aml": "Low",
+    "unverified": [
+      "languages",
+      "cards",
+      "products",
+      "crypto",
+      "transfers"
+    ],
+    "pros": [
+      [
+        "Peru's top wallet",
+        "About 17 million users"
+      ],
+      [
+        "Micro-loans",
+        "5.6 million borrowers"
+      ]
+    ],
+    "cons": [
+      [
+        "Not a separate bank",
+        "Runs under BCP's licence"
+      ],
+      [
+        "Peru focus",
+        "For Peruvian residents"
+      ]
+    ],
+    "na": [
+      "Authorities"
+    ]
+  },
+  "refs": [
+    [
+      "Peru Retail: Yape 17 million users Q3 2026",
+      "https://www.peru-retail.com/?p=426913"
+    ],
+    [
+      "Nasdaq: Credicorp Q2 2026 (Yape loans, MAU)",
+      "https://www.nasdaq.com/articles/credicorp-q2-earnings-call-highlights"
+    ],
+    [
+      "Gestión: Yape Bolivia 5 million",
+      "https://gestion.pe/tu-dinero/yape-la-mitad-de-bolivianos-ya-usa-el-app-por-que-pega-fuerte-en-altiplano-noticia/"
+    ],
+    [
+      "Infomercado: Yape neobank plan",
+      "https://infomercado.pe/credicorp-acelera-plan-para-convertir-yape-en-neobanco-billetera-digital-ya-concentra-mas-del-96-del-mercado/"
+    ],
+    [
+      "Safra: Yape operated by BCP",
+      "https://oespecialista.safra.com.br/analise/credicorp-eleva-meta-rentabilidade-medio-prazo/"
+    ]
+  ],
+  "checked": "2026-12-10",
+  "affp": null
+}
