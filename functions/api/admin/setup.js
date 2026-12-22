@@ -31,7 +31,10 @@ export async function onRequestPost({ request, env }){
   const list = jobs(), from = s.step, to = Math.min(list.length, from + PER_CALL);
   /* the progress marker and the log live in tables the schema creates later in the list: make sure they exist first */
   const base = SCHEMA.filter(q => /^CREATE TABLE IF NOT EXISTS (agent_meta|audit_log) /.test(q));
-  await env.DB.batch([...base, ...list.slice(from, to)].map(q => env.DB.prepare(q)));
+  /* a job is SQL text, or { sql, args } for data too big to sit inside the statement */
+  const prep = q => typeof q === 'string' ? env.DB.prepare(q) : env.DB.prepare(q.sql).bind(...q.args);
+  try { await env.DB.batch([...base, ...list.slice(from, to)].map(prep)); }
+  catch (e){ return json({ error: 'Step ' + (from + 1) + '–' + to + ' of ' + list.length + ' failed: ' + String(e && e.message || e).slice(0, 300) }, 500); }
   const finished = to >= list.length;
   await env.DB.batch([
     env.DB.prepare("INSERT INTO agent_meta (key, value) VALUES ('setup_step', ?1) ON CONFLICT(key) DO UPDATE SET value = excluded.value").bind(String(finished ? 0 : to)),
