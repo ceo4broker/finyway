@@ -1,0 +1,119 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "comm": "Medium-High",
+ "id": 173,
+ "name": "MoneyGram",
+ "country": "United States",
+ "ctype": [
+  "PSP"
+ ],
+ "license": "Money Services Business (MSB)",
+ "crypto": true,
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "CAD",
+  "AUD"
+ ],
+ "detail": {
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "features": [
+   "International Transfers",
+   "Currency exchange",
+   "Cryptopayments"
+  ],
+  "desc": "MoneyGram is a global money transfer company sending to 200+ countries and territories through its app, website and around 440,000 retail locations, with payout in cash, to bank accounts, cards or mobile wallets. It charges a transfer fee plus an exchange rate markup that varies by corridor. MoneyGram's app includes a self-custodial wallet holding MGUSD, its own dollar stablecoin issued by Bridge on Stellar and launched in the US. MoneyGram Payment Systems, Inc. is registered with FinCEN as a money services business; in the EEA the service is provided by MoneyGram International SA, a payment institution regulated by the National Bank of Belgium.",
+  "fullName": "MoneyGram Payment Systems, Inc.",
+  "website": "https://www.moneygram.com",
+  "founded": 1940,
+  "transfers": [
+   "ACH Transfers",
+   "SEPA",
+   "Faster Payments"
+  ],
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "regulators": [
+   "FinCEN",
+   "NBB"
+  ],
+  "na": [
+   "Authorities",
+   "Products",
+   "Card Networks / Card Schemes"
+  ],
+  "unverified": [
+   "founded",
+   "transfers",
+   "languages",
+   "cur",
+   "mobile"
+  ],
+  "pros": [
+   [
+    "Global Reach",
+    "200+ countries and hundreds of thousands of locations"
+   ],
+   [
+    "Stablecoin wallet",
+    "Hold MGUSD in a self-custodial wallet in the app (US)"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Transfer fee plus an exchange rate markup"
+   ],
+   [
+    "Customer support",
+    "Reviews report slow handling of compliance holds"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "MoneyGram: FinCEN MSB registration",
+   "https://www.moneygram.com/au/en/help-center/faq/services/top-ups"
+  ],
+  [
+   "MoneyGram Online terms (NBB)",
+   "https://www.moneygram.com/mgo/de/en/m/terms-and-conditions"
+  ],
+  [
+   "Yahoo Finance: MoneyGram launches MGUSD",
+   "https://finance.yahoo.com/markets/crypto/articles/moneygram-launches-stablecoin-us-063528248.html"
+  ],
+  [
+   "Electronic Payments International: MGUSD issued by Bridge",
+   "https://www.electronicpaymentsinternational.com/news/moneygram-launches-stablecoin-in-us/"
+  ],
+  [
+   "Wise: MoneyGram vs Remitly",
+   "https://wise.com/us/blog/moneygram-vs-remitly"
+  ],
+  [
+   "Business Expert: MoneyGram review 2026",
+   "https://www.businessexpert.co.uk/money-transfer/moneygram-review/"
+  ],
+  [
+   "MoneyGram — services in 200+ countries and territories",
+   "https://www.moneygram.com/intl/about-moneygram-en"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

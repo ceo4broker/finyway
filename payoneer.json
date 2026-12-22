@@ -1,0 +1,138 @@
+{
+ "id": 122,
+ "name": "Payoneer",
+ "country": "United States",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Cross-border Payments",
+  "Merchant Payments"
+ ],
+ "ctype": [
+  "PSP",
+  "Digital Wallet",
+  "EMI"
+ ],
+ "license": "Money Services Business (MSB)",
+ "comm": "Medium-High",
+ "crypto": false,
+ "cur": [
+  "USD",
+  "EUR",
+  "GBP",
+  "JPY",
+  "CAD",
+  "AUD",
+  "CNY",
+  "SGD",
+  "HKD",
+  "AED",
+  "PLN",
+  "MXN"
+ ],
+ "detail": {
+  "desc": "Payoneer is a cross-border payments platform for freelancers, online sellers and companies: it collects marketplace and client payments, holds balances in several currencies and issues Mastercard cards. It is a licensed money transmitter in the US, an e-money institution in the EEA (Central Bank of Ireland) and the UK (FCA), and holds licences in Australia, Hong Kong, Japan, Singapore and India.",
+  "fullName": "Payoneer Inc.",
+  "website": "https://www.payoneer.com",
+  "founded": 2005,
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "ACH Transfers",
+   "SEPA",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "English",
+   "Spanish",
+   "Chinese",
+   "Japanese",
+   "Korean",
+   "Russian",
+   "Thai",
+   "Vietnamese",
+   "Arabic",
+   "Hindi",
+   "German",
+   "Polish",
+   "Portuguese",
+   "Indonesian"
+  ],
+  "features": [
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "products": [
+   "Loans - Microloans"
+  ],
+  "regulators": [
+   "FinCEN",
+   "CBI",
+   "FCA",
+   "ASIC",
+   "MAS"
+  ],
+  "auth": [
+   "FCA",
+   "ASIC",
+   "MAS"
+  ],
+  "risk": "Medium risk",
+  "pros": [
+   [
+    "Multi-Currency Accounts",
+    "Receive and hold balances in several currencies"
+   ],
+   [
+    "Fast International Transfers",
+    "Global payouts to 200 countries and territories"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Several fees for receiving, converting and withdrawing funds"
+   ]
+  ],
+  "unverified": [
+   "crypto",
+   "cur",
+   "founded",
+   "mobile",
+   "products",
+   "transfers"
+  ],
+  "aml": "Medium-High",
+  "area": {
+   "Global": "190+ countries and territories"
+  }
+ },
+ "refs": [
+  [
+   "Payoneer: multi-jurisdictional licenses",
+   "https://payoneer.com/legal/payoneers-multi-jurisdictional-licenses"
+  ],
+  [
+   "Central Bank of Ireland e-money licence (Irish Times)",
+   "https://www.irishtimes.com/business/technology/fintech-unicorn-payoneer-secures-e-money-licence-from-central-bank-1.4171725"
+  ],
+  [
+   "Payoneer legal",
+   "https://www.payoneer.com/legal/"
+  ],
+  [
+   "Payoneer — 190+ countries and territories",
+   "https://www.payoneer.com/payoneer-account/"
+  ]
+ ],
+ "checked": "2026-12-08",
+ "affp": null
+}

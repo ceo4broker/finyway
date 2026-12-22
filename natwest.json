@@ -1,0 +1,110 @@
+{
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "id": 365,
+ "name": "NatWest",
+ "detail": {
+  "regulators": [
+   "FCA",
+   "PRA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "desc": "NatWest is a UK high-street bank of NatWest Group. Its Select account, used by more than 7 million customers, has no monthly fee and a contactless Debit Mastercard, with Round Ups and an optional arranged overdraft; the Reward accounts (from £2 a month) add cashback and no non-sterling fees on card spending abroad, and packaged Reward Silver, Platinum and Premier accounts add insurance. Select customers pay a 2.75% Non-Sterling Transaction Fee abroad. It also offers savings, credit cards, loans, mortgages and business banking.",
+  "fullName": "National Westminster Bank plc",
+  "website": "https://www.natwest.com",
+  "cards": [
+   "Mastercard"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Payment Cards - CashbackCard"
+  ],
+  "unverified": [
+   "transfers",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "Select account has no monthly fee"
+   ],
+   [
+    "Fee-free abroad on Reward",
+    "No non-sterling fees on card purchases with Reward accounts"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "2.75% non-sterling fee on Select; £22 for non-euro international payments by phone or branch"
+   ],
+   [
+    "Expensive overdraft",
+    "Arranged overdraft 39.49% EAR"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "NatWest: Select account",
+   "https://www.natwest.com/current-accounts/select-account.html"
+  ],
+  [
+   "NatWest: Select fee information document",
+   "https://www.natwest.com/content/dam/natwest/personal/current-accounts/documents/Fee-Information-Document-Select.pdf.coredownload.pdf"
+  ],
+  [
+   "Finder UK: NatWest Select (Mastercard)",
+   "https://finder.com/uk/natwest-select-current-account-review"
+  ],
+  [
+   "NatWest: no non-sterling fee accounts",
+   "https://natwest.com/current-accounts/existing-customers/no-non-sterling-transaction-fee.html"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null,
+ "country": "United Kingdom"
+}

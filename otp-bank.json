@@ -1,0 +1,119 @@
+{
+ "id": 476,
+ "name": "OTP Bank",
+ "country": "Hungary",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "HUF",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "OTP Bank is Hungary's largest bank and the head of OTP Group, led by CEO Péter Csányi, serving about 17.5 million customers with nearly 40,000 employees in 11 countries of Central and Eastern Europe and Central Asia, including DSK Bank in Bulgaria and banks in Slovenia, Croatia, Serbia, Uzbekistan (Ipoteka), Ukraine, Montenegro, Albania, Moldova and Russia. It has grown through 14 acquisitions since 2014, has total assets of about €118 billion, topped The Banker's ranking of the largest CEE banks for 2025 and was named Best Bank in CEE by Global Finance in 2026. No crypto services were found. It is supervised by the Magyar Nemzeti Bank (MNB).",
+  "fullName": "OTP Bank Nyrt.",
+  "website": "https://www.otpbank.hu",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Hungarian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "MNB"
+  ],
+  "area": {
+   "Europe": "Hungary"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Regional leader",
+    "11 countries, 17.5 million customers"
+   ],
+   [
+    "Strong profitability",
+    "Among Europe's best-performing banks"
+   ]
+  ],
+  "cons": [
+   [
+    "Russia exposure",
+    "Still operates a bank in Russia"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "OTP: group (11 countries, 17.5 million customers)",
+   "https://www.otpbank.hu/portal/en/about-us/otp-group"
+  ],
+  [
+   "BBJ: OTP balance sheet €118bn, 14 acquisitions",
+   "https://bbj.hu/economy/finance/banking/otp-leans-on-regional-strength-approves-huf-300-bln-dividend/"
+  ],
+  [
+   "OTP: 1Q 2026 summary (Global Finance award)",
+   "https://bet.hu/newkibdata/129462507/OTP_20261Q_e_final.pdf"
+  ],
+  [
+   "OTP: 2025 summary (The Banker ranking)",
+   "https://www.otpgroup.info/static/sw/file/OTP_20254Q_e_final.pdf"
+  ],
+  [
+   "OTP: 1Q 2026 press briefing (subsidiaries incl. Russia)",
+   "https://www.otpbank.hu/static/portal/sw/file/2026_1Q_sajtotajekoztato_final.pdf"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

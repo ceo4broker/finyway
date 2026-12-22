@@ -1,0 +1,106 @@
+{
+ "id": 351,
+ "name": "Kueski",
+ "country": "Mexico",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Lending"
+ ],
+ "ctype": [
+  "Lending Platform"
+ ],
+ "license": "Payment Service Provider (PSP)",
+ "comm": "High",
+ "cur": [
+  "MXN"
+ ],
+ "detail": {
+  "desc": "Kueski is a Guadalajara-based consumer lender founded in 2012, offering Kueski Pay buy-now-pay-later (paid in fortnightly instalments online and in physical stores, accepted by about 40% of Mexico's main online retailers) and digital personal loans of about MXN 2,000–26,000 without collateral or credit-bureau checks, repaid over 99–180 days or 1–12 fortnights. It has issued more than 40 million loans. Its loans carry no commissions but very high interest — up to about 486% a year depending on the repayment option. Kueski operates as a SOFOM E.N.R. supervised by the CNBV and registered with CONDUSEF. No crypto services were found.",
+  "fullName": "Kueski, S.A.P.I. de C.V., SOFOM, E.N.R.",
+  "website": "https://kueski.com",
+  "founded": 2012,
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Spanish"
+  ],
+  "products": [
+   "Loans - Microloans",
+   "Loans - Consumer loans"
+  ],
+  "na": [
+   "Features",
+   "International Transfers",
+   "Authorities",
+   "Card Networks / Card Schemes"
+  ],
+  "regulators": [
+   "CNBV"
+  ],
+  "area": {
+   "North America": "Mexico"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "fullName",
+   "languages",
+   "license",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "No credit history needed",
+    "Loans without bureau checks or collateral"
+   ],
+   [
+    "Widely accepted BNPL",
+    "Kueski Pay at many Mexican retailers"
+   ]
+  ],
+  "cons": [
+   [
+    "Very high interest",
+    "Up to about 486% a year"
+   ],
+   [
+    "Small amounts",
+    "Loans up to MXN 26,000"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "App Store: Kueski (SOFOM, CNBV)",
+   "https://apps.apple.com/MX/app/id1523236041"
+  ],
+  [
+   "Kueski: official site (CONDUSEF, CNBV)",
+   "https://kueski.com/en"
+  ],
+  [
+   "Milenio: Kueski 40 million loans",
+   "https://amp.milenio.com/negocios/kueski-permitira-pagar-servicios-recargas-quincenas"
+  ],
+  [
+   "Descubre: Kueski 2026 loan limits",
+   "https://www.descubre.vc/en/news/kueski-sets-2026-loan-limits-in-mexico-at-up-to-mxn-26-000-2026-08-14"
+  ],
+  [
+   "Kardmatch: Kueski interest rates",
+   "https://blog.kardmatch.com.mx/kueski-cash-prestamos-en-linea"
+  ],
+  [
+   "CB Insights: Kueski (founded 2012)",
+   "https://www.cbinsights.com/company/kueski"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

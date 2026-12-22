@@ -1,0 +1,106 @@
+{
+ "country": "United Kingdom",
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "cur": [
+  "GBP"
+ ],
+ "comm": "Medium-Low",
+ "crypto": false,
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "id": 368,
+ "name": "Metro Bank",
+ "detail": {
+  "regulators": [
+   "FCA",
+   "PRA"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "CHAPS Transfers",
+   "SWIFT",
+   "SEPA"
+  ],
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "risk": "Low risk",
+  "aml": "Low",
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "desc": "Metro Bank PLC is a UK bank launched in 2010 that runs branches it calls stores, with cash and cheque deposits in store. Its Current Account has no monthly fee and a contactless Mastercard debit card that can be printed in store; a 2.99% non-sterling transaction fee applies to card payments and cash withdrawals abroad, and CHAPS and SWIFT payments cost £25. It also offers savings, credit cards, loans, mortgages and business accounts (Business Bank Account £8 a month, waived above a £6,000 balance). Deposits are protected by the FSCS up to £120,000.",
+  "fullName": "Metro Bank PLC",
+  "founded": 2010,
+  "website": "https://www.metrobankonline.co.uk",
+  "cards": [
+   "Mastercard"
+  ],
+  "features": [
+   "ATM support",
+   "Overdrafts",
+   "International Transfers"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits"
+  ],
+  "unverified": [
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No monthly fee on the Current Account"
+   ],
+   [
+    "Stores",
+    "Cash deposits and instant card printing in store"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "2.99% abroad; £25 for CHAPS or SWIFT payments"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Metro Bank: Current Account (Mastercard, no monthly fee)",
+   "https://www.metrobankonline.co.uk/Personal/Bank-Accounts/Current-Account/"
+  ],
+  [
+   "Metro Bank: current account fee information (Jun 2026)",
+   "https://www.metrobankonline.co.uk/globalassets/documents/customer_documents/personal/current-account-iis--fee-information-sheet-jun_26.pdf"
+  ],
+  [
+   "Finder UK: Metro Bank current accounts",
+   "https://www.finder.com/uk/current-accounts/metro-bank-current-accounts"
+  ],
+  [
+   "BankingGeek: Metro Bank current account review",
+   "https://bankinggeek.com/en/metro-bank-current-account-review/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

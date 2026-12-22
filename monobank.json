@@ -1,0 +1,116 @@
+{
+ "id": 485,
+ "name": "monobank",
+ "country": "Ukraine",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "UAH",
+  "USD",
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "monobank is Ukraine's largest branchless mobile bank, founded in January 2017 by former PrivatBank managers Oleg Gorokhovsky, Dmytro Dubilet and Misha Rogalskiy with Fintech Band; it operates under the banking licence of Universal Bank (TAS Group) and is not a separately supervised bank. It has more than 10 million app users, Universal Bank had issued 29.4 million cards (10.2 million active) by April 2026 and ranks second in Ukraine by cards issued, and its income rose 40% in 2025. In 2026 it scrapped all fees on incoming and outgoing international SWIFT payments and won several FinAwards. No crypto services were found. Universal Bank is supervised by the National Bank of Ukraine.",
+  "fullName": "Universal Bank JSC (monobank)",
+  "website": "https://www.monobank.ua",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Ukrainian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "NBU"
+  ],
+  "area": {
+   "Europe": "Ukraine"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Huge user base",
+    "More than 10 million app users"
+   ],
+   [
+    "Free SWIFT transfers",
+    "No fees on international SWIFT payments"
+   ]
+  ],
+  "cons": [
+   [
+    "War-related risk",
+    "Operates in a country at war"
+   ],
+   [
+    "Bank licence of Universal Bank",
+    "monobank is a brand, not a separate bank"
+   ]
+  ],
+  "founded": 2017,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Interfax-Ukraine: monobank scraps SWIFT fees (founders, Universal Bank)",
+   "https://en.interfax.com.ua/news/economic/1175391.html"
+  ],
+  [
+   "Minfin: Universal Bank and monobank (10 million clients)",
+   "https://minfin.com.ua/company/universal-bank/"
+  ],
+  [
+   "Finance.ua: NBU on monobank supervision",
+   "https://finance.ua/banks/monobank"
+  ],
+  [
+   "Intellinews: Universal Bank income +40%",
+   "https://new.intellinews.com/articles/top-ukrainian-banks-boost-revenue-by-14-as-state-lenders-dominate-sector-435895"
+  ],
+  [
+   "Minfin: monobank awards 2026",
+   "https://minfin.com.ua/company/monobank/"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

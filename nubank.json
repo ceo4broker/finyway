@@ -1,0 +1,118 @@
+{
+ "id": 184,
+ "name": "Nubank",
+ "country": "Brazil",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking",
+  "Lending"
+ ],
+ "ctype": [
+  "Digital Bank",
+  "Lending Platform"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "cur": [
+  "BRL"
+ ],
+ "comm": "Low",
+ "crypto": true,
+ "detail": {
+  "desc": "Nubank is Brazil's largest digital financial services app, with about 130 million customers: a free digital account, the no-annual-fee Nubank credit card (and Ultravioleta), personal loans, Caixinhas savings and investments, and crypto trading. The Brazilian entity is Nu Pagamentos S.A., a payment institution operating under Central Bank of Brazil rules; Nu also operates in Mexico and Colombia.",
+  "fullName": "Nu Pagamentos S.A.",
+  "idn": "CNPJ 18.236.120/0001-58",
+  "website": "https://nubank.com.br",
+  "regulators": [
+   "BCB"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "Portuguese",
+   "Spanish"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "ATM support"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard",
+   "Trading accounts",
+   "Time Deposits"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "South America": "Brazil, Colombia",
+   "North America": "Mexico"
+  },
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "unverified": [
+   "cards",
+   "mobile",
+   "languages",
+   "products"
+  ],
+  "pros": [
+   [
+    "Zero Account Maintenance Fees",
+    "No annual fee on the Nubank card"
+   ],
+   [
+    "Crypto in the same app",
+    "Buy and sell crypto in the Nubank app"
+   ]
+  ],
+  "cons": [],
+  "transfers": [
+   "Pix"
+  ]
+ },
+ "refs": [
+  [
+   "Nubank",
+   "https://nubank.com.br/en/"
+  ],
+  [
+   "Nubank: open data (Nu Pagamentos S.A., CNPJ)",
+   "https://nubank.com.br/dados-abertos"
+  ],
+  [
+   "Nubank: credit card terms (Central Bank of Brazil rules)",
+   "https://nubank.com.br/contratos/termos-e-condicoes-cartao-nubank"
+  ],
+  [
+   "Banco Central do Brasil — List of active Pix participants (13 May 2026)",
+   "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20260513.pdf"
+  ],
+  [
+   "Nubank — Investimentos (ações, ETFs, CDB)",
+   "https://nubank.com.br/croma/investimentos"
+  ],
+  [
+   "iDinheiro — Investimento Nubank: CDB, RDB, ações",
+   "https://www.idinheiro.com.br/investimentos/investimento-nubank/"
+  ],
+  [
+   "Tecnoblog — Pix launch: mandatory for institutions with 500k+ accounts (Itaú, Bradesco, Caixa, BB, Nubank, Inter, C6, PagSeguro; PicPay also)",
+   "https://tecnoblog.net/384393/pix-e-lancado-para-todos-os-clientes-de-bancos-e-fintechs-e-este-e-so-o-comeco/"
+  ],
+  [
+   "Canaltech — banks offering Pix by proximity in Google Wallet",
+   "https://canaltech.com.br/mercado/quais-bancos-ja-aceitam-o-pix-por-aproximacao-veja-se-o-seu-esta-na-lista/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

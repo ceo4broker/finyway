@@ -1,0 +1,125 @@
+{
+ "id": 398,
+ "name": "Nordea",
+ "country": "Finland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR",
+  "SEK",
+  "DKK",
+  "NOK"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Nordea is the largest bank in the Nordic region, headquartered in Helsinki and listed in Helsinki, Copenhagen and Stockholm, serving personal, business, private banking and large corporate customers in Finland, Sweden, Denmark and Norway. In Q3 2026 it earned €1.18 billion with a return on equity of 15.1%, targeting over 15% for 2026; it reported record assets under management in 2025. Since December 2025 it lets experienced investors trade a CoinShares bitcoin exchange-traded product on an execution-only basis, but it offers no direct crypto buying or custody. Nordea is supervised within the ECB's banking supervision.",
+  "fullName": "Nordea Bank Abp",
+  "website": "https://www.nordea.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Finnish",
+   "Swedish",
+   "Danish",
+   "Norwegian",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "FIN-FSA"
+  ],
+  "area": {
+   "Europe": "Finland"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators"
+  ],
+  "pros": [
+   [
+    "Nordic scale",
+    "Largest bank in the Nordics"
+   ],
+   [
+    "Strong profitability",
+    "Return on equity above 15%"
+   ]
+  ],
+  "cons": [
+   [
+    "No direct crypto",
+    "Only a bitcoin ETP"
+   ],
+   [
+    "Complex pricing",
+    "Fees vary by country"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "Capital.com: Nordea Q3 2026 profit",
+   "https://capital.com/en-int/news/nordea-q3-2026-net-profit-falls-year-on-year-to"
+  ],
+  [
+   "Finanznachrichten: Nordea Q3 2026 results",
+   "https://www.finanznachrichten.de/nachrichten-2026-10/69842506-nordea-bank-abp-third-quarter-results-2026-008.htm"
+  ],
+  [
+   "Nordea: bitcoin ETP access",
+   "https://www.nordea.com/en/news/nordea-to-offer-customers-access-to-an-exchange-traded-product-tracking-bitcoin"
+  ],
+  [
+   "Nordea: Q3 2025 report",
+   "https://www.nordea.com/en/doc/interim-report-third-quarter-2025.pdf"
+  ],
+  [
+   "Nordea: CEO comment 2026",
+   "https://www.nordea.com/en/news/frank-vang-jensen-momentum-and-resilience-in-an-uncertain-world"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

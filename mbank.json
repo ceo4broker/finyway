@@ -1,0 +1,127 @@
+{
+ "id": 407,
+ "name": "mBank",
+ "country": "Poland",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "PLN",
+  "EUR",
+  "USD",
+  "CHF"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "mBank is one of Poland's leading universal and digital banks, listed on the Warsaw Stock Exchange since 1992 and 69% owned by Germany's Commerzbank. It has more than 6 million clients and over PLN 300 billion in assets, and earned a record PLN 3.1 billion in the first nine months of 2026 (PLN 1.085 billion in Q3 alone) under its 'Full speed ahead!' strategy for 2026–2030, which plans to triple profit and resume dividends. It has signed more than 34,000 settlements with Swiss-franc mortgage borrowers. No crypto services were found.",
+  "fullName": "mBank S.A.",
+  "website": "https://www.mbank.pl",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Polish",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "KNF"
+  ],
+  "area": {
+   "Europe": "Poland"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "transfers",
+   "products",
+   "regulators",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Digital leader",
+    "Strong app and online banking"
+   ],
+   [
+    "Record profits",
+    "Record quarterly profit in 2026"
+   ]
+  ],
+  "cons": [
+   [
+    "CHF loan legacy",
+    "Still settling Swiss franc mortgages"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "mBank: 6 million clients, H1 2026",
+   "https://en.media.mbank.pl/466431-mbank-6-million-clients-over-pln-300-billion-in-assets-and-pln-106-billion-net-profit"
+  ],
+  [
+   "mBank: news (9M 2026 profit)",
+   "https://en.media.mbank.pl/search"
+  ],
+  [
+   "mBank IR: shareholders (Commerzbank 69%)",
+   "https://www.mbank.pl/relacje-inwestorskie/akcje/"
+  ],
+  [
+   "Parkiet: mBank 2025 (listed 1992)",
+   "https://www.parkiet.com/wyniki-spolek/art43778271-grupa-mbanku-zakonczyla-2025-rok-z-rekordowymi-wynikami"
+  ],
+  [
+   "Rzeczpospolita: mBank CHF settlements",
+   "https://www.rp.pl/banki/art44918731-rekordowy-zysk-mbanku-i-6-mln-klientow"
+  ],
+  [
+   "PAP: mBank strategy 2026–2030",
+   "https://biznes.pap.pl/wiadomosci/firmy/mbank-lenders-strategy-realistic-based-high-margin-and-operational-efficiency-says"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

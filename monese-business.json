@@ -1,0 +1,107 @@
+{
+ "id": 573,
+ "name": "Monese Business",
+ "country": "United Kingdom",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "EMI"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "GBP"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "Monese Business is the business current account of UK fintech Monese, managed in the same app as a personal account and aimed at sole traders and small UK-registered companies, with a Mastercard debit card, local and international transfers, foreign-currency spending and money pots for £9.95 a month and a default balance limit of £50,000. Monese, founded in 2015, was acquired by Pockit in 2024 and continues to report losses; as of October 2026 it is not accepting new business account customers. No crypto services were found. Monese Ltd is an FCA-authorised electronic money institution.",
+  "fullName": "Monese Ltd",
+  "website": "https://monese.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "Faster Payments",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [],
+  "regulators": [
+   "FCA"
+  ],
+  "area": {
+   "Europe": "United Kingdom"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "languages",
+   "products",
+   "crypto",
+   "transfers"
+  ],
+  "pros": [
+   [
+    "Simple pricing",
+    "Flat £9.95 a month"
+   ],
+   [
+    "One app",
+    "Business and personal together"
+   ]
+  ],
+  "cons": [
+   [
+    "Closed to new clients",
+    "No new business accounts (Oct 2026)"
+   ],
+   [
+    "Loss-making",
+    "Owner Pockit raising cash"
+   ]
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "na": [
+   "Products"
+  ]
+ },
+ "refs": [
+  [
+   "Finder: Monese business account review (Oct 2026)",
+   "https://www.finder.com/uk/business-banking/monese-business-account-review"
+  ],
+  [
+   "Tracxn: Monese acquired by Pockit 2024",
+   "https://tracxn.com/d/companies/monese/__BS7cdq5i97LF17kV0lJ3BRzflNm0bfpryrQhkVP-KzE"
+  ],
+  [
+   "City AM: Monese losses widen",
+   "https://www.cityam.com/?p=2429662"
+  ],
+  [
+   "Finextra: Pockit to buy Monese",
+   "https://www.finextra.com/newsarticle/44853/pockit-to-buy-monese"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

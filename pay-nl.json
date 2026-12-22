@@ -1,0 +1,95 @@
+{
+ "id": 454,
+ "name": "Pay.nl",
+ "country": "Netherlands",
+ "seg": [
+  "Legal Entities"
+ ],
+ "focus": [
+  "Payment Gateway"
+ ],
+ "ctype": [
+  "PI",
+  "Payment Gateway"
+ ],
+ "license": "Payment Institutions (PIs)",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "detail": {
+  "desc": "Pay. (Pay.nl) is a Dutch payment service provider for webshops and physical stores, offering online checkout, payment terminals and payouts to merchants. It is a payment institution registered with De Nederlandsche Bank (DNB) and holds its own acquiring licences for iDEAL, Bancontact, American Express, Mastercard and Visa, acting as both acquirer and processor as a principal member of the card schemes. It is PCI-DSS and ISAE 3402 certified, stores data in Dutch data centres, and in 2026 added Click to Pay and BLIK for Slovakia. It serves businesses only; consumers cannot open accounts.",
+  "fullName": "PAY.nl Holding B.V. (TinTel B.V.)",
+  "website": "https://www.pay.nl",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web",
+   "Api"
+  ],
+  "languages": [
+   "Dutch",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard",
+   "American Express"
+  ],
+  "features": [
+   "Acquiring bank"
+  ],
+  "na": [
+   "Products",
+   "International Transfers",
+   "Authorities"
+  ],
+  "regulators": [
+   "DNB"
+  ],
+  "auth": [],
+  "area": {
+   "Europe": "Netherlands"
+  },
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "unverified": [
+   "fullName",
+   "languages",
+   "mobile"
+  ],
+  "pros": [
+   [
+    "Own acquiring licences",
+    "Acquirer for Visa, Mastercard, Amex, iDEAL"
+   ],
+   [
+    "Certified security",
+    "PCI-DSS and ISAE 3402"
+   ]
+  ],
+  "cons": [
+   [
+    "Business only",
+    "No services for consumers"
+   ],
+   [
+    "Benelux focus",
+    "Strongest in the Netherlands and Belgium"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Pay.: certifications and permits (DNB)",
+   "https://pay.nl/en/over-ons/certificeringen-vergunningen"
+  ],
+  [
+   "Pay.: acquirer and processor",
+   "https://www.pay.nl/en/certifications"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null,
+ "crypto": false
+}

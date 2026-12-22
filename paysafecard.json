@@ -1,0 +1,130 @@
+{
+ "id": 208,
+ "name": "Paysafecard",
+ "country": "Austria",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Merchant Payments"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Wallet"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "crypto": false,
+ "comm": "Medium-High",
+ "cur": [
+  "EUR",
+  "GBP",
+  "USD",
+  "PLN",
+  "CZK",
+  "CHF"
+ ],
+ "detail": {
+  "desc": "paysafecard is a prepaid online payment method, part of Paysafe, run from Vienna by paysafecard.com Wertkarten GmbH: customers buy a 16-digit PIN for cash at retail outlets and pay online without a bank account or card. The PaysafeCard account (PaysafeWallet) stores PINs and balances, and the Plus account adds a PaysafeCard Mastercard; the Start account is free while the Plus account costs €3 a month, and loading the account with paysafecard PINs costs 3.5–5%. In the EEA the products are issued by Paysafe Prepaid Services Limited, an e-money institution supervised by the Central Bank of Ireland (C185005); in the UK by Prepaid Services Company Limited, an FCA-authorised e-money institution. No crypto services were found.",
+  "fullName": "Paysafe Prepaid Services Limited",
+  "website": "https://www.paysafecard.com",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "English",
+   "German",
+   "French",
+   "Spanish",
+   "Polish"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "products": [
+   "Payment Cards - Prepaid"
+  ],
+  "features": [
+   "Currency exchange"
+  ],
+  "na": [
+   "Authorities",
+   "International Transfers"
+  ],
+  "regulators": [
+   "CBI",
+   "FCA"
+  ],
+  "area": {
+   "Europe": "Austria, Belgium, Bulgaria, Switzerland, Czech Republic, Germany, Denmark, Spain, Finland, France, United Kingdom, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Sweden, Slovenia, Slovakia",
+   "Australia and Oceania": "Australia, New Zealand",
+   "North America": "Canada, Mexico",
+   "Asia": "Cyprus, Georgia",
+   "South America": "Peru, Uruguay"
+  },
+  "risk": "Medium risk",
+  "aml": "Medium-High",
+  "unverified": [
+   "languages",
+   "cur",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Pay with cash online",
+    "No bank account or card needed"
+   ],
+   [
+    "Free Start account",
+    "Start account has no monthly fee"
+   ]
+  ],
+  "cons": [
+   [
+    "Hidden Fees & Commissions",
+    "Plus account €3 a month; 3.5–5% to load the account with PINs"
+   ],
+   [
+    "Limited use",
+    "Mainly for gaming and online entertainment merchants"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "paysafecard: account and card T&Cs (CBI C185005)",
+   "https://www.paysafecard.com/fileadmin/Legal/Account_and_Card_TnC/2024/Account-and-Card_TCs-en.pdf"
+  ],
+  [
+   "paysafecard: fee information document",
+   "https://www.paysafecard.com/fileadmin/Legal/Account_and_Card_TnC/2024/Fee_Information_Document-en.pdf"
+  ],
+  [
+   "paysafecard: fee schedule",
+   "https://www.paysafecard.com/fileadmin/Legal/Account_and_Card_TnC/2024/Fee_Schedule-en.pdf"
+  ],
+  [
+   "FCA register: Prepaid Services Company Limited",
+   "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10531-900021"
+  ],
+  [
+   "paysafecard: referral terms (UK FCA entity)",
+   "https://www.paysafecard.com/en-gb/paysafecard-account-referral-terms/"
+  ],
+  [
+   "Paysafe: regulatory disclosures (Wertkarten GmbH)",
+   "https://Paysafe.com/en/paysafegroup/regulatory-disclosures/"
+  ],
+  [
+   "Mollie — paysafecard available country codes",
+   "https://docs.mollie.com/docs/paysafecard"
+  ],
+  [
+   "Wikipedia — PaysafeCard available in approximately 50 countries",
+   "https://en.wikipedia.org/wiki/PaysafeCard"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

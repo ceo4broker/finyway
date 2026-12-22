@@ -1,0 +1,111 @@
+{
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank",
+  "Digital Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Low",
+ "id": 206,
+ "name": "Liv",
+ "country": "United Arab Emirates",
+ "cur": [
+  "AED",
+  "USD"
+ ],
+ "crypto": true,
+ "detail": {
+  "desc": "Liv is the digital bank of Emirates NBD, launched in 2017 as the UAE's first digital bank. Through the Liv X app customers open a Primary Account with a Visa debit card using an Emirates ID, and get savings goals, a multicurrency Visa card (2026), credit cards, loans and the Liv Lite accounts for family members. Since March 2025 customers can buy, hold and sell Bitcoin, Ether and other crypto assets through Aquanow, with custody by Zodia. Liv is a brand of Emirates NBD Bank PJSC, licensed by the Central Bank of the UAE.",
+  "fullName": "Emirates NBD Bank PJSC (Liv)",
+  "founded": 2017,
+  "website": "https://www.liv.me",
+  "regulators": [
+   "CBUAE"
+  ],
+  "cards": [
+   "Visa"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "ATM support",
+   "International Transfers",
+   "Cryptocurrency exchange"
+  ],
+  "products": [
+   "Loans - Consumer loans",
+   "Payment Cards - CashbackCard"
+  ],
+  "risk": "Low risk",
+  "aml": "Medium-Low",
+  "area": {
+   "Asia": "United Arab Emirates"
+  },
+  "na": [
+   "Authorities"
+  ],
+  "unverified": [
+   "transfers",
+   "mobile",
+   "languages",
+   "cur"
+  ],
+  "pros": [
+   [
+    "Crypto in a bank app",
+    "Buy, hold and sell crypto in Liv X"
+   ],
+   [
+    "Big bank backing",
+    "Brand of Emirates NBD"
+   ]
+  ],
+  "cons": [
+   [
+    "Monthly fee",
+    "AED 25 a month unless salary, spend or balance conditions are met"
+   ],
+   [
+    "App-only support",
+    "Support mainly through in-app chat"
+   ]
+  ]
+ },
+ "refs": [
+  [
+   "Liv: fees and charges",
+   "https://www.liv.me/en/help-center/articles/fees-and-charges"
+  ],
+  [
+   "Liv: savings account key facts (CBUAE)",
+   "https://www.liv.me/-/media/liv/website/pdf/2023/kfs-category/oct/savings-account-kfs-english.pdf"
+  ],
+  [
+   "Emirates NBD: Liv multicurrency Visa card",
+   "https://www.emiratesnbd.com/en/media-center/liv-launches-multicurrency-visa-card"
+  ],
+  [
+   "Cointelegraph: Liv crypto trading",
+   "https://cointelegraph.com/news/emirates-nbd-liv-digital-bank-crypto-trading"
+  ],
+  [
+   "Zawya: crypto on Liv X",
+   "https://www.zawya.com/en/press-release/companies-news/emirates-nbd-enters-the-digital-asset-space-offering-crypto-on-the-liv-x-app-iigy0r7o"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}

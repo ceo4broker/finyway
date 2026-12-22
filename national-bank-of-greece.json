@@ -1,0 +1,120 @@
+{
+ "id": 471,
+ "name": "National Bank of Greece",
+ "country": "Greece",
+ "seg": [
+  "Individuals",
+  "Legal Entities"
+ ],
+ "focus": [
+  "Digital Banking"
+ ],
+ "ctype": [
+  "Bank"
+ ],
+ "license": "Retail and Commercial Banks",
+ "comm": "Medium-Low",
+ "cur": [
+  "EUR"
+ ],
+ "crypto": false,
+ "detail": {
+  "desc": "National Bank of Greece (NBG) is Greece's oldest bank, founded in 1841, serving about 6 million customers through 356 branches and 1,476 ATMs; more than 4.4 million users are registered for digital banking and over 5.4 million have downloaded its app, which includes the AI assistant Sophia. It earned €1.3 billion in 2025 with a 15.5% return on tangible equity and €996 million in the first nine months of 2026, and is migrating to a new cloud-based core banking system. No crypto services were found. It is supervised by the ECB and the Bank of Greece.",
+  "fullName": "National Bank of Greece S.A.",
+  "website": "https://www.nbg.gr",
+  "mobile": [
+   "iOS",
+   "Android",
+   "Web"
+  ],
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "cards": [
+   "Visa",
+   "Mastercard"
+  ],
+  "transfers": [
+   "SEPA",
+   "SEPA / SEPA Instant",
+   "SWIFT"
+  ],
+  "features": [
+   "ATM support",
+   "Currency exchange",
+   "International Transfers",
+   "Overdrafts"
+  ],
+  "products": [
+   "Loans - Mortgage loans",
+   "Loans - Consumer loans",
+   "Loans - Car loans",
+   "Time Deposits",
+   "Trading accounts"
+  ],
+  "regulators": [
+   "ECB",
+   "BoG"
+  ],
+  "area": {
+   "Europe": "Greece"
+  },
+  "risk": "Low risk",
+  "aml": "Low",
+  "unverified": [
+   "languages",
+   "cards",
+   "products",
+   "crypto"
+  ],
+  "pros": [
+   [
+    "Oldest Greek bank",
+    "Founded in 1841"
+   ],
+   [
+    "Strong digital use",
+    "4.4 million digital banking users"
+   ]
+  ],
+  "cons": [
+   [
+    "Greece focus",
+    "Retail mainly for Greek residents"
+   ],
+   [
+    "No crypto",
+    "No crypto services"
+   ]
+  ],
+  "founded": 1841,
+  "na": [
+   "Authorities"
+  ]
+ },
+ "refs": [
+  [
+   "NBG: group (6 million customers, branches)",
+   "https://www.nbg.gr/en/group"
+  ],
+  [
+   "NBG: individuals (digital users)",
+   "https://www.nbg.gr/en/individuals"
+  ],
+  [
+   "RE+D: NBG 2025 profit and digital",
+   "https://ered.gr/en/nbg-delivers-e1-3b-profit-after-tax-for-2025/"
+  ],
+  [
+   "Cyprus Mail: NBG 9M 2026",
+   "https://cyprus-mail.com/2026/11/05/national-bank-of-greece-reports-e996m-profit-in-first-nine-months-of-2026"
+  ],
+  [
+   "Quartr: NBG Q2 2026 (core banking)",
+   "https://quartr.com/events/national-bank-of-greece-ete-q2-2026_F9FCBQYn"
+  ]
+ ],
+ "checked": "2026-12-10",
+ "affp": null
+}

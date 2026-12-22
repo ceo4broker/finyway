@@ -1,0 +1,106 @@
+{
+ "id": 126,
+ "name": "Neteller",
+ "country": "United Kingdom",
+ "seg": [
+  "Individuals"
+ ],
+ "focus": [
+  "Cross-border Payments"
+ ],
+ "ctype": [
+  "EMI",
+  "Digital Wallet"
+ ],
+ "license": "E-Money Institutions (EMIs)",
+ "cur": [
+  "GBP",
+  "EUR",
+  "USD"
+ ],
+ "comm": "Medium-High",
+ "crypto": true,
+ "detail": {
+  "desc": "Neteller is a Paysafe digital wallet for online payments, gaming and trading deposits, international money transfers to bank accounts and buying and selling crypto, with Net+ cards. Paysafe Financial Services Limited (FRN 900015) is authorised by the FCA as an electronic money institution; Neteller is also registered with FINTRAC in Canada. Not available in the USA.",
+  "fullName": "Paysafe Financial Services Limited",
+  "idn": "FRN 900015",
+  "website": "https://www.neteller.com",
+  "regulators": [
+   "FCA",
+   "FINTRAC"
+  ],
+  "auth": [
+   "FCA"
+  ],
+  "cards": [
+   "Mastercard"
+  ],
+  "transfers": [
+   "SWIFT"
+  ],
+  "mobile": [
+   "iOS",
+   "Android"
+  ],
+  "languages": [
+   "English"
+  ],
+  "features": [
+   "Cryptocurrency exchange",
+   "International Transfers",
+   "Currency exchange"
+  ],
+  "risk": "Medium risk",
+  "aml": "High",
+  "area": {
+   "Europe": "Austria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United Kingdom",
+   "Asia": "Cyprus",
+   "Global": "Other serviced countries on the registration form"
+  },
+  "na": [],
+  "unverified": [
+   "transfers",
+   "cur"
+  ],
+  "pros": [
+   [
+    "Crypto in the wallet",
+    "Buy and sell crypto"
+   ]
+  ],
+  "cons": [
+   [
+    "Not available in the USA",
+    "US customers are directed to Skrill"
+   ]
+  ],
+  "address": "1st Floor, 2 Gresham Street, London EC2V 7AD, United Kingdom",
+  "products": [
+   "Payment Cards - Prepaid"
+  ]
+ },
+ "refs": [
+  [
+   "Neteller",
+   "https://www.neteller.com/en"
+  ],
+  [
+   "FCA warning page with Paysafe Financial Services' genuine details (FRN 900015)",
+   "https://www.fca.org.uk/news/warnings/paysafe-finance-clone-fca-firms"
+  ],
+  [
+   "Paysafe: regulatory disclosures",
+   "https://paysafe.com/en/paysafegroup/regulatory-disclosures/"
+  ],
+  [
+   "Neteller: complaints procedure (Net+ prepaid Mastercard)",
+   "https://www.NETELLER.com/fileadmin/content/Terms_and_Conditions/2024/Complaints_Handling_Procedure_NETELLER.pdf"
+  ],
+  [
+   "Neteller — which countries are serviced (EEA and other serviced countries)",
+   "https://www.neteller.com/en/support/question/17/"
+  ]
+ ],
+ "checked": "2026-12-09",
+ "affp": null
+}
