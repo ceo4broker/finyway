@@ -8,6 +8,7 @@ export async function openApp(root, state, url = 'https://www.finyway.com/en', l
     url, runScripts: 'dangerously', pretendToBeVisual: true,
     beforeParse(w){
       w.__FW_PROD__ = 1;
+      w.__FW_PRERENDER__ = 1;   // build time: the full state is already loaded, so profiles draw at once (no per-profile fetch)
       w.fetch = async (u) => /state\.json|\/data\/core\.json|\/api\/admin\/state/.test(String(u)) ? ({ ok: !!state, json: async () => state }) : ({ ok: false, status: 404, json: async () => ({}) });
       w.IntersectionObserver = class { observe(){} disconnect(){} };
       w.matchMedia = () => ({ matches: false, addListener(){}, removeListener(){} });

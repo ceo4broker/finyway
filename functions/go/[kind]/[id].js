@@ -5,8 +5,23 @@ const cols = new WeakSet();
 async function ensureCols(db){ if (cols.has(db)) return; const tryRun = async q => { try { await db.prepare(q).run(); } catch (e) {} };
   for (const c of ['click_id TEXT', 'lang TEXT', 'channel TEXT', 'network TEXT']) await tryRun('ALTER TABLE clicks ADD COLUMN ' + c);
   await tryRun('CREATE INDEX IF NOT EXISTS idx_clicks_click ON clicks(click_id)'); cols.add(db); }
-export async function onRequestGet({ params, request, env }){
-  const kind = KINDS[params.kind]; if (!kind) return new Response('Not found', { status: 404 });
+/* if the database is not set up yet (or fails), still send the visitor to the company's own website from the site's public data; no click is logged then */
+async function fallback(kind, id, request, env){
+  try {
+    if (!env.ASSETS || !/^\d+$/.test(id)) return null;
+    const get = async path => { const r = await env.ASSETS.fetch(new Request(new URL(path, request.url))); return r.ok ? r.json() : null; };
+    let url = '';
+    if (kind === 'bank'){ const d = await get('/data/b/' + id + '.json'); url = d && d.website || ''; }
+    else { const c = await get('/data/core.json'); const it = c && (c[kind === 'exchange' ? 'exch' : 'conv'] || []).find(x => String(x.id) === id); url = it && it.site || ''; }
+    return /^https?:\/\//.test(url) ? new Response(null, { status: 302, headers: { location: url, 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' } }) : null;
+  } catch (e) { return null; }
+}
+export async function onRequestGet(ctx){
+  const kind = KINDS[ctx.params.kind]; if (!kind) return new Response('Not found', { status: 404 });
+  try { return await handle(ctx, kind); }
+  catch (e){ console.error('go', e && e.message); return (await fallback(kind, String(ctx.params.id), ctx.request, ctx.env)) || new Response('This link is temporarily unavailable. Please try again later.', { status: 503, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } }); }
+}
+async function handle({ params, request, env }, kind){
   const row = await env.DB.prepare('SELECT data FROM items WHERE kind = ?1 AND id = ?2').bind(kind, String(params.id)).first();
   if (!row) return new Response('Not found', { status: 404 });
   const it = JSON.parse(row.data);

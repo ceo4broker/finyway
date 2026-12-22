@@ -14,7 +14,7 @@ const ALLOWED = {
   comm: ['Low', 'Medium-Low', 'Medium-High', 'High', null]
 };
 const DET_ALLOWED = {
-  transfers: ['ACH Transfers', 'CHAPS Transfers', 'EFT Transfers', 'Faster Payments', 'SEPA / SEPA Instant', 'SEPA', 'SWIFT', 'Pix', 'SPEI', 'UPI', 'IMPS / NEFT', 'QRIS', 'BI-FAST', 'QR Ph', 'InstaPay', 'PESONet', 'PromptPay', 'PayNow', 'FAST (Singapore)', 'DuitNow', 'NIP (Nigeria)', 'M-Pesa', 'BLIK', 'PSE', 'Bre-B', 'Interac e-Transfer', 'NPP / PayID', 'FedNow', 'RTP', 'Fedwire', 'Bacs', 'FPS (Hong Kong)', 'CNAPS', 'Zengin', 'Swish'],
+  transfers: ['ACH Transfers', 'CHAPS Transfers', 'EFT Transfers', 'Faster Payments', 'SEPA / SEPA Instant', 'SEPA', 'SWIFT', 'Pix', 'SPEI', 'UPI', 'IMPS / NEFT', 'QRIS', 'BI-FAST', 'QR Ph', 'InstaPay', 'PESONet', 'PromptPay', 'PayNow', 'FAST (Singapore)', 'DuitNow', 'NIP (Nigeria)', 'M-Pesa', 'BLIK', 'PSE', 'Bre-B', 'Interac e-Transfer', 'NPP / PayID', 'FedNow', 'RTP', 'Fedwire', 'Bacs', 'FPS (Hong Kong)', 'CNAPS', 'Zengin', 'Swish', 'FAST (Turkey)', 'Aani', 'sarie', 'Raast', 'PayShap', 'Interbank Mobile Payments (Kazakhstan)'],
   cards: ['Alipay', 'American Express', 'Discover Financial Services', 'Japan Credit Bureau', 'Mastercard', 'Rupay', 'UnionPay', 'Visa'],
   features: ['ATM support', 'Acquiring bank', 'Cryptocurrency exchange', 'Cryptopayments', 'Currency exchange', 'Expense Management Tools', 'International Transfers', 'Overdrafts', 'Personal Manager'],
   mobile: ['iOS', 'Android', 'Web', 'Api'],

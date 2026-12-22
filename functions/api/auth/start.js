@@ -1,6 +1,11 @@
 // Step 1: send a 6-digit code. Body: {email, name?, mode: 'login'|'signup'|'company', company?, resend?, turnstile}
 import { json, sha, validEmail, turnstileOk, sendMail } from '../../_auth.js';
-export async function onRequestPost({ request, env }){
+/* if the database is not set up yet (or fails), answer with a readable error instead of crashing */
+export async function onRequestPost(ctx){
+  try { return await handle(ctx); }
+  catch (e){ console.error('auth', e && e.message); return json({ error: 'Sign-up and log-in are temporarily unavailable. Please try again later.', code: 'unavailable' }, 503); }
+}
+async function handle({ request, env }){
   const b = await request.json().catch(() => ({})), email = String(b.email || '').trim().toLowerCase();
   if (!validEmail(email)) return json({ error: 'Enter a valid email' }, 400);
   if (!b.resend && !(await turnstileOk(env, b.turnstile, request.headers.get('cf-connecting-ip')))) return json({ error: 'Please confirm you are not a robot' }, 400);

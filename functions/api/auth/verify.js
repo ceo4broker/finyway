@@ -1,6 +1,11 @@
 // Step 2: check the code, create the account on sign-up, start a 30-day session.
 import { json, sha, validEmail, mailerliteAdd } from '../../_auth.js';
-export async function onRequestPost({ request, env }){
+/* if the database is not set up yet (or fails), answer with a readable error instead of crashing */
+export async function onRequestPost(ctx){
+  try { return await handle(ctx); }
+  catch (e){ console.error('auth', e && e.message); return json({ error: 'Sign-up and log-in are temporarily unavailable. Please try again later.', code: 'unavailable' }, 503); }
+}
+async function handle({ request, env }){
   const b = await request.json().catch(() => ({})), email = String(b.email || '').trim().toLowerCase(), code = String(b.code || '').trim();
   if (!validEmail(email) || !/^\d{6}$/.test(code)) return json({ error: 'Enter the 6-digit code' }, 400);
   const row = await env.DB.prepare('SELECT code_hash, expires_at, attempts FROM login_codes WHERE email = ?1').bind(email).first();

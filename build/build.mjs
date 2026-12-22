@@ -159,6 +159,7 @@ const paths = JSON.parse(ev(`JSON.stringify([
   ...REGS.map(r => U.reg(r).slice(1)),
   ...ARTICLES.map(a => UA.art(a).slice(1)),
   ...AUTHORS.map(a => UA.author(a.name).slice(1)),
+  ...AUTHORS.flatMap(a => [UA.author(a.name) + '/about', UA.author(a.name) + '/qa']).map(s => s.slice(1)),
   ...Object.keys(COMPANIES).map(s => UA.company(s).slice(1)),
   ...Object.keys(PAGES).map(s => UA.page(s).slice(1))
 ])`));
@@ -274,12 +275,14 @@ function render(p){
 }
 
 let n = 0;
+const PRE_BAD = [];   /* a profile page must show its own company, not the one rendered before it */
 await settle();
 const bodyShell = shell();
 const shellNow = () => shell();
 const isKey = p => ev(`isKeyPath(${JSON.stringify(p)})`);
 for (const p of paths){
   const r = render(p); await settle();
+  { const bm = p.match(/^\/(?:en|es|fr|ru|ar|zh)\/bank-rating\/(\d+)\/overview$/); if (bm){ const h1 = ((doc.querySelector('#app h1') || {}).textContent || '').trim(), nm = ev(`(byId(${bm[1]}) || {}).name || ''`); if (h1 && nm && h1 !== nm) PRE_BAD.push(`${p}: "${h1}" instead of "${nm}"`); } }
   const key = isKey(p), noindex = NOINDEX.includes(p) || w.__NOINDEX === true;
   let og = null;
   if (!noindex && !p.startsWith('/admin')){ try {
@@ -295,6 +298,7 @@ for (const p of paths){
     write(`${lp.slice(1)}/index.html`, pageHtml(lp, { ...rl, body: shellNow(), lang: l, alternates: p, langs })); n++;
   }
 }
+if (PRE_BAD.length){ console.error('prerender mismatch on ' + PRE_BAD.length + ' profile pages, e.g. ' + PRE_BAD.slice(0, 3).join('; ')); process.exit(1); }
 for (const p of NOINDEX){ const r = render(p); write(`${p.slice(1)}/index.html`, pageHtml(p, { ...r, body: bodyShell, noindex: true })); n++; }
 /* 404 page (Cloudflare Pages serves /404.html with status 404) */
 { const r = render('/en/404'); write('404.html', pageHtml('/404', { ...r, title: 'Page not found — Finyway', body: bodyShell, noindex: true })); }
