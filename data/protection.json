@@ -400,6 +400,36 @@
         "Gibraltar Gazette No. 5275, 8 January 2026 — Deposit Guarantee Scheme amendment",
         "https://www.gibraltarlaws.gov.gi/uploads/legislations/financial-services/2019-26/2026=003.pdf"
       ]
+    },
+    "IL": {
+      "none": true,
+      "name": "No deposit insurance scheme",
+      "limit": "",
+      "per": "",
+      "note": "Israel has no deposit insurance scheme; the Bank of Israel describes an implicit government guarantee instead. A private bill to introduce deposit insurance was submitted to the Knesset in 2026.",
+      "src": [
+        "Bank of Israel — Issues in the application of deposit insurance",
+        "https://boi.org.il/en/communication-and-publications/press-releases/issues-in-the-application-of-deposit-insurance/"
+      ],
+      "src2": [
+        "Knesset — Deposit Insurance in a Banking Corporation Bill, 2026 (P/6522/25)",
+        "https://fs.knesset.gov.il/25/law/25_lst_11195962.pdf"
+      ]
+    },
+    "AE": {
+      "none": true,
+      "name": "No deposit insurance scheme",
+      "limit": "",
+      "per": "",
+      "note": "The UAE has no explicit deposit insurance scheme with a fixed limit. The 2025 banking law provides for a depositor protection fund, but no coverage limit has been published.",
+      "src": [
+        "Legal 500 — UAE banking and finance guide",
+        "https://www.legal500.com/guides/?p=105728"
+      ],
+      "src2": [
+        "Al Tamimi & Co — The UAE's 2025 new banking law",
+        "https://www.tamimi.com/news/modernizing-supervision-the-uaes-2025-new-banking-law"
+      ]
     }
   },
   "emoney": {
@@ -480,7 +510,9 @@
     "Pakistan": "PK",
     "Bangladesh": "BD",
     "Morocco": "MA",
-    "Gibraltar": "GI"
+    "Gibraltar": "GI",
+    "Israel": "IL",
+    "United Arab Emirates": "AE"
   },
   "euro": [
     "Austria",
@@ -592,8 +624,18 @@
       ]
     },
     "544": {
-      "kind": "skip",
-      "why": "Tenpo Bank Chile licensed in January 2026; which customer balances are already bank deposits not verified"
+      "kind": "deposit",
+      "scheme": "CL",
+      "entity": "Tenpo Bank Chile",
+      "note": "Tenpo began operating as a bank in December 2026; existing customers can move to the bank account in the app.",
+      "src": [
+        "LatamFintech — Tenpo starts operating as a bank in Chile",
+        "https://www.latamfintech.co/articles/tenpo-comienza-a-operar-como-banco-en-chile-y-se-convierte-en-el-primer-neobanco-del-pais"
+      ],
+      "src2": [
+        "CMF — Operating authorization for Tenpo Bank Chile",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/102944:CMF-grants-Operating-Authorization-to-Tenpo-Bank-Chile"
+      ]
     },
     "549": {
       "kind": "deposit",
@@ -604,5 +646,5 @@
       ]
     }
   },
-  "updated": "2026-12-11"
+  "updated": "2026-12-23"
 }
