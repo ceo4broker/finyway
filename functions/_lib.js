@@ -1,12 +1,31 @@
 // Shared helpers for Pages Functions (D1 binding: env.DB)
+/* compares a secret in constant time, so its value cannot be guessed from response times */
+export const safeEq = (a, b) => { a = String(a ?? ''); b = String(b ?? ''); let d = a.length ^ b.length; for (let i = 0; i < Math.max(a.length, b.length); i++) d |= (a.charCodeAt(i) || 0) ^ (b.charCodeAt(i) || 0); return d === 0 && !!b; };
 export const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 export const ARRAYS = { banks: 'bank', exch: 'exchange', conv: 'converter', regs: 'regulator', articles: 'article', authors: 'author' };
 export const SECTIONS = ['badges', 'pages', 'extra', 'companies', 'seo', 'adm', 'top3', 'sources', 'affp', 'markets', 'trash', 'tags', 'log'];
 const INTERNAL = ['partner', 'partnerOpen', 'aff', 'affp', 'notes', 'adjReason', 'adjUntil', 'source', 'ratingBase', 'adj', 'verified'];
 const INTERNAL_FIELDS = INTERNAL;
+export const INTERNAL_KEYS = INTERNAL;
 /* removes internal fields everywhere, and internal sections (partner links) */
 export const stripInternal = st => { const go = o => Array.isArray(o) ? o.map(go) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).filter(([k]) => !INTERNAL.includes(k)).map(([k, v]) => [k, go(v)])) : o; const out = go(st); delete out.affp; return out; };
 export const strip = o => Array.isArray(o) ? o.map(strip) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).filter(([k]) => !INTERNAL.includes(k)).map(([k, v]) => [k, strip(v)])) : o;
+
+/* Defence against stored HTML/script injection: values that the pages print as short labels or put into links are cleaned
+   when data is loaded. Labels lose < > " `; links must be http(s), a site path or an app route, and their quotes/brackets/spaces are encoded;
+   a flag code must be letters. Real data never contains these characters here (checked 22.12.2026), so nothing visible changes. */
+const SAN_TXT = new Set(['comm','ctype','cur','seg','risk','aml','type','updated','read','tag','license','focus','country','fiat','cryptos','products','features','transfers','cards','languages','mobile','regulators','auth']);
+const SAN_URL = new Set(['site','website','logoUrl','url','link','sourceUrl','play','ios','href']);
+const sanUrl = s => { const t = String(s).trim(); return /^(https?:\/\/|\/(?!\/)|#\/)/i.test(t) ? t.replace(/["'<>`\s]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase().padStart(2, '0')) : ''; };
+export const sanData = (o, k) => {
+  if (Array.isArray(o)) return k === 'top3' ? o : o.map(v => sanData(v, k));
+  if (o && typeof o === 'object'){ for (const kk of Object.keys(o)){ const v = o[kk];
+      if (kk === 'top3' && v && typeof v === 'object') Object.values(v).forEach(l => Array.isArray(l) && l.forEach(r => { if (Array.isArray(r) && typeof r[2] === 'string') r[2] = sanUrl(r[2]); if (Array.isArray(r) && typeof r[0] === 'string') r[0] = r[0].replace(/[<>"`]/g, ''); }));
+      else o[kk] = sanData(v, kk); }
+    return o; }
+  if (typeof o === 'string' && k){ if (k === 'iso') return /^[a-z]{2,3}(-[a-z0-9]+)?$/i.test(o) ? o : ''; if (SAN_URL.has(k)) return o ? sanUrl(o) : o; if (SAN_TXT.has(k)) return o.replace(/[<>"`]/g, ''); }
+  return o;
+};
 
 /* Admin endpoints are protected by Cloudflare Access; Access adds this header after login */
 /* The email header alone could be forged on a host that Access does not cover (for example *.pages.dev), so:
@@ -75,8 +94,16 @@ export async function loadState(env, { publicOnly = false } = {}){
   try { const fc = (await db.prepare("SELECT item_id, COUNT(*) AS n FROM follows WHERE kind = 'author' GROUP BY item_id").all()).results;
     const sl = x => String(x || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     (state.authors || []).forEach(a => { const r = fc.find(c => c.item_id === (a.slug || sl(a.name))); if (r) a.followers = r.n; }); } catch (e) {}
+  sanData(state);
   return publicOnly ? strip({ ...state, log: [] }) : state;
 }
+/* puts back internal fields (deep) that a copy without them is missing; used for roles that never receive internal data
+   (keys keep the stored order, so an unchanged record stays byte-for-byte the same) */
+const mergeInt = (n, o) => { if (Array.isArray(n) && Array.isArray(o)) return n.map((v, i) => mergeInt(v, o[i]));
+  if (n && o && typeof n === 'object' && typeof o === 'object' && !Array.isArray(n) && !Array.isArray(o)){ const out = {};
+    for (const k of Object.keys(o)){ if (k in n) out[k] = mergeInt(n[k], o[k]); else if (INTERNAL.includes(k)) out[k] = o[k]; }
+    for (const k of Object.keys(n)) if (!(k in out)) out[k] = n[k]; return out; }
+  return n; };
 export async function saveState(env, s, who){
   const db = env.DB, stmts = [], touched = new Set();
   const KIND_NEEDS = { bank: 'companies', exchange: 'companies', converter: 'companies', detail: 'companies', regulator: 'regs', article: 'content', author: 'content' };
@@ -88,8 +115,8 @@ export async function saveState(env, s, who){
   const own = (kind, before, after) => { if (!who || who.role !== 'Author' || !who.author || !['article', 'author'].includes(kind)) return false; const f = kind === 'article' ? 'author' : 'name';
     let b = null; try { b = before ? JSON.parse(before) : null; } catch (e) { return false; } return (!b || b[f] === who.author) && after[f] === who.author; };
   const up = (kind, id, obj) => { const key = kind + ':' + id;
-    /* an Author's copy never had internal fields: keep the stored ones */
-    if (who && who.role === 'Author' && existing.has(key)){ try { const prev = JSON.parse(existing.get(key)); for (const f of INTERNAL) if (prev[f] !== undefined && obj[f] === undefined) obj[f] = prev[f]; } catch (e) {} }
+    /* the copy of a role without access to internal data never had internal fields: keep the stored ones */
+    if (who && !allowed(who, 'internal') && existing.has(key)){ try { obj = mergeInt(obj, JSON.parse(existing.get(key))); } catch (e) {} }
     const data = JSON.stringify(obj); seen.add(key); if (existing.get(key) !== data){ touched.add(own(kind, existing.get(key), obj) ? 'ownContent' : KIND_NEEDS[kind]); if (internalChanged(existing.get(key), data)) touched.add('internal'); } if (existing.get(key) !== data) stmts.push(db.prepare("INSERT INTO items (kind, id, data, updated_at) VALUES (?1, ?2, ?3, datetime('now')) ON CONFLICT(kind, id) DO UPDATE SET data = excluded.data, updated_at = excluded.updated_at").bind(kind, String(id), data)); };
   /* only what this admin session changed, so parallel edits (other editors, Claude) are never overwritten */
   const only = Array.isArray(s.changedKeys) ? new Set(s.changedKeys) : null;
@@ -103,6 +130,9 @@ export async function saveState(env, s, who){
   if (only) for (const key of existing.keys()) if (!seen.has(key) && !(s.deletedKeys || []).includes(key)) seen.add(key);
   for (const key of existing.keys()) if (!seen.has(key)){ const [kind, id] = key.split(/:(.*)/s); touched.add(KIND_NEEDS[kind]); stmts.push(db.prepare('DELETE FROM items WHERE kind = ?1 AND id = ?2').bind(kind, id)); }
   const storedSections = new Map((await db.prepare('SELECT name, data FROM sections').all()).results.map(r => [r.name, r.data]));
+  /* a role without access to internal data received sections without internal fields (for example extra → verified): put the stored ones back */
+  if (who && !allowed(who, 'internal')){
+    for (const name of SECTIONS) if (s[name] !== undefined && storedSections.has(name)){ try { s[name] = mergeInt(s[name], JSON.parse(storedSections.get(name))); } catch (e) {} } }
   for (const name of SECTIONS) if (!authorOnly && s[name] !== undefined && name !== 'log' && storedSections.get(name) !== JSON.stringify(s[name])) touched.add(SECTION_NEEDS[name]);
   for (const name of SECTIONS) if (!authorOnly && s[name] !== undefined) stmts.push(db.prepare("INSERT INTO sections (name, data, updated_at) VALUES (?1, ?2, datetime('now')) ON CONFLICT(name) DO UPDATE SET data = excluded.data, updated_at = excluded.updated_at").bind(name, JSON.stringify(name === 'log' ? (s.log || []).slice(0, 500) : s[name])));
   /* reviews: approve / delete what the admin saw; never touch rows created after the admin loaded the page */
