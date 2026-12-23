@@ -72,6 +72,9 @@
     "New bank",
     "Full operations only since January 2025"
    ]
+  ],
+  "transfers": [
+   "sarie"
   ]
  },
  "refs": [
@@ -94,6 +97,14 @@
   [
    "Intellinews: retail and business customers",
    "https://intellinews.com/saudi-arabia-stc-bank-launches-official-digital-banking-services-in-saudi-arabia-364095"
+  ],
+  [
+   "STC Bank — local transfers through sarie",
+   "https://stcbank.com.sa/english.html"
+  ],
+  [
+   "FinTech Futures — sarie supports all Saudi banks",
+   "https://fintechfutures.com/?p=15227721"
   ]
  ],
  "checked": "2026-12-09",

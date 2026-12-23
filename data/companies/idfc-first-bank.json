@@ -39,7 +39,8 @@
   ],
   "transfers": [
    "SWIFT",
-   "IMPS / NEFT"
+   "IMPS / NEFT",
+   "UPI"
   ],
   "features": [
    "ATM support",
@@ -128,6 +129,14 @@
   [
    "Standard Chartered India — IMPS participating banks",
    "https://www.sc.com/global/av/in-imps-bank-list.pdf"
+  ],
+  [
+   "NPCI — UPI & Services Steering Committee (IDFC First Bank, member)",
+   "https://www.npci.org.in/what-we-do/upi/steering-committee"
+  ],
+  [
+   "NPCI — UPI third-party apps and PSP banks (IDFC FIRST Bank as PSP bank)",
+   "https://npci.org.in/what-we-do/upi/3rd-party-apps"
   ]
  ],
  "checked": "2026-12-10",

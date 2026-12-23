@@ -37,7 +37,8 @@
    "Mastercard"
   ],
   "transfers": [
-   "SWIFT"
+   "SWIFT",
+   "Interbank Mobile Payments (Kazakhstan)"
   ],
   "features": [
    "ATM support",
@@ -108,6 +109,14 @@
   [
    "Kaspi.kz: 3Q 2026 results",
    "https://kase.kz/files/emitters/KSPI/kspi_relizs_091126_en.pdf"
+  ],
+  [
+   "Digital Business — Kaspi.kz joined the Interbank Mobile Payments System (17 July 2026)",
+   "https://digitalbusiness.kz/2026-07-17/kaspi-kz-podklyuchilsya-k-mezhbankovskoy-sisteme-mobilnih-platezhey/"
+  ],
+  [
+   "Finratings — Kaspi launched transfers to other banks by phone number",
+   "https://finratings.kz/news/15534-kaspi-zapustil-perevody-v-drugie-banki-komissiia-mozhet-otlichatsia-v-60-raz/"
   ]
  ],
  "checked": "2026-12-10",

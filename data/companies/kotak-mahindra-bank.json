@@ -39,7 +39,8 @@
   ],
   "transfers": [
    "SWIFT",
-   "IMPS / NEFT"
+   "IMPS / NEFT",
+   "UPI"
   ],
   "features": [
    "ATM support",
@@ -125,6 +126,14 @@
   [
    "NPCI — IMPS bank performance (beneficiary banks)",
    "https://npci.org.in/what-we-do/imps/imps-bank-performance"
+  ],
+  [
+   "NPCI — UPI & Services Steering Committee (Kotak Mahindra Bank, member)",
+   "https://www.npci.org.in/what-we-do/upi/steering-committee"
+  ],
+  [
+   "NPCI — UPI third-party apps and PSP banks (Kotak Mahindra Bank)",
+   "https://npci.org.in/what-we-do/upi/3rd-party-apps"
   ]
  ],
  "checked": "2026-12-10",
