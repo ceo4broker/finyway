@@ -1,8 +1,9 @@
+import { safeEq } from '../../_lib.js';
 // Called by the cron Worker once an hour: imports 2 official feeds per run (round robin), publishes at most every 3 hours.
 import { DEFAULT_SOURCES, parseFeed, toArticle } from '../../_news.js';
 const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { 'content-type': 'application/json' } });
 export async function onRequestPost({ request, env }){
-  if (!env.CRON_TOKEN || request.headers.get('authorization') !== `Bearer ${env.CRON_TOKEN}`) return json({ error: 'Unauthorized' }, 401);
+  if (!env.CRON_TOKEN || !safeEq(request.headers.get('authorization'), `Bearer ${env.CRON_TOKEN}`)) return json({ error: 'Unauthorized' }, 401);
   const db = env.DB, meta = async k => ((await db.prepare('SELECT value FROM agent_meta WHERE key = ?1').bind(k).first()) || {}).value;
   const setMeta = (k, v) => db.prepare('INSERT INTO agent_meta (key, value) VALUES (?1, ?2) ON CONFLICT(key) DO UPDATE SET value = excluded.value').bind(k, String(v));
   /* scheduled articles (publishAt): when one becomes due, rebuild the site so it appears */

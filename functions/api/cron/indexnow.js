@@ -1,3 +1,4 @@
+import { safeEq } from '../../_lib.js';
 // Tells Bing, Yandex and other IndexNow engines about pages changed in the last hour (free, no account).
 // The key file /<INDEXNOW_KEY>.txt is written by the build. Google does not use IndexNow; it reads the sitemaps.
 import { notifyFollowers } from '../follow.js';
@@ -7,7 +8,7 @@ import { refreshBestChange } from '../../_bestchange.js';
 import { updateDictionaries } from '../../_dicts.js';
 const PATH = { bank: id => `/en/bank-rating/${id}/overview`, exchange: id => `/en/crypto-exchanges/${id}/overview`, converter: id => `/en/converters-rating/${id}/overview`, article: (id, d) => d.kind === 'news' && d.id ? `/en/news/${d.id}` : `/en/${d.kind === 'blog' ? 'articles' : 'news'}/${id}` };
 export async function onRequestPost({ request, env }){
-  if (!env.CRON_TOKEN || request.headers.get('authorization') !== `Bearer ${env.CRON_TOKEN}`) return new Response('Unauthorized', { status: 401 });
+  if (!env.CRON_TOKEN || !safeEq(request.headers.get('authorization'), `Bearer ${env.CRON_TOKEN}`)) return new Response('Unauthorized', { status: 401 });
   const now = new Date(), week = now.toISOString().slice(0, 10);
   /* follow changes: urgent alerts every run; the weekly email on Monday 08:00 UTC (once) */
   let digest = false;
