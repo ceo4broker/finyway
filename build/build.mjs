@@ -16,6 +16,8 @@ if (process.env.STATE_URL){
   } catch (e) { console.warn('STATE_URL unreachable, using data/state.json'); }
 }
 if (!state) state = JSON.parse(fs.readFileSync(`${ROOT}/data/state.json`, 'utf8'));
+/* labels and links cleaned of HTML (same rules as the site and the admin API: functions/_lib.js sanData) */
+const { sanData } = await import('../functions/_lib.js'); sanData(state);
 
 /* fields that must never reach the public site */
 const INTERNAL = ['partner', 'partnerOpen', 'aff', 'affp', 'notes', 'adjReason', 'adjUntil', 'source', 'ratingBase', 'adj', 'verified'];
@@ -75,14 +77,30 @@ let FAV_HAVE = [];
    so visitors never load them from Google; a missing or default 16 px icon means initials are shown */
 {
   const host = u => { try { return u ? new URL(/^https?:/.test(u) ? u : 'https://' + u).hostname.replace(/^www\./, '') : ''; } catch (e) { return ''; } };
-  const doms = new Set([...Object.values(state.detail || {}).map(d => host(d.website)), ...(state.exch || []).map(i => host(i.site)), ...(state.conv || []).map(i => host(i.site)), ...(state.banks || []).map(b => host(b.site || b.website)), ...(await import('../functions/_defi_list.js')).DEFI_LIST.map(p => host(p.url))].filter(Boolean));
+  const doms = new Set([...Object.values(state.detail || {}).map(d => host(d.website)), ...(state.exch || []).map(i => host(i.site)), ...(state.conv || []).map(i => host(i.site)), ...(state.banks || []).map(b => host(b.site || b.website)), ...(await import('../functions/_defi_list.js')).DEFI_LIST.map(p => host(p.url)), ...(state.regs || []).map(r => host(r.site))].filter(Boolean));
   const cache = `${ROOT}/public/logos/fav`; fs.mkdirSync(cache, { recursive: true });
   const todo = process.env.FETCH_FAVICONS === '0' ? [] : [...doms].filter(d => !fs.existsSync(`${cache}/${d}.png`) && !fs.existsSync(`${cache}/${d}.none`));
   const t0f = Date.now(); let got = 0;
-  const one = async d => { if (Date.now() - t0f > 90e3) return; try { const r = await fetch(`https://www.google.com/s2/favicons?domain=${d}&sz=128`, { signal: AbortSignal.timeout(6000) }); if (!r.ok) return;
-    const b = Buffer.from(await r.arrayBuffer()); const w = b.length > 24 && b.toString('ascii', 1, 4) === 'PNG' ? b.readUInt32BE(16) : 0;
-    if (w >= 32){ fs.writeFileSync(`${cache}/${d}.png`, b); got++; } else fs.writeFileSync(`${cache}/${d}.none`, ''); } catch (e) {} };
-  for (let i = 0; i < todo.length; i += 12) await Promise.all(todo.slice(i, i + 12).map(one));
+  /* a PNG of at least 32 px; null when the server answered without a usable icon; undefined when it could not be reached (then nothing is cached) */
+  const png = async url => { try { const r = await fetch(url, { signal: AbortSignal.timeout(6000), redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0 (compatible; FinywayBot/1.0; +https://www.finyway.com)' } }); if (!r.ok) return null;
+      const b = Buffer.from(await r.arrayBuffer()); return b.length > 24 && b.toString('ascii', 1, 4) === 'PNG' && b.readUInt32BE(16) >= 32 ? b : null; } catch (e) { return undefined; } };
+  /* the icons a site declares itself (apple-touch-icon, icon with sizes), biggest first */
+  const declared = async d => { try { const r = await fetch(`https://${d}/`, { signal: AbortSignal.timeout(6000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; FinywayBot/1.0; +https://www.finyway.com)' } }); if (!r.ok) return [];
+      const html = (await r.text()).slice(0, 200000), base = r.url || `https://${d}/`, out = [];
+      for (const m of html.matchAll(/<link\b[^>]*>/gi)){ const t = m[0], rel = (t.match(/\brel=["']?([^"'>]+)/i) || [])[1] || '', href = (t.match(/\bhref=["']?([^"' >]+)/i) || [])[1];
+        if (!href || !/(apple-touch-icon|\bicon\b)/i.test(rel) || /\.(svg|ico)(\?|$)/i.test(href)) continue;
+        const size = +((t.match(/\bsizes=["']?(\d+)/i) || [])[1] || (/apple/i.test(rel) ? 180 : 0)); try { out.push([size, new URL(href, base).href]); } catch (e) {} }
+      return out.sort((a, b) => b[0] - a[0]).map(x => x[1]).slice(0, 3); } catch (e) { return []; } };
+  /* Google's icon service for every site first; then, for sites with no icon or one smaller than 64 px, the site's own apple-touch-icon and declared icons */
+  const found = {};
+  const google = async d => { if (Date.now() - t0f > 120e3) return; found[d] = await png(`https://www.google.com/s2/favicons?domain=${d}&sz=128`); };
+  const own = async d => { if (Date.now() - t0f > 300e3) return; let b = found[d];
+    for (const u of [`https://${d}/apple-touch-icon.png`, ...(await declared(d))]){ const c = await png(u); if (c && (!b || c.readUInt32BE(16) > b.readUInt32BE(16))){ b = c; break; } if (c === null && b === undefined) b = null; }
+    if (b !== undefined) found[d] = b; };
+  for (let i = 0; i < todo.length; i += 12) await Promise.all(todo.slice(i, i + 12).map(google));
+  const weak = todo.filter(d => !found[d] || found[d].readUInt32BE(16) < 64);
+  for (let i = 0; i < weak.length; i += 12) await Promise.all(weak.slice(i, i + 12).map(own));
+  for (const d of todo){ if (found[d]){ fs.writeFileSync(`${cache}/${d}.png`, found[d]); got++; } else if (found[d] === null) fs.writeFileSync(`${cache}/${d}.none`, ''); }
   const have = [...doms].filter(d => fs.existsSync(`${cache}/${d}.png`));
   fs.mkdirSync(`${OUT}/logos/fav`, { recursive: true }); have.forEach(d => fs.copyFileSync(`${cache}/${d}.png`, `${OUT}/logos/fav/${d}.png`));
   FAV_HAVE = have; js = js.replace('let FAV_LOCAL = null;', `let FAV_LOCAL = ${JSON.stringify(have)};`);
