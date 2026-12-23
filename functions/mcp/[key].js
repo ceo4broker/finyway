@@ -2,6 +2,7 @@
 // Streamable HTTP, stateless JSON-RPC. The secret key in the URL is the credential; rotate it by changing AGENT_KEY.
 import { KIND, FIELDS, IMPORTANT, getItem, readField, publicView, checkChange, applyChange, saveItem, host } from '../_agent.js';
 import { enqueue } from '../_social.js';
+import { safeEq } from '../_lib.js';
 
 const TOOLS = [
   { name: 'get_work_queue', description: 'Companies to check next: never verified or verified longest ago first. Returns id, name, completeness and last verified date.',
@@ -257,7 +258,7 @@ async function call(env, name, a){
 }
 
 export async function onRequest({ request, env, params }){
-  if (!env.AGENT_KEY || params.key !== env.AGENT_KEY) return new Response('Not found', { status: 404 });
+  if (!env.AGENT_KEY || !safeEq(params.key, env.AGENT_KEY)) return new Response('Not found', { status: 404 });
   if (request.method === 'GET') return new Response('Method not allowed', { status: 405, headers: { allow: 'POST' } });
   if (request.method !== 'POST') return new Response(null, { status: 405 });
   const msg = await request.json().catch(() => null);
